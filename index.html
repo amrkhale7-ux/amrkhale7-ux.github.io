@@ -213,10 +213,36 @@ footer small{display:block;margin-top:10px;font-size:11px;opacity:.6;direction:l
 .hi .hn{display:block}
 .hi .du{display:block;margin-top:4px;font:600 13.5px/1.7 var(--bf);color:var(--navy)}
 .hi .tm{display:block;font-size:12px;font-weight:600;color:var(--olive)}
+.meta{align-items:center}
+.soc{margin-inline-start:auto;display:inline-flex;gap:6px}
+.lk,.cb{display:inline-flex;align-items:center;gap:5px;min-height:30px;padding:0 10px;border-radius:999px;border:1.5px solid var(--cline);background:#fff;font:700 13px var(--bf);cursor:pointer}
+.lk{color:var(--bur)}.cb{color:var(--olive)}
+.lk svg,.cb svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2}
+.lk[aria-pressed=true]{background:var(--bur);border-color:var(--bur);color:#fff}
+.lk[aria-pressed=true] svg{fill:currentColor}
+.soc[hidden]{display:none}
+.cs{max-height:84vh;overflow:auto;text-align:start}
+.cs h2{text-align:center;font-family:var(--tf);font-size:16px;color:var(--navy);direction:ltr}
+.cs .sub{text-align:center}
+.cs ul{list-style:none;margin:10px 0;padding:0;display:flex;flex-direction:column;gap:8px}
+.cs li{background:#fff;border:1px solid var(--cline);border-radius:10px;padding:8px 12px;font-size:14px;color:var(--ink);overflow-wrap:anywhere}
+.cs li b{display:block;font-size:13px;color:var(--bur)}
+.cs li time{font-size:11px;color:var(--mute);margin-inline-start:6px;font-weight:400}
+.cs .none0{text-align:center;color:var(--mute);font-size:13px;margin:10px 0}
+.cs form{display:flex;gap:6px}
+.cs form input{flex:1;min-width:0}
+.cs form .ok{margin-top:0;width:auto;padding:0 16px}
+.fbq{margin:0 0 4px;background:#fff;border:1px dashed var(--gold);border-radius:10px;padding:8px 12px;font-size:13px;color:var(--mute);text-align:center}
+.fbq button{margin-inline-start:6px;background:var(--olive);color:#fff;border:0;border-radius:999px;font:700 12px var(--bf);padding:3px 12px;cursor:pointer}
+.nm textarea{width:100%;box-sizing:border-box;min-height:96px;border:1.5px solid var(--cline);border-radius:12px;padding:10px 12px;font:600 15px/1.6 var(--bf);background:#fff;resize:vertical}
+.nm .x{position:absolute;top:8px;inset-inline-start:12px;background:none;border:0;font:700 24px var(--bf);color:var(--mute);cursor:pointer}
+.nm{position:relative}
+.nm .msg{margin:8px 0 0;font-size:13px;font-weight:700;color:var(--olive)}
+.nm .msg.err{color:var(--bur)}
 </style>
 <script>
 /* if this copy of the page is older than the published one, fetch the new one once */
-(function(V){try{fetch('/version.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{if(!j||!j.v||j.v===V)return;const k='oyka_rl_'+j.v;if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1');fetch(location.pathname,{cache:'reload'}).then(()=>location.reload(),()=>{})}).catch(()=>{})}catch(e){}})('202612151529');
+(function(V){try{fetch('/version.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{if(!j||!j.v||j.v===V)return;const k='oyka_rl_'+j.v;if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1');fetch(location.pathname,{cache:'reload'}).then(()=>location.reload(),()=>{})}).catch(()=>{})}catch(e){}})('202612151607');
 </script>
 </head>
 <body>
@@ -313,7 +339,7 @@ function card(f){
  return `<article class="card" data-sec="${esc(f._si)}" data-kind="${esc(f._k)}" data-k="${esc(key)}">
  <div class="cv"${cover?'':` data-pdf="${esc(file)}"`}>${cover?`<img loading="lazy" src="${esc(cover)}" alt="${esc(f.title_ar||f.title_en)}">`:`<div class="ph">${EMB}<span>${esc(f.title_en||f.title_ar)}</span></div>`}</div>
  <div class="bd"><h3>${esc(f.title_en)}</h3><p>${esc(f.title_ar)}</p>
- <div class="meta">${f.pages?`<i>${esc(f.pages)} ${esc(T.pages_word||'صفحة')}</i>`:''}<i class="sz" data-f="${esc(file)}" hidden></i>${subs.map(s=>`<i>${esc(s)}</i>`).join('')}</div>
+ <div class="meta">${f.pages?`<i>${esc(f.pages)} ${esc(T.pages_word||'صفحة')}</i>`:''}<i class="sz" data-f="${esc(file)}" hidden></i>${subs.map(s=>`<i>${esc(s)}</i>`).join('')}<span class="soc"><button type="button" class="cb" data-f="${esc(file)}" aria-label="${esc(T.comments_word||'التعليقات')}"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/></svg><span>0</span></button><button type="button" class="lk" data-f="${esc(file)}" aria-pressed="false" aria-label="لاف"><svg viewBox="0 0 24 24"><path d="M12 20.5s-7.5-4.6-9.3-9.1C1.5 8.3 3.4 5 6.7 5c2 0 3.5 1.1 4.3 2.6h2C13.8 6.1 15.3 5 17.3 5c3.3 0 5.2 3.3 4 6.4-1.8 4.5-9.3 9.1-9.3 9.1z"/></svg><span>0</span></button></span></div>
  <div class="acts"><a class="btn" href="${esc(file)}" target="_blank" rel="noopener">${ico('open')}${esc(T.open||'افتح')}</a><a class="btn dl" href="${esc(file)}" download>${ico('down')}${esc(T.download||'تحميل')}</a></div></div></article>`;
 }
 /* first page of the PDF as its cover, when no cover image was uploaded */
@@ -392,7 +418,7 @@ function build(){
  $('stats').innerHTML='';
  chips($('types'),[['all',T.all_types||'الكل'],...full],()=>ft,k=>go(k,false));
  chips($('kinds'),[['all',T.all_kinds||'كل الأنواع'],...KINDS],()=>fk,k=>fk=k);
- $('list').onclick=e=>{const p=e.target.closest('[data-part]');if(p){go(p.dataset.si,true,p.dataset.part);return}
+ $('list').onclick=e=>{const p=e.target.closest('.pt[data-part]');if(p){go(p.dataset.si,true,p.dataset.part);return}
   if(e.target.closest('[data-back]')){if(fp&&!$('q').value.trim())go(ft,true,'');else go('all');return}
   const b=e.target.closest('[data-go]');if(b)go(b.dataset.go)};
  const [hi,hp]=fromHash();
@@ -420,6 +446,50 @@ function ask(){const d=document.createElement('div');d.className='nm-back';d.inn
   const body=new URLSearchParams();body.set(FIELD,n);fetch(FORM,{method:'POST',mode:'no-cors',body}).catch(()=>{});
   try{localStorage.setItem(KEY,n)}catch(e){}d.remove();document.body.style.overflow='';hello(n)}}
 let n=null;try{n=localStorage.getItem(KEY)}catch(e){}n?hello(n):ask();
+})();
+</script>
+<script>
+/* loves, comments and suggestions, stored by the Google script on Amr's sheet */
+(function(){
+const API='https://script.google.com/macros/s/AKfycbzYH1G2z41yzj_iE79la_ITJWoLL8RXrWJIUKxh9YPq0QWf195gWRxCFKAF9Qt_Oa07/exec';
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const ls={get:k=>{try{return localStorage.getItem(k)}catch(e){return null}},set:(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}}};
+let dev=ls.get('oyka_dev');if(!dev){dev=Array.from(crypto.getRandomValues(new Uint8Array(12)),b=>b.toString(16).padStart(2,'0')).join('');ls.set('oyka_dev',dev)}
+const me=()=>ls.get('oyka_name')||'';
+function call(p){const q=new URLSearchParams(p);return fetch(API+'?'+q.toString(),{cache:'no-store'}).then(r=>r.json())}
+const all=(sel,f)=>document.querySelectorAll(sel+'[data-f="'+CSS.escape(f)+'"]');
+function setLove(f,n,on){all('.lk',f).forEach(b=>{b.querySelector('span').textContent=n;if(on!==undefined)b.setAttribute('aria-pressed',on)})}
+function setCount(f,n){all('.cb',f).forEach(b=>b.querySelector('span').textContent=n)}
+function stats(){return call({action:'stats',device:dev}).then(j=>{if(!j||!j.ok)return;const mine=new Set(j.mine||[]);
+ document.querySelectorAll('.lk').forEach(b=>{const f=b.dataset.f;b.querySelector('span').textContent=(j.loves||{})[f]||0;b.setAttribute('aria-pressed',mine.has(f))});
+ document.querySelectorAll('.cb').forEach(b=>{b.querySelector('span').textContent=(j.comments||{})[b.dataset.f]||0})}).catch(()=>{})}
+function ago(iso){const d=new Date(iso),s=(Date.now()-d)/1000;if(!(s>=0))return'';if(s<90)return'دلوقتي';if(s<3600)return'من '+Math.round(s/60)+' دقيقة';if(s<86400)return'من '+Math.round(s/3600)+' ساعة';if(s<172800)return'امبارح';return d.toLocaleDateString('ar-EG',{day:'numeric',month:'short'})}
+const INFO='<svg class="i" style="flex:none;width:14px;height:14px;margin-top:2px"><use href="#i-info"/></svg>';
+function sheet(html){const d=document.createElement('div');d.className='nm-back';d.innerHTML=html;document.body.appendChild(d);document.body.style.overflow='hidden';
+ const close=()=>{d.remove();if(!document.querySelector('.nm-back'))document.body.style.overflow=''};
+ d.addEventListener('click',e=>{if(e.target===d||e.target.closest('.x'))close()});return [d,close]}
+function openComments(f,title){
+ const [d]=sheet(`<div class="nm cs" role="dialog" aria-modal="true" aria-label="التعليقات"><button class="x" type="button" aria-label="قفل">×</button><h2>${esc(title)}</h2><p class="sub">التعليقات</p><div class="fbq">عندك اقتراح أو فيد باك؟<button type="button" class="fbo">ابعتلنا</button></div><ul></ul><form><input name="t" maxlength="500" required placeholder="اكتب تعليقك يا ${esc(me())}…"><button class="ok">ابعت</button></form><p class="msg" hidden></p><small>${INFO}<span>تعليقك بيظهر لكل اللي بيفتحوا الملف باسمك.</span></small></div>`);
+ const ul=d.querySelector('ul'),f0=d.querySelector('form'),msg=d.querySelector('.msg'),sub=d.querySelector('.sub');
+ d.querySelector('.fbo').onclick=()=>openFeedback(f);
+ const load=()=>call({action:'comments',file:f}).then(j=>{const c=(j&&j.comments)||[];sub.textContent='التعليقات ('+c.length+')';setCount(f,c.length);
+  ul.innerHTML=c.length?c.map(x=>`<li><b>${esc(x.name)}<time>${esc(ago(x.time))}</time></b>${esc(x.text)}</li>`).join(''):'<li class="none0" style="border:0;background:none">لسه مفيش تعليقات، كن أول واحد</li>'}).catch(()=>{ul.innerHTML='<li class="none0" style="border:0;background:none">التعليقات مش بتحمّل دلوقتي</li>'});
+ load();
+ f0.onsubmit=e=>{e.preventDefault();const t=f0.elements.t.value.trim();if(!t||!me())return;const b=f0.querySelector('.ok');b.disabled=true;msg.hidden=true;
+  call({action:'comment',file:f,name:me(),text:t,device:dev}).then(j=>{if(j&&j.ok){f0.reset();load()}else{msg.className='msg err';msg.textContent=j&&j.error==='slow down'?'استنى شوية قبل ما تكتب تاني':'التعليق ما اتبعتش، جرّب تاني';msg.hidden=false}})
+  .catch(()=>{msg.className='msg err';msg.textContent='التعليق ما اتبعتش، جرّب تاني';msg.hidden=false}).finally(()=>b.disabled=false)}}
+function openFeedback(f){
+ const [d,close]=sheet(`<form class="nm" role="dialog" aria-modal="true" aria-label="اقتراح"><button class="x" type="button" aria-label="قفل">×</button><h2>رأيك يفرق معانا</h2><p>اكتب اقتراحك أو أي حاجة نحسنها في الملفات أو الموقع.</p><textarea name="t" maxlength="500" required></textarea><button class="ok">ابعت</button><p class="msg" hidden></p><small>${INFO}<span>رأيك بيوصل لتيم oyka بس.</span></small></form>`);
+ const fm=d.querySelector('form'),msg=d.querySelector('.msg');
+ fm.onsubmit=e=>{e.preventDefault();const t=fm.elements.t.value.trim();if(!t)return;const b=fm.querySelector('.ok');b.disabled=true;
+  call({action:'feedback',name:me()||'-',text:t,file:f||'',device:dev}).then(j=>{if(j&&j.ok){fm.innerHTML='<h2>شكراً ليك</h2><p>اقتراحك وصل لتيم oyka.</p>';setTimeout(close,1800)}else{msg.className='msg err';msg.textContent=j&&j.error==='slow down'?'استنى شوية قبل ما تبعت تاني':'ما اتبعتش، جرّب تاني';msg.hidden=false;b.disabled=false}})
+  .catch(()=>{msg.className='msg err';msg.textContent='ما اتبعتش، جرّب تاني';msg.hidden=false;b.disabled=false})}}
+document.addEventListener('click',e=>{
+ const l=e.target.closest('.lk');if(l){const f=l.dataset.f,on=l.getAttribute('aria-pressed')!=='true',n=+l.querySelector('span').textContent+(on?1:-1);setLove(f,Math.max(0,n),on);
+  call({action:'love',file:f,device:dev,on:on?'1':'0'}).then(j=>{if(j&&j.ok)setLove(f,j.count,j.on)}).catch(()=>{});return}
+ const c=e.target.closest('.cb');if(c){openComments(c.dataset.f,c.closest('.card').querySelector('h3').textContent)}});
+const wait=setInterval(()=>{if(document.querySelector('#list .card')){clearInterval(wait);stats()}else if(document.querySelector('#list .none,#list .tiles')&&!document.querySelector('.lk')){}},300);
+setTimeout(()=>clearInterval(wait),20000);
 })();
 </script>
 </body>
