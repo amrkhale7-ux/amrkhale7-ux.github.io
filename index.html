@@ -324,13 +324,26 @@ html.dark .meta i,html.dark .chips button{color:var(--ink)}
  .qrow{padding:7px 8px;gap:8px}.qrow b{font-size:12px}.qrow small{font-size:11px}.qrow .go{font-size:11.5px;padding:2px 10px}
  .qq{font-size:14.5px}.op{font-size:14px;padding:8px 10px}
 }
+
+/* in-page PDF viewer: read only, no download or print button */
+.vw{position:fixed;inset:0;z-index:60;background:var(--bg);display:flex;flex-direction:column}
+.vw-top{flex:none;display:flex;align-items:center;gap:8px;background:var(--bur);color:#fff;padding:8px 10px;border-bottom:3px solid var(--gold)}
+.vw-top h2{flex:1;margin:0;font:700 14px/1.3 var(--tf);direction:ltr;text-align:left;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.vw-top span{flex:none;font:600 12.5px var(--bf);color:var(--cream)}
+.vw-top button{flex:none;width:36px;height:36px;border-radius:50%;border:1.5px solid var(--cream);background:none;color:#fff;font:700 19px/1 var(--bf);cursor:pointer;display:grid;place-items:center;padding:0}
+.vw-top button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.vw-sc{flex:1;overflow:auto;-webkit-overflow-scrolling:touch;padding:10px 8px 24px;overscroll-behavior:contain}
+.vw-pg{margin:0 auto 10px;background:#fff;box-shadow:0 2px 10px rgba(0,0,0,.18);position:relative;-webkit-touch-callout:none;user-select:none;-webkit-user-select:none}
+.vw-pg canvas{display:block;width:100%;height:100%;pointer-events:none}
+.vw-pg i{position:absolute;inset:0;display:grid;place-items:center;font:600 13px var(--bf);font-style:normal;color:#999}
+.vw-msg{text-align:center;color:var(--mute);padding:40px 10px;font-size:15px}
 </style>
 <script>
 try{if(localStorage.getItem('oyka_theme')==='dark')document.documentElement.classList.add('dark')}catch(e){}
 </script>
 <script>
 /* if this copy of the page is older than the published one, fetch the new one once */
-(function(V){try{fetch('/version.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{if(!j||!j.v||j.v===V)return;const k='oyka_rl_'+j.v;if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1');fetch(location.pathname,{cache:'reload'}).then(()=>location.reload(),()=>{})}).catch(()=>{})}catch(e){}})('202612151955');
+(function(V){try{fetch('/version.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{if(!j||!j.v||j.v===V)return;const k='oyka_rl_'+j.v;if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1');fetch(location.pathname,{cache:'reload'}).then(()=>location.reload(),()=>{})}).catch(()=>{})}catch(e){}})('202612152001');
 </script>
 </head>
 <body>
@@ -428,7 +441,7 @@ function card(f){
  <div class="cv">${cover?`<img loading="lazy" src="${esc(cover)}" alt="${esc(f.title_ar||f.title_en)}">`:`<div class="ph">${EMB}<span>${esc(f.title_en||f.title_ar)}</span></div>`}</div>
  <div class="bd"><h3>${esc(f.title_en)}</h3><p>${esc(f.title_ar)}</p>
  <div class="meta">${f.pages?`<i>${esc(f.pages)} ${esc(T.pages_word||'صفحة')}</i>`:''}<i class="sz" data-f="${esc(file)}" hidden></i>${subs.map(s=>`<i>${esc(s)}</i>`).join('')}<span class="soc"><button type="button" class="cb" data-f="${esc(file)}" aria-label="${esc(T.comments_word||'التعليقات')}"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/></svg><span>0</span></button><button type="button" class="lk" data-f="${esc(file)}" aria-pressed="false" aria-label="لاف"><svg viewBox="0 0 24 24"><path d="M12 20.5s-7.5-4.6-9.3-9.1C1.5 8.3 3.4 5 6.7 5c2 0 3.5 1.1 4.3 2.6h2C13.8 6.1 15.3 5 17.3 5c3.3 0 5.2 3.3 4 6.4-1.8 4.5-9.3 9.1-9.3 9.1z"/></svg><span>0</span></button></span></div>
- <div class="acts"><a class="btn" href="${esc(file)}" target="_blank" rel="noopener">${ico('open')}${esc(T.open||'افتح')}</a><a class="btn dl" href="${esc(file)}" download>${ico('down')}${esc(T.download||'تحميل')}</a></div><div class="qz" data-f="${esc(file)}" hidden></div><button type="button" class="dn" data-f="${esc(file)}" aria-pressed="false"><span>علّم إنك خلصته</span></button></div></article>`;
+ <div class="acts"><a class="btn" href="${esc(file)}" data-view="${esc(file)}">${ico('open')}${esc(T.open||'افتح')}</a><a class="btn dl" href="${esc(file)}" download>${ico('down')}${esc(T.download||'تحميل')}</a></div><div class="qz" data-f="${esc(file)}" hidden></div><button type="button" class="dn" data-f="${esc(file)}" aria-pressed="false"><span>علّم إنك خلصته</span></button></div></article>`;
 }
 /* first page of the PDF as its cover, when no cover image was uploaded */
 const PDFJS='/pdfjs/';
@@ -676,6 +689,43 @@ document.addEventListener('oyka:built',ev=>{const S=ev.detail.S;
     const kz=kb.querySelector('.kz');if(kz)kz.remove();kb.querySelector('.kh').insertAdjacentHTML('afterend',`<div class="qlist">${rows}</div>`);
     const sm=kb.querySelector('.kh small');sm.textContent=kb.querySelectorAll('.card,.qrow').length}});
   paintBest();if(window.oykaRender)window.oykaRender()}).catch(()=>{})});
+})();
+</script>
+<script>
+/* "افتح" shows the PDF inside the page instead of handing it to the browser, so phones don't download it */
+(function(){
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let lib;const pdfjs=()=>lib||(lib=import('/pdfjs/pdf.min.mjs').then(m=>{m.GlobalWorkerOptions.workerSrc='/pdfjs/pdf.worker.min.mjs';return m}));
+let cur=null;
+function close(fromPop){if(!cur)return;const c=cur;cur=null;c.io&&c.io.disconnect();c.el.remove();c.doc&&c.doc.destroy();if(!document.querySelector('.nm-back,.vw'))document.body.style.overflow='';
+ if(!fromPop&&history.state&&history.state.oykaView)history.back()}
+addEventListener('popstate',()=>close(true));
+async function open(url,title){if(cur)close();
+ const el=document.createElement('div');el.className='vw';el.setAttribute('role','dialog');el.setAttribute('aria-modal','true');el.setAttribute('aria-label',title);
+ el.innerHTML=`<div class="vw-top"><button type="button" class="vx" aria-label="قفل">×</button><h2>${esc(title)}</h2><span class="vn"></span><button type="button" class="zo" aria-label="صغّر">−</button><button type="button" class="zi" aria-label="كبّر">+</button></div><div class="vw-sc"><p class="vw-msg">بيفتح الملف…</p></div>`;
+ el.addEventListener('contextmenu',e=>e.preventDefault());
+ document.body.appendChild(el);document.body.style.overflow='hidden';
+ const c=cur={el,zoom:1};history.pushState({oykaView:1},'');
+ el.querySelector('.vx').onclick=()=>close();
+ const sc=el.querySelector('.vw-sc'),vn=el.querySelector('.vn');
+ try{const m=await pdfjs();const doc=await m.getDocument({url}).promise;if(cur!==c){doc.destroy();return}c.doc=doc;
+  const p1=await doc.getPage(1),v1=p1.getViewport({scale:1}),ratio=v1.height/v1.width;
+  sc.innerHTML=Array.from({length:doc.numPages},(_,k)=>`<div class="vw-pg" data-n="${k+1}"><i>${k+1}</i></div>`).join('');
+  const slots=[...sc.querySelectorAll('.vw-pg')];
+  const size=()=>{const w=Math.min(sc.clientWidth-16,900)*c.zoom;slots.forEach(s=>{s.style.width=w+'px';s.style.height=Math.round(w*ratio)+'px'})};
+  async function draw(s){if(s.dataset.r)return;s.dataset.r='1';const z=c.zoom;
+   try{const pg=await doc.getPage(+s.dataset.n),v=pg.getViewport({scale:1}),dpr=Math.min(window.devicePixelRatio||1,2);
+    const vp=pg.getViewport({scale:s.clientWidth*dpr/v.width}),cv=document.createElement('canvas');cv.width=Math.round(vp.width);cv.height=Math.round(vp.height);
+    await pg.render({canvasContext:cv.getContext('2d'),viewport:vp}).promise;if(cur!==c||z!==c.zoom||!s.dataset.r)return;s.replaceChildren(cv)}catch(e){delete s.dataset.r}}
+  const io=c.io=new IntersectionObserver(es=>es.forEach(e=>{const s=e.target;if(e.isIntersecting)draw(s);else if(s.dataset.r){delete s.dataset.r;s.innerHTML=`<i>${s.dataset.n}</i>`}}),{root:sc,rootMargin:'1200px 0px'});
+  size();slots.forEach(s=>io.observe(s));
+  const where=()=>{const top=sc.getBoundingClientRect().top+40;let n=1;for(const s of slots){if(s.getBoundingClientRect().top<=top)n=+s.dataset.n;else break}vn.textContent='صفحة '+n+' من '+slots.length};
+  where();sc.addEventListener('scroll',where,{passive:true});
+  const rezoom=z=>{const at=sc.scrollTop/(sc.scrollHeight||1);c.zoom=Math.max(1,Math.min(3,z));slots.forEach(s=>{delete s.dataset.r;s.innerHTML=`<i>${s.dataset.n}</i>`;io.unobserve(s)});size();sc.scrollTop=at*sc.scrollHeight;slots.forEach(s=>io.observe(s));where()};
+  el.querySelector('.zi').onclick=()=>rezoom(c.zoom+.5);el.querySelector('.zo').onclick=()=>rezoom(c.zoom-.5);
+ }catch(e){if(cur===c)sc.innerHTML='<p class="vw-msg">الملف ما اتفتحش، جرّب تاني.</p>'}}
+document.addEventListener('click',e=>{const a=e.target.closest('a[data-view]');if(!a)return;e.preventDefault();const card=a.closest('.card');open(a.dataset.view,card?card.querySelector('h3').textContent:'')});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&cur)close()});
 })();
 </script>
 </body>
