@@ -6,7 +6,7 @@ try {
   const site = s.site || {}, share = s.share || {};
   const esc = v => String(v ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
   let url = String(site.url || '').trim().replace(/\/+$/, '');
-  if (!/^https:\/\/[^\/\s"<>]+$/.test(url)) url = 'https://oyka.netlify.app';
+  if (!/^https:\/\/[^\/\s"<>]+$/.test(url)) url = 'https://amrkhale7-ux.github.io';
   const abs = p => { p = String(p || '').trim(); return /^https:\/\//.test(p) ? p : /^\/(?!\/)/.test(p) ? url + p : url + '/og.jpg'; };
   const title = site.title || 'oyka', desc = site.description || '';
   const meta = [

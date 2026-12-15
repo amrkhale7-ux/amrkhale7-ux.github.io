@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /admin/
 
-Sitemap: https://oyka.netlify.app/sitemap.xml
+Sitemap: https://amrkhale7-ux.github.io/sitemap.xml

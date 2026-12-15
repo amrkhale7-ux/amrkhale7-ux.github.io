@@ -1,9 +1,6 @@
 # oyka website
 
-Static site, no build step. Page text, design and file list live in `content/settings.json` and `content/library.json`, edited from `/admin` (Sveltia CMS, GitHub backend).
+Served by GitHub Pages at https://amrkhale7-ux.github.io (branch `main`, root). Page text, design and the file list live in `settings.json` and `library.json`, edited from `/admin` (`admin.html` + `cms-config.yml`, Sveltia CMS, GitHub backend).
 
-- PDFs: `files/`  ·  cover images: `covers/`
-- `backend.repo` in `admin/config.yml` is `amrkhale7-ux/oyka`.
-- If the Netlify address is not oyka.netlify.app, change it in `index.html` (canonical, og tags), `robots.txt`, `sitemap.xml` and `admin/config.yml`.
-
-- build.js runs on Netlify on every save and writes the link-preview tags, robots.txt and sitemap.xml from content/settings.json.
+- PDFs go to `files/` and covers to `covers/`; the admin panel creates these folders itself.
+- GitHub Pages runs no build step, so the link-preview tags in `index.html` are written by hand. `build.js` and `netlify.toml` are only used if the site is ever hosted on Netlify again.
