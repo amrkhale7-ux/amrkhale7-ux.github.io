@@ -4,16 +4,7 @@
       "name": "cardio",
       "description": "",
       "show": true,
-      "files": [
-        {
-          "title_en": "cardio",
-          "title_ar": "كارديو",
-          "file": "/files/cranial nerves 12 3.pdf",
-          "cover": "",
-          "pages": null,
-          "subjects": []
-        }
-      ]
+      "files": []
     }
   ]
 }
