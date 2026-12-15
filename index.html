@@ -226,12 +226,14 @@ footer small{display:block;margin-top:10px;font-size:11px;opacity:.6;direction:l
 .cs .sub{text-align:center}
 .cs ul{list-style:none;margin:10px 0;padding:0;display:flex;flex-direction:column;gap:8px}
 .cs li{background:#fff;border:1px solid var(--cline);border-radius:10px;padding:8px 12px;font-size:14px;color:var(--ink);overflow-wrap:anywhere}
-.cs li b{display:block;font-size:13px;color:var(--bur)}
+.cs li b{display:flex;align-items:center;gap:0;font-size:13px;color:var(--bur)}
 .cs li time{font-size:11px;color:var(--mute);margin-inline-start:6px;font-weight:400}
 .cs .none0{text-align:center;color:var(--mute);font-size:13px;margin:10px 0}
 .cs form{display:flex;gap:6px}
 .cs form input{flex:1;min-width:0}
 .cs form .ok{margin-top:0;width:auto;padding:0 16px}
+.cs .del{margin-inline-start:auto;background:none;border:1px solid var(--cline);border-radius:999px;color:var(--bur);font:600 11px var(--bf);padding:1px 10px;cursor:pointer}
+.cs .del[data-sure="1"]{background:var(--bur);color:#fff;border-color:transparent}
 .fbq{margin:0 0 4px;background:#fff;border:1px dashed var(--gold);border-radius:10px;padding:8px 12px;font-size:13px;color:var(--mute);text-align:center}
 .fbq button{margin-inline-start:6px;background:var(--olive);color:#fff;border:0;border-radius:999px;font:700 12px var(--bf);padding:3px 12px;cursor:pointer}
 .nm textarea{width:100%;box-sizing:border-box;min-height:96px;border:1.5px solid var(--cline);border-radius:12px;padding:10px 12px;font:600 15px/1.6 var(--bf);background:#fff;resize:vertical}
@@ -242,7 +244,7 @@ footer small{display:block;margin-top:10px;font-size:11px;opacity:.6;direction:l
 </style>
 <script>
 /* if this copy of the page is older than the published one, fetch the new one once */
-(function(V){try{fetch('/version.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{if(!j||!j.v||j.v===V)return;const k='oyka_rl_'+j.v;if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1');fetch(location.pathname,{cache:'reload'}).then(()=>location.reload(),()=>{})}).catch(()=>{})}catch(e){}})('202612151615');
+(function(V){try{fetch('/version.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{if(!j||!j.v||j.v===V)return;const k='oyka_rl_'+j.v;if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1');fetch(location.pathname,{cache:'reload'}).then(()=>location.reload(),()=>{})}).catch(()=>{})}catch(e){}})('202612151635');
 </script>
 </head>
 <body>
@@ -472,9 +474,14 @@ function openComments(f,title){
  const [d]=sheet(`<div class="nm cs" role="dialog" aria-modal="true" aria-label="التعليقات"><button class="x" type="button" aria-label="قفل">×</button><h2>${esc(title)}</h2><p class="sub">التعليقات</p><div class="fbq">عندك اقتراح أو فيد باك؟<button type="button" class="fbo">ابعتلنا</button></div><ul></ul><form><input name="t" maxlength="500" required placeholder="اكتب تعليقك يا ${esc(me())}…"><button class="ok">ابعت</button></form><p class="msg" hidden></p><small>${INFO}<span>تعليقك بيظهر لكل اللي بيفتحوا الملف باسمك.</span></small></div>`);
  const ul=d.querySelector('ul'),f0=d.querySelector('form'),msg=d.querySelector('.msg'),sub=d.querySelector('.sub');
  d.querySelector('.fbo').onclick=()=>openFeedback(f);
- const load=()=>call({action:'comments',file:f}).then(j=>{const c=(j&&j.comments)||[];sub.textContent='التعليقات ('+c.length+')';setCount(f,c.length);
-  ul.innerHTML=c.length?c.map(x=>`<li><b>${esc(x.name)}<time>${esc(ago(x.time))}</time></b>${esc(x.text)}</li>`).join(''):'<li class="none0" style="border:0;background:none">لسه مفيش تعليقات، كن أول واحد</li>'}).catch(()=>{ul.innerHTML='<li class="none0" style="border:0;background:none">التعليقات مش بتحمّل دلوقتي</li>'});
+ const load=()=>call({action:'comments',file:f,device:dev}).then(j=>{const c=(j&&j.comments)||[];sub.textContent='التعليقات ('+c.length+')';setCount(f,c.length);
+  ul.innerHTML=c.length?c.map(x=>`<li><b>${esc(x.name)}<time>${esc(ago(x.time))}</time>${x.mine&&x.id?`<button type="button" class="del" data-id="${esc(x.id)}">امسح</button>`:''}</b>${esc(x.text)}</li>`).join(''):'<li class="none0" style="border:0;background:none">لسه مفيش تعليقات، كن أول واحد</li>'}).catch(()=>{ul.innerHTML='<li class="none0" style="border:0;background:none">التعليقات مش بتحمّل دلوقتي</li>'});
  load();
+ ul.onclick=e=>{const b=e.target.closest('.del');if(!b)return;
+  if(b.dataset.sure!=='1'){b.dataset.sure='1';b.textContent='متأكد؟ امسح';return}
+  b.disabled=true;b.textContent='بيتمسح…';msg.hidden=true;
+  call({action:'delcomment',file:f,id:b.dataset.id,device:dev}).then(j=>{if(j&&j.ok)load();else throw 0})
+  .catch(()=>{b.disabled=false;b.dataset.sure='';b.textContent='امسح';msg.className='msg err';msg.textContent='التعليق ما اتمسحش، جرّب تاني';msg.hidden=false})};
  f0.onsubmit=e=>{e.preventDefault();const t=f0.elements.t.value.trim();if(!t||!me())return;const b=f0.querySelector('.ok');b.disabled=true;msg.hidden=true;
   call({action:'comment',file:f,name:me(),text:t,device:dev}).then(j=>{if(j&&j.ok){f0.reset();load()}else{msg.className='msg err';msg.textContent=j&&j.error==='slow down'?'استنى شوية قبل ما تكتب تاني':'التعليق ما اتبعتش، جرّب تاني';msg.hidden=false}})
   .catch(()=>{msg.className='msg err';msg.textContent='التعليق ما اتبعتش، جرّب تاني';msg.hidden=false}).finally(()=>b.disabled=false)}}
@@ -486,7 +493,7 @@ function openFeedback(f){
   .catch(()=>{msg.className='msg err';msg.textContent='ما اتبعتش، جرّب تاني';msg.hidden=false;b.disabled=false})}}
 document.addEventListener('click',e=>{
  const l=e.target.closest('.lk');if(l){const f=l.dataset.f,on=l.getAttribute('aria-pressed')!=='true',n=+l.querySelector('span').textContent+(on?1:-1);setLove(f,Math.max(0,n),on);
-  call({action:'love',file:f,device:dev,on:on?'1':'0'}).then(j=>{if(j&&j.ok)setLove(f,j.count,j.on)}).catch(()=>{});return}
+  call({action:'love',file:f,device:dev,on:on?'1':'0',name:me()}).then(j=>{if(j&&j.ok)setLove(f,j.count,j.on)}).catch(()=>{});return}
  const c=e.target.closest('.cb');if(c){openComments(c.dataset.f,c.closest('.card').querySelector('h3').textContent)}});
 const wait=setInterval(()=>{if(document.querySelector('#list .card')){clearInterval(wait);stats()}else if(document.querySelector('#list .none,#list .tiles')&&!document.querySelector('.lk')){}},300);
 setTimeout(()=>clearInterval(wait),20000);
