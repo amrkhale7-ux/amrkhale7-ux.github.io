@@ -1,28 +1,19 @@
 {
   "sections": [
     {
-      "name": "شرح السكاشن",
-      "description": "ملفات شرح كاملة لكل سكشن: شرح بالمصري، جداول مقارنة، خريطة ذهنية وأسئلة",
+      "name": "cardio",
+      "description": "",
       "show": true,
-      "files": []
-    },
-    {
-      "name": "مراجعة سريعة",
-      "description": "كل السكاشن ملمومة في جداول وكروت للمراجعة قبل الامتحان",
-      "show": true,
-      "files": []
-    },
-    {
-      "name": "أوتلاين",
-      "description": "ملخص الأوتلاين سطر بسطر",
-      "show": true,
-      "files": []
-    },
-    {
-      "name": "أسئلة الشفوي",
-      "description": "أسئلة الامتحان الشفوي بالإجابات النموذجية وملاحظات بالمصري",
-      "show": true,
-      "files": []
+      "files": [
+        {
+          "title_en": "cardio",
+          "title_ar": "كارديو",
+          "file": "/files/cranial nerves 12 3.pdf",
+          "cover": "",
+          "pages": null,
+          "subjects": []
+        }
+      ]
     }
   ]
 }
