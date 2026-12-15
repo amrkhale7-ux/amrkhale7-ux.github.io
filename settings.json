@@ -2,7 +2,8 @@
   "site": {
     "url": "https://amrkhale7-ux.github.io",
     "title": "oyka · ملفات مذاكرة العلاج الطبيعي",
-    "description": "ملفات مذاكرة العلاج الطبيعي من فريق oyka، بالإنجليزي والشرح بالمصري."
+    "description": "ملفات مذاكرة العلاج الطبيعي من فريق oyka، بالإنجليزي والشرح بالمصري.",
+    "analytics_id": ""
   },
   "share": {
     "title": "oyka",
@@ -37,14 +38,14 @@
   },
   "design": {
     "primary": "#7a1f35",
-    "primary_dark": "#5c1628",
-    "secondary": "#1f2a4d",
-    "accent": "#c9a24a",
-    "background": "#f6f3ee",
-    "card": "#ffffff",
-    "title_color": "#1f2a4d",
-    "text": "#2a2226",
-    "title_font": "Playfair Display",
+    "primary_dark": "#9b2f4a",
+    "secondary": "#5b6b32",
+    "accent": "#b8892b",
+    "background": "#f2f2f2",
+    "card": "#f7f8fc",
+    "title_color": "#1b2a4a",
+    "text": "#2b2b2b",
+    "title_font": "Unbounded",
     "body_font": "Cairo",
     "corners": 12,
     "cover_shape": "landscape"

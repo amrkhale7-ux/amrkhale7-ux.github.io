@@ -53,6 +53,7 @@ collections:
               - { name: url, label: "لينك الموقع (لو غيرته من Netlify غيّره هنا كمان)", widget: string, pattern: ['^https://[^/]+$', 'لازم يبدأ بـ https:// ومن غير / في الآخر'] }
               - { name: title, label: عنوان الموقع, widget: string }
               - { name: description, label: وصف الموقع, widget: text }
+              - { name: analytics_id, label: "كود عداد الزوار من Google Analytics (بيبدأ بـ G-)", widget: string, required: false, pattern: ['^(G-[A-Za-z0-9]{4,15})?$', 'الكود بيبدأ بـ G- زي G-AB12CD34EF'] }
           - name: share
             label: شكل اللينك لما يتبعت (واتساب وفيسبوك)
             widget: object
@@ -64,7 +65,7 @@ collections:
             label: اللوجو
             widget: object
             fields:
-              - { name: logo_text, label: اسم اللوجو, widget: string }
+              - { name: logo_text, label: "اسم اللوجو (لو كاتب oyka بيظهر اللوجو بتاعك)", widget: string }
               - { name: logo_image, label: صورة لوجو بدل الكلام (اختياري), widget: image, required: false, media_folder: /covers, public_folder: /covers }
               - { name: tagline, label: الجملة تحت اللوجو, widget: string, required: false }
           - name: hero
@@ -96,18 +97,18 @@ collections:
             label: الألوان والخطوط
             widget: object
             fields:
-              - { name: primary, label: اللون الأساسي (النبيتي، أول الصفحة وزرار التحميل), widget: color }
-              - { name: primary_dark, label: النبيتي الغامق (ضل أول الصفحة), widget: color }
-              - { name: secondary, label: اللون التاني (الكحلي، زرار افتح وآخر الصفحة), widget: color }
-              - { name: accent, label: الدهبي (الخطوط والأرقام), widget: color }
+              - { name: primary, label: النبيتي (الشريط الشمال، زرار التحميل، عناوين الأقسام), widget: color }
+              - { name: primary_dark, label: اللون التاني في تدرج عناوين الأقسام, widget: color }
+              - { name: secondary, label: الزيتوني (الشريط اليمين، زرار افتح), widget: color }
+              - { name: accent, label: الدهبي (الخطوط والمعينات والأرقام), widget: color }
               - { name: background, label: لون خلفية الصفحة, widget: color }
               - { name: card, label: لون الكروت, widget: color }
-              - { name: title_color, label: لون عناوين الملفات, widget: color }
+              - { name: title_color, label: لون عناوين الملفات (كحلي), widget: color }
               - { name: text, label: لون الكلام, widget: color }
               - name: title_font
                 label: خط العناوين والإنجليزي
                 widget: select
-                options: [Playfair Display, DM Serif Display, Lora, Merriweather, Cinzel, Poppins, Montserrat, Raleway]
+                options: [Unbounded, Montserrat, Poppins, Inter, Raleway, Playfair Display, DM Serif Display, Lora, Merriweather, Cinzel]
               - name: body_font
                 label: خط الكلام العربي
                 widget: select
