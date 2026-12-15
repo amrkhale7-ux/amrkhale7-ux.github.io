@@ -1,7 +1,55 @@
 {
   "sections": [
     {
-      "name": "cardio",
+      "name": "Pt cardio",
+      "description": "",
+      "show": true,
+      "files": []
+    },
+    {
+      "name": "cardio medicine",
+      "description": "",
+      "show": true,
+      "files": []
+    },
+    {
+      "name": "Pt internal",
+      "description": "",
+      "show": true,
+      "files": []
+    },
+    {
+      "name": "Internal medicine",
+      "description": "",
+      "show": true,
+      "files": []
+    },
+    {
+      "name": "Pathology 2",
+      "description": "",
+      "show": true,
+      "files": []
+    },
+    {
+      "name": "Kinesiology",
+      "description": "",
+      "show": true,
+      "files": []
+    },
+    {
+      "name": "Public health",
+      "description": "",
+      "show": true,
+      "files": []
+    },
+    {
+      "name": "First aid",
+      "description": "",
+      "show": true,
+      "files": []
+    },
+    {
+      "name": "Communications skills",
       "description": "",
       "show": true,
       "files": []

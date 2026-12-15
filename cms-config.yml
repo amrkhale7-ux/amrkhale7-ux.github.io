@@ -32,14 +32,25 @@ collections:
                 label: الملفات (اسحب عشان تغيّر الترتيب)
                 label_singular: ملف
                 widget: list
-                summary: "{{fields.title_en}}"
+                summary: "{{fields.kind}} · {{fields.title_en}}"
                 fields:
+                  - name: kind
+                    label: النوع
+                    widget: select
+                    default: lectures
+                    options:
+                      - { label: Lectures, value: lectures }
+                      - { label: Sections, value: sections }
+                      - { label: explain, value: explain }
+                      - { label: Summary out line, value: summary }
+                      - { label: Mcq, value: mcq }
+                      - { label: Written, value: written }
+                      - { label: Flash cards, value: flashcards }
                   - { name: title_en, label: العنوان بالإنجليزي, widget: string }
                   - { name: title_ar, label: العنوان بالعربي, widget: string, required: false }
                   - { name: file, label: ملف الـPDF, widget: file, media_folder: /files, public_folder: /files }
                   - { name: cover, label: صورة الغلاف (اختياري), widget: image, required: false, media_folder: /covers, public_folder: /covers }
                   - { name: pages, label: عدد الصفحات (اختياري), widget: number, value_type: int, required: false }
-                  - { name: subjects, label: "المواد (افصل بينهم بفاصلة، مثلاً: باطنة, مسنين)", widget: list, required: false }
 
       - name: settings
         label: الكلام والشكل
