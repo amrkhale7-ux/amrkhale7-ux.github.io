@@ -2,12 +2,11 @@
 # اسم حساب GitHub واسم الريبو
 backend:
   name: github
-  repo: amrkhale7-ux/oyka
+  repo: amrkhale7-ux/amrkhale7-ux.github.io
   branch: main
 
-site_url: https://oyka.netlify.app
-display_url: https://oyka.netlify.app
-
+site_url: https://amrkhale7-ux.github.io
+display_url: https://amrkhale7-ux.github.io
 media_folder: /files
 public_folder: /files
 
