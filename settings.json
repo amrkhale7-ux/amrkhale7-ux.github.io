@@ -1,4 +1,11 @@
 {
+  "announcement": {
+    "show": false,
+    "bold": "جديد:",
+    "text": "",
+    "link": "",
+    "link_text": ""
+  },
   "site": {
     "url": "https://amrkhale7-ux.github.io",
     "title": "oyka · ملفات مذاكرة العلاج الطبيعي",

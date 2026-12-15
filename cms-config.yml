@@ -62,6 +62,16 @@ collections:
         file: settings.json
         format: json
         fields:
+          - name: announcement
+            label: شريط الإعلانات (السطر العنابي اللي فوق الموقع)
+            widget: object
+            required: false
+            fields:
+              - { name: show, label: اظهر الشريط, widget: boolean, default: false, required: false }
+              - { name: text, label: "الكلام اللي في الشريط (زي: نزل ملف جديد في Pt cardio)", widget: string, required: false }
+              - { name: bold, label: "كلمة في الأول بخط تقيل (زي: جديد:)", widget: string, required: false }
+              - { name: link, label: "لينك زرار «شوفه» (اختياري، زي /#s1s لقسم Pt cardio سكاشن)", widget: string, required: false }
+              - { name: link_text, label: "كلام الزرار (لو سبته فاضي هيبقى «شوفه»)", widget: string, required: false }
           - name: site
             label: بيانات الموقع في جوجل
             widget: object

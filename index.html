@@ -314,6 +314,16 @@ html.dark .meta i,html.dark .chips button{color:var(--ink)}
 .rv .s{color:var(--mute);font-weight:700}
 .vr{flex:none;display:flex;align-items:center;gap:10px;justify-content:center;background:var(--w);border-bottom:1px solid var(--cline);padding:6px 10px;font:600 13px var(--bf);color:var(--navy)}
 .vr button{border:1.5px solid var(--cline);background:var(--card);color:var(--burt);border-radius:999px;padding:3px 12px;font:700 12.5px var(--bf);cursor:pointer}
+.ann{display:flex;align-items:center;gap:10px;padding:9px 14px;font:600 14px/1.4 var(--bf);background:var(--bur);color:#fff;border-bottom:3px solid var(--gold)}
+.ann[hidden]{display:none}
+.ann bdi{white-space:nowrap}
+.ann .ic{flex:none;width:28px;height:28px;border-radius:50%;display:grid;place-items:center;background:var(--gold);color:var(--bur)}
+.ann .ic svg{width:16px;height:16px;fill:currentColor}
+.ann p{margin:0;flex:1;min-width:0;overflow-wrap:anywhere}.ann b{color:#f3d58a}
+.ann a{flex:none;font-weight:700;text-decoration:none;border-radius:999px;padding:3px 12px;font-size:13px;background:var(--gold);color:var(--bur)}
+.ann .ax{flex:none;width:26px;height:26px;border-radius:50%;background:none;border:1.5px solid rgba(255,255,255,.6);color:#fff;font:700 17px/1 var(--bf);display:grid;place-items:center;padding:0;cursor:pointer}
+.ann a:focus-visible,.ann .ax:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+@media(max-width:760px){.ann{font-size:12.5px;padding:7px 10px;gap:8px}.ann .ic{width:24px;height:24px}.ann a{font-size:12px;padding:2px 10px}}
 .rv .y{color:var(--okc);font-weight:700}.rv .n{color:var(--noc);font-weight:700;text-decoration:line-through}
 .fc{display:flex;flex-direction:column;justify-content:center;gap:8px;width:100%;min-height:220px;border:2px solid var(--gold);background:var(--w);border-radius:14px;padding:16px;cursor:pointer;font:inherit;color:inherit;text-align:left;direction:ltr}
 .fc.ans{border-color:var(--olive)}
@@ -362,7 +372,7 @@ try{if(localStorage.getItem('oyka_theme')==='dark')document.documentElement.clas
 </script>
 <script>
 /* if this copy of the page is older than the published one, fetch the new one once */
-(function(V){try{fetch('/version.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{if(!j||!j.v||j.v===V)return;const k='oyka_rl_'+j.v;if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1');fetch(location.pathname,{cache:'reload'}).then(()=>location.reload(),()=>{})}).catch(()=>{})}catch(e){}})('202612152037');
+(function(V){try{fetch('/version.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{if(!j||!j.v||j.v===V)return;const k='oyka_rl_'+j.v;if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1');fetch(location.pathname,{cache:'reload'}).then(()=>location.reload(),()=>{})}).catch(()=>{})}catch(e){}})('202612152041');
 </script>
 </head>
 <body>
@@ -387,6 +397,7 @@ try{if(localStorage.getItem('oyka_theme')==='dark')document.documentElement.clas
  <symbol id="i-down" viewBox="0 0 24 24"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 21h16"/></symbol>
  <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></symbol>
 </svg>
+<div class="ann" id="ann" role="status" hidden></div>
 <header class="cover">
  <div class="rib l" aria-hidden="true"><svg viewBox="0 0 512 512"><use href="#g-eye"/></svg><svg viewBox="0 0 512 512"><use href="#g-ankh"/></svg><svg viewBox="0 0 512 512"><use href="#g-lotus"/></svg><svg viewBox="0 0 512 512"><use href="#g-scarab"/></svg><svg viewBox="0 0 512 512"><use href="#g-eye"/></svg></div>
  <div class="hang l" aria-hidden="true"><b></b><i></i><b class="s"></b><span><svg viewBox="0 0 512 512"><use href="#g-horus"/></svg></span></div>
@@ -453,6 +464,15 @@ function design(d={}){
  $('fontlink').href='https://fonts.googleapis.com/css2?'+[...new Set([tf,bf])].map(f=>'family='+f.replace(/ /g,'+')+(AX[f]?':'+AX[f]:'')).join('&')+'&display=swap';
  if(color(d.primary))document.querySelector('meta[name=theme-color]').content=d.primary;
 }
+/* announcement bar, edited from admin; a closed message stays closed until its text changes */
+function announce(a){const el=$('ann');a=a||{};const tx=String(a.text||'').trim(),bd=String(a.bold||'').trim();
+ if(a.show!==true||!tx){el.hidden=true;return}
+ const key=bd+'|'+tx+'|'+(a.link||'');let gone=null;try{gone=localStorage.getItem('oyka_ann_x')}catch(e){}
+ if(gone===key){el.hidden=true;return}
+ let u=String(a.link||'').trim();if(/^#s\d+[ls]?$/.test(u))u='/'+u;u=safe(u);
+ el.innerHTML=`<span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 10v4h3l6 4V6L6 10H3zm13.5 2a4.5 4.5 0 0 0-2.5-4v8a4.5 4.5 0 0 0 2.5-4zM14 3.2v2.1a7 7 0 0 1 0 13.4v2.1a9 9 0 0 0 0-17.6z"/></svg></span><p>${bd?`<b>${esc(bd)}</b> `:''}${esc(tx).replace(/[A-Za-z][A-Za-z0-9 .'&;-]{0,22}[A-Za-z0-9]/g,m=>`<bdi>${m}</bdi>`)}</p>${u?`<a href="${esc(u)}"${/^https:/.test(u)?' target="_blank" rel="noopener"':''}>${esc(String(a.link_text||'').trim()||'شوفه')}</a>`:''}<button type="button" class="ax" aria-label="اقفل الإعلان">×</button>`;
+ el.querySelector('.ax').onclick=()=>{el.hidden=true;try{localStorage.setItem('oyka_ann_x',key)}catch(e){}};
+ el.hidden=false}
 function card(f){
  const cover=safe(f.cover),file=safe(f.file),subs=(f.subjects||[]).map(String),T=S.texts||{};
  const key=[f.title_en,f.title_ar,file,f._sec,PL[f._p],KL[f._k],...subs].join(' ').toLowerCase();
@@ -509,6 +529,7 @@ function stats_tag(id){id=String(id||'').trim().toUpperCase();if(!/^G-[A-Z0-9]{4
 function build(){
  const T=S.texts||{},B=S.brand||{},H=S.hero||{};
  design(S.design);
+ announce(S.announcement);
  stats_tag((S.site||{}).analytics_id);
  const word=String(B.logo_text||'oyka'),img=safe(B.logo_image);
  const logo=img?`<img src="${esc(img)}" alt="${esc(word)}">`:word.trim().toLowerCase()==='oyka'?LOGO:`<span class="lt">${esc(word)}</span>`;
