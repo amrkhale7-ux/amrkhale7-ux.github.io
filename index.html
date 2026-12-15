@@ -137,6 +137,15 @@ footer small{display:block;margin-top:10px;font-size:11px;opacity:.6;direction:l
 .tile b{font:700 15px/1.35 var(--tf);color:var(--navy)}
 .tile small{font-size:13px;color:var(--mute)}
 .tile em{font-style:normal;color:var(--gold);font-weight:700}
+.parts{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:0 0 6px}
+.pt{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;min-height:110px;background:var(--card);border:1px solid var(--cline);border-top:4px solid var(--bur);border-radius:var(--r);padding:16px 10px;cursor:pointer;font:inherit;color:inherit;text-align:center}
+.pt.s{border-top-color:var(--olive)}
+.pt:hover{border-color:var(--gold)}
+.pt:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.pt b{font:700 17px/1.3 var(--tf);color:var(--navy);direction:ltr}
+.pt small{font-size:13px;color:var(--mute)}
+.pt em{font-style:normal;color:var(--gold);font-weight:700}
+.sh .crumb{font:700 13px var(--tf);color:var(--gold);direction:ltr}
 .back{margin-inline-start:auto;background:none;border:1.5px solid var(--cream);color:#fff;border-radius:999px;font:700 13px var(--bf);padding:4px 12px;cursor:pointer}
 .kb{margin:0 0 18px}
 .kh{display:flex;align-items:center;gap:8px;margin:0 0 10px;padding-bottom:6px;border-bottom:1.5px solid var(--cline);font:700 15px/1.3 var(--tf);color:var(--bur)}
@@ -184,6 +193,7 @@ footer small{display:block;margin-top:10px;font-size:11px;opacity:.6;direction:l
  .back{font-size:11px;padding:2px 9px}
  .kb{margin:0 0 12px}.kh{font-size:12.5px;margin:0 0 7px;padding-bottom:4px}.kh i{width:6px;height:6px}
  .kz{font-size:12px;padding:6px}
+ .parts{gap:8px}.pt{min-height:84px;padding:12px 8px}.pt b{font-size:15px}.pt small{font-size:12px}
  footer .logo{height:24px;font-size:22px;margin-bottom:4px}footer .tagf{font-size:11px;margin-bottom:2px}footer small{margin-top:6px;font-size:10px}
 }
 </style>
@@ -261,8 +271,10 @@ const EMB='<svg viewBox="0 0 300 240" aria-hidden="true"><use href="#emblem"/></
 const SHAPES={landscape:'4/3',portrait:'3/4',square:'1/1'};
 const AX={'Unbounded':'wght@500;700;800','Montserrat':'wght@500;700;800','Poppins':'wght@500;700;800','Inter':'wght@500;700;800','Playfair Display':'ital,wght@0,700;0,800;1,800','Lora':'wght@500;700','Merriweather':'wght@700;900',
  'Cairo':'wght@400;600;700;800','Tajawal':'wght@400;500;700;800','Almarai':'wght@400;700;800','IBM Plex Sans Arabic':'wght@400;600;700','Noto Kufi Arabic':'wght@400;600;700;800','Readex Pro':'wght@400;600;700','El Messiri':'wght@400;600;700','Amiri':'wght@400;700','Changa':'wght@400;600;700;800'};
-let S,L,ft='all',fk='all';
-const KINDS=[['lectures','Lectures'],['sections','Sections'],['explain','explain'],['summary','Summary out line'],['mcq','Mcq'],['written','Written'],['flashcards','Flash cards']];
+let S,L,ft='all',fp='',fk='all';
+const PARTS=[['lectures','Lectures'],['sections','Sections']];
+const PL=Object.fromEntries(PARTS);
+const KINDS=[['explain','explain'],['summary','Summary out line'],['mcq','Mcq'],['written','Written'],['flashcards','Flash cards']];
 const KL=Object.fromEntries(KINDS);
 function design(d={}){
  const r=document.documentElement.style,map={primary:'--bur',primary_dark:'--bur2',secondary:'--olive',accent:'--gold',background:'--bg',card:'--card',title_color:'--navy',text:'--ink'};
@@ -276,7 +288,7 @@ function design(d={}){
 }
 function card(f){
  const cover=safe(f.cover),file=safe(f.file),subs=(f.subjects||[]).map(String),T=S.texts||{};
- const key=[f.title_en,f.title_ar,file,f._sec,KL[f._k],...subs].join(' ').toLowerCase();
+ const key=[f.title_en,f.title_ar,file,f._sec,PL[f._p],KL[f._k],...subs].join(' ').toLowerCase();
  return `<article class="card" data-sec="${esc(f._si)}" data-kind="${esc(f._k)}" data-k="${esc(key)}">
  <div class="cv"${cover?'':` data-pdf="${esc(file)}"`}>${cover?`<img loading="lazy" src="${esc(cover)}" alt="${esc(f.title_ar||f.title_en)}">`:`<div class="ph">${EMB}<span>${esc(f.title_en||f.title_ar)}</span></div>`}</div>
  <div class="bd"><h3>${esc(f.title_en)}</h3><p>${esc(f.title_ar)}</p>
@@ -298,25 +310,32 @@ function covers(){const boxes=document.querySelectorAll('.cv[data-pdf]');if(!box
  if(!('IntersectionObserver' in window)){boxes.forEach(thumb);return}
  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){io.unobserve(e.target);thumb(e.target)}}),{rootMargin:'300px'});boxes.forEach(b=>io.observe(b))}
 function render(){
- const w=$('q').value.trim().toLowerCase(),home=$('home');let n=0;
+ const w=$('q').value.trim().toLowerCase(),home=$('home'),T=S.texts||{};let n=0;
  const inSec=ft!=='all';
  if(home)home.hidden=!!w||inSec;
  for(const sec of document.querySelectorAll('#list section')){
   const mine=!inSec||sec.dataset.si===ft;let m=0;
-  for(const kb of sec.querySelectorAll('.kb')){let k=0;
-   const kindOk=fk==='all'||kb.dataset.kind===fk;
-   for(const c of kb.querySelectorAll('.card')){const ok=mine&&kindOk&&(!w||c.dataset.k.includes(w));c.hidden=!ok;if(ok)k++}
-   kb.hidden=!mine||!kindOk||(w?!k:false);m+=k}
+  const pts=sec.querySelector('.parts');if(pts)pts.hidden=!!w||!!fp;
+  const cr=sec.querySelector('.crumb');if(cr){cr.textContent=fp&&!w?PL[fp]:'';cr.hidden=!fp||!!w}
+  const bk=sec.querySelector('.back');if(bk)bk.textContent=fp&&!w?(T.back_part||'رجوع'):(T.all_sections||'كل الأقسام');
+  for(const pv of sec.querySelectorAll('.pv')){let pm=0;
+   const partOk=w?true:pv.dataset.part===fp;
+   for(const kb of pv.querySelectorAll('.kb')){let k=0;
+    const kindOk=fk==='all'||kb.dataset.kind===fk;
+    for(const c of kb.querySelectorAll('.card')){const ok=mine&&partOk&&kindOk&&(!w||c.dataset.k.includes(w));c.hidden=!ok;if(ok)k++}
+    kb.hidden=!mine||!partOk||!kindOk||(w?!k:false);pm+=k}
+   pv.hidden=!mine||!partOk||(w?!pm:false);m+=pm}
   sec.hidden=w?!m:!(inSec&&mine);n+=m}
- $('kinds').parentElement.hidden=!inSec&&!w;
+ $('kinds').parentElement.hidden=!(inSec&&fp)&&!w;
  $('empty').hidden=!w||n>0;
 }
 function press(el,k){el.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x.dataset.k===k))}
 function chips(el,arr,get,set){el.innerHTML=arr.map(([k,v])=>`<button type="button" data-k="${esc(k)}" aria-pressed="${get()===k}">${esc(v)}</button>`).join('');
  el.onclick=e=>{const b=e.target.closest('button');if(!b)return;set(b.dataset.k);press(el,b.dataset.k);render()}}
-function go(k,top){ft=k;fk='all';press($('types'),ft);press($('kinds'),fk);
- const h=ft==='all'?'':'#s'+(+ft+1);if(location.hash!==h)history.replaceState(null,'',h||location.pathname);
+function go(k,top,p){ft=k;fp=k==='all'?'':(p||'');fk='all';press($('types'),ft);press($('kinds'),fk);
+ const h=ft==='all'?'':'#s'+(+ft+1)+(fp?fp[0]:'');if(location.hash!==h)history.replaceState(null,'',h||location.pathname);
  render();if(top!==false){const y=$('strip').getBoundingClientRect().top+scrollY;if(scrollY>y)scrollTo(0,y)}}
+function fromHash(){const m=/^#s(\d+)([ls])?$/.exec(location.hash);return m?[String(+m[1]-1),m[2]==='s'?'sections':m[2]==='l'?'lectures':'']:['all','']}
 function stats_tag(id){id=String(id||'').trim().toUpperCase();if(!/^G-[A-Z0-9]{4,15}$/.test(id)||window.gtag)return;
  window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments)};gtag('js',new Date());gtag('config',id);
  const s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id='+id;document.head.appendChild(s)}
@@ -336,12 +355,14 @@ function build(){
  const soon=esc(T.soon||'قريب'),fw=esc(T.files_word||'ملف');
  let files=0,tiles='',html='';const full=[];
  secs.forEach((s,i)=>{const si=String(i),fl=(s.files||[]).filter(f=>f&&safe(f.file));files+=fl.length;full.push([si,s.name]);
-  fl.forEach(f=>{f._si=si;f._sec=s.name;f._k=KL[f.kind]?f.kind:'explain'});
+  fl.forEach(f=>{f._si=si;f._sec=s.name;f._p=PL[f.part]?f.part:PL[f.kind]?f.kind:'lectures';f._k=KL[f.kind]?f.kind:'explain'});
   const num=String(i+1).padStart(2,'0');
   tiles+=`<button type="button" class="tile" data-go="${si}"><span class="n">${num}</span><span class="tt"><b>${esc(s.name)}</b><small>${fl.length?fl.length+' '+fw:`<em>${soon}</em>`}</small></span></button>`;
-  html+=`<section data-si="${si}" hidden><div class="sh"><span class="n">${num}</span><h2>${esc(s.name)}</h2><small>${fl.length?fl.length+' '+fw:soon}${s.description?' · '+esc(s.description):''}</small><button type="button" class="back" data-go="all">${esc(T.all_sections||'كل الأقسام')}</button></div>`+
-   KINDS.map(([k,label])=>{const kf=fl.filter(f=>f._k===k);
-    return `<div class="kb" data-kind="${k}"><h3 class="kh"><i></i>${esc(label)}<small>${kf.length||''}</small></h3>${kf.length?`<div class="grid">${kf.map(card).join('')}</div>`:`<p class="kz">${soon}</p>`}</div>`}).join('')+`</section>`});
+  html+=`<section data-si="${si}" hidden><div class="sh"><span class="n">${num}</span><h2>${esc(s.name)}</h2><span class="crumb" hidden></span><small>${fl.length?fl.length+' '+fw:soon}${s.description?' · '+esc(s.description):''}</small><button type="button" class="back" data-back="1">${esc(T.all_sections||'كل الأقسام')}</button></div>`+
+   `<div class="parts">${PARTS.map(([p,pl])=>{const c=fl.filter(f=>f._p===p).length;return `<button type="button" class="pt${p==='sections'?' s':''}" data-part="${p}" data-si="${si}"><b>${esc(pl)}</b><small>${c?c+' '+fw:`<em>${soon}</em>`}</small></button>`}).join('')}</div>`+
+   PARTS.map(([p])=>{const pf=fl.filter(f=>f._p===p);return `<div class="pv" data-part="${p}" hidden>`+
+   KINDS.map(([k,label])=>{const kf=pf.filter(f=>f._k===k);
+    return `<div class="kb" data-kind="${k}"><h3 class="kh"><i></i>${esc(label)}<small>${kf.length||''}</small></h3>${kf.length?`<div class="grid">${kf.map(card).join('')}</div>`:`<p class="kz">${soon}</p>`}</div>`}).join('')+`</div>`}).join('')+`</section>`});
  if(!secs.length)html=`<div class="none"><div class="em">${EMB}</div><h2>${esc(T.no_files_title||'قريب جداً')}</h2><p>${esc(T.no_files||'')}</p></div>`;
  else html=`<div class="tiles" id="home">${tiles}</div>`+html;
  $('list').innerHTML=html;
@@ -350,15 +371,17 @@ function build(){
  $('stats').innerHTML='';
  chips($('types'),[['all',T.all_types||'الكل'],...full],()=>ft,k=>go(k,false));
  chips($('kinds'),[['all',T.all_kinds||'كل الأنواع'],...KINDS],()=>fk,k=>fk=k);
- $('list').onclick=e=>{const b=e.target.closest('[data-go]');if(b)go(b.dataset.go)};
- const m=/^#s(\d+)$/.exec(location.hash),hi=m?String(+m[1]-1):'all';
- go(full.some(([k])=>k===hi)?hi:'all',false);
+ $('list').onclick=e=>{const p=e.target.closest('[data-part]');if(p){go(p.dataset.si,true,p.dataset.part);return}
+  if(e.target.closest('[data-back]')){if(fp&&!$('q').value.trim())go(ft,true,'');else go('all');return}
+  const b=e.target.closest('[data-go]');if(b)go(b.dataset.go)};
+ const [hi,hp]=fromHash();
+ full.some(([k])=>k===hi)?go(hi,false,hp):go('all',false);
  covers();
  for(const el of document.querySelectorAll('.sz')){const f=el.dataset.f;if(!f.startsWith('/'))continue;
   fetch(f,{method:'HEAD'}).then(r=>{const b=+r.headers.get('content-length');if(r.ok&&b){el.textContent=(b/1048576).toFixed(1)+' MB';el.hidden=false}}).catch(()=>{})}
 }
 $('q').addEventListener('input',()=>{if(L)render()});
-addEventListener('hashchange',()=>{if(!L)return;const m=/^#s(\d+)$/.exec(location.hash),k=m?String(+m[1]-1):'all';if(k!==ft&&(k==='all'||document.querySelector(`section[data-si="${k}"]`)))go(k)});
+addEventListener('hashchange',()=>{if(!L)return;const [k,p]=fromHash();if((k!==ft||p!==fp)&&(k==='all'||document.querySelector(`section[data-si="${k}"]`)))go(k,true,p)});
 Promise.all(['settings.json','library.json'].map(u=>fetch(u,{cache:'no-cache'}).then(r=>{if(!r.ok)throw r.status;return r.json()})))
  .then(([s,l])=>{S=s;L=l;build()})
  .catch(()=>{$('list').innerHTML='<p class="empty">الصفحة ما اتحملتش. جرّب تعمل تحديث.</p>'});

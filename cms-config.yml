@@ -32,15 +32,20 @@ collections:
                 label: الملفات (اسحب عشان تغيّر الترتيب)
                 label_singular: ملف
                 widget: list
-                summary: "{{fields.kind}} · {{fields.title_en}}"
+                summary: "{{fields.part}} · {{fields.kind}} · {{fields.title_en}}"
                 fields:
-                  - name: kind
-                    label: النوع
+                  - name: part
+                    label: Lectures ولا Sections
                     widget: select
                     default: lectures
                     options:
                       - { label: Lectures, value: lectures }
                       - { label: Sections, value: sections }
+                  - name: kind
+                    label: النوع
+                    widget: select
+                    default: explain
+                    options:
                       - { label: explain, value: explain }
                       - { label: Summary out line, value: summary }
                       - { label: Mcq, value: mcq }
