@@ -1,0 +1,37 @@
+{
+ "/files/Breathing_Exercises_oyka.pdf": {
+  "q": "/quiz/Breathing_Exercises_oyka.json",
+  "mcq": 30,
+  "written": 20
+ },
+ "/files/Cardiac_Examination_oyka.pdf": {
+  "q": "/quiz/Cardiac_Examination_oyka.json",
+  "mcq": 30,
+  "written": 20
+ },
+ "/files/Cardiac_Rehabilitation_oyka.pdf": {
+  "q": "/quiz/Cardiac_Rehabilitation_oyka.json",
+  "mcq": 30,
+  "written": 20
+ },
+ "/files/Clinical_Chest_Examination_oyka.pdf": {
+  "q": "/quiz/Clinical_Chest_Examination_oyka.json",
+  "mcq": 30,
+  "written": 20
+ },
+ "/files/Physiotherapy_in_ICU_oyka.pdf": {
+  "q": "/quiz/Physiotherapy_in_ICU_oyka.json",
+  "mcq": 30,
+  "written": 20
+ },
+ "/files/Postural_Drainage_oyka.pdf": {
+  "q": "/quiz/Postural_Drainage_oyka.json",
+  "mcq": 30,
+  "written": 20
+ },
+ "/files/Spirometry_oyka.pdf": {
+  "q": "/quiz/Spirometry_oyka.json",
+  "mcq": 30,
+  "written": 20
+ }
+}

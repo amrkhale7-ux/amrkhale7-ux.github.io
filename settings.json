@@ -49,5 +49,61 @@
     "body_font": "Cairo",
     "corners": 12,
     "cover_shape": "landscape"
-  }
+  },
+  "exams": [
+    {
+      "section": "Pt cardio",
+      "date": "2026-12-27",
+      "time": "3–5",
+      "title": "P.T. for Cardiopulmonary"
+    },
+    {
+      "section": "Public health",
+      "date": "2026-12-30",
+      "time": "3–4",
+      "title": "Public Health"
+    },
+    {
+      "section": "Pt internal",
+      "date": "2027-01-02",
+      "time": "12:30–2:30",
+      "title": "P.T. for Internal Medicine & Geriatrics"
+    },
+    {
+      "section": "First aid",
+      "date": "2027-01-04",
+      "time": "3–5",
+      "title": "First Aid"
+    },
+    {
+      "section": "Pathology 2",
+      "date": "2027-01-09",
+      "time": "12:30–2:30",
+      "title": "Pathology 2"
+    },
+    {
+      "section": "Communications skills",
+      "date": "2027-01-12",
+      "time": "10–11",
+      "title": "Communication skills"
+    },
+    {
+      "section": "Internal medicine",
+      "date": "2027-01-16",
+      "time": "10–12",
+      "title": "Internal Medicine & Geriatric diseases"
+    },
+    {
+      "section": "Kinesiology",
+      "date": "2027-01-18",
+      "time": "10–12",
+      "title": "Kinesiology 3"
+    },
+    {
+      "section": "cardio medicine",
+      "date": "2027-01-21",
+      "time": "10–12",
+      "title": "Cardiopulmonary Medicine"
+    }
+  ]
 }
