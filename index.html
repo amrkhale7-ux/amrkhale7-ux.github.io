@@ -196,6 +196,23 @@ footer small{display:block;margin-top:10px;font-size:11px;opacity:.6;direction:l
  .parts{gap:8px}.pt{min-height:84px;padding:12px 8px}.pt b{font-size:15px}.pt small{font-size:12px}
  footer .logo{height:24px;font-size:22px;margin-bottom:4px}footer .tagf{font-size:11px;margin-bottom:2px}footer small{margin-top:6px;font-size:10px}
 }
+.nm-back{position:fixed;inset:0;background:rgba(27,20,25,.55);display:flex;align-items:flex-end;justify-content:center;z-index:50}
+.nm{width:100%;max-width:440px;background:var(--ivory);border-radius:18px 18px 0 0;border-top:4px solid var(--gold);padding:18px 18px 20px;box-shadow:0 -8px 30px rgba(0,0,0,.2);text-align:center}
+.nm .fl{width:54px;height:54px;margin:0 auto 6px;border-radius:50%;background:#fff;box-shadow:0 0 0 2px var(--gold);display:grid;place-items:center;color:var(--bur)}
+.nm .fl svg{width:36px;height:36px}
+.nm h2{margin:0 0 4px;font:800 20px/1.4 var(--bf);color:var(--bur)}
+.nm p{margin:0 0 12px;font-size:14px;color:var(--mute)}
+.nm input{width:100%;box-sizing:border-box;min-height:46px;border:1.5px solid var(--cline);border-radius:12px;padding:0 14px;font:600 16px var(--bf);background:#fff;color:var(--ink);outline:none}
+.nm input:focus{border-color:var(--gold)}
+.nm .ok{margin-top:10px;width:100%;min-height:46px;border:0;border-radius:12px;background:var(--bur);color:#fff;font:700 16px var(--bf)}
+.nm .skip{margin-top:8px;background:none;border:0;color:var(--olive);font:700 14px var(--bf);text-decoration:underline}
+.nm small{display:flex;gap:6px;align-items:flex-start;text-align:start;margin-top:12px;font-size:12px;color:var(--mute);background:#fff;border:1px solid var(--cline);border-radius:10px;padding:8px 10px}
+.hi{display:inline-block;margin-top:8px;background:#fff;border:1px solid var(--cline);border-inline-start:4px solid var(--gold);border-radius:8px;padding:4px 12px;font-weight:700;font-size:14px;color:var(--bur)}
+.hi a{color:var(--olive);font-weight:600;font-size:12px;margin-inline-start:8px}
+.hi{display:block;max-width:30em;margin:10px auto 0;text-align:center;padding:8px 14px}
+.hi .hn{display:block}
+.hi .du{display:block;margin-top:4px;font:600 13.5px/1.7 var(--bf);color:var(--navy)}
+.hi .tm{display:block;font-size:12px;font-weight:600;color:var(--olive)}
 </style>
 </head>
 <body>
@@ -386,6 +403,20 @@ Promise.all(['settings.json','library.json'].map(u=>fetch(u,{cache:'no-cache'}).
  .then(([s,l])=>{S=s;L=l;build()})
  .catch(()=>{$('list').innerHTML='<p class="empty">الصفحة ما اتحملتش. جرّب تعمل تحديث.</p>'});
 }
+</script>
+<script>
+(function(){
+const FORM='https://docs.google.com/forms/d/e/1FAIpQLSfmy7pYyxXunVhtR61ra5X3KtxFfQJO47aAr4AoTzJybTqzRg/formResponse',FIELD='entry.1594490971',KEY='oyka_name';
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function hello(n){let t=document.querySelector('.hi');if(!t){t=document.createElement('span');t.className='hi';document.querySelector('.intro').appendChild(t)}
+ t.innerHTML=`<span class="hn">أهلاً يا ${esc(n)}<a href="#" id="notme">مش أنا؟</a></span><span class="du">اللهم لا سهل إلا ما جعلته سهلاً، وأنت تجعل الحزن إذا شئت سهلاً</span><span class="tm">ومتنساش تيم oyka من دعائك</span>`;document.getElementById('notme').onclick=e=>{e.preventDefault();try{localStorage.removeItem(KEY)}catch(e){}t.remove();ask()}}
+function ask(){const d=document.createElement('div');d.className='nm-back';d.innerHTML=`<form class="nm" role="dialog" aria-modal="true" aria-label="اسمك"><div class="fl"><svg viewBox="0 0 512 512"><use href="#g-horus"/></svg></div><h2>أهلاً بيك في oyka</h2><p>اكتب اسمك عشان تدخل على الملفات.</p><input name="n" required minlength="2" maxlength="60" autocomplete="name" placeholder="اسمك"><button class="ok">تمام</button><small><svg class="i" style="flex:none;width:14px;height:14px;margin-top:2px"><use href="#i-info"/></svg><span>اسمك بيوصل لصاحب الموقع بس، ومش بيظهر لحد تاني.</span></small></form>`;
+ document.body.appendChild(d);document.body.style.overflow='hidden';const f=d.querySelector('form');setTimeout(()=>f.elements.n.focus(),50);
+ f.onsubmit=e=>{e.preventDefault();const n=f.elements.n.value.trim().replace(/\s+/g,' ');if(n.length<2)return;
+  const body=new URLSearchParams();body.set(FIELD,n);fetch(FORM,{method:'POST',mode:'no-cors',body}).catch(()=>{});
+  try{localStorage.setItem(KEY,n)}catch(e){}d.remove();document.body.style.overflow='';hello(n)}}
+let n=null;try{n=localStorage.getItem(KEY)}catch(e){}n?hello(n):ask();
+})();
 </script>
 </body>
 </html>
