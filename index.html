@@ -337,13 +337,24 @@ html.dark .meta i,html.dark .chips button{color:var(--ink)}
 .vw-pg canvas{display:block;width:100%;height:100%;pointer-events:none}
 .vw-pg i{position:absolute;inset:0;display:grid;place-items:center;font:600 13px var(--bf);font-style:normal;color:#999}
 .vw-msg{text-align:center;color:var(--mute);padding:40px 10px;font-size:15px}
+
+.vw-msg .btn{display:inline-flex;padding:0 18px}
+/* tablets and laptops: questions and forms open in the middle of the screen, not stuck to the bottom */
+@media(min-width:761px){
+ .nm-back{align-items:center;padding:20px}
+ .nm{border-radius:18px;border-top-width:4px;max-width:480px}
+ .nm.qs{max-width:560px}
+ .strip{position:static;box-shadow:none}
+}
+.qs{max-height:90vh;max-height:90dvh}
+@media(hover:none){.tile:hover,.pt:hover{border-color:var(--cline)}.tile:hover{border-inline-start-color:var(--bur)}.pt:hover{border-top-color:var(--bur)}.pt.s:hover{border-top-color:var(--olive)}.btn:hover{filter:none}}
 </style>
 <script>
 try{if(localStorage.getItem('oyka_theme')==='dark')document.documentElement.classList.add('dark')}catch(e){}
 </script>
 <script>
 /* if this copy of the page is older than the published one, fetch the new one once */
-(function(V){try{fetch('/version.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{if(!j||!j.v||j.v===V)return;const k='oyka_rl_'+j.v;if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1');fetch(location.pathname,{cache:'reload'}).then(()=>location.reload(),()=>{})}).catch(()=>{})}catch(e){}})('202612152001');
+(function(V){try{fetch('/version.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{if(!j||!j.v||j.v===V)return;const k='oyka_rl_'+j.v;if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1');fetch(location.pathname,{cache:'reload'}).then(()=>location.reload(),()=>{})}).catch(()=>{})}catch(e){}})('202612152017');
 </script>
 </head>
 <body>
@@ -695,14 +706,16 @@ document.addEventListener('oyka:built',ev=>{const S=ev.detail.S;
 /* "افتح" shows the PDF inside the page instead of handing it to the browser, so phones don't download it */
 (function(){
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-let lib;const pdfjs=()=>lib||(lib=import('/pdfjs/pdf.min.mjs').then(m=>{m.GlobalWorkerOptions.workerSrc='/pdfjs/pdf.worker.min.mjs';return m}));
+let lib;const pdfjs=()=>lib||(lib=import('/pdfjs/legacy/pdf.min.mjs').then(m=>{m.GlobalWorkerOptions.workerSrc='/pdfjs/legacy/pdf.worker.min.mjs';return m}).catch(e=>{lib=null;throw e}));
 let cur=null;
 function close(fromPop){if(!cur)return;const c=cur;cur=null;c.io&&c.io.disconnect();c.el.remove();c.doc&&c.doc.destroy();if(!document.querySelector('.nm-back,.vw'))document.body.style.overflow='';
  if(!fromPop&&history.state&&history.state.oykaView)history.back()}
 addEventListener('popstate',()=>close(true));
 async function open(url,title){if(cur)close();
  const el=document.createElement('div');el.className='vw';el.setAttribute('role','dialog');el.setAttribute('aria-modal','true');el.setAttribute('aria-label',title);
+ const fb=`<p class="vw-msg">الملف ما اتفتحش هنا.</p><p class="vw-msg"><a class="btn" href="${esc(url)}" target="_blank" rel="noopener">افتحه في المتصفح</a></p>`;
  el.innerHTML=`<div class="vw-top"><button type="button" class="vx" aria-label="قفل">×</button><h2>${esc(title)}</h2><span class="vn"></span><button type="button" class="zo" aria-label="صغّر">−</button><button type="button" class="zi" aria-label="كبّر">+</button></div><div class="vw-sc"><p class="vw-msg">بيفتح الملف…</p></div>`;
+ const slow=setTimeout(()=>{const m=el.querySelector('.vw-sc .vw-msg');if(m&&cur&&cur.el===el&&!el.querySelector('.vw-pg'))m.insertAdjacentHTML('afterend',`<p class="vw-msg"><a class="btn" href="${esc(url)}" target="_blank" rel="noopener">بياخد وقت؟ افتحه في المتصفح</a></p>`)},15000);
  el.addEventListener('contextmenu',e=>e.preventDefault());
  document.body.appendChild(el);document.body.style.overflow='hidden';
  const c=cur={el,zoom:1};history.pushState({oykaView:1},'');
@@ -723,7 +736,7 @@ async function open(url,title){if(cur)close();
   where();sc.addEventListener('scroll',where,{passive:true});
   const rezoom=z=>{const at=sc.scrollTop/(sc.scrollHeight||1);c.zoom=Math.max(1,Math.min(3,z));slots.forEach(s=>{delete s.dataset.r;s.innerHTML=`<i>${s.dataset.n}</i>`;io.unobserve(s)});size();sc.scrollTop=at*sc.scrollHeight;slots.forEach(s=>io.observe(s));where()};
   el.querySelector('.zi').onclick=()=>rezoom(c.zoom+.5);el.querySelector('.zo').onclick=()=>rezoom(c.zoom-.5);
- }catch(e){if(cur===c)sc.innerHTML='<p class="vw-msg">الملف ما اتفتحش، جرّب تاني.</p>'}}
+ clearTimeout(slow)}catch(e){clearTimeout(slow);if(cur===c)sc.innerHTML=fb}}
 document.addEventListener('click',e=>{const a=e.target.closest('a[data-view]');if(!a)return;e.preventDefault();const card=a.closest('.card');open(a.dataset.view,card?card.querySelector('h3').textContent:'')});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&cur)close()});
 })();
