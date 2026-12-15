@@ -214,6 +214,10 @@ footer small{display:block;margin-top:10px;font-size:11px;opacity:.6;direction:l
 .hi .du{display:block;margin-top:4px;font:600 13.5px/1.7 var(--bf);color:var(--navy)}
 .hi .tm{display:block;font-size:12px;font-weight:600;color:var(--olive)}
 </style>
+<script>
+/* if this copy of the page is older than the published one, fetch the new one once */
+(function(V){try{fetch('/version.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{if(!j||!j.v||j.v===V)return;const k='oyka_rl_'+j.v;if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1');fetch(location.pathname,{cache:'reload'}).then(()=>location.reload(),()=>{})}).catch(()=>{})}catch(e){}})('202612151529');
+</script>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
