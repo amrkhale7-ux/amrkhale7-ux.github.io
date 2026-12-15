@@ -1,0 +1,52 @@
+{
+  "site": {
+    "url": "https://oyka.netlify.app",
+    "title": "oyka · ملفات مذاكرة العلاج الطبيعي",
+    "description": "ملفات مذاكرة العلاج الطبيعي من فريق oyka، بالإنجليزي والشرح بالمصري."
+  },
+  "share": {
+    "title": "oyka",
+    "description": "Own your kinetic aura · ملفات مذاكرة العلاج الطبيعي",
+    "image": "/og.jpg"
+  },
+  "brand": {
+    "logo_text": "oyka",
+    "logo_image": "",
+    "tagline": "Own your kinetic aura"
+  },
+  "hero": {
+    "heading": "ملفات المذاكرة كلها في مكان واحد",
+    "lead": "شرح، مراجعة وأسئلة للعلاج الطبيعي. اختار الملف واضغط «افتح» عشان تقراه، أو «تحميل» عشان يتحفظ عندك.",
+    "show_stats": true
+  },
+  "texts": {
+    "search_placeholder": "دوّر على ملف… مثلاً Balance أو شفوي",
+    "all_types": "الكل",
+    "all_subjects": "كل المواد",
+    "open": "افتح",
+    "download": "تحميل",
+    "files_word": "ملف",
+    "pages_word": "صفحة",
+    "types_word": "أقسام",
+    "empty": "مفيش ملف بالاسم ده. جرّب كلمة تانية.",
+    "howto_title": "إزاي تحفظ الملف؟",
+    "howto": "اضغط «تحميل». ولو على الآيفون فتحلك الملف بدل ما ينزل، اضغط زرار المشاركة واختار «Save to Files».",
+    "footer": "Best wishes, oyka team · ربنا يوفقكم",
+    "no_files": "لسه مفيش ملفات هنا. الملفات الجديدة جاية قريب، ارجع تاني.",
+    "no_files_title": "قريب جداً"
+  },
+  "design": {
+    "primary": "#7a1f35",
+    "primary_dark": "#5c1628",
+    "secondary": "#1f2a4d",
+    "accent": "#c9a24a",
+    "background": "#f6f3ee",
+    "card": "#ffffff",
+    "title_color": "#1f2a4d",
+    "text": "#2a2226",
+    "title_font": "Playfair Display",
+    "body_font": "Cairo",
+    "corners": 12,
+    "cover_shape": "landscape"
+  }
+}

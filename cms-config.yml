@@ -1,0 +1,123 @@
+# لوحة تحكم موقع oyka (Sveltia CMS) - الصفحة admin.html بتقرا الملف ده
+# اسم حساب GitHub واسم الريبو
+backend:
+  name: github
+  repo: amrkhale7-ux/oyka
+  branch: main
+
+site_url: https://oyka.netlify.app
+display_url: https://oyka.netlify.app
+
+media_folder: /files
+public_folder: /files
+
+collections:
+  - name: site
+    label: الموقع
+    files:
+      - name: library
+        label: الأقسام والملفات
+        file: library.json
+        format: json
+        fields:
+          - name: sections
+            label: الأقسام (اسحب عشان تغيّر الترتيب)
+            label_singular: قسم
+            widget: list
+            summary: "{{fields.name}}"
+            fields:
+              - { name: name, label: اسم القسم, widget: string }
+              - { name: description, label: وصف قصير, widget: string, required: false }
+              - { name: show, label: يظهر في الموقع, widget: boolean, default: true }
+              - name: files
+                label: الملفات (اسحب عشان تغيّر الترتيب)
+                label_singular: ملف
+                widget: list
+                summary: "{{fields.title_en}}"
+                fields:
+                  - { name: title_en, label: العنوان بالإنجليزي, widget: string }
+                  - { name: title_ar, label: العنوان بالعربي, widget: string, required: false }
+                  - { name: file, label: ملف الـPDF, widget: file, media_folder: /files, public_folder: /files }
+                  - { name: cover, label: صورة الغلاف (اختياري), widget: image, required: false, media_folder: /covers, public_folder: /covers }
+                  - { name: pages, label: عدد الصفحات (اختياري), widget: number, value_type: int, required: false }
+                  - { name: subjects, label: "المواد (افصل بينهم بفاصلة، مثلاً: باطنة, مسنين)", widget: list, required: false }
+
+      - name: settings
+        label: الكلام والشكل
+        file: settings.json
+        format: json
+        fields:
+          - name: site
+            label: بيانات الموقع في جوجل
+            widget: object
+            fields:
+              - { name: url, label: "لينك الموقع (لو غيرته من Netlify غيّره هنا كمان)", widget: string, pattern: ['^https://[^/]+$', 'لازم يبدأ بـ https:// ومن غير / في الآخر'] }
+              - { name: title, label: عنوان الموقع, widget: string }
+              - { name: description, label: وصف الموقع, widget: text }
+          - name: share
+            label: شكل اللينك لما يتبعت (واتساب وفيسبوك)
+            widget: object
+            fields:
+              - { name: title, label: العنوان اللي بيظهر, widget: string }
+              - { name: description, label: الكلام اللي تحته, widget: string }
+              - { name: image, label: "الصورة (أحسن مقاس 1200×630)", widget: image, media_folder: /covers, public_folder: /covers }
+          - name: brand
+            label: اللوجو
+            widget: object
+            fields:
+              - { name: logo_text, label: اسم اللوجو, widget: string }
+              - { name: logo_image, label: صورة لوجو بدل الكلام (اختياري), widget: image, required: false, media_folder: /covers, public_folder: /covers }
+              - { name: tagline, label: الجملة تحت اللوجو, widget: string, required: false }
+          - name: hero
+            label: أول الصفحة
+            widget: object
+            fields:
+              - { name: heading, label: العنوان الكبير, widget: string }
+              - { name: lead, label: الكلام تحت العنوان, widget: text, required: false }
+              - { name: show_stats, label: اعرض عدد الملفات والصفحات, widget: boolean, default: true }
+          - name: texts
+            label: كلام الأزرار والرسايل
+            widget: object
+            fields:
+              - { name: search_placeholder, label: الكلام جوه خانة البحث, widget: string }
+              - { name: all_types, label: زرار كل الأقسام, widget: string }
+              - { name: all_subjects, label: زرار كل المواد, widget: string }
+              - { name: open, label: زرار الفتح, widget: string }
+              - { name: download, label: زرار التحميل, widget: string }
+              - { name: files_word, label: كلمة ملف, widget: string }
+              - { name: pages_word, label: كلمة صفحة, widget: string }
+              - { name: types_word, label: كلمة أقسام, widget: string }
+              - { name: empty, label: رسالة لما البحث ميلاقيش حاجة, widget: string }
+              - { name: no_files_title, label: العنوان لما الموقع يكون لسه فاضي, widget: string }
+              - { name: no_files, label: الرسالة لما الموقع يكون لسه فاضي, widget: text }
+              - { name: howto_title, label: عنوان صندوق المساعدة, widget: string, required: false }
+              - { name: howto, label: كلام صندوق المساعدة, widget: text, required: false }
+              - { name: footer, label: آخر الصفحة, widget: string, required: false }
+          - name: design
+            label: الألوان والخطوط
+            widget: object
+            fields:
+              - { name: primary, label: اللون الأساسي (النبيتي، أول الصفحة وزرار التحميل), widget: color }
+              - { name: primary_dark, label: النبيتي الغامق (ضل أول الصفحة), widget: color }
+              - { name: secondary, label: اللون التاني (الكحلي، زرار افتح وآخر الصفحة), widget: color }
+              - { name: accent, label: الدهبي (الخطوط والأرقام), widget: color }
+              - { name: background, label: لون خلفية الصفحة, widget: color }
+              - { name: card, label: لون الكروت, widget: color }
+              - { name: title_color, label: لون عناوين الملفات, widget: color }
+              - { name: text, label: لون الكلام, widget: color }
+              - name: title_font
+                label: خط العناوين والإنجليزي
+                widget: select
+                options: [Playfair Display, DM Serif Display, Lora, Merriweather, Cinzel, Poppins, Montserrat, Raleway]
+              - name: body_font
+                label: خط الكلام العربي
+                widget: select
+                options: [Cairo, Tajawal, Almarai, IBM Plex Sans Arabic, Noto Kufi Arabic, Readex Pro, El Messiri, Amiri, Changa]
+              - { name: corners, label: دوران حواف الكروت (0 لحد 40), widget: number, value_type: int, min: 0, max: 40 }
+              - name: cover_shape
+                label: شكل صورة الغلاف
+                widget: select
+                options:
+                  - { label: عرضي, value: landscape }
+                  - { label: طولي, value: portrait }
+                  - { label: مربع, value: square }

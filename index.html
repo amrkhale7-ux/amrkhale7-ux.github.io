@@ -219,7 +219,7 @@ function build(){
   fetch(f,{method:'HEAD'}).then(r=>{const b=+r.headers.get('content-length');if(r.ok&&b){el.textContent=(b/1048576).toFixed(1)+' MB';el.hidden=false}}).catch(()=>{})}
 }
 $('q').addEventListener('input',()=>{if(L)render()});
-Promise.all(['content/settings.json','content/library.json'].map(u=>fetch(u,{cache:'no-cache'}).then(r=>{if(!r.ok)throw r.status;return r.json()})))
+Promise.all(['settings.json','library.json'].map(u=>fetch(u,{cache:'no-cache'}).then(r=>{if(!r.ok)throw r.status;return r.json()})))
  .then(([s,l])=>{S=s;L=l;build()})
  .catch(()=>{$('list').innerHTML='<p class="empty">الصفحة ما اتحملتش. جرّب تعمل تحديث.</p>'});
 }

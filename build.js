@@ -1,8 +1,8 @@
-// بيتشغل على Netlify مع كل حفظ: بيحط عنوان ووصف وصورة المعاينة من content/settings.json جوه الصفحة.
+// بيتشغل على Netlify مع كل حفظ: بيحط عنوان ووصف وصورة المعاينة من settings.json جوه الصفحة.
 // لو حصلت أي مشكلة بيسيب الصفحة زي ما هي والموقع يفضل شغال.
 const fs = require('fs');
 try {
-  const s = JSON.parse(fs.readFileSync('content/settings.json', 'utf8'));
+  const s = JSON.parse(fs.readFileSync('settings.json', 'utf8'));
   const site = s.site || {}, share = s.share || {};
   const esc = v => String(v ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
   let url = String(site.url || '').trim().replace(/\/+$/, '');
