@@ -306,6 +306,14 @@ html.dark .meta i,html.dark .chips button{color:var(--ink)}
 .rv{list-style:none;margin:8px 0;padding:0;display:flex;flex-direction:column;gap:8px}
 .rv li{background:var(--w);border:1px solid var(--cline);border-radius:10px;padding:8px 12px;direction:ltr;text-align:left;font-size:14px;color:var(--ink)}
 .rv li b{display:block;color:var(--navy);margin-bottom:3px}
+.qrow.x b{direction:rtl;text-align:right;font-family:var(--bf);font-size:14px}
+.qrow.x.off{cursor:default;border-inline-start-color:var(--cline)}.qrow.x.off .go{background:var(--cline);color:var(--mute)}
+.qnav{display:flex;gap:8px;margin-top:10px}.qnav .ok{margin-top:0;flex:1}
+.qnav .ok.alt{background:var(--w);color:var(--navy);border:1.5px solid var(--cline)}.qnav .ok:disabled{opacity:.45}
+.cnt{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:8px}.cnt .ok{margin-top:0}
+.rv .s{color:var(--mute);font-weight:700}
+.vr{flex:none;display:flex;align-items:center;gap:10px;justify-content:center;background:var(--w);border-bottom:1px solid var(--cline);padding:6px 10px;font:600 13px var(--bf);color:var(--navy)}
+.vr button{border:1.5px solid var(--cline);background:var(--card);color:var(--burt);border-radius:999px;padding:3px 12px;font:700 12.5px var(--bf);cursor:pointer}
 .rv .y{color:var(--okc);font-weight:700}.rv .n{color:var(--noc);font-weight:700;text-decoration:line-through}
 .fc{display:flex;flex-direction:column;justify-content:center;gap:8px;width:100%;min-height:220px;border:2px solid var(--gold);background:var(--w);border-radius:14px;padding:16px;cursor:pointer;font:inherit;color:inherit;text-align:left;direction:ltr}
 .fc.ans{border-color:var(--olive)}
@@ -354,7 +362,7 @@ try{if(localStorage.getItem('oyka_theme')==='dark')document.documentElement.clas
 </script>
 <script>
 /* if this copy of the page is older than the published one, fetch the new one once */
-(function(V){try{fetch('/version.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{if(!j||!j.v||j.v===V)return;const k='oyka_rl_'+j.v;if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1');fetch(location.pathname,{cache:'reload'}).then(()=>location.reload(),()=>{})}).catch(()=>{})}catch(e){}})('202612152017');
+(function(V){try{fetch('/version.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{if(!j||!j.v||j.v===V)return;const k='oyka_rl_'+j.v;if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1');fetch(location.pathname,{cache:'reload'}).then(()=>location.reload(),()=>{})}).catch(()=>{})}catch(e){}})('202612152037');
 </script>
 </head>
 <body>
@@ -433,7 +441,7 @@ const AX={'Unbounded':'wght@500;700;800','Montserrat':'wght@500;700;800','Poppin
 let S,L,ft='all',fp='',fk='all';
 const PARTS=[['lectures','Lectures'],['sections','Sections']];
 const PL=Object.fromEntries(PARTS);
-const KINDS=[['explain','explain'],['summary','Summary out line'],['mcq','Mcq'],['written','Written'],['flashcards','Flash cards']];
+const KINDS=[['explain','explain'],['summary','Summary out line'],['mcq','Mcq'],['written','Written'],['flashcards','Flash cards'],['mistakes','بنك الغلطات'],['mixed','امتحان شامل']];
 const KL=Object.fromEntries(KINDS);
 function design(d={}){
  const r=document.documentElement.style,map={primary:'--bur',primary_dark:'--bur2',secondary:'--olive',accent:'--gold',background:'--bg',card:'--card',title_color:'--navy',text:'--ink'};
@@ -651,21 +659,44 @@ const L4='ABCD';
 const bestKey=f=>'oyka_mcq_'+f;
 function cheer(k,n){const p=k/n,nm=me()?' يا '+me():'';return p>=.9?'ممتاز'+nm:p>=.7?'كويس أوي'+nm:p>=.5?'محتاج مراجعة بسيطة'+nm:'راجع الملف تاني وجرّب'+nm}
 function mm(s){s=Math.round(s/1000);return Math.floor(s/60)+':'+String(s%60).padStart(2,'0')}
-function openMcq(f,title){
- const [d]=sheet(`<div class="nm qs" role="dialog" aria-modal="true" aria-label="امتحان MCQ"><button class="x" type="button" aria-label="قفل">×</button><h2>${esc(title)}</h2><p class="sub">امتحان MCQ</p><div class="body"><p class="sub">بيحمّل…</p></div></div>`);
+/* mistakes bank: wrong MCQ answers, kept on this device until answered right */
+const WK='oyka_wrong';
+let bank={};try{bank=JSON.parse(ls.get(WK)||'{}')||{}}catch(e){bank={}}
+function mark(f,j,right){const s=new Set(bank[f]||[]);right?s.delete(j):s.add(j);if(s.size)bank[f]=[...s].sort((a,b)=>a-b);else delete bank[f];ls.set(WK,JSON.stringify(bank));paintX()}
+const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const k=Math.floor(Math.random()*(i+1));[a[i],a[k]]=[a[k],a[i]]}return a};
+const items=(f,d)=>(d.mcq||[]).map((q,j)=>({...q,f,j}));
+/* one MCQ runner for a file test, the mistakes bank and the mixed exam */
+function runMcq(title,sub,get,opt={}){
+ const [d]=sheet(`<div class="nm qs" role="dialog" aria-modal="true" aria-label="${esc(sub)}"><button class="x" type="button" aria-label="قفل">×</button><h2>${esc(title)}</h2><p class="sub">${esc(sub)}</p><div class="body"><p class="sub">بيحمّل…</p></div></div>`);
  const body=d.querySelector('.body');
- load(f).then(data=>{const Q=data.mcq||[];let i=0,ans=[],t0=Date.now();
-  function show(){const q=Q[i];
-   body.innerHTML=`<span class="pb"><i style="width:${Math.round(i*100/Q.length)}%"></i></span><p class="sub">سؤال ${i+1} من ${Q.length}</p><p class="qq">${esc(q.q)}</p>${q.o.map((o,k)=>`<button type="button" class="op" data-k="${k}"><i>${L4[k]}</i><span>${esc(o)}</span></button>`).join('')}<p class="fbk" hidden></p><div class="qrw" hidden><button type="button" class="ok nx">${i+1<Q.length?'السؤال اللي بعده':'شوف نتيجتك'}</button></div>`;
-   body.querySelectorAll('.op').forEach(b=>b.onclick=()=>{const k=+b.dataset.k;ans[i]=k;body.querySelectorAll('.op').forEach(x=>{x.disabled=true;if(+x.dataset.k===q.a)x.classList.add('right')});
-    const fb=body.querySelector('.fbk');if(k===q.a){fb.className='fbk y';fb.textContent='صح ✓'}else{b.classList.add('wrong');fb.className='fbk n';fb.textContent='غلط، الإجابة الصح '+L4[q.a]}fb.hidden=false;
-    body.querySelector('.qrw').hidden=false;body.querySelector('.nx').focus()});
+ get().then(Q0=>{if(!Q0.length){body.innerHTML=`<p class="sub">${esc(opt.empty||'مفيش أسئلة هنا.')}</p>`;return}
+  let Q=Q0,i=0,ans=[],t0=Date.now();
+  function show(){const q=Q[i],a=ans[i],got=a!==undefined;
+   body.innerHTML=`<span class="pb"><i style="width:${Math.round(ans.filter(x=>x!==undefined).length*100/Q.length)}%"></i></span><p class="sub">سؤال ${i+1} من ${Q.length}${opt.from&&opt.from[q.f]?' · '+esc(opt.from[q.f]):''}</p><p class="qq">${esc(q.q)}</p>${q.o.map((o,k)=>`<button type="button" class="op${got&&k===q.a?' right':''}${got&&k===a&&a!==q.a?' wrong':''}" data-k="${k}"${got?' disabled':''}><i>${L4[k]}</i><span>${esc(o)}</span></button>`).join('')}<p class="fbk${got?(a===q.a?' y':' n'):''}"${got?'':' hidden'}>${got?(a===q.a?'صح ✓':'غلط، الإجابة الصح '+L4[q.a]):''}</p><div class="qnav"><button type="button" class="ok alt pvq"${i?'':' disabled'}>السابق</button><button type="button" class="ok nx">${i+1<Q.length?'التالي':'شوف نتيجتك'}</button></div>`;
+   body.querySelectorAll('.op').forEach(b=>b.onclick=()=>{const k=+b.dataset.k;ans[i]=k;mark(q.f,q.j,k===q.a);show();body.querySelector('.nx').focus()});
+   body.querySelector('.pvq').onclick=()=>{if(i){i--;show()}};
    body.querySelector('.nx').onclick=()=>{i++;i<Q.length?show():result()};d.querySelector('.qs').scrollTop=0}
-  function result(){const k=Q.filter((q,j)=>ans[j]===q.a).length,tm=mm(Date.now()-t0);ls.set(bestKey(f),k+'/'+Q.length);paintBest();
-   body.innerHTML=`<div class="score"><b>${k} <span>/ ${Q.length}</span></b><p>${esc(cheer(k,Q.length))}</p></div><div class="cells"><div><b>${k}</b><small>صح</small></div><div><b>${Q.length-k}</b><small>غلط</small></div><div><b>${tm}</b><small>دقيقة</small></div></div><div class="qrw">${k<Q.length?'<button type="button" class="ok alt rvw">راجع الغلط</button>':''}<button type="button" class="ok again">حل تاني</button></div><ul class="rv" hidden></ul>`;
-   const a=body.querySelector('.again');a.onclick=()=>{i=0;ans=[];t0=Date.now();show()};
-   const r=body.querySelector('.rvw');if(r)r.onclick=()=>{const ul=body.querySelector('.rv');ul.innerHTML=Q.map((q,j)=>ans[j]===q.a?'':`<li><b>${j+1}. ${esc(q.q)}</b><span class="n">${L4[ans[j]]}. ${esc(q.o[ans[j]])}</span><br><span class="y">${L4[q.a]}. ${esc(q.o[q.a])}</span></li>`).join('');ul.hidden=false;r.remove()}}
+  function result(){const k=Q.filter((q,j)=>ans[j]===q.a).length,skip=Q.filter((q,j)=>ans[j]===undefined).length,tm=mm(Date.now()-t0);
+   if(opt.best)ls.set(opt.best,k+'/'+Q.length);paintBest();
+   const left=opt.bankLeft?opt.bankLeft():null;
+   body.innerHTML=`<div class="score"><b>${k} <span>/ ${Q.length}</span></b><p>${esc(cheer(k,Q.length))}</p></div><div class="cells"><div><b>${k}</b><small>صح</small></div><div><b>${Q.length-k-skip}</b><small>غلط</small></div><div><b>${skip?skip:tm}</b><small>${skip?'ما اتحلش':'دقيقة'}</small></div></div>${left!==null?`<p class="sub" style="text-align:center">${left?'فاضل في بنك الغلطات '+left+' سؤال':'بنك الغلطات فاضي، كده أتقنتهم كلهم'}</p>`:''}<div class="qrw">${k<Q.length?'<button type="button" class="ok alt rvw">راجع الغلط</button>':''}${left===0?'':`<button type="button" class="ok again">${opt.again||'حل تاني'}</button>`}</div><ul class="rv" hidden></ul>`;
+   const ag=body.querySelector('.again');if(ag)ag.onclick=()=>{if(opt.reload){body.innerHTML='<p class="sub">بيحمّل…</p>';get().then(n=>{if(!n.length){body.innerHTML=`<p class="sub">${esc(opt.empty||'مفيش أسئلة هنا.')}</p>`;return}Q=n;i=0;ans=[];t0=Date.now();show()})}else{i=0;ans=[];t0=Date.now();show()}};
+   const r=body.querySelector('.rvw');if(r)r.onclick=()=>{const ul=body.querySelector('.rv');ul.innerHTML=Q.map((q,j)=>ans[j]===q.a?'':`<li><b>${j+1}. ${esc(q.q)}</b>${ans[j]===undefined?'<span class="s">ما اتحلش</span>':`<span class="n">${L4[ans[j]]}. ${esc(q.o[ans[j]])}</span>`}<br><span class="y">${L4[q.a]}. ${esc(q.o[q.a])}</span></li>`).join('');ul.hidden=false;r.remove()}}
   show()}).catch(()=>{body.innerHTML='<p class="sub">الأسئلة مش بتحمّل دلوقتي، جرّب تاني.</p>'})}
+function openMcq(f,title){runMcq(title,'امتحان MCQ',()=>load(f).then(d=>items(f,d)),{best:bestKey(f)})}
+const PV=[];
+function names(fs){const m={};fs.forEach(([f,t])=>m[f]=t);return m}
+function openBank(n){const fs=PV[n];if(!fs)return;const from=names(fs);
+ const get=()=>Promise.all(fs.filter(([f])=>(bank[f]||[]).length).map(([f])=>load(f).then(d=>{const s=new Set(bank[f]||[]);return items(f,d).filter(q=>s.has(q.j))}))).then(a=>a.flat());
+ runMcq('بنك الغلطات','الأسئلة اللي غلطت فيها',get,{from,reload:true,again:'حل الباقي',empty:'بنك الغلطات فاضي دلوقتي.',bankLeft:()=>fs.reduce((s,[f])=>s+(bank[f]||[]).length,0)})}
+function openMixed(n){const fs=PV[n];if(!fs)return;const from=names(fs),total=fs.reduce((s,[f])=>s+(QI[f].mcq||0),0);
+ const [d,close]=sheet(`<div class="nm qs" role="dialog" aria-modal="true" aria-label="امتحان شامل"><button class="x" type="button" aria-label="قفل">×</button><h2>امتحان شامل</h2><p class="sub">أسئلة متلخبطة من ${fs.length} ملفات، زي الفاينل</p><div class="body"><p class="qq" style="direction:rtl;text-align:right">عاوز كام سؤال؟</p><div class="cnt">${[20,40].filter(x=>x<total).map(x=>`<button type="button" class="ok alt" data-n="${x}" style="background:var(--w);color:var(--navy);border:1.5px solid var(--cline)">${x} سؤال</button>`).join('')}<button type="button" class="ok" data-n="${total}">الكل (${total})</button></div></div></div>`);
+ d.querySelector('.cnt').onclick=e=>{const b=e.target.closest('[data-n]');if(!b)return;const k=+b.dataset.n;close();
+  runMcq('امتحان شامل',k+' سؤال من كل الملفات',()=>Promise.all(fs.map(([f])=>load(f).then(d=>items(f,d)))).then(a=>shuffle(a.flat()).slice(0,k)),{from,reload:true,again:'امتحان جديد'})}}
+function paintX(){document.querySelectorAll('.qrow.x[data-x="mistakes"]').forEach(r=>{const fs=PV[+r.dataset.n]||[],n=fs.reduce((s,[f])=>s+(bank[f]||[]).length,0),files=fs.filter(([f])=>(bank[f]||[]).length).length;
+  r.querySelector('small').textContent=n?(n===1?'سؤال واحد غلطت فيه':n===2?'سؤالين غلطت فيهم':n+' سؤال غلطت فيهم')+(files===1?' من ملف واحد':' من '+files+' ملفات'):'لسه مفيش غلطات. أي سؤال تغلط فيه في MCQ هيتجمع هنا';
+  r.classList.toggle('off',!n);r.querySelector('.go').textContent=n?'حلهم':'فاضي';const sm=r.closest('.kb').querySelector('.kh small');sm.textContent=n||''})}
+document.addEventListener('click',e=>{const r=e.target.closest('.qrow.x');if(!r)return;r.dataset.x==='mixed'?openMixed(+r.dataset.n):openBank(+r.dataset.n)});
 function openCards(f,title){
  const [d]=sheet(`<div class="nm qs" role="dialog" aria-modal="true" aria-label="أسئلة Written"><button class="x" type="button" aria-label="قفل">×</button><h2>${esc(title)}</h2><p class="sub">أسئلة Written</p><div class="body"><p class="sub">بيحمّل…</p></div></div>`);
  const body=d.querySelector('.body');
@@ -698,7 +729,13 @@ document.addEventListener('oyka:built',ev=>{const S=ev.detail.S;
     const rows=cs.map(c=>{const f=c.querySelector('.qz').dataset.f,t=c.querySelector('h3').textContent,q=QI[f];
      return `<button type="button" class="qrow" data-m="${m}" data-f="${esc(f)}" data-t="${esc(t)}" data-k="${esc(c.dataset.k+' '+m)}"><span class="t"><b>${esc(t)}</b><small>${m==='mcq'?q.mcq+' سؤال':q.written+' كارت بالإجابة النموذجية'}</small></span><span class="go">${m==='mcq'?'ابدأ':'افتح'}</span></button>`}).join('');
     const kz=kb.querySelector('.kz');if(kz)kz.remove();kb.querySelector('.kh').insertAdjacentHTML('afterend',`<div class="qlist">${rows}</div>`);
-    const sm=kb.querySelector('.kh small');sm.textContent=kb.querySelectorAll('.card,.qrow').length}});
+    const sm=kb.querySelector('.kh small');sm.textContent=kb.querySelectorAll('.card,.qrow').length}
+   const n=PV.push(cs.map(c=>{const f=c.querySelector('.qz').dataset.f;return [f,c.querySelector('h3').textContent]}))-1,tot=PV[n].reduce((s,[f])=>s+(QI[f].mcq||0),0);
+   const put=(m,html)=>{const kb=pv.querySelector(`.kb[data-kind="${m}"]`);if(!kb)return;const kz=kb.querySelector('.kz');if(kz)kz.remove();kb.querySelector('.kh').insertAdjacentHTML('afterend',`<div class="qlist">${html}</div>`)};
+   put('mistakes',`<button type="button" class="qrow x" data-x="mistakes" data-n="${n}" data-k="بنك الغلطات mistakes"><span class="t"><b>حل الأسئلة اللي غلطت فيها</b><small></small></span><span class="go">حلهم</span></button>`);
+   put('mixed',`<button type="button" class="qrow x" data-x="mixed" data-n="${n}" data-k="امتحان شامل mixed exam"><span class="t"><b>امتحان من كل الملفات</b><small>${tot} سؤال من ${cs.length} ملفات، بترتيب عشوائي</small></span><span class="go">ابدأ</span></button>`);
+   const mk=pv.querySelector('.kb[data-kind="mixed"] .kh small');if(mk)mk.textContent=tot});
+  paintX();
   paintBest();if(window.oykaRender)window.oykaRender()}).catch(()=>{})});
 })();
 </script>
@@ -708,6 +745,7 @@ document.addEventListener('oyka:built',ev=>{const S=ev.detail.S;
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 let lib;const pdfjs=()=>lib||(lib=import('/pdfjs/legacy/pdf.min.mjs').then(m=>{m.GlobalWorkerOptions.workerSrc='/pdfjs/legacy/pdf.worker.min.mjs';return m}).catch(e=>{lib=null;throw e}));
 let cur=null;
+const PK=u=>'oyka_pg_'+u,lsg=k=>{try{return localStorage.getItem(k)}catch(e){return null}},lss=(k,v)=>{try{v?localStorage.setItem(k,v):localStorage.removeItem(k)}catch(e){}};
 function close(fromPop){if(!cur)return;const c=cur;cur=null;c.io&&c.io.disconnect();c.el.remove();c.doc&&c.doc.destroy();if(!document.querySelector('.nm-back,.vw'))document.body.style.overflow='';
  if(!fromPop&&history.state&&history.state.oykaView)history.back()}
 addEventListener('popstate',()=>close(true));
@@ -732,8 +770,14 @@ async function open(url,title){if(cur)close();
     await pg.render({canvasContext:cv.getContext('2d'),viewport:vp}).promise;if(cur!==c||z!==c.zoom||!s.dataset.r)return;s.replaceChildren(cv)}catch(e){delete s.dataset.r}}
   const io=c.io=new IntersectionObserver(es=>es.forEach(e=>{const s=e.target;if(e.isIntersecting)draw(s);else if(s.dataset.r){delete s.dataset.r;s.innerHTML=`<i>${s.dataset.n}</i>`}}),{root:sc,rootMargin:'1200px 0px'});
   size();slots.forEach(s=>io.observe(s));
-  const where=()=>{const top=sc.getBoundingClientRect().top+40;let n=1;for(const s of slots){if(s.getBoundingClientRect().top<=top)n=+s.dataset.n;else break}vn.textContent='صفحة '+n+' من '+slots.length};
-  where();sc.addEventListener('scroll',where,{passive:true});
+  let ready=false;
+  const where=()=>{const top=sc.getBoundingClientRect().top+40;let n=1;for(const s of slots){if(s.getBoundingClientRect().top<=top)n=+s.dataset.n;else break}vn.textContent='صفحة '+n+' من '+slots.length;if(ready)lss(PK(url),n>1?String(n):'')};
+  /* carry on from the page they stopped at last time */
+  const last=+lsg(PK(url))||0;
+  if(last>1&&last<=slots.length){sc.scrollTop=slots[last-1].offsetTop-10;
+   el.querySelector('.vw-top').insertAdjacentHTML('afterend',`<div class="vr"><span>كمّلت من صفحة ${last}، المكان اللي وقفت عنده</span><button type="button">ابدأ من الأول</button></div>`);
+   el.querySelector('.vr button').onclick=()=>{sc.scrollTop=0;el.querySelector('.vr').remove()}}
+  where();ready=true;sc.addEventListener('scroll',where,{passive:true});
   const rezoom=z=>{const at=sc.scrollTop/(sc.scrollHeight||1);c.zoom=Math.max(1,Math.min(3,z));slots.forEach(s=>{delete s.dataset.r;s.innerHTML=`<i>${s.dataset.n}</i>`;io.unobserve(s)});size();sc.scrollTop=at*sc.scrollHeight;slots.forEach(s=>io.observe(s));where()};
   el.querySelector('.zi').onclick=()=>rezoom(c.zoom+.5);el.querySelector('.zo').onclick=()=>rezoom(c.zoom-.5);
  clearTimeout(slow)}catch(e){clearTimeout(slow);if(cur===c)sc.innerHTML=fb}}
