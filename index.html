@@ -20,6 +20,11 @@
 <!--meta:end-->
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <meta name="theme-color" content="#7a1f35">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-title" content="oyka">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link id="fontlink" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;800&family=Cairo:wght@400;600;700;800&display=swap">
@@ -213,6 +218,30 @@ footer small{display:block;margin-top:10px;font-size:11px;opacity:.6;direction:l
 .hi .hn{display:block}
 .hi .du{display:block;margin-top:4px;font:600 13.5px/1.7 var(--bf);color:var(--navy)}
 .hi .tm{display:block;font-size:12px;font-weight:600;color:var(--olt)}
+.stk{display:flex;align-items:center;gap:12px;max-width:30em;margin:10px auto 0;background:var(--w);border:1px solid var(--cline);border-inline-start:4px solid var(--bur);border-radius:10px;padding:10px 12px;text-align:start}
+.stk .sn{flex:none;width:58px;height:58px;border-radius:50%;background:var(--bur);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;border:3px solid var(--gold)}
+.stk .sn b{font:800 22px/1 var(--tf)}.stk .sn small{font:700 10.5px/1.2 var(--bf);color:#f3d58a}
+.stk .st{flex:1;min-width:0}.stk strong{display:block;font:800 14.5px/1.4 var(--bf);color:var(--burt)}
+.stk .st>span{display:block;font:600 12px/1.5 var(--bf);color:var(--mute)}
+.stk .wk{display:flex;gap:5px;margin-top:6px}
+.stk .wk i{flex:1;display:flex;flex-direction:column;align-items:center;gap:2px;font:700 10px var(--bf);font-style:normal;color:var(--mute)}
+.stk .wk i::before{content:'';width:18px;height:18px;border-radius:50%;border:2px solid var(--cline);box-sizing:border-box}
+.stk .wk i.on::before{background:var(--gold);border-color:var(--gold)}
+.stk .wk i.now::before{border-color:var(--bur);border-style:dashed}
+.inst{position:fixed;left:10px;right:10px;bottom:12px;z-index:40;max-width:440px;margin:0 auto;background:var(--card);border:1px solid var(--cline);border-top:4px solid var(--gold);border-radius:16px;box-shadow:0 8px 28px rgba(0,0,0,.25);padding:14px;direction:rtl}
+.inst .hd{display:flex;align-items:center;gap:12px}
+.inst .ic{flex:none;width:52px;height:52px;border-radius:12px;overflow:hidden;border:1.5px solid #c9a24a}
+.inst .ic img{display:block;width:100%;height:100%}
+.inst h3{margin:0;font:800 16px var(--bf);color:var(--burt)}.inst p{margin:2px 0 0;font:600 12.5px/1.5 var(--bf);color:var(--mute)}
+.inst .row{display:flex;gap:8px;margin-top:12px}.inst .row button{flex:1;min-height:42px;border-radius:12px;font:700 15px var(--bf);border:0;background:var(--bur);color:#fff;cursor:pointer}
+.inst .row button.alt{background:var(--w);color:var(--navy);border:1.5px solid var(--cline)}
+.inst ol{margin:10px 0 0;padding:0;list-style:none;display:flex;flex-direction:column;gap:8px}
+.inst li{display:flex;align-items:center;gap:10px;background:var(--w);border:1px solid var(--cline);border-radius:10px;padding:8px 10px;font:600 13.5px var(--bf);color:var(--navy)}
+.inst li b{flex:none;width:24px;height:24px;border-radius:50%;background:var(--gold);color:var(--bur);display:grid;place-items:center;font:800 13px var(--tf)}
+.inst li bdi{white-space:nowrap}
+.inst li svg{width:20px;height:20px;flex:none;color:#0a84ff;margin-inline-start:auto}
+.instl{display:block;margin:10px auto 0;background:none;border:0;color:var(--cream);font:700 13px var(--bf);text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.instl[hidden]{display:none}
 .meta{align-items:center}
 .soc{margin-inline-start:auto;display:inline-flex;gap:6px}
 .lk,.cb{display:inline-flex;align-items:center;gap:5px;min-height:30px;padding:0 10px;border-radius:999px;border:1.5px solid var(--cline);background:var(--w);font:700 13px var(--bf);cursor:pointer}
@@ -372,7 +401,7 @@ try{if(localStorage.getItem('oyka_theme')==='dark')document.documentElement.clas
 </script>
 <script>
 /* if this copy of the page is older than the published one, fetch the new one once */
-(function(V){try{fetch('/version.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{if(!j||!j.v||j.v===V)return;const k='oyka_rl_'+j.v;if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1');fetch(location.pathname,{cache:'reload'}).then(()=>location.reload(),()=>{})}).catch(()=>{})}catch(e){}})('202612152104');
+(function(V){try{fetch('/version.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{if(!j||!j.v||j.v===V)return;const k='oyka_rl_'+j.v;if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1');fetch(location.pathname,{cache:'reload'}).then(()=>location.reload(),()=>{})}).catch(()=>{})}catch(e){}})('202612152339');
 </script>
 </head>
 <body>
@@ -434,6 +463,7 @@ try{if(localStorage.getItem('oyka_theme')==='dark')document.documentElement.clas
  <span class="logo" data-logo></span>
  <span class="tagf" id="tagf"></span>
  <p id="footer"></p>
+ <button type="button" class="instl" id="instl" hidden></button>
  <small>Artwork: game-icons.net (CC BY 3.0)</small>
 </footer>
 <noscript><p style="text-align:center">الموقع محتاج JavaScript يكون شغال عشان تظهر الملفات.</p></noscript>
@@ -815,6 +845,65 @@ async function open(url,title){if(cur)close();
  clearTimeout(slow)}catch(e){clearTimeout(slow);if(cur===c)sc.innerHTML=fb}}
 document.addEventListener('click',e=>{const a=e.target.closest('a[data-view]');if(!a)return;e.preventDefault();const card=a.closest('.card');open(a.dataset.view,card?card.querySelector('h3').textContent:'')});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&cur)close()});
+})();
+</script>
+<script>
+/* study streak: days in a row with a file opened or a test answered, kept on this device */
+(function(){
+const SK='oyka_streak',lsg=k=>{try{return localStorage.getItem(k)}catch(e){return null}},lss=(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}};
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const key=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+const back=(d,n)=>{const x=new Date(d);x.setDate(x.getDate()-n);return x};
+let st={d:[],b:0};try{const s=JSON.parse(lsg(SK)||'null');if(s&&Array.isArray(s.d))st={d:s.d,b:+s.b||0}}catch(e){}
+const dn=n=>n===1?'يوم واحد':n===2?'يومين':n<=10?n+' أيام':n+' يوم';
+const unit=n=>n<=1?'يوم':n===2?'يومين':n<=10?'أيام':'يوم';
+function run(){const has=new Set(st.d),t=new Date();let s=has.has(key(t))?0:1;if(!has.has(key(back(t,s))))return 0;let n=0;while(has.has(key(back(t,s+n))))n++;return n}
+function studied(){const k=key(new Date());if(st.d.includes(k))return;st.d.push(k);st.d=st.d.slice(-400);st.b=Math.max(st.b,run());lss(SK,JSON.stringify(st));paint()}
+function place(el){const hi=document.querySelector('.intro .hi'),intro=document.querySelector('.intro');if(hi){if(hi.nextElementSibling!==el)hi.after(el)}else if(intro&&el.parentNode!==intro)intro.appendChild(el)}
+function paint(){let el=document.getElementById('stk');if(!st.d.length){if(el)el.remove();return}
+ if(!el){el=document.createElement('div');el.className='stk';el.id='stk';el.setAttribute('role','status')}
+ const t=new Date(),today=st.d.includes(key(t)),n=run(),best=Math.max(st.b,n),nm=lsg('oyka_name'),ya=nm?' يا '+esc(nm):'';
+ let h,s;
+ if(!n){h='ابدأ سلسلة جديدة النهارده'+ya;s='افتح ملف أو حل امتحان'+(best>1?'، وأطول سلسلة ليك '+dn(best):'')}
+ else{if(n===1)h=(today?'بدأت سلسلة جديدة النهارده':'ذاكرت امبارح')+ya;else h='ذاكرت '+dn(n)+' ورا بعض'+ya;
+  s=today?(n===1?'ارجع بكرة وذاكر عشان تبقى يومين':'النهارده اتحسب ✓'):'افتح ملف أو حل امتحان النهارده عشان السلسلة متتقطعش';
+  if(n>=3&&n===best)s+=' · دي أطول سلسلة ليك';else if(best>n&&best>1)s+=' · أطول سلسلة ليك '+dn(best)}
+ const ti=(t.getDay()+1)%7,L=['س','ح','ن','ث','ر','خ','ج'],has=new Set(st.d);
+ const wk=L.map((l,i)=>{const k=key(back(t,ti-i)),c=i>ti?'':has.has(k)?'on':i===ti?'now':'';return `<i class="${c}">${l}</i>`}).join('');
+ el.innerHTML=`<div class="sn"><b>${n}</b><small>${unit(n)}</small></div><div class="st"><strong>${h}</strong><span>${s}</span><div class="wk" aria-hidden="true">${wk}</div></div>`;
+ place(el)}
+document.addEventListener('click',e=>{if(e.target.closest('a[data-view],a.dl,.qs .op,.qs .fc,.qs .yes,.qs .no'))studied()},true);
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)paint()});
+const intro=document.querySelector('.intro');if(intro)new MutationObserver(()=>{const el=document.getElementById('stk');if(el)place(el)}).observe(intro,{childList:true});
+paint();
+})();
+</script>
+<script>
+/* add oyka to the home screen: Android install button, iPhone steps */
+(function(){
+const lsg=k=>{try{return localStorage.getItem(k)}catch(e){return null}},lss=(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}};
+if('serviceWorker' in navigator)addEventListener('load',()=>navigator.serviceWorker.register('/sw.js').catch(()=>{}));
+if(matchMedia('(display-mode: standalone)').matches||navigator.standalone)return;
+const ua=navigator.userAgent,ios=/iphone|ipad|ipod/i.test(ua)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
+const iosSafari=ios&&!/CriOS|FxiOS|EdgiOS|OPiOS|GSA\/|Instagram|FBAN|FBAV|Line\/|Snapchat|TikTok|musical_ly/i.test(ua);
+const touch=matchMedia('(pointer:coarse)').matches,where=touch?'موبايلك':'جهازك';
+const XK='oyka_inst_x',snoozed=()=>Date.now()-(+lsg(XK)||0)<14*864e5;
+let evt=null,shown=false;
+const head=(h,p)=>`<div class="hd"><span class="ic"><img src="/icon-192.png" alt=""></span><div><h3>${h}</h3><p>${p}</p></div></div>`;
+function close(){const s=document.querySelector('.inst');if(s)s.remove()}
+function show(){close();const d=document.createElement('div');d.className='inst';d.setAttribute('role','dialog');d.setAttribute('aria-label','ثبّت oyka');
+ if(evt){d.innerHTML=head('ثبّت oyka على '+where,'هيبقى أيقونة على الشاشة الرئيسية ويفتح كأنه أبلكيشن، من غير متصفح.')+`<div class="row"><button type="button" class="go">ثبّته</button><button type="button" class="alt">مش دلوقتي</button></div>`;
+  d.querySelector('.go').onclick=()=>{const e=evt;close();if(!e)return;e.prompt();e.userChoice.then(c=>{if(c&&c.outcome==='accepted'){evt=null;link()}else lss(XK,String(Date.now()))}).catch(()=>{})}}
+ else{d.innerHTML=head('ثبّت oyka على الآيفون','3 خطوات في Safari، ويبقى عندك أيقونة على الشاشة الرئيسية.')+`<ol><li><b>1</b>دوس على زرار المشاركة اللي تحت<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v12M8 7l4-4 4 4M5 12v8h14v-8"/></svg></li><li><b>2</b><span>اختار «<bdi>Add to Home Screen</bdi>»</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M12 8v8M8 12h8"/></svg></li><li><b>3</b><span>دوس «<bdi>Add</bdi>» فوق على اليمين</span></li></ol><div class="row"><button type="button" class="alt">تمام، فهمت</button></div>`}
+ d.querySelector('.alt').onclick=()=>{lss(XK,String(Date.now()));close()};
+ document.body.appendChild(d)}
+function link(){const b=document.getElementById('instl');if(!b)return;b.textContent='ثبّت oyka على '+(evt?where:'الآيفون');b.hidden=!(evt||iosSafari);b.onclick=show}
+function maybe(){if(shown||!touch||snoozed()||!lsg('oyka_name'))return;shown=true;
+ setTimeout(()=>{if(document.querySelector('.nm-back,.vw,.inst')||!(evt||iosSafari)){shown=false;return}show()},4000)}
+addEventListener('beforeinstallprompt',e=>{e.preventDefault();evt=e;link();maybe()});
+addEventListener('appinstalled',()=>{evt=null;close();link()});
+document.addEventListener('click',e=>{if(e.target.closest('a[data-view],[data-m][data-f],.qrow'))close()},true);
+link();if(iosSafari)maybe();
 })();
 </script>
 </body>
