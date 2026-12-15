@@ -244,7 +244,7 @@ footer small{display:block;margin-top:10px;font-size:11px;opacity:.6;direction:l
 </style>
 <script>
 /* if this copy of the page is older than the published one, fetch the new one once */
-(function(V){try{fetch('/version.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{if(!j||!j.v||j.v===V)return;const k='oyka_rl_'+j.v;if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1');fetch(location.pathname,{cache:'reload'}).then(()=>location.reload(),()=>{})}).catch(()=>{})}catch(e){}})('202612151635');
+(function(V){try{fetch('/version.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{if(!j||!j.v||j.v===V)return;const k='oyka_rl_'+j.v;if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1');fetch(location.pathname,{cache:'reload'}).then(()=>location.reload(),()=>{})}).catch(()=>{})}catch(e){}})('202612151643');
 </script>
 </head>
 <body>
@@ -453,7 +453,7 @@ let n=null;try{n=localStorage.getItem(KEY)}catch(e){}n?hello(n):ask();
 <script>
 /* loves, comments and suggestions, stored by the Google script on Amr's sheet */
 (function(){
-const API='https://script.google.com/macros/s/AKfycbzYH1G2z41yzj_iE79la_ITJWoLL8RXrWJIUKxh9YPq0QWf195gWRxCFKAF9Qt_Oa07/exec';
+const API='https://script.google.com/macros/s/AKfycbxhKDzQnkwWelVOyMlbe3XoK24APE01zRS3aFFY2P5XPIw2103Aj1E4D-Rxmw025VYW/exec';
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const ls={get:k=>{try{return localStorage.getItem(k)}catch(e){return null}},set:(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}}};
 let dev=ls.get('oyka_dev');if(!dev){dev=Array.from(crypto.getRandomValues(new Uint8Array(12)),b=>b.toString(16).padStart(2,'0')).join('');ls.set('oyka_dev',dev)}
