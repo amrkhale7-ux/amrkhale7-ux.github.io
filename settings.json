@@ -1,5 +1,7 @@
 {
   "announcement": {
+    "auto": true,
+    "days": 7,
     "show": false,
     "bold": "جديد:",
     "text": "",

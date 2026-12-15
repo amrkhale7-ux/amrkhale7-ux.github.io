@@ -11,7 +11,8 @@
           "title_en": "Cardiac Rehabilitation",
           "title_ar": "",
           "file": "/files/Cardiac_Rehabilitation_oyka.pdf",
-          "pages": 23
+          "pages": 23,
+          "added": "2026-12-15"
         },
         {
           "part": "sections",
@@ -19,7 +20,8 @@
           "title_en": "Spirometry",
           "title_ar": "",
           "file": "/files/Spirometry_oyka.pdf",
-          "pages": 24
+          "pages": 24,
+          "added": "2026-12-15"
         },
         {
           "part": "sections",
@@ -27,7 +29,8 @@
           "title_en": "Breathing Exercises",
           "title_ar": "",
           "file": "/files/Breathing_Exercises_oyka.pdf",
-          "pages": 29
+          "pages": 29,
+          "added": "2026-12-15"
         },
         {
           "part": "sections",
@@ -35,7 +38,8 @@
           "title_en": "Clinical Chest Examination",
           "title_ar": "",
           "file": "/files/Clinical_Chest_Examination_oyka.pdf",
-          "pages": 31
+          "pages": 31,
+          "added": "2026-12-15"
         },
         {
           "part": "sections",
@@ -43,7 +47,8 @@
           "title_en": "Cardiac Examination",
           "title_ar": "",
           "file": "/files/Cardiac_Examination_oyka.pdf",
-          "pages": 25
+          "pages": 25,
+          "added": "2026-12-15"
         },
         {
           "part": "sections",
@@ -51,7 +56,8 @@
           "title_en": "Postural Drainage",
           "title_ar": "",
           "file": "/files/Postural_Drainage_oyka.pdf",
-          "pages": 22
+          "pages": 22,
+          "added": "2026-12-15"
         },
         {
           "part": "sections",
@@ -59,7 +65,8 @@
           "title_en": "Physiotherapy in ICU",
           "title_ar": "",
           "file": "/files/Physiotherapy_in_ICU_oyka.pdf",
-          "pages": 24
+          "pages": 24,
+          "added": "2026-12-15"
         },
         {
           "part": "sections",
@@ -67,7 +74,8 @@
           "title_en": "All Sections Outlines",
           "title_ar": "",
           "file": "/files/All_Sections_Outlines_oyka.pdf",
-          "pages": 24
+          "pages": 24,
+          "added": "2026-12-15"
         }
       ]
     },

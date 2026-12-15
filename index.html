@@ -372,7 +372,7 @@ try{if(localStorage.getItem('oyka_theme')==='dark')document.documentElement.clas
 </script>
 <script>
 /* if this copy of the page is older than the published one, fetch the new one once */
-(function(V){try{fetch('/version.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{if(!j||!j.v||j.v===V)return;const k='oyka_rl_'+j.v;if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1');fetch(location.pathname,{cache:'reload'}).then(()=>location.reload(),()=>{})}).catch(()=>{})}catch(e){}})('202612152041');
+(function(V){try{fetch('/version.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{if(!j||!j.v||j.v===V)return;const k='oyka_rl_'+j.v;if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1');fetch(location.pathname,{cache:'reload'}).then(()=>location.reload(),()=>{})}).catch(()=>{})}catch(e){}})('202612152104');
 </script>
 </head>
 <body>
@@ -465,12 +465,23 @@ function design(d={}){
  if(color(d.primary))document.querySelector('meta[name=theme-color]').content=d.primary;
 }
 /* announcement bar, edited from admin; a closed message stays closed until its text changes */
-function announce(a){const el=$('ann');a=a||{};const tx=String(a.text||'').trim(),bd=String(a.bold||'').trim();
- if(a.show!==true||!tx){el.hidden=true;return}
- const key=bd+'|'+tx+'|'+(a.link||'');let gone=null;try{gone=localStorage.getItem('oyka_ann_x')}catch(e){}
+function announce(a,secs){const el=$('ann');a=a||{};let bd=String(a.bold||'').trim(),tx=String(a.text||'').trim(),u=String(a.link||'').trim(),bt=String(a.link_text||'').trim();
+ if(!(a.show===true&&tx)){/* nothing written by hand: tell about the newest files instead */
+  bd='';tx='';u='';bt='';
+  if(a.auto!==false){const days=Number(a.days)>0?Number(a.days):7,now=Date.now(),hit=[];
+   (secs||[]).forEach((s,i)=>(s.files||[]).forEach(f=>{if(!f||!safe(f.file))return;const m=/^(\d{4})-(\d{2})-(\d{2})/.exec(String(f.added||''));if(!m)return;
+    const t0=Date.UTC(+m[1],+m[2]-1,+m[3]);if(now-t0>days*864e5||t0-now>864e5)return;hit.push({f,i,s:s.name,day:m[0],p:PL[f.part]?f.part:'lectures'})}));
+   if(hit.length){const top=hit.reduce((x,y)=>y.day>x.day?y:x).day,g=hit.filter(h=>h.day===top),h0=g[0];
+    const where=[...new Set(g.map(h=>h.s))],parts=[...new Set(g.map(h=>h.i+'|'+h.p))];
+    const place=where.length===1?(parts.length===1?({lectures:'محاضرات ',sections:'سكاشن '}[h0.p]||''):'')+where[0]:where.slice(0,-1).join('، ')+' و'+where[where.length-1];
+    const n=g.length;bd='جديد:';
+    tx=n===1?'نزل '+(h0.f.title_en||h0.f.title_ar||'ملف جديد')+' في '+place:'نزل '+(n===2?'ملفين جداد':n<=10?n+' ملفات جديدة':n+' ملف جديد')+' في '+place;
+    u='/#s'+(h0.i+1)+h0.p[0];bt='شوفهم';if(n===1)bt='شوفه'}}}
+ if(!tx){el.hidden=true;return}
+ const key=bd+'|'+tx+'|'+u;let gone=null;try{gone=localStorage.getItem('oyka_ann_x')}catch(e){}
  if(gone===key){el.hidden=true;return}
- let u=String(a.link||'').trim();if(/^#s\d+[ls]?$/.test(u))u='/'+u;u=safe(u);
- el.innerHTML=`<span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 10v4h3l6 4V6L6 10H3zm13.5 2a4.5 4.5 0 0 0-2.5-4v8a4.5 4.5 0 0 0 2.5-4zM14 3.2v2.1a7 7 0 0 1 0 13.4v2.1a9 9 0 0 0 0-17.6z"/></svg></span><p>${bd?`<b>${esc(bd)}</b> `:''}${esc(tx).replace(/[A-Za-z][A-Za-z0-9 .'&;-]{0,22}[A-Za-z0-9]/g,m=>`<bdi>${m}</bdi>`)}</p>${u?`<a href="${esc(u)}"${/^https:/.test(u)?' target="_blank" rel="noopener"':''}>${esc(String(a.link_text||'').trim()||'شوفه')}</a>`:''}<button type="button" class="ax" aria-label="اقفل الإعلان">×</button>`;
+ if(/^#s\d+[ls]?$/.test(u))u='/'+u;u=safe(u);
+ el.innerHTML=`<span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 10v4h3l6 4V6L6 10H3zm13.5 2a4.5 4.5 0 0 0-2.5-4v8a4.5 4.5 0 0 0 2.5-4zM14 3.2v2.1a7 7 0 0 1 0 13.4v2.1a9 9 0 0 0 0-17.6z"/></svg></span><p>${bd?`<b>${esc(bd)}</b> `:''}${esc(tx).replace(/[A-Za-z][A-Za-z0-9 .'&;-]{0,22}[A-Za-z0-9]/g,m=>`<bdi>${m}</bdi>`)}</p>${u?`<a href="${esc(u)}"${/^https:/.test(u)?' target="_blank" rel="noopener"':''}>${esc(bt||'شوفه')}</a>`:''}<button type="button" class="ax" aria-label="اقفل الإعلان">×</button>`;
  el.querySelector('.ax').onclick=()=>{el.hidden=true;try{localStorage.setItem('oyka_ann_x',key)}catch(e){}};
  el.hidden=false}
 function card(f){
@@ -529,7 +540,6 @@ function stats_tag(id){id=String(id||'').trim().toUpperCase();if(!/^G-[A-Z0-9]{4
 function build(){
  const T=S.texts||{},B=S.brand||{},H=S.hero||{};
  design(S.design);
- announce(S.announcement);
  stats_tag((S.site||{}).analytics_id);
  const word=String(B.logo_text||'oyka'),img=safe(B.logo_image);
  const logo=img?`<img src="${esc(img)}" alt="${esc(word)}">`:word.trim().toLowerCase()==='oyka'?LOGO:`<span class="lt">${esc(word)}</span>`;
@@ -540,6 +550,7 @@ function build(){
  $('empty').textContent=T.empty||'';
  $('footer').textContent=T.footer||'';
  const secs=(L.sections||[]).filter(s=>s&&s.show!==false&&String(s.name||'').trim());
+ announce(S.announcement,secs);
  const soon=esc(T.soon||'قريب'),fw=esc(T.files_word||'ملف');
  let files=0,tiles='',html='';const full=[];
  secs.forEach((s,i)=>{const si=String(i),fl=(s.files||[]).filter(f=>f&&safe(f.file));files+=fl.length;full.push([si,s.name]);

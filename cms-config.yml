@@ -56,6 +56,7 @@ collections:
                   - { name: file, label: ملف الـPDF, widget: file, media_folder: /files, public_folder: /files }
                   - { name: cover, label: صورة الغلاف (اختياري), widget: image, required: false, media_folder: /covers, public_folder: /covers }
                   - { name: pages, label: عدد الصفحات (اختياري), widget: number, value_type: int, required: false }
+                  - { name: added, label: "اتضاف يوم (بيتكتب لوحده، وبيستخدمه شريط الإعلانات)", widget: datetime, time_format: false, default: '{{now}}', required: false }
 
       - name: settings
         label: الكلام والشكل
@@ -67,7 +68,9 @@ collections:
             widget: object
             required: false
             fields:
-              - { name: show, label: اظهر الشريط, widget: boolean, default: false, required: false }
+              - { name: auto, label: "اعمل الإعلان لوحده من الملفات الجديدة", widget: boolean, default: true, required: false }
+              - { name: days, label: "الإعلان الأوتوماتيك يفضل كام يوم", widget: number, value_type: int, default: 7, min: 1, max: 60, required: false }
+              - { name: show, label: "إعلان مكتوب بإيدك (لو علّمت عليه بيظهر بدل الأوتوماتيك)", widget: boolean, default: false, required: false }
               - { name: text, label: "الكلام اللي في الشريط (زي: نزل ملف جديد في Pt cardio)", widget: string, required: false }
               - { name: bold, label: "كلمة في الأول بخط تقيل (زي: جديد:)", widget: string, required: false }
               - { name: link, label: "لينك زرار «شوفه» (اختياري، زي /#s1s لقسم Pt cardio سكاشن)", widget: string, required: false }
