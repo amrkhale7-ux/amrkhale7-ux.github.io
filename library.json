@@ -134,7 +134,26 @@
       "name": "Pt internal",
       "description": "",
       "show": true,
-      "files": []
+      "files": [
+        {
+          "part": "lectures",
+          "kind": "explain",
+          "title_en": "Geriatric Care",
+          "title_ar": "",
+          "file": "/files/Geriatric_Care_oyka.pdf",
+          "pages": 28,
+          "added": "2026-12-16"
+        },
+        {
+          "part": "lectures",
+          "kind": "explain",
+          "title_en": "Obesity",
+          "title_ar": "",
+          "file": "/files/Obesity_oyka.pdf",
+          "pages": 32,
+          "added": "2026-12-16"
+        }
+      ]
     },
     {
       "name": "Internal medicine",

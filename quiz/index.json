@@ -58,5 +58,15 @@
   "q": "/quiz/Heart_Failure_oyka.json",
   "mcq": 30,
   "written": 20
+ },
+ "/files/Geriatric_Care_oyka.pdf": {
+  "q": "/quiz/Geriatric_Care_oyka.json",
+  "mcq": 30,
+  "written": 20
+ },
+ "/files/Obesity_oyka.pdf": {
+  "q": "/quiz/Obesity_oyka.json",
+  "mcq": 30,
+  "written": 20
  }
 }
