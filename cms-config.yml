@@ -56,6 +56,8 @@ collections:
                   - { name: file, label: ملف الـPDF, widget: file, media_folder: /files, public_folder: /files }
                   - { name: cover, label: صورة الغلاف (اختياري), widget: image, required: false, media_folder: /covers, public_folder: /covers }
                   - { name: pages, label: عدد الصفحات (اختياري), widget: number, value_type: int, required: false }
+                  - { name: audio, label: "تسجيل صوتي للشرح (اختياري، mp3 أو m4a، بيتشغل بدل صوت الموبايل في «اسمعه»)", widget: file, required: false, media_folder: /audio, public_folder: /audio }
+                  - { name: audio_parts, label: "بداية كل جزء في التسجيل (اختياري، زي: 0:00, 1:40, 3:45)", widget: string, required: false }
                   - { name: added, label: "اتضاف يوم (بيتكتب لوحده، وبيستخدمه شريط الإعلانات)", widget: datetime, time_format: false, default: '{{now}}', required: false }
 
       - name: settings
