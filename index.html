@@ -20,8 +20,8 @@
 <!--meta:end-->
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <meta name="theme-color" content="#7a1f35">
-<link rel="manifest" href="/manifest.webmanifest">
-<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/manifest.webmanifest?v=2">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2">
 <meta name="apple-mobile-web-app-title" content="oyka">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -469,7 +469,7 @@ try{if(localStorage.getItem('oyka_theme')==='dark')document.documentElement.clas
 </script>
 <script>
 /* if this copy of the page is older than the published one, fetch the new one once */
-(function(V){try{fetch('/version.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{if(!j||!j.v||j.v===V)return;const k='oyka_rl_'+j.v;if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1');fetch(location.pathname,{cache:'reload'}).then(()=>location.reload(),()=>{})}).catch(()=>{})}catch(e){}})('202612160727');
+(function(V){try{fetch('/version.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{if(!j||!j.v||j.v===V)return;const k='oyka_rl_'+j.v;if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1');fetch(location.pathname,{cache:'reload'}).then(()=>location.reload(),()=>{})}).catch(()=>{})}catch(e){}})('202612160910');
 </script>
 </head>
 <body>
@@ -1013,7 +1013,7 @@ async function open(url,title){if(cur)close();
    let ti=toks.findIndex(q=>ci>=q.o&&ci<q.o+q.t.length);
    if(ti<0){let dd=1e9;toks.forEach((q,j)=>{const a=X(q.o),b=X(q.o+q.t.length),d=px<a?a-px:px>b?px-b:0;if(d<dd){dd=d;ti=j}});if(dd>fh*.4)return}
    if(!/[A-Za-z]/.test(toks[ti].t))return;
-   const G=await (tap.g||(tap.g=fetch('/glossary.json?v=202612160727').then(x=>x.json()).catch(()=>{tap.g=null;return{}})));if(cur!==c||s.clientWidth!==W0)return;
+   const G=await (tap.g||(tap.g=fetch('/glossary.json?v=202612160910').then(x=>x.json()).catch(()=>{tap.g=null;return{}})));if(cur!==c||s.clientWidth!==W0)return;
    const nm=t=>t.toLowerCase().replace(/[’']s$/,'').replace(/^[-']+|[-']+$/g,''),forms=t=>{const f=[t];if(/ies$/.test(t))f.push(t.slice(0,-3)+'y');if(/es$/.test(t))f.push(t.slice(0,-2));if(/s$/.test(t)&&!/ss$/.test(t))f.push(t.slice(0,-1));if(/ing$/.test(t))f.push(t.slice(0,-3),t.slice(0,-3)+'e');if(/ed$/.test(t))f.push(t.slice(0,-2),t.slice(0,-1));return f};
    let hit=null,a=ti,b=ti;
    for(const[i,j]of[[ti-2,ti],[ti-1,ti+1],[ti,ti+2],[ti-1,ti],[ti,ti+1],[ti,ti]]){if(i<0||j>=toks.length)continue;const ws=toks.slice(i,j+1).map(q=>nm(q.t)),last=ws.pop();
@@ -1078,7 +1078,7 @@ const iosSafari=ios&&!/CriOS|FxiOS|EdgiOS|OPiOS|GSA\/|Instagram|FBAN|FBAV|Line\/
 const touch=matchMedia('(pointer:coarse)').matches,where=touch?'موبايلك':'جهازك';
 const XK='oyka_inst_x',snoozed=()=>Date.now()-(+lsg(XK)||0)<14*864e5;
 let evt=null,shown=false;
-const head=(h,p)=>`<div class="hd"><span class="ic"><img src="/icon-192.png" alt=""></span><div><h3>${h}</h3><p>${p}</p></div></div>`;
+const head=(h,p)=>`<div class="hd"><span class="ic"><img src="/icon-192.png?v=2" alt=""></span><div><h3>${h}</h3><p>${p}</p></div></div>`;
 function close(){const s=document.querySelector('.inst');if(s)s.remove()}
 function show(){close();const d=document.createElement('div');d.className='inst';d.setAttribute('role','dialog');d.setAttribute('aria-label','ثبّت oyka');
  if(evt){d.innerHTML=head('ثبّت oyka على '+where,'هيبقى أيقونة على الشاشة الرئيسية ويفتح كأنه أبلكيشن، من غير متصفح.')+`<div class="row"><button type="button" class="go">ثبّته</button><button type="button" class="alt">مش دلوقتي</button></div>`;
