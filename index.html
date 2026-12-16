@@ -443,6 +443,7 @@ html.dark .meta i,html.dark .chips button{color:var(--ink)}
 .bts{display:flex;flex-direction:column;gap:10px;margin-top:16px}
 .p2er{background:var(--nob);color:var(--noc);border-radius:12px;padding:12px 14px;display:flex;gap:10px;align-items:flex-start;text-align:start;font:600 14.5px/1.6 var(--bf);margin-bottom:14px}
 .p2er b{display:block;font-weight:800}
+.p2ec{display:block;margin-top:6px;font:600 11px/1.5 var(--bf);opacity:.75;direction:ltr;text-align:left;overflow-wrap:anywhere}
 .p2xn{color:var(--mute);font:500 12.5px/1.6 var(--bf);margin:12px 0 0}
 
 .wkb{margin:10px 0 2px;padding:10px 12px;border-radius:12px;background:var(--okb);color:var(--okc);font-weight:700;font-size:14px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px}
@@ -543,7 +544,7 @@ try{if(localStorage.getItem('oyka_theme')==='dark')document.documentElement.clas
 </script>
 <script>
 /* if this copy of the page is older than the published one, fetch the new one once */
-(function(V){try{fetch('/version.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{if(!j||!j.v||j.v===V)return;const k='oyka_rl_'+j.v;if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1');fetch(location.pathname,{cache:'reload'}).then(()=>location.reload(),()=>{})}).catch(()=>{})}catch(e){}})('202612161014');
+(function(V){try{fetch('/version.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{if(!j||!j.v||j.v===V)return;const k='oyka_rl_'+j.v;if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1');fetch(location.pathname,{cache:'reload'}).then(()=>location.reload(),()=>{})}).catch(()=>{})}catch(e){}})('202612161023');
 </script>
 </head>
 <body>
@@ -821,7 +822,8 @@ function openPdf(){
  const drop=()=>{if(url){URL.revokeObjectURL(url);url=null}};
  new MutationObserver((m,o)=>{if(!d.isConnected){drop();o.disconnect()}}).observe(document.body,{childList:true});
  function pick(msg){drop();box.innerHTML=(msg?`<div class="p2er">${EXI}<div>${msg}</div></div>`:'')+`<div class="p2xd"><div class="p2xi">${PPI}<span class="ar">←</span>${PDI}</div>${msg?'':'<p>اختار ملف الباور بوينت من موبايلك أو جهازك</p>'}<button type="button" class="cbt pk">${UPI}${msg?'اختار ملف تاني':'اختار الملف'}</button><small>pptx أو ppt، لحد 30 ميجا</small></div>`;box.querySelector('.pk').onclick=()=>{inp.value='';inp.click()}}
- function bar(f,pct,txt){box.innerHTML=`<div class="cfr">${PPI}<div><b>${esc(f.name)}</b><span>${mb(f.size)} ميجا</span></div></div><div class="p2pg"><i style="width:${pct}%"></i></div><div class="pgt"><span>${txt}</span><b>${pct}%</b></div><p class="p2xn">خليك في الصفحة لحد ما يخلص.</p>`}
+ function bar(f,pct,txt,note){box.innerHTML=`<div class="cfr">${PPI}<div><b>${esc(f.name)}</b><span>${mb(f.size)} ميجا</span></div></div><div class="p2pg"><i style="width:${pct}%"></i></div><div class="pgt"><span>${txt}</span><b>${pct}%</b></div><p class="p2xn">${note||'خليك في الصفحة لحد ما يخلص.'}</p>`}
+ let tick=0;const stopTick=()=>{clearInterval(tick);tick=0};
  pdfReady().then(ok=>{if(!d.isConnected)return;if(!ok){box.innerHTML=`<div class="p2xd"><div class="p2xi">${PPI}<span class="ar">←</span>${PDI}</div><p>التحويل هيشتغل قريب</p><small>جرّب تاني بعد شوية.</small></div>`;return}pick()});
  inp.onchange=()=>{const f=inp.files&&inp.files[0];if(!f)return;
   if(!/\.pptx?$/i.test(f.name))return pick('<b>الملف ده مش باور بوينت</b>اختار ملف pptx أو ppt.');
@@ -829,18 +831,17 @@ function openPdf(){
   bar(f,0,'بيجهّز الملف…');const rd=new FileReader();
   rd.onerror=()=>pick('<b>الملف مش راضي يتقري</b>جرّب تختاره تاني.');
   rd.onload=()=>{if(!d.isConnected)return;const b64=String(rd.result).split(',')[1]||'';
-   const x=new XMLHttpRequest();x.open('POST',API);x.responseType='text';
-   x.upload.onprogress=e=>{if(e.lengthComputable&&d.isConnected)bar(f,Math.round(e.loaded*50/e.total),'بيترفع…')};
-   x.upload.onload=()=>{if(d.isConnected)bar(f,55,'بيتحوّل لـ PDF…')};
-   x.onprogress=e=>{if(e.lengthComputable&&e.total&&d.isConnected)bar(f,55+Math.round(e.loaded*45/e.total),'بينزل…')};
-   x.onerror=()=>{if(d.isConnected)pick('<b>النت فصل أو التحويل وقف</b>اتأكد من النت وجرّب تاني.')};
-   x.onload=()=>{if(!d.isConnected)return;let j=null;try{j=JSON.parse(x.responseText)}catch(e){}
-    if(!j||!j.ok||!j.data){const er=j&&j.error||'';return pick(er==='too big'?'<b>الملف أكبر من 30 ميجا</b>صغّره أو قسّمه لملفين وجرب تاني.':er==='slow down'?'<b>حوّلت ملفات كتير الساعة دي</b>استنى شوية وجرب تاني.':'<b>التحويل مش راضي دلوقتي</b>جرّب تاني بعد شوية، ولو فضل كده جرّب ملف أصغر.')}
+   const t0=Date.now(),sh=()=>{if(!d.isConnected)return stopTick();const n=Math.round((Date.now()-t0)/1000);bar(f,50,n<8?'بيترفع…':'بيتحوّل لـ PDF…',`عدّى ${n<60?n+' ثانية':Math.floor(n/60)+':'+String(n%60).padStart(2,'0')+' دقيقة'}. التحويل بياخد عادة من نص دقيقة لدقيقتين، خليك في الصفحة.`)};sh();stopTick();tick=setInterval(sh,1000);
+   const ac=window.AbortController?new AbortController():null,to=setTimeout(()=>ac&&ac.abort(),400000);
+   const fail=(er,t)=>{stopTick();clearTimeout(to);if(d.isConnected)pick(t||('<b>التحويل مش راضي دلوقتي</b>جرّب تاني بعد شوية، ولو فضل كده جرّب ملف أصغر.'+(er?`<small class="p2ec">${esc(er)}</small>`:'')))};
+   fetch(API,{method:'POST',body:JSON.stringify({action:'pdf',name:f.name.slice(0,150),type:f.type||'',data:b64,device:dev}),signal:ac?ac.signal:undefined,cache:'no-store'})
+    .then(r=>r.text().then(t=>[r,t])).then(([r,t])=>{try{console.log('oyka pdf',r.status,r.url,t.length,t.slice(0,120))}catch(e){}stopTick();clearTimeout(to);if(!d.isConnected)return;let j=null;try{j=JSON.parse(t)}catch(e){}
+    if(!j||!j.ok||!j.data){const er=j?String(j.error||''):'HTTP '+r.status+' '+String(t||'').replace(/<[^>]*>/g,' ').replace(/\s+/g,' ').trim().slice(0,80);
+     return er==='too big'?fail('','<b>الملف أكبر من 30 ميجا</b>صغّره أو قسّمه لملفين وجرب تاني.'):er==='slow down'?fail('','<b>حوّلت ملفات كتير الساعة دي</b>استنى شوية وجرب تاني.'):fail(er)}
     const bin=atob(j.data),u8=new Uint8Array(bin.length);for(let k=0;k<bin.length;k++)u8[k]=bin.charCodeAt(k);
     const name=f.name.replace(/\.pptx?$/i,'')+'.pdf';drop();url=URL.createObjectURL(new Blob([u8],{type:'application/pdf'}));
     box.innerHTML=`<div class="p2ok">${CKI}الملف جاهز</div><div class="cfr">${PDI}<div><b>${esc(name)}</b><span>${mb(u8.length)} ميجا</span></div></div><div class="bts"><a class="cbt" href="${url}" download="${esc(name)}">${DNI}نزّل الـ PDF</a><button type="button" class="cbt al ag">حوّل ملف تاني</button></div>`;
-    box.querySelector('.ag').onclick=()=>pick()};
-   x.send(JSON.stringify({action:'pdf',name:f.name.slice(0,150),type:f.type||'',data:b64,device:dev}))};
+    box.querySelector('.ag').onclick=()=>pick()},e=>fail('',e&&e.name==='AbortError'?'<b>التحويل طوّل أكتر من اللازم</b>جرّب تاني، ولو فضل كده جرّب ملف أصغر.':'<b>النت فصل أو التحويل وقف</b>اتأكد من النت وجرّب تاني.'))};
   rd.readAsDataURL(f)}}
 function openComments(f,title){
  const [d]=sheet(`<div class="nm cs" role="dialog" aria-modal="true" aria-label="التعليقات"><button class="x" type="button" aria-label="قفل">×</button><h2>${esc(title)}</h2><p class="sub">التعليقات</p><div class="fbq">عندك اقتراح أو فيد باك؟<button type="button" class="fbo">ابعتلنا</button></div><ul></ul><form><input name="t" maxlength="500" required placeholder="اكتب تعليقك يا ${esc(me())}…"><button class="ok">ابعت</button></form><p class="msg" hidden></p><small>${INFO}<span>تعليقك بيظهر لكل اللي بيفتحوا الملف باسمك.</span></small></div>`);
@@ -1182,7 +1183,7 @@ async function open(url,title){if(cur)close();
    let ti=toks.findIndex(q=>ci>=q.o&&ci<q.o+q.t.length);
    if(ti<0){let dd=1e9;toks.forEach((q,j)=>{const a=X(q.o),b=X(q.o+q.t.length),d=px<a?a-px:px>b?px-b:0;if(d<dd){dd=d;ti=j}});if(dd>fh*.4)return}
    if(!/[A-Za-z]/.test(toks[ti].t))return;
-   const G=await (tap.g||(tap.g=fetch('/glossary.json?v=202612161014').then(x=>x.json()).catch(()=>{tap.g=null;return{}})));if(cur!==c||s.clientWidth!==W0)return;
+   const G=await (tap.g||(tap.g=fetch('/glossary.json?v=202612161023').then(x=>x.json()).catch(()=>{tap.g=null;return{}})));if(cur!==c||s.clientWidth!==W0)return;
    const nm=t=>t.toLowerCase().replace(/[’']s$/,'').replace(/^[-']+|[-']+$/g,''),forms=t=>{const f=[t];if(/ies$/.test(t))f.push(t.slice(0,-3)+'y');if(/es$/.test(t))f.push(t.slice(0,-2));if(/s$/.test(t)&&!/ss$/.test(t))f.push(t.slice(0,-1));if(/ing$/.test(t))f.push(t.slice(0,-3),t.slice(0,-3)+'e');if(/ed$/.test(t))f.push(t.slice(0,-2),t.slice(0,-1));return f};
    let hit=null,a=ti,b=ti;
    for(const[i,j]of[[ti-2,ti],[ti-1,ti+1],[ti,ti+2],[ti-1,ti],[ti,ti+1],[ti,ti]]){if(i<0||j>=toks.length)continue;const ws=toks.slice(i,j+1).map(q=>nm(q.t)),last=ws.pop();
