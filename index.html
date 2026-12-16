@@ -544,7 +544,7 @@ try{if(localStorage.getItem('oyka_theme')==='dark')document.documentElement.clas
 </script>
 <script>
 /* if this copy of the page is older than the published one, fetch the new one once */
-(function(V){try{fetch('/version.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{if(!j||!j.v||j.v===V)return;const k='oyka_rl_'+j.v;if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1');fetch(location.pathname,{cache:'reload'}).then(()=>location.reload(),()=>{})}).catch(()=>{})}catch(e){}})('202612161023');
+(function(V){try{fetch('/version.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{if(!j||!j.v||j.v===V)return;const k='oyka_rl_'+j.v;if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1');fetch(location.pathname,{cache:'reload'}).then(()=>location.reload(),()=>{})}).catch(()=>{})}catch(e){}})('202612161027');
 </script>
 </head>
 <body>
@@ -770,15 +770,21 @@ Promise.all(['settings.json','library.json'].map(u=>fetch(u,{cache:'no-cache'}).
 </script>
 <script>
 (function(){
+/* keep the name and device id: localStorage plus a long cookie as a backup, and ask the browser not to clear storage */
+const ck=k=>{const m=document.cookie.match(new RegExp('(?:^|; )'+k+'=([^;]*)'));try{return m?decodeURIComponent(m[1]):null}catch(e){return null}};
+const keep=(k,v)=>{try{document.cookie=k+'='+(v?encodeURIComponent(v)+';max-age=34560000':';max-age=0')+';path=/;SameSite=Lax'+(location.protocol==='https:'?';Secure':'')}catch(e){}};
+window.oykaKeep=keep;
+['oyka_name','oyka_dev'].forEach(k=>{let v=null;try{v=localStorage.getItem(k)}catch(e){}if(!v){v=ck(k);if(v)try{localStorage.setItem(k,v)}catch(e){}}if(v)keep(k,v)});
+try{if(navigator.storage&&navigator.storage.persist&&!/firefox/i.test(navigator.userAgent))navigator.storage.persisted().then(p=>{if(!p)navigator.storage.persist()}).catch(()=>{})}catch(e){}
 const FORM='https://docs.google.com/forms/d/e/1FAIpQLSfmy7pYyxXunVhtR61ra5X3KtxFfQJO47aAr4AoTzJybTqzRg/formResponse',FIELD='entry.1594490971',KEY='oyka_name';
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 function hello(n){let t=document.querySelector('.hi');if(!t){t=document.createElement('span');t.className='hi';document.querySelector('.intro').appendChild(t)}
- t.innerHTML=`<span class="hn">أهلاً يا ${esc(n)}<a href="#" id="notme">مش أنا؟</a><a href="#" class="pfb"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7z"/></svg>ملفي</a></span><span class="du">اللهم لا سهل إلا ما جعلته سهلاً، وأنت تجعل الحزن إذا شئت سهلاً</span><span class="tm">ومتنساش تيم oyka من دعائك</span>`;document.getElementById('notme').onclick=e=>{e.preventDefault();try{localStorage.removeItem(KEY)}catch(e){}t.remove();ask()}}
+ t.innerHTML=`<span class="hn">أهلاً يا ${esc(n)}<a href="#" id="notme">مش أنا؟</a><a href="#" class="pfb"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7z"/></svg>ملفي</a></span><span class="du">اللهم لا سهل إلا ما جعلته سهلاً، وأنت تجعل الحزن إذا شئت سهلاً</span><span class="tm">ومتنساش تيم oyka من دعائك</span>`;document.getElementById('notme').onclick=e=>{e.preventDefault();try{localStorage.removeItem(KEY)}catch(e){}keep(KEY,'');t.remove();ask()}}
 function ask(){const d=document.createElement('div');d.className='nm-back';d.innerHTML=`<form class="nm" role="dialog" aria-modal="true" aria-label="اسمك"><div class="fl"><svg viewBox="0 0 512 512"><use href="#g-horus"/></svg></div><h2>أهلاً بيك في oyka</h2><p>اكتب اسمك عشان تدخل على الملفات.</p><input name="n" required minlength="2" maxlength="60" autocomplete="name" placeholder="اسمك"><button class="ok">تمام</button><small><svg class="i" style="flex:none;width:14px;height:14px;margin-top:2px"><use href="#i-info"/></svg><span>اسمك بيوصل لصاحب الموقع بس، ومش بيظهر لحد تاني.</span></small></form>`;
  document.body.appendChild(d);document.body.style.overflow='hidden';const f=d.querySelector('form');setTimeout(()=>f.elements.n.focus(),50);
  f.onsubmit=e=>{e.preventDefault();const n=f.elements.n.value.trim().replace(/\s+/g,' ');if(n.length<2)return;
   const body=new URLSearchParams();body.set(FIELD,n);fetch(FORM,{method:'POST',mode:'no-cors',body}).catch(()=>{});
-  try{localStorage.setItem(KEY,n)}catch(e){}d.remove();document.body.style.overflow='';hello(n)}}
+  try{localStorage.setItem(KEY,n)}catch(e){}keep(KEY,n);d.remove();document.body.style.overflow='';hello(n)}}
 let n=null;try{n=localStorage.getItem(KEY)}catch(e){}n?hello(n):ask();
 })();
 </script>
@@ -788,7 +794,7 @@ let n=null;try{n=localStorage.getItem(KEY)}catch(e){}n?hello(n):ask();
 const API='https://script.google.com/macros/s/AKfycbxhKDzQnkwWelVOyMlbe3XoK24APE01zRS3aFFY2P5XPIw2103Aj1E4D-Rxmw025VYW/exec';
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const ls={get:k=>{try{return localStorage.getItem(k)}catch(e){return null}},set:(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}}};
-let dev=ls.get('oyka_dev');if(!dev){dev=Array.from(crypto.getRandomValues(new Uint8Array(12)),b=>b.toString(16).padStart(2,'0')).join('');ls.set('oyka_dev',dev)}
+let dev=ls.get('oyka_dev');if(!dev){dev=Array.from(crypto.getRandomValues(new Uint8Array(12)),b=>b.toString(16).padStart(2,'0')).join('');ls.set('oyka_dev',dev);if(window.oykaKeep)window.oykaKeep('oyka_dev',dev)}
 const me=()=>ls.get('oyka_name')||'';
 function call(p){const q=new URLSearchParams(p);return fetch(API+'?'+q.toString(),{cache:'no-store'}).then(r=>r.json())}
 const all=(sel,f)=>document.querySelectorAll(sel+'[data-f="'+CSS.escape(f)+'"]');
@@ -1036,7 +1042,7 @@ function bankRun(fs,t){const from={};fs.forEach(f=>from[f]=t(f));
  const get=()=>Promise.all(fs.filter(f=>(bank[f]||[]).length).map(f=>load(f).then(d=>{const s=new Set(bank[f]||[]);return items(f,d).filter(q=>s.has(q.j))}))).then(a=>a.flat());
  runMcq('بنك الغلطات','الأسئلة اللي غلطت فيها',get,{from,reload:true,again:'حل الباقي',empty:'بنك الغلطات فاضي دلوقتي.',bankLeft:()=>fs.reduce((s,f)=>s+(bank[f]||[]).length,0)})}
 /* move progress to another device with a one-hour code */
-const MVK=/^oyka_(done|streak|wrong|mcq_|mcqb_|mcqt_|pg_)/;
+const MVK=/^oyka_(done|streak|wrong|name$|mcq_|mcqb_|mcqt_|pg_)/;
 function progData(){const o={};try{for(let i=0;i<localStorage.length;i++){const k=localStorage.key(i);if(MVK.test(k))o[k]=localStorage.getItem(k)}}catch(e){}return o}
 const jp=(v,d)=>{try{const x=JSON.parse(v);return x==null?d:x}catch(e){return d}};
 function mergeProg(o){let nd=0,nt=0,nw=0;
@@ -1183,7 +1189,7 @@ async function open(url,title){if(cur)close();
    let ti=toks.findIndex(q=>ci>=q.o&&ci<q.o+q.t.length);
    if(ti<0){let dd=1e9;toks.forEach((q,j)=>{const a=X(q.o),b=X(q.o+q.t.length),d=px<a?a-px:px>b?px-b:0;if(d<dd){dd=d;ti=j}});if(dd>fh*.4)return}
    if(!/[A-Za-z]/.test(toks[ti].t))return;
-   const G=await (tap.g||(tap.g=fetch('/glossary.json?v=202612161023').then(x=>x.json()).catch(()=>{tap.g=null;return{}})));if(cur!==c||s.clientWidth!==W0)return;
+   const G=await (tap.g||(tap.g=fetch('/glossary.json?v=202612161027').then(x=>x.json()).catch(()=>{tap.g=null;return{}})));if(cur!==c||s.clientWidth!==W0)return;
    const nm=t=>t.toLowerCase().replace(/[’']s$/,'').replace(/^[-']+|[-']+$/g,''),forms=t=>{const f=[t];if(/ies$/.test(t))f.push(t.slice(0,-3)+'y');if(/es$/.test(t))f.push(t.slice(0,-2));if(/s$/.test(t)&&!/ss$/.test(t))f.push(t.slice(0,-1));if(/ing$/.test(t))f.push(t.slice(0,-3),t.slice(0,-3)+'e');if(/ed$/.test(t))f.push(t.slice(0,-2),t.slice(0,-1));return f};
    let hit=null,a=ti,b=ti;
    for(const[i,j]of[[ti-2,ti],[ti-1,ti+1],[ti,ti+2],[ti-1,ti],[ti,ti+1],[ti,ti]]){if(i<0||j>=toks.length)continue;const ws=toks.slice(i,j+1).map(q=>nm(q.t)),last=ws.pop();
