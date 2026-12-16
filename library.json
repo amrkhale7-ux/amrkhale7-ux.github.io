@@ -6,6 +6,51 @@
       "show": true,
       "files": [
         {
+          "part": "lectures",
+          "kind": "explain",
+          "title_en": "Respiratory System",
+          "title_ar": "",
+          "file": "/files/Respiratory_System_oyka.pdf",
+          "pages": 33,
+          "added": "2026-12-16"
+        },
+        {
+          "part": "lectures",
+          "kind": "explain",
+          "title_en": "Physiology of Respiration",
+          "title_ar": "",
+          "file": "/files/Physiology_of_Respiration_oyka.pdf",
+          "pages": 27,
+          "added": "2026-12-16"
+        },
+        {
+          "part": "lectures",
+          "kind": "explain",
+          "title_en": "Respiratory Failure",
+          "title_ar": "",
+          "file": "/files/Respiratory_Failure_oyka.pdf",
+          "pages": 29,
+          "added": "2026-12-16"
+        },
+        {
+          "part": "lectures",
+          "kind": "explain",
+          "title_en": "Anatomy and Physiology of the Heart",
+          "title_ar": "",
+          "file": "/files/Anatomy_and_Physiology_of_the_Heart_oyka.pdf",
+          "pages": 31,
+          "added": "2026-12-16"
+        },
+        {
+          "part": "lectures",
+          "kind": "explain",
+          "title_en": "Heart Failure",
+          "title_ar": "",
+          "file": "/files/Heart_Failure_oyka.pdf",
+          "pages": 30,
+          "added": "2026-12-16"
+        },
+        {
           "part": "sections",
           "kind": "explain",
           "title_en": "Cardiac Rehabilitation",

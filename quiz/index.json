@@ -33,5 +33,30 @@
   "q": "/quiz/Spirometry_oyka.json",
   "mcq": 30,
   "written": 20
+ },
+ "/files/Respiratory_System_oyka.pdf": {
+  "q": "/quiz/Respiratory_System_oyka.json",
+  "mcq": 30,
+  "written": 20
+ },
+ "/files/Physiology_of_Respiration_oyka.pdf": {
+  "q": "/quiz/Physiology_of_Respiration_oyka.json",
+  "mcq": 30,
+  "written": 20
+ },
+ "/files/Respiratory_Failure_oyka.pdf": {
+  "q": "/quiz/Respiratory_Failure_oyka.json",
+  "mcq": 30,
+  "written": 20
+ },
+ "/files/Anatomy_and_Physiology_of_the_Heart_oyka.pdf": {
+  "q": "/quiz/Anatomy_and_Physiology_of_the_Heart_oyka.json",
+  "mcq": 30,
+  "written": 20
+ },
+ "/files/Heart_Failure_oyka.pdf": {
+  "q": "/quiz/Heart_Failure_oyka.json",
+  "mcq": 30,
+  "written": 20
  }
 }
