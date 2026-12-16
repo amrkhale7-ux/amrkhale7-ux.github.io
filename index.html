@@ -164,6 +164,22 @@ html.dark .pf .sb{--sc:var(--scd)!important;--scb:#20232b!important}
 .pf .ls li small{display:block;font:600 11px var(--bf);color:var(--mute)}
 .pf .ls li b{direction:ltr;font:800 14px var(--tf);color:var(--burt);white-space:nowrap}
 .pf .nt{margin:10px 0 0;font:600 11.5px/1.6 var(--bf);color:var(--mute);text-align:center}
+.tmr{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:6px 0}.tmr .sub{margin:0}
+.stw{flex:none;display:inline-flex;align-items:center;gap:5px;border-radius:999px;background:var(--bur);color:#fff;padding:3px 11px;font:800 13px var(--tf);direction:ltr}.stw svg{width:15px;height:15px;color:#f3d58a}
+.tbx{margin:8px 0 4px;padding:10px 12px;border-radius:12px;background:#2f7a3e14;border:1px solid #2f7a3e55;text-align:start}
+.tbx strong{display:block;font:800 14px var(--bf);color:#2f7a3e}.tbx span{font:600 12.5px var(--bf);color:var(--mute)}
+.tbx.slow{background:#b8892b14;border-color:#b8892b66}.tbx.slow strong{color:#9a6f1c}
+html.dark .tbx{background:#8fd6a014;border-color:#8fd6a055}html.dark .tbx strong{color:#8fd6a0}html.dark .tbx.slow{background:#e6c06a14;border-color:#e6c06a55}html.dark .tbx.slow strong{color:#e6c06a}
+.shr{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;min-height:48px;margin:10px 0 0;border:0;border-radius:12px;background:#1b2a4a;color:#fff;font:800 15.5px var(--bf);box-shadow:0 0 0 2px #e8c46a inset;cursor:pointer}
+.shr svg{width:20px;height:20px;color:#e8c46a}.shrn{display:block;margin:5px 0 2px;text-align:center;font:600 11.5px var(--bf);color:var(--mute)}
+.pic{text-align:center}.pic img{display:block;width:min(100%,250px);margin:6px auto 4px;border-radius:14px;box-shadow:0 6px 18px rgba(0,0,0,.25)}
+.pic .qrw a{display:flex;align-items:center;justify-content:center;text-decoration:none}
+.pf .tch{background:var(--w);border:1px solid var(--cline);border-radius:12px;padding:10px 12px;margin-bottom:8px;text-align:start}
+.pf .tch b{font:700 13.5px var(--tf);color:var(--navy)}.pf .tch .bars{display:flex;align-items:flex-end;gap:8px;height:84px;margin:10px 0 4px;direction:ltr}
+.pf .tch .bars div{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%}
+.pf .tch .bars i{display:block;width:100%;max-width:34px;border-radius:6px 6px 2px 2px;background:var(--cline)}.pf .tch .bars div:last-child i{background:var(--bur)}
+.pf .tch .bars span{font:700 10.5px var(--tf);color:var(--mute);margin-top:3px}.pf .tch .bars div:last-child span{color:var(--burt)}
+.pf .tch p{margin:4px 0 0;font:700 12.5px var(--bf);color:#2f7a3e}.pf .tch p.sl{color:#9a6f1c}html.dark .pf .tch p{color:#8fd6a0}html.dark .pf .tch p.sl{color:#e6c06a}
 .sndw{text-align:center}
 .snd{display:inline-flex;align-items:center;gap:5px;margin:2px auto 8px;border:1.5px solid var(--cline);background:var(--w);color:var(--navy);border-radius:999px;padding:3px 10px;font:700 12px var(--bf);cursor:pointer}
 .snd svg{width:16px;height:16px;color:var(--burt)}.snd.off{color:var(--mute)}.snd.off svg{color:var(--mute)}
@@ -447,7 +463,7 @@ try{if(localStorage.getItem('oyka_theme')==='dark')document.documentElement.clas
 </script>
 <script>
 /* if this copy of the page is older than the published one, fetch the new one once */
-(function(V){try{fetch('/version.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{if(!j||!j.v||j.v===V)return;const k='oyka_rl_'+j.v;if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1');fetch(location.pathname,{cache:'reload'}).then(()=>location.reload(),()=>{})}).catch(()=>{})}catch(e){}})('202612160700');
+(function(V){try{fetch('/version.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{if(!j||!j.v||j.v===V)return;const k='oyka_rl_'+j.v;if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1');fetch(location.pathname,{cache:'reload'}).then(()=>location.reload(),()=>{})}).catch(()=>{})}catch(e){}})('202612160718');
 </script>
 </head>
 <body>
@@ -784,16 +800,17 @@ function runMcq(title,sub,get,opt={}){
  const [d]=sheet(`<div class="nm qs" role="dialog" aria-modal="true" aria-label="${esc(sub)}"><button class="x" type="button" aria-label="قفل">×</button><h2>${esc(title)}</h2><p class="sub">${esc(sub)}</p><div class="sndw">${sndBtn()}</div><div class="body"><p class="sub">بيحمّل…</p></div></div>`);
  const body=d.querySelector('.body');
  get().then(Q0=>{if(!Q0.length){body.innerHTML=`<p class="sub">${esc(opt.empty||'مفيش أسئلة هنا.')}</p>`;return}
-  let Q=Q0,i=0,ans=[],t0=Date.now();
+  let Q=Q0,i=0,ans=[],t0=Date.now();const tick=setInterval(()=>{if(!d.isConnected){clearInterval(tick);return}const c=d.querySelector('.stw b');if(c)c.textContent=clock(Date.now()-t0)},1000);
   function show(){const q=Q[i],a=ans[i],got=a!==undefined;
-   body.innerHTML=`<span class="pb"><i style="width:${Math.round(ans.filter(x=>x!==undefined).length*100/Q.length)}%"></i></span><p class="sub">سؤال ${i+1} من ${Q.length}${opt.from&&opt.from[q.f]?' · '+esc(opt.from[q.f]):''}</p><p class="qq">${esc(q.q)}</p>${q.o.map((o,k)=>`<button type="button" class="op${got&&k===q.a?' right':''}${got&&k===a&&a!==q.a?' wrong':''}" data-k="${k}"${got?' disabled':''}><i>${L4[k]}</i><span>${esc(o)}</span></button>`).join('')}<p class="fbk${got?(a===q.a?' y':' n'):''}"${got?'':' hidden'}>${got?(a===q.a?'صح ✓':'غلط، الإجابة الصح '+L4[q.a]):''}</p><div class="qnav"><button type="button" class="ok alt pvq"${i?'':' disabled'}>السابق</button><button type="button" class="ok nx">${i+1<Q.length?'التالي':'شوف نتيجتك'}</button></div>`;
+   body.innerHTML=`<span class="pb"><i style="width:${Math.round(ans.filter(x=>x!==undefined).length*100/Q.length)}%"></i></span><div class="tmr"><p class="sub">سؤال ${i+1} من ${Q.length}${opt.from&&opt.from[q.f]?' · '+esc(opt.from[q.f]):''}</p><span class="stw" title="الوقت من أول الامتحان">${SWI}<b>${clock(Date.now()-t0)}</b></span></div><p class="qq">${esc(q.q)}</p>${q.o.map((o,k)=>`<button type="button" class="op${got&&k===q.a?' right':''}${got&&k===a&&a!==q.a?' wrong':''}" data-k="${k}"${got?' disabled':''}><i>${L4[k]}</i><span>${esc(o)}</span></button>`).join('')}<p class="fbk${got?(a===q.a?' y':' n'):''}"${got?'':' hidden'}>${got?(a===q.a?'صح ✓':'غلط، الإجابة الصح '+L4[q.a]):''}</p><div class="qnav"><button type="button" class="ok alt pvq"${i?'':' disabled'}>السابق</button><button type="button" class="ok nx">${i+1<Q.length?'التالي':'شوف نتيجتك'}</button></div>`;
    body.querySelectorAll('.op').forEach(b=>b.onclick=()=>{const k=+b.dataset.k;ans[i]=k;beep(k===q.a);mark(q.f,q.j,k===q.a);show();body.querySelector('.nx').focus()});
    body.querySelector('.pvq').onclick=()=>{if(i){i--;show()}};
    body.querySelector('.nx').onclick=()=>{i++;i<Q.length?show():result()};d.querySelector('.qs').scrollTop=0}
   function result(){const k=Q.filter((q,j)=>ans[j]===q.a).length,skip=Q.filter((q,j)=>ans[j]===undefined).length,tm=mm(Date.now()-t0);
    if(opt.f)saveBest(opt.f,k,Q.length,opt.best?ls.get(opt.best):null);if(opt.best)ls.set(opt.best,k+'/'+Q.length);paintBest();
-   const left=opt.bankLeft?opt.bankLeft():null;
-   body.innerHTML=`<div class="score"><b>${k} <span>/ ${Q.length}</span></b><p>${esc(cheer(k,Q.length))}</p></div><div class="cells"><div><b>${k}</b><small>صح</small></div><div><b>${Q.length-k-skip}</b><small>غلط</small></div><div><b>${skip?skip:tm}</b><small>${skip?'ما اتحلش':'دقيقة'}</small></div></div>${left!==null?`<p class="sub" style="text-align:center">${left?'فاضل في بنك الغلطات '+left+' سؤال':'بنك الغلطات فاضي، كده أتقنتهم كلهم'}</p>`:''}<div class="qrw">${k<Q.length?'<button type="button" class="ok alt rvw">راجع الغلط</button>':''}${left===0?'':`<button type="button" class="ok again">${opt.again||'حل تاني'}</button>`}</div><ul class="rv" hidden></ul>`;
+   const left=opt.bankLeft?opt.bankLeft():null,secs=Math.round((Date.now()-t0)/1000),tb=opt.f&&!skip?timeBox(opt.f,secs,k,Q.length):'';
+   body.innerHTML=`<div class="score"><b>${k} <span>/ ${Q.length}</span></b><p>${esc(cheer(k,Q.length))}</p></div><div class="cells"><div><b>${k}</b><small>صح</small></div><div><b>${Q.length-k-skip}</b><small>غلط</small></div><div><b>${skip?skip:tm}</b><small>${skip?'ما اتحلش':'دقيقة'}</small></div></div>${left!==null?`<p class="sub" style="text-align:center">${left?'فاضل في بنك الغلطات '+left+' سؤال':'بنك الغلطات فاضي، كده أتقنتهم كلهم'}</p>`:''}${tb}<button type="button" class="shr">${PICI}<span>اعمل صورة للنتيجة</span></button><small class="shrn">صورة طولية مقاس الستوري، تشاركها أو تنزلها على موبايلك</small><div class="qrw">${k<Q.length?'<button type="button" class="ok alt rvw">راجع الغلط</button>':''}${left===0?'':`<button type="button" class="ok again">${opt.again||'حل تاني'}</button>`}</div><ul class="rv" hidden></ul>`;
+   body.querySelector('.shr').onclick=()=>picSheet({k,n:Q.length,wrong:Q.length-k-skip,secs,cheer:cheer(k,Q.length),title,top:opt.f?'امتحان MCQ'+(opt.sec?' · '+opt.sec:''):sub});
    const ag=body.querySelector('.again');if(ag)ag.onclick=()=>{if(opt.reload){body.innerHTML='<p class="sub">بيحمّل…</p>';get().then(n=>{if(!n.length){body.innerHTML=`<p class="sub">${esc(opt.empty||'مفيش أسئلة هنا.')}</p>`;return}Q=n;i=0;ans=[];t0=Date.now();show()})}else{i=0;ans=[];t0=Date.now();show()}};
    const r=body.querySelector('.rvw');if(r)r.onclick=()=>{const ul=body.querySelector('.rv');ul.innerHTML=Q.map((q,j)=>ans[j]===q.a?'':`<li><b>${j+1}. ${esc(q.q)}</b>${ans[j]===undefined?'<span class="s">ما اتحلش</span>':`<span class="n">${L4[ans[j]]}. ${esc(q.o[ans[j]])}</span>`}<br><span class="y">${L4[q.a]}. ${esc(q.o[q.a])}</span></li>`).join('');ul.hidden=false;r.remove()}}
   show()}).catch(()=>{body.innerHTML='<p class="sub">الأسئلة مش بتحمّل دلوقتي، جرّب تاني.</p>'})}
@@ -806,6 +823,48 @@ document.addEventListener('click',e=>{const b=e.target.closest('.snd');if(!b)ret
 function beep(ok){if(!sndOn())return;try{AC=AC||new (window.AudioContext||window.webkitAudioContext)();if(AC.state==='suspended')AC.resume();const t=AC.currentTime;
  const tone=(f,at,d,type,v)=>{const o=AC.createOscillator(),g=AC.createGain();o.type=type;o.frequency.value=f;g.gain.setValueAtTime(0.0001,t+at);g.gain.linearRampToValueAtTime(v,t+at+.012);g.gain.exponentialRampToValueAtTime(.0001,t+at+d);o.connect(g);g.connect(AC.destination);o.start(t+at);o.stop(t+at+d+.03)};
  if(ok){tone(660,0,.13,'sine',.09);tone(880,.11,.2,'sine',.09)}else tone(220,0,.28,'triangle',.08)}catch(e){}}
+/* stopwatch: time per full test, kept on this device */
+const SWI='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="14" r="8"/><path d="M12 10v4l2.5 2M9.5 2h5M12 2v4"/></svg>';
+const PICI='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="9" cy="9" r="2"/><path d="m21 15-5-5L5 21"/></svg>';
+const clock=ms=>{const s=Math.max(0,Math.floor(ms/1000));return String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0')};
+const cl=s=>Math.floor(s/60)+':'+String(s%60).padStart(2,'0');
+const dur=s=>{const m=Math.floor(s/60),r=s%60,a=[];if(m)a.push(m===1?'دقيقة':m===2?'دقيقتين':m<=10?m+' دقايق':m+' دقيقة');if(r||!m)a.push(r===1?'ثانية':r===2?'ثانيتين':r>=3&&r<=10?r+' ثواني':r+' ثانية');return a.join(' و')};
+const TK=f=>'oyka_mcqt_'+f,times=f=>{try{const a=JSON.parse(ls.get(TK(f))||'[]');return Array.isArray(a)?a.filter(x=>x&&x.s>0):[]}catch(e){return []}};
+function timeBox(f,secs,k,n){const a=times(f),prev=a[a.length-1],best=a.length?Math.min(...a.map(x=>x.s)):0;a.push({s:secs,k,n,d:Date.now()});ls.set(TK(f),JSON.stringify(a.slice(-12)));
+ if(!prev)return `<div class="tbx"><strong>خلصت الملف ده في ${cl(secs)}</strong><span>دي أول مرة تحله كله، والمرة الجاية هقولك لو بقيت أسرع</span></div>`;
+ if(secs<prev.s)return `<div class="tbx"><strong>أسرع من المرة اللي فاتت بـ${dur(prev.s-secs)}</strong><span>${secs<best?'دي أسرع مرة ليك في الملف ده. ':''}المرة اللي فاتت ${cl(prev.s)}</span></div>`;
+ return `<div class="tbx slow"><strong>${secs===prev.s?'نفس وقت المرة اللي فاتت':'المرة اللي فاتت كانت أسرع بـ'+dur(secs-prev.s)}</strong><span>أسرع وقت ليك في الملف ده ${cl(best)}</span></div>`}
+/* score picture: a 1080x1920 story image drawn on this device */
+function symImg(id,color){const s=document.getElementById(id);if(!s)return Promise.resolve(null);const vb=(s.getAttribute('viewBox')||'0 0 512 512').split(/[ ,]+/).map(Number);
+ const svg=`<svg xmlns="http://www.w3.org/2000/svg" viewBox="${vb.join(' ')}" width="${vb[2]}" height="${vb[3]}" color="${color}" fill="${color}">${s.innerHTML}</svg>`;
+ return new Promise(r=>{const im=new Image();im.onload=()=>r(im);im.onerror=()=>r(null);im.src='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(svg)})}
+async function drawPic(o){const W=1080,H=1920,c=document.createElement('canvas');c.width=W;c.height=H;const x=c.getContext('2d');
+ const cs=getComputedStyle(document.documentElement),TF=cs.getPropertyValue('--tf').trim()||'sans-serif',BF=cs.getPropertyValue('--bf').trim()||'sans-serif',AR=/[؀-ۿ]/;
+ try{await Promise.all([`800 100px ${TF}`,`700 100px ${TF}`,`800 100px ${BF}`,`700 100px ${BF}`,`600 100px ${BF}`].map(f=>document.fonts.load(f,'oyka ممتاز 0123')))}catch(e){}
+ const g=x.createRadialGradient(540,768,0,540,768,1150);g.addColorStop(0,'#24375f');g.addColorStop(.55,'#1b2a4a');g.addColorStop(1,'#121d34');x.fillStyle=g;x.fillRect(0,0,W,H);
+ const [hor,sab,logo]=await Promise.all([symImg('g-horus','#e8c46a'),symImg('g-sabres','#e8c46a'),symImg('logo','#e8c46a')]);
+ if(hor){x.globalAlpha=.06;x.drawImage(hor,-90,360,1260,1260);x.globalAlpha=1}
+ const txt=(t,y,font,size,color,maxW=960)=>{const ar=AR.test(t);x.direction=ar?'rtl':'ltr';x.textAlign='center';let z=size;do{x.font=font.replace('#',z+'px');z-=2}while(x.measureText(t).width>maxW&&z>12);x.fillStyle=color;x.fillText(t,540,y)};
+ if(logo){const lw=360,lh=lw*logo.height/logo.width;x.drawImage(logo,540-lw/2,120,lw,lh)}else txt('oyka',230,`800 # ${TF}`,110,'#e8c46a');
+ txt(o.top,385,`700 # ${BF}`,39,'#c9d3ea');
+ txt(o.title,462,AR.test(o.title)?`800 # ${BF}`:`700 # ${TF}`,57,'#ffffff');
+ x.direction='ltr';x.textAlign='left';const K=String(o.k),N='/'+o.n;let bz=360;x.font=`800 ${bz}px ${TF}`;let wk=x.measureText(K).width;x.font=`800 90px ${TF}`;const wn=x.measureText(N).width;
+ if(wk+wn+12>960){bz=Math.floor(bz*(948-wn)/wk);x.font=`800 ${bz}px ${TF}`;wk=x.measureText(K).width}
+ const sx=540-(wk+12+wn)/2;x.font=`800 ${bz}px ${TF}`;x.fillStyle='#e8c46a';x.fillText(K,sx,890);x.font=`800 90px ${TF}`;x.fillStyle='#c9d3ea';x.fillText(N,sx+wk+12,856);
+ const ln=(a,b,rev)=>{const lg=x.createLinearGradient(a,0,b,0);lg.addColorStop(rev?1:0,'rgba(232,196,106,0)');lg.addColorStop(rev?0:1,'#e8c46a');x.fillStyle=lg;x.fillRect(a,988,b-a,4.5)};
+ ln(300,470,false);ln(610,780,true);if(sab)x.drawImage(sab,495,945,90,90);
+ txt(o.cheer,1140,`800 # ${BF}`,84,'#ffffff');
+ const pct=Math.round(o.k*100/o.n);txt(`جبت ${pct}% في ${cl(o.secs)} دقيقة`,1205,`600 # ${BF}`,39,'#c9d3ea');
+ const chips=[];const [sn]=window.oykaStk?window.oykaStk():[0];if(sn>1)chips.push(`سلسلة ${sn} ${sn<=10?'أيام':'يوم'}`);chips.push(o.wrong?(o.wrong===1?'غلطة واحدة':o.wrong===2?'غلطتين':`غلط ${o.wrong}`):'من غير ولا غلطة');
+ x.font=`700 37px ${BF}`;x.direction='rtl';const cw=chips.map(t=>x.measureText(t).width+72),tot=cw.reduce((a,b)=>a+b,0)+24*(chips.length-1);let cx=540+tot/2;
+ chips.forEach((t,j)=>{const w=cw[j],l=cx-w;x.strokeStyle='rgba(232,196,106,.6)';x.lineWidth=3;x.beginPath();if(x.roundRect)x.roundRect(l,1268,w,84,42);else x.rect(l,1268,w,84);x.stroke();x.fillStyle='#f3d58a';x.textAlign='center';x.fillText(t,l+w/2,1323);cx=l-24});
+ txt(location.host||'oyka',1835,`700 # ${TF}`,37,'#e8c46a');
+ return new Promise(r=>c.toBlob(r,'image/png'))}
+function picSheet(o){const [d]=sheet(`<div class="nm qs pic" role="dialog" aria-modal="true" aria-label="صورة النتيجة"><button class="x" type="button" aria-label="قفل">×</button><h2>صورة النتيجة</h2><p class="sub">بتتعمل…</p><div class="pv2"></div></div>`);
+ drawPic(o).then(b=>{if(!b)throw 0;const u=URL.createObjectURL(b),f=new File([b],'oyka-score.png',{type:'image/png'}),can=!!(navigator.canShare&&navigator.canShare({files:[f]}));
+  d.querySelector('.sub').textContent=can?'شاركها ستوري أو نزلها على موبايلك':'نزلها وشاركها ستوري';
+  d.querySelector('.pv2').innerHTML=`<img src="${u}" alt="صورة النتيجة"><div class="qrw">${can?'<button type="button" class="ok sh2">شارك الصورة</button>':''}<a class="ok alt dl2" href="${u}" download="oyka-score.png">نزّل الصورة</a></div>`;
+  const s2=d.querySelector('.sh2');if(s2)s2.onclick=()=>navigator.share({files:[f]}).catch(()=>{})}).catch(()=>{d.querySelector('.sub').textContent='الصورة مش راضية تتعمل دلوقتي، جرّب تاني.'})}
 /* profile: what this visitor did on this device */
 const BBK=f=>'oyka_mcqb_'+f,frac=v=>{const m=/^(\d+)\/(\d+)$/.exec(v||'');return m&&+m[2]?[+m[1],+m[2]]:null};
 function saveBest(f,k,n,prev){const o=frac(ls.get(BBK(f)))||frac(prev);ls.set(BBK(f),!o||k/n>=o[0]/o[1]?k+'/'+n:o[0]+'/'+o[1])}
@@ -817,6 +876,9 @@ function openProfile(){const nm=me(),secs=window.oykaSecs||[],T={};
   rows+=`<div class="sb" style="--sc:${m[2]};--scd:${m[3]};--scb:${m[2]}14"><span class="ic">${window.oykaIco?window.oykaIco(m[1]):''}</span><span class="t"><b>${esc(s.name)}<span>${k} من ${fs.length} ${fs.length>10||fs.length<3?'ملف':'ملفات'}</span></b><span class="pbr"><i style="width:${Math.round(k*100/fs.length)}%"></i></span></span></div>`});
  const sc=Object.keys(QI).filter(f=>QI[f].mcq).map(f=>{const l=frac(ls.get(bestKey(f))),b=frac(ls.get(BBK(f)))||l;return l?{f,l,b}:null}).filter(Boolean).sort((x,y)=>y.b[0]/y.b[1]-x.b[0]/x.b[1]);
  const tests=Object.keys(QI).filter(f=>QI[f].mcq).length,top=sc[0],[sn,sb]=window.oykaStk?window.oykaStk():[0,0];
+ const tl=Object.keys(QI).filter(f=>QI[f].mcq).map(f=>({f,a:times(f).slice(-5)})).filter(x=>x.a.length).sort((p,q)=>q.a[q.a.length-1].d-p.a[p.a.length-1].d);
+ const tsec=tl.length?'<h3>وقتك في الامتحانات</h3>'+tl.map(x=>{const mx=Math.max(...x.a.map(y=>y.s)),a0=x.a[0].s,a1=x.a[x.a.length-1].s;
+  return `<div class="tch"><b>${esc(T[x.f]||String(x.f).split('/').pop().replace(/_oyka\.pdf$/,'').replace(/_/g,' '))}</b><div class="bars">${x.a.map(y=>`<div><i style="height:${Math.max(6,Math.round(y.s*62/mx))}px"></i><span>${cl(y.s)}</span></div>`).join('')}</div><p${x.a.length>1&&a1>a0?' class="sl"':''}>${x.a.length<2?'حله تاني عشان تشوف بقيت أسرع ولا لأ':a1<a0?'بقيت أسرع بـ'+dur(a0-a1)+' من أول مرة':a1===a0?'نفس وقت أول مرة':'أول مرة كانت أسرع بـ'+dur(a1-a0)}</p></div>`}).join(''):'';
  const dd=n=>n===1?'يوم واحد':n===2?'يومين':n<=10?n+' أيام':n+' يوم';
  const t=f=>esc(T[f]||String(f).split('/').pop().replace(/_oyka\.pdf$/,'').replace(/_/g,' '));
  sheet(`<div class="nm qs pf" role="dialog" aria-modal="true" aria-label="ملفي"><button class="x" type="button" aria-label="قفل">×</button>
@@ -826,10 +888,11 @@ function openProfile(){const nm=me(),secs=window.oykaSecs||[],T={};
  <div><b>${sn}</b><small>${sn===1?'يوم مذاكرة':sn===2?'يومين ورا بعض':'أيام ورا بعض'}</small><em>${sb>1?'أطول سلسلة '+dd(sb):'افتح ملف كل يوم'}</em></div>
  <div><b>${sc.length}</b><small>امتحانات حليتها</small><em>${tests?'من '+tests:''}</em></div></div>
  ${rows?`<h3>المواد</h3>${rows}`:''}${soon?`<p class="nt" style="margin-top:4px">${soon===1?'فيه مادة':soon===2?'فيه مادتين':'فيه '+soon+' مواد'} ملفاتها لسه جاية</p>`:''}
- ${sc.length?`<h3>درجاتك في MCQ</h3><ul class="ls">${sc.map(x=>`<li><span>${t(x.f)}${x.b[0]!==x.l[0]?`<small>آخر مرة ${x.l[0]}/${x.l[1]}</small>`:''}</span><b>${x.b[0]}/${x.b[1]}</b></li>`).join('')}</ul>`:''}
+ ${tsec}${sc.length?`<h3>درجاتك في MCQ</h3><ul class="ls">${sc.map(x=>`<li><span>${t(x.f)}${x.b[0]!==x.l[0]?`<small>آخر مرة ${x.l[0]}/${x.l[1]}</small>`:''}</span><b>${x.b[0]}/${x.b[1]}</b></li>`).join('')}</ul>`:''}
  <p class="nt">الأرقام دي بتتحسب من اللي عملته على الجهاز ده بس، ومحدش غيرك بيشوفها.</p></div>`)}
 document.addEventListener('click',e=>{if(!e.target.closest('.pfb'))return;e.preventDefault();openProfile()});
-function openMcq(f,title){runMcq(title,'امتحان MCQ',()=>load(f).then(d=>items(f,d)),{best:bestKey(f),f})}
+function openMcq(f,title){const b=document.querySelector(`.dn[data-f="${CSS.escape(f)}"]`),h=b&&b.closest('section')&&b.closest('section').querySelector('.sh h2');
+ runMcq(title,'امتحان MCQ',()=>load(f).then(d=>shuffle(items(f,d))),{best:bestKey(f),f,sec:h?h.textContent.trim():'',reload:true})}
 const PV=[];
 function names(fs){const m={};fs.forEach(([f,t])=>m[f]=t);return m}
 function openBank(n){const fs=PV[n];if(!fs)return;const from=names(fs);
@@ -944,7 +1007,7 @@ async function open(url,title){if(cur)close();
    let ti=toks.findIndex(q=>ci>=q.o&&ci<q.o+q.t.length);
    if(ti<0){let dd=1e9;toks.forEach((q,j)=>{const a=X(q.o),b=X(q.o+q.t.length),d=px<a?a-px:px>b?px-b:0;if(d<dd){dd=d;ti=j}});if(dd>fh*.4)return}
    if(!/[A-Za-z]/.test(toks[ti].t))return;
-   const G=await (tap.g||(tap.g=fetch('/glossary.json?v=202612160700').then(x=>x.json()).catch(()=>{tap.g=null;return{}})));if(cur!==c||s.clientWidth!==W0)return;
+   const G=await (tap.g||(tap.g=fetch('/glossary.json?v=202612160718').then(x=>x.json()).catch(()=>{tap.g=null;return{}})));if(cur!==c||s.clientWidth!==W0)return;
    const nm=t=>t.toLowerCase().replace(/[’']s$/,'').replace(/^[-']+|[-']+$/g,''),forms=t=>{const f=[t];if(/ies$/.test(t))f.push(t.slice(0,-3)+'y');if(/es$/.test(t))f.push(t.slice(0,-2));if(/s$/.test(t)&&!/ss$/.test(t))f.push(t.slice(0,-1));if(/ing$/.test(t))f.push(t.slice(0,-3),t.slice(0,-3)+'e');if(/ed$/.test(t))f.push(t.slice(0,-2),t.slice(0,-1));return f};
    let hit=null,a=ti,b=ti;
    for(const[i,j]of[[ti-2,ti],[ti-1,ti+1],[ti,ti+2],[ti-1,ti],[ti,ti+1],[ti,ti]]){if(i<0||j>=toks.length)continue;const ws=toks.slice(i,j+1).map(q=>nm(q.t)),last=ws.pop();
