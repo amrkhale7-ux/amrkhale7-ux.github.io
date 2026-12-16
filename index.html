@@ -377,6 +377,12 @@ html.dark .meta i,html.dark .chips button{color:var(--ink)}
 .qs small{display:block;background:none;border:0;padding:0;margin:0;font-size:12px;color:var(--mute);text-align:center}
 .fbk{margin:4px 0 0;font-weight:700;font-size:14px}
 .fbk.y{color:var(--okc)}.fbk.n{color:var(--noc)}
+.wkb{margin:10px 0 2px;padding:10px 12px;border-radius:12px;background:var(--okb);color:var(--okc);font-weight:700;font-size:14px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px}
+.wkb>div{display:flex;gap:8px}
+.wkb .ok{margin:0;width:auto;flex:none;padding:8px 18px;font-size:14px;min-height:0;border-radius:999px}
+.wkb .ok.alt{background:var(--w);color:var(--navy);border:1.5px solid var(--cline)}
+.wka{margin:12px 0}
+.wkn{margin:6px 0 0;font-size:13px;color:var(--mute);font-weight:600}
 .qrw{display:flex;gap:8px;margin-top:10px}
 .qrw .ok{margin-top:0;flex:1}
 .qrw .ok.alt{background:var(--w);color:var(--navy);border:1.5px solid var(--cline)}
@@ -469,7 +475,7 @@ try{if(localStorage.getItem('oyka_theme')==='dark')document.documentElement.clas
 </script>
 <script>
 /* if this copy of the page is older than the published one, fetch the new one once */
-(function(V){try{fetch('/version.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{if(!j||!j.v||j.v===V)return;const k='oyka_rl_'+j.v;if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1');fetch(location.pathname,{cache:'reload'}).then(()=>location.reload(),()=>{})}).catch(()=>{})}catch(e){}})('202612160910');
+(function(V){try{fetch('/version.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{if(!j||!j.v||j.v===V)return;const k='oyka_rl_'+j.v;if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1');fetch(location.pathname,{cache:'reload'}).then(()=>location.reload(),()=>{})}).catch(()=>{})}catch(e){}})('202612160937');
 </script>
 </head>
 <body>
@@ -806,18 +812,21 @@ function runMcq(title,sub,get,opt={}){
  const [d]=sheet(`<div class="nm qs" role="dialog" aria-modal="true" aria-label="${esc(sub)}"><button class="x" type="button" aria-label="قفل">×</button><h2>${esc(title)}</h2><p class="sub">${esc(sub)}</p><div class="body"><p class="sub">بيحمّل…</p></div></div>`);
  const body=d.querySelector('.body');
  get().then(Q0=>{if(!Q0.length){body.innerHTML=`<p class="sub">${esc(opt.empty||'مفيش أسئلة هنا.')}</p>`;return}
-  let Q=Q0,i=0,ans=[],t0=Date.now();const tick=setInterval(()=>{if(!d.isConnected){clearInterval(tick);return}const c=d.querySelector('.stw b');if(c)c.textContent=clock(Date.now()-t0)},1000);
+  let Q=Q0,i=0,ans=[],rm=[],t0=Date.now();const tick=setInterval(()=>{if(!d.isConnected){clearInterval(tick);return}const c=d.querySelector('.stw b');if(c)c.textContent=clock(Date.now()-t0)},1000);
   function show(){const q=Q[i],a=ans[i],got=a!==undefined;
-   body.innerHTML=`<span class="pb"><i style="width:${Math.round(ans.filter(x=>x!==undefined).length*100/Q.length)}%"></i></span><div class="nqt"><span class="nqn">سؤال <b>${i+1}</b> من ${Q.length}</span><span class="stw" title="الوقت من أول الامتحان">${SWI}<b>${clock(Date.now()-t0)}</b></span>${sndBtn(1)}</div>${opt.from&&opt.from[q.f]?`<p class="sub nqf">من ملف ${esc(opt.from[q.f])}</p>`:''}<p class="qq nqq">${esc(q.q)}</p>${q.o.map((o,k)=>`<button type="button" class="op${got&&k===q.a?' right':''}${got&&k===a&&a!==q.a?' wrong':''}" data-k="${k}"${got?' disabled':''}><i>${L4[k]}</i><span>${esc(o)}</span></button>`).join('')}<p class="fbk${got?(a===q.a?' y':' n'):''}"${got?'':' hidden'}>${got?(a===q.a?'صح ✓':'غلط، الإجابة الصح '+L4[q.a]):''}</p><div class="qnav"><button type="button" class="ok alt pvq"${i?'':' disabled'}>السابق</button><button type="button" class="ok nx">${i+1<Q.length?'التالي':'شوف نتيجتك'}</button></div>`;
-   body.querySelectorAll('.op').forEach(b=>b.onclick=()=>{const k=+b.dataset.k;ans[i]=k;beep(k===q.a);mark(q.f,q.j,k===q.a);show();body.querySelector('.nx').focus()});
+   body.innerHTML=`<span class="pb"><i style="width:${Math.round(ans.filter(x=>x!==undefined).length*100/Q.length)}%"></i></span><div class="nqt"><span class="nqn">سؤال <b>${i+1}</b> من ${Q.length}</span><span class="stw" title="الوقت من أول الامتحان">${SWI}<b>${clock(Date.now()-t0)}</b></span>${sndBtn(1)}</div>${opt.from&&opt.from[q.f]?`<p class="sub nqf">من ملف ${esc(opt.from[q.f])}</p>`:''}<p class="qq nqq">${esc(q.q)}</p>${q.o.map((o,k)=>`<button type="button" class="op${got&&k===q.a?' right':''}${got&&k===a&&a!==q.a?' wrong':''}" data-k="${k}"${got?' disabled':''}><i>${L4[k]}</i><span>${esc(o)}</span></button>`).join('')}<p class="fbk${got?(a===q.a?' y':' n'):''}"${got?'':' hidden'}>${got?(a===q.a?'صح ✓':'غلط، الإجابة الصح '+L4[q.a]):''}</p>${rm[i]==='ask'?`<div class="wkb"><span>جاوبتها صح. تشيلها من بنك الغلطات؟</span><div><button type="button" class="ok wkr">شيلها</button><button type="button" class="ok alt wkk">سيبها</button></div></div>`:rm[i]?`<p class="wkn">${rm[i]==='out'?'اتشالت من بنك الغلطات':'لسه في بنك الغلطات'}</p>`:''}<div class="qnav"><button type="button" class="ok alt pvq"${i?'':' disabled'}>السابق</button><button type="button" class="ok nx">${i+1<Q.length?'التالي':'شوف نتيجتك'}</button></div>`;
+   body.querySelectorAll('.op').forEach(b=>b.onclick=()=>{const k=+b.dataset.k;ans[i]=k;beep(k===q.a);if(k===q.a&&(bank[q.f]||[]).includes(q.j))rm[i]='ask';else mark(q.f,q.j,k===q.a);show();body.querySelector('.nx').focus()});
+   const wr=body.querySelector('.wkr');if(wr)wr.onclick=()=>{mark(q.f,q.j,true);rm[i]='out';show()};
+   const wk=body.querySelector('.wkk');if(wk)wk.onclick=()=>{rm[i]='keep';show()};
    body.querySelector('.pvq').onclick=()=>{if(i){i--;show()}};
    body.querySelector('.nx').onclick=()=>{i++;i<Q.length?show():result()};d.querySelector('.qs').scrollTop=0}
   function result(){const k=Q.filter((q,j)=>ans[j]===q.a).length,skip=Q.filter((q,j)=>ans[j]===undefined).length,tm=mm(Date.now()-t0);
    if(opt.f)saveBest(opt.f,k,Q.length,opt.best?ls.get(opt.best):null);if(opt.best)ls.set(opt.best,k+'/'+Q.length);paintBest();
-   const left=opt.bankLeft?opt.bankLeft():null,secs=Math.round((Date.now()-t0)/1000),tb=opt.f&&!skip?timeBox(opt.f,secs,k,Q.length):'';
-   body.innerHTML=`<div class="score"><b>${k} <span>/ ${Q.length}</span></b><p>${esc(cheer(k,Q.length))}</p></div><div class="cells"><div><b>${k}</b><small>صح</small></div><div><b>${Q.length-k-skip}</b><small>غلط</small></div><div><b>${skip?skip:tm}</b><small>${skip?'ما اتحلش':'دقيقة'}</small></div></div>${left!==null?`<p class="sub" style="text-align:center">${left?'فاضل في بنك الغلطات '+left+' سؤال':'بنك الغلطات فاضي، كده أتقنتهم كلهم'}</p>`:''}${tb}<button type="button" class="shr">${PICI}<span>اعمل صورة للنتيجة</span></button><small class="shrn">صورة طولية مقاس الستوري، تشاركها أو تنزلها على موبايلك</small><div class="qrw">${k<Q.length?'<button type="button" class="ok alt rvw">راجع الغلط</button>':''}${left===0?'':`<button type="button" class="ok again">${opt.again||'حل تاني'}</button>`}</div><ul class="rv" hidden></ul>`;
+   const pend=Q.map((q,j)=>rm[j]==='ask'?q:null).filter(Boolean),left=opt.bankLeft?opt.bankLeft():null,secs=Math.round((Date.now()-t0)/1000),tb=opt.f&&!skip?timeBox(opt.f,secs,k,Q.length):'';
+   body.innerHTML=`<div class="score"><b>${k} <span>/ ${Q.length}</span></b><p>${esc(cheer(k,Q.length))}</p></div><div class="cells"><div><b>${k}</b><small>صح</small></div><div><b>${Q.length-k-skip}</b><small>غلط</small></div><div><b>${skip?skip:tm}</b><small>${skip?'ما اتحلش':'دقيقة'}</small></div></div>${pend.length?`<div class="wkb wka"><span>${pend.length===1?'سؤال واحد جاوبته':pend.length+' أسئلة جاوبتهم'} صح ولسه في بنك الغلطات</span><div><button type="button" class="ok wkr">${pend.length===1?'شيله':'شيلهم'}</button></div></div>`:''}${left!==null?`<p class="sub" style="text-align:center">${left?'فاضل في بنك الغلطات '+left+' سؤال':'بنك الغلطات فاضي، كده أتقنتهم كلهم'}</p>`:''}${tb}<button type="button" class="shr">${PICI}<span>اعمل صورة للنتيجة</span></button><small class="shrn">صورة طولية مقاس الستوري، تشاركها أو تنزلها على موبايلك</small><div class="qrw">${k<Q.length?'<button type="button" class="ok alt rvw">راجع الغلط</button>':''}${left===0?'':`<button type="button" class="ok again">${opt.again||'حل تاني'}</button>`}</div><ul class="rv" hidden></ul>`;
    body.querySelector('.shr').onclick=()=>picSheet({k,n:Q.length,wrong:Q.length-k-skip,secs,cheer:cheer(k,Q.length),title,top:opt.f?'امتحان MCQ'+(opt.sec?' · '+opt.sec:''):sub});
-   const ag=body.querySelector('.again');if(ag)ag.onclick=()=>{if(opt.reload){body.innerHTML='<p class="sub">بيحمّل…</p>';get().then(n=>{if(!n.length){body.innerHTML=`<p class="sub">${esc(opt.empty||'مفيش أسئلة هنا.')}</p>`;return}Q=n;i=0;ans=[];t0=Date.now();show()})}else{i=0;ans=[];t0=Date.now();show()}};
+   const wa=body.querySelector('.wka .wkr');if(wa)wa.onclick=()=>{pend.forEach(q=>mark(q.f,q.j,true));Q.forEach((q,j)=>{if(rm[j]==='ask')rm[j]='out'});result()};
+   const ag=body.querySelector('.again');if(ag)ag.onclick=()=>{if(opt.reload){body.innerHTML='<p class="sub">بيحمّل…</p>';get().then(n=>{if(!n.length){body.innerHTML=`<p class="sub">${esc(opt.empty||'مفيش أسئلة هنا.')}</p>`;return}Q=n;i=0;ans=[];rm=[];t0=Date.now();show()})}else{i=0;ans=[];rm=[];t0=Date.now();show()}};
    const r=body.querySelector('.rvw');if(r)r.onclick=()=>{const ul=body.querySelector('.rv');ul.innerHTML=Q.map((q,j)=>ans[j]===q.a?'':`<li><b>${j+1}. ${esc(q.q)}</b>${ans[j]===undefined?'<span class="s">ما اتحلش</span>':`<span class="n">${L4[ans[j]]}. ${esc(q.o[ans[j]])}</span>`}<br><span class="y">${L4[q.a]}. ${esc(q.o[q.a])}</span></li>`).join('');ul.hidden=false;r.remove()}}
   show()}).catch(()=>{body.innerHTML='<p class="sub">الأسئلة مش بتحمّل دلوقتي، جرّب تاني.</p>'})}
 /* light sound on MCQ answers, can be switched off; kept on this device */
@@ -1013,7 +1022,7 @@ async function open(url,title){if(cur)close();
    let ti=toks.findIndex(q=>ci>=q.o&&ci<q.o+q.t.length);
    if(ti<0){let dd=1e9;toks.forEach((q,j)=>{const a=X(q.o),b=X(q.o+q.t.length),d=px<a?a-px:px>b?px-b:0;if(d<dd){dd=d;ti=j}});if(dd>fh*.4)return}
    if(!/[A-Za-z]/.test(toks[ti].t))return;
-   const G=await (tap.g||(tap.g=fetch('/glossary.json?v=202612160910').then(x=>x.json()).catch(()=>{tap.g=null;return{}})));if(cur!==c||s.clientWidth!==W0)return;
+   const G=await (tap.g||(tap.g=fetch('/glossary.json?v=202612160937').then(x=>x.json()).catch(()=>{tap.g=null;return{}})));if(cur!==c||s.clientWidth!==W0)return;
    const nm=t=>t.toLowerCase().replace(/[’']s$/,'').replace(/^[-']+|[-']+$/g,''),forms=t=>{const f=[t];if(/ies$/.test(t))f.push(t.slice(0,-3)+'y');if(/es$/.test(t))f.push(t.slice(0,-2));if(/s$/.test(t)&&!/ss$/.test(t))f.push(t.slice(0,-1));if(/ing$/.test(t))f.push(t.slice(0,-3),t.slice(0,-3)+'e');if(/ed$/.test(t))f.push(t.slice(0,-2),t.slice(0,-1));return f};
    let hit=null,a=ti,b=ti;
    for(const[i,j]of[[ti-2,ti],[ti-1,ti+1],[ti,ti+2],[ti-1,ti],[ti,ti+1],[ti,ti]]){if(i<0||j>=toks.length)continue;const ws=toks.slice(i,j+1).map(q=>nm(q.t)),last=ws.pop();
