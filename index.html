@@ -183,6 +183,12 @@ html.dark .tbx{background:#8fd6a014;border-color:#8fd6a055}html.dark .tbx strong
 .sndw{text-align:center}
 .snd{display:inline-flex;align-items:center;gap:5px;margin:2px auto 8px;border:1.5px solid var(--cline);background:var(--w);color:var(--navy);border-radius:999px;padding:3px 10px;font:700 12px var(--bf);cursor:pointer}
 .snd svg{width:16px;height:16px;color:var(--burt)}.snd.off{color:var(--mute)}.snd.off svg{color:var(--mute)}
+.snd.sic{width:40px;height:40px;padding:0;margin:0;justify-content:center;border-radius:50%;border-color:var(--burt);background:transparent;flex:none}.snd.sic svg{width:19px;height:19px}.snd.sic.off{border-style:dashed;border-color:var(--mute)}
+.nqt{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:12px 0 4px}.nqt .stw{margin:0}
+.nqn{font:700 13px/1 var(--bf);color:var(--mute);background:color-mix(in srgb,var(--navy) 7%,transparent);border-radius:999px;padding:9px 13px;white-space:nowrap}.nqn b{font:700 15px/1 var(--tf);color:var(--navy)}
+.qs .nqf{margin:8px 0 0}
+.qs .qq.nqq{text-align:center;font:800 21px/1.5 var(--bf);color:var(--navy);margin:14px 0 16px;padding:22px 16px;border-radius:16px;background:var(--card);border:1px solid var(--cline);box-shadow:0 4px 14px rgba(27,42,74,.06);overflow-wrap:anywhere}
+@media(max-width:360px){.qs .qq.nqq{font-size:18.5px;padding:18px 12px}.nqn{padding:8px 10px}}
 .tile{border-inline-start-color:var(--sc,var(--bur))}.tile:hover{border-inline-start-color:var(--sc,var(--bur))}
 .tile .n.ic{width:40px;height:40px;background:var(--scb,var(--ivory));box-shadow:0 0 0 2px var(--sc,var(--gold));color:var(--sc,var(--burt))}.tile .n.ic svg{width:24px;height:24px;display:block}
 .tile b{color:var(--sc,var(--navy))}
@@ -463,7 +469,7 @@ try{if(localStorage.getItem('oyka_theme')==='dark')document.documentElement.clas
 </script>
 <script>
 /* if this copy of the page is older than the published one, fetch the new one once */
-(function(V){try{fetch('/version.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{if(!j||!j.v||j.v===V)return;const k='oyka_rl_'+j.v;if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1');fetch(location.pathname,{cache:'reload'}).then(()=>location.reload(),()=>{})}).catch(()=>{})}catch(e){}})('202612160718');
+(function(V){try{fetch('/version.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{if(!j||!j.v||j.v===V)return;const k='oyka_rl_'+j.v;if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1');fetch(location.pathname,{cache:'reload'}).then(()=>location.reload(),()=>{})}).catch(()=>{})}catch(e){}})('202612160727');
 </script>
 </head>
 <body>
@@ -797,12 +803,12 @@ const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const k=Math.floor(M
 const items=(f,d)=>(d.mcq||[]).map((q,j)=>({...q,f,j}));
 /* one MCQ runner for a file test, the mistakes bank and the mixed exam */
 function runMcq(title,sub,get,opt={}){
- const [d]=sheet(`<div class="nm qs" role="dialog" aria-modal="true" aria-label="${esc(sub)}"><button class="x" type="button" aria-label="قفل">×</button><h2>${esc(title)}</h2><p class="sub">${esc(sub)}</p><div class="sndw">${sndBtn()}</div><div class="body"><p class="sub">بيحمّل…</p></div></div>`);
+ const [d]=sheet(`<div class="nm qs" role="dialog" aria-modal="true" aria-label="${esc(sub)}"><button class="x" type="button" aria-label="قفل">×</button><h2>${esc(title)}</h2><p class="sub">${esc(sub)}</p><div class="body"><p class="sub">بيحمّل…</p></div></div>`);
  const body=d.querySelector('.body');
  get().then(Q0=>{if(!Q0.length){body.innerHTML=`<p class="sub">${esc(opt.empty||'مفيش أسئلة هنا.')}</p>`;return}
   let Q=Q0,i=0,ans=[],t0=Date.now();const tick=setInterval(()=>{if(!d.isConnected){clearInterval(tick);return}const c=d.querySelector('.stw b');if(c)c.textContent=clock(Date.now()-t0)},1000);
   function show(){const q=Q[i],a=ans[i],got=a!==undefined;
-   body.innerHTML=`<span class="pb"><i style="width:${Math.round(ans.filter(x=>x!==undefined).length*100/Q.length)}%"></i></span><div class="tmr"><p class="sub">سؤال ${i+1} من ${Q.length}${opt.from&&opt.from[q.f]?' · '+esc(opt.from[q.f]):''}</p><span class="stw" title="الوقت من أول الامتحان">${SWI}<b>${clock(Date.now()-t0)}</b></span></div><p class="qq">${esc(q.q)}</p>${q.o.map((o,k)=>`<button type="button" class="op${got&&k===q.a?' right':''}${got&&k===a&&a!==q.a?' wrong':''}" data-k="${k}"${got?' disabled':''}><i>${L4[k]}</i><span>${esc(o)}</span></button>`).join('')}<p class="fbk${got?(a===q.a?' y':' n'):''}"${got?'':' hidden'}>${got?(a===q.a?'صح ✓':'غلط، الإجابة الصح '+L4[q.a]):''}</p><div class="qnav"><button type="button" class="ok alt pvq"${i?'':' disabled'}>السابق</button><button type="button" class="ok nx">${i+1<Q.length?'التالي':'شوف نتيجتك'}</button></div>`;
+   body.innerHTML=`<span class="pb"><i style="width:${Math.round(ans.filter(x=>x!==undefined).length*100/Q.length)}%"></i></span><div class="nqt"><span class="nqn">سؤال <b>${i+1}</b> من ${Q.length}</span><span class="stw" title="الوقت من أول الامتحان">${SWI}<b>${clock(Date.now()-t0)}</b></span>${sndBtn(1)}</div>${opt.from&&opt.from[q.f]?`<p class="sub nqf">من ملف ${esc(opt.from[q.f])}</p>`:''}<p class="qq nqq">${esc(q.q)}</p>${q.o.map((o,k)=>`<button type="button" class="op${got&&k===q.a?' right':''}${got&&k===a&&a!==q.a?' wrong':''}" data-k="${k}"${got?' disabled':''}><i>${L4[k]}</i><span>${esc(o)}</span></button>`).join('')}<p class="fbk${got?(a===q.a?' y':' n'):''}"${got?'':' hidden'}>${got?(a===q.a?'صح ✓':'غلط، الإجابة الصح '+L4[q.a]):''}</p><div class="qnav"><button type="button" class="ok alt pvq"${i?'':' disabled'}>السابق</button><button type="button" class="ok nx">${i+1<Q.length?'التالي':'شوف نتيجتك'}</button></div>`;
    body.querySelectorAll('.op').forEach(b=>b.onclick=()=>{const k=+b.dataset.k;ans[i]=k;beep(k===q.a);mark(q.f,q.j,k===q.a);show();body.querySelector('.nx').focus()});
    body.querySelector('.pvq').onclick=()=>{if(i){i--;show()}};
    body.querySelector('.nx').onclick=()=>{i++;i<Q.length?show():result()};d.querySelector('.qs').scrollTop=0}
@@ -818,8 +824,8 @@ function runMcq(title,sub,get,opt={}){
 const SNK='oyka_snd',sndOn=()=>ls.get(SNK)!=='0';let AC=null;
 const SPK='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4z" fill="currentColor"/><path d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13"/></svg>';
 const MUT='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4z" fill="currentColor"/><path d="m16 9 6 6M22 9l-6 6"/></svg>';
-const sndBtn=()=>{const on=sndOn();return `<button type="button" class="snd${on?'':' off'}" aria-pressed="${on}">${on?SPK:MUT}<span>${on?'الصوت شغال':'الصوت مقفول'}</span></button>`};
-document.addEventListener('click',e=>{const b=e.target.closest('.snd');if(!b)return;ls.set(SNK,sndOn()?'0':'1');document.querySelectorAll('.snd').forEach(x=>x.outerHTML=sndBtn())});
+const sndBtn=ic=>{const on=sndOn(),t=on?'الصوت شغال':'الصوت مقفول';return ic?`<button type="button" class="snd sic${on?'':' off'}" aria-pressed="${on}" aria-label="${t}" title="${t}">${on?SPK:MUT}</button>`:`<button type="button" class="snd${on?'':' off'}" aria-pressed="${on}">${on?SPK:MUT}<span>${t}</span></button>`};
+document.addEventListener('click',e=>{const b=e.target.closest('.snd');if(!b)return;ls.set(SNK,sndOn()?'0':'1');document.querySelectorAll('.snd').forEach(x=>x.outerHTML=sndBtn(x.classList.contains('sic')))});
 function beep(ok){if(!sndOn())return;try{AC=AC||new (window.AudioContext||window.webkitAudioContext)();if(AC.state==='suspended')AC.resume();const t=AC.currentTime;
  const tone=(f,at,d,type,v)=>{const o=AC.createOscillator(),g=AC.createGain();o.type=type;o.frequency.value=f;g.gain.setValueAtTime(0.0001,t+at);g.gain.linearRampToValueAtTime(v,t+at+.012);g.gain.exponentialRampToValueAtTime(.0001,t+at+d);o.connect(g);g.connect(AC.destination);o.start(t+at);o.stop(t+at+d+.03)};
  if(ok){tone(660,0,.13,'sine',.09);tone(880,.11,.2,'sine',.09)}else tone(220,0,.28,'triangle',.08)}catch(e){}}
@@ -1007,7 +1013,7 @@ async function open(url,title){if(cur)close();
    let ti=toks.findIndex(q=>ci>=q.o&&ci<q.o+q.t.length);
    if(ti<0){let dd=1e9;toks.forEach((q,j)=>{const a=X(q.o),b=X(q.o+q.t.length),d=px<a?a-px:px>b?px-b:0;if(d<dd){dd=d;ti=j}});if(dd>fh*.4)return}
    if(!/[A-Za-z]/.test(toks[ti].t))return;
-   const G=await (tap.g||(tap.g=fetch('/glossary.json?v=202612160718').then(x=>x.json()).catch(()=>{tap.g=null;return{}})));if(cur!==c||s.clientWidth!==W0)return;
+   const G=await (tap.g||(tap.g=fetch('/glossary.json?v=202612160727').then(x=>x.json()).catch(()=>{tap.g=null;return{}})));if(cur!==c||s.clientWidth!==W0)return;
    const nm=t=>t.toLowerCase().replace(/[’']s$/,'').replace(/^[-']+|[-']+$/g,''),forms=t=>{const f=[t];if(/ies$/.test(t))f.push(t.slice(0,-3)+'y');if(/es$/.test(t))f.push(t.slice(0,-2));if(/s$/.test(t)&&!/ss$/.test(t))f.push(t.slice(0,-1));if(/ing$/.test(t))f.push(t.slice(0,-3),t.slice(0,-3)+'e');if(/ed$/.test(t))f.push(t.slice(0,-2),t.slice(0,-1));return f};
    let hit=null,a=ti,b=ti;
    for(const[i,j]of[[ti-2,ti],[ti-1,ti+1],[ti,ti+2],[ti-1,ti],[ti,ti+1],[ti,ti]]){if(i<0||j>=toks.length)continue;const ws=toks.slice(i,j+1).map(q=>nm(q.t)),last=ws.pop();
