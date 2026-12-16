@@ -377,6 +377,42 @@ html.dark .meta i,html.dark .chips button{color:var(--ink)}
 .qs small{display:block;background:none;border:0;padding:0;margin:0;font-size:12px;color:var(--mute);text-align:center}
 .fbk{margin:4px 0 0;font-weight:700;font-size:14px}
 .fbk.y{color:var(--okc)}.fbk.n{color:var(--noc)}
+.p2t{max-width:30em;margin:18px auto 4px}
+.p2t h3{font:800 18px/1.3 var(--tf);color:var(--navy);margin:0 0 10px;display:flex;align-items:center;gap:8px}
+.p2t h3:before{content:"";width:22px;height:3px;background:var(--gold);border-radius:3px}
+.p2c{width:100%;display:flex;align-items:center;gap:12px;background:var(--w);border:1px solid var(--cline);border-inline-start:4px solid var(--bur);border-radius:14px;padding:12px 14px;text-align:start;cursor:pointer;font:inherit;color:inherit}
+.p2c .ii{display:flex;align-items:center;gap:4px;flex:none}
+.p2c .fdoc{width:30px;height:38px;font-size:9px;padding-bottom:5px;border-radius:6px}.p2c .fdoc:after{width:9px;height:9px}
+.p2c .ar{color:var(--gold);font:800 16px/1 var(--bf)}
+.p2c .tx{flex:1;min-width:0}.p2c b{display:block;color:var(--navy);font:800 15.5px/1.35 var(--bf)}.p2c small{color:var(--mute);font:500 12.5px/1.4 var(--bf)}
+.p2c .go{flex:none;border-radius:999px;background:var(--bur);color:#fff;font:700 14px/1 var(--bf);padding:10px 16px}
+.p2s{text-align:center}
+.p2xb{background:var(--w);border:1px solid var(--cline);border-radius:16px;padding:16px 14px;margin-top:12px}
+.p2xd{border:2px dashed var(--bur);border-radius:14px;padding:20px 12px 16px;background:color-mix(in srgb,var(--bur) 5%,transparent)}
+.p2xi{display:flex;align-items:center;justify-content:center;gap:10px;margin-bottom:12px}
+.fdoc{width:52px;height:64px;border-radius:8px;position:relative;display:flex;align-items:flex-end;justify-content:center;padding-bottom:9px;box-sizing:border-box;font:800 13px/1 var(--bf);color:#fff}
+.fdoc:after{content:"";position:absolute;top:0;right:0;width:14px;height:14px;background:rgba(255,255,255,.45);border-bottom-left-radius:6px}
+.fdoc.pp{background:#c4502e}.fdoc.pd{background:var(--bur)}
+.p2xi .ar{color:var(--gold);font:800 26px/1 var(--bf)}
+.p2xd p{margin:0 0 12px;color:var(--ink);font:700 15.5px/1.5 var(--bf)}
+.p2xd small{display:block;color:var(--mute);font:500 13px/1.5 var(--bf);margin-top:10px}
+.cbt{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:999px;background:var(--bur);color:#fff;font:700 15.5px/1 var(--bf);padding:13px 22px;text-decoration:none;cursor:pointer}
+.cbt.al{background:transparent;color:var(--bur);border:1.5px solid var(--bur)}
+.cbt svg{width:18px;height:18px}
+.cfr{display:flex;align-items:center;gap:12px;text-align:start}
+.cfr .fdoc{flex:none;width:42px;height:52px;font-size:11px;padding-bottom:7px}
+.cfr b{display:block;color:var(--navy);font:700 15px/1.4 var(--bf);word-break:break-all}
+.cfr span{color:var(--mute);font:500 13px/1.4 var(--bf)}.cfr span.fdoc{color:#fff}
+.p2pg{height:10px;border-radius:99px;background:var(--cline);overflow:hidden;margin:16px 0 8px}
+.p2pg i{display:block;height:100%;background:linear-gradient(90deg,var(--bur),var(--gold));border-radius:99px}
+.pgt{display:flex;justify-content:space-between;color:var(--mute);font:600 13.5px/1.4 var(--bf)}.pgt b{color:var(--bur)}
+.p2ok{display:flex;align-items:center;gap:8px;justify-content:center;color:var(--okc);font:800 17px/1.4 var(--bf);margin:0 0 14px}
+.p2ok svg,.p2er svg{width:24px;height:24px;flex:none}
+.bts{display:flex;flex-direction:column;gap:10px;margin-top:16px}
+.p2er{background:var(--nob);color:var(--noc);border-radius:12px;padding:12px 14px;display:flex;gap:10px;align-items:flex-start;text-align:start;font:600 14.5px/1.6 var(--bf);margin-bottom:14px}
+.p2er b{display:block;font-weight:800}
+.p2xn{color:var(--mute);font:500 12.5px/1.6 var(--bf);margin:12px 0 0}
+
 .wkb{margin:10px 0 2px;padding:10px 12px;border-radius:12px;background:var(--okb);color:var(--okc);font-weight:700;font-size:14px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px}
 .wkb>div{display:flex;gap:8px}
 .wkb .ok{margin:0;width:auto;flex:none;padding:8px 18px;font-size:14px;min-height:0;border-radius:999px}
@@ -475,7 +511,7 @@ try{if(localStorage.getItem('oyka_theme')==='dark')document.documentElement.clas
 </script>
 <script>
 /* if this copy of the page is older than the published one, fetch the new one once */
-(function(V){try{fetch('/version.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{if(!j||!j.v||j.v===V)return;const k='oyka_rl_'+j.v;if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1');fetch(location.pathname,{cache:'reload'}).then(()=>location.reload(),()=>{})}).catch(()=>{})}catch(e){}})('202612160937');
+(function(V){try{fetch('/version.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{if(!j||!j.v||j.v===V)return;const k='oyka_rl_'+j.v;if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1');fetch(location.pathname,{cache:'reload'}).then(()=>location.reload(),()=>{})}).catch(()=>{})}catch(e){}})('202612160948');
 </script>
 </head>
 <body>
@@ -531,6 +567,7 @@ try{if(localStorage.getItem('oyka_theme')==='dark')document.documentElement.clas
   <div id="list"><p class="empty">بيحمّل…</p></div>
   <p class="empty" id="empty" hidden></p>
   <div class="howto" id="howto" hidden></div>
+  <div class="p2t" id="tools" hidden></div>
  </div>
 </main>
 <footer>
@@ -634,6 +671,7 @@ function render(){
   sec.hidden=w?!m:!(inSec&&mine);n+=m}
  $('kinds').parentElement.hidden=!(inSec&&fp)&&!w;
  $('empty').hidden=!w||n>0;
+ if(window.oykaTools)window.oykaTools();
 }
 function press(el,k){el.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x.dataset.k===k))}
 function chips(el,arr,get,set){el.innerHTML=arr.map(([k,v])=>`<button type="button" data-k="${esc(k)}" aria-pressed="${get()===k}">${esc(v)}</button>`).join('');
@@ -674,7 +712,7 @@ function build(){
     return `<div class="kb" data-kind="${k}"><h3 class="kh"><i></i>${esc(label)}<small>${kf.length||''}</small></h3>${kf.length?`<div class="grid">${kf.map(card).join('')}</div>`:`<p class="kz">${soon}</p>`}</div>`}).join('')+`</div>`}).join('')+`</section>`});
  if(!secs.length)html=`<div class="none"><div class="em">${EMB}</div><h2>${esc(T.no_files_title||'قريب جداً')}</h2><p>${esc(T.no_files||'')}</p></div>`;
  else html=`<div class="tiles" id="home">${tiles}</div>`+html;
- $('list').innerHTML=html;
+ $('list').innerHTML=html;if(window.oykaTools)window.oykaTools();
  $('strip').hidden=!secs.length;
  $('howto').innerHTML=ico('info')+'<div>'+(T.howto_title?`<b>${esc(T.howto_title)}</b> `:'')+esc(T.howto||'')+'</div>';$('howto').hidden=!files||!T.howto;
  $('stats').innerHTML='';
@@ -731,6 +769,45 @@ const INFO='<svg class="i" style="flex:none;width:14px;height:14px;margin-top:2p
 function sheet(html){const d=document.createElement('div');d.className='nm-back';d.innerHTML=html;document.body.appendChild(d);document.body.style.overflow='hidden';
  const close=()=>{d.remove();if(!document.querySelector('.nm-back'))document.body.style.overflow=''};
  d.addEventListener('click',e=>{if(e.target===d||e.target.closest('.x'))close()});return [d,close]}
+/* PDF converter: a visitor uploads a PowerPoint, the oyka script turns it into a PDF in Drive and deletes both copies right away */
+const PMAX=30*1024*1024;let PDFOK=null;
+const mb=n=>(n/1048576).toFixed(1);
+const PPI='<span class="fdoc pp">PPT</span>',PDI='<span class="fdoc pd">PDF</span>';
+const UPI='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 16V4M7 9l5-5 5 5M5 20h14"/></svg>';
+const DNI='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 4v12M7 11l5 5 5-5M5 20h14"/></svg>';
+const CKI='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M7.5 12.5l3 3 6-6"/></svg>';
+const EXI='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 7v6M12 16.5v.5"/></svg>';
+const pdfReady=()=>PDFOK!==null?Promise.resolve(PDFOK):call({action:'ping'}).then(j=>PDFOK=!!(j&&j.pdf)).catch(()=>false);
+function paintTools(){const t=document.getElementById('tools');if(!t)return;t.hidden=!document.getElementById('home')||/^#s\d/.test(location.hash);
+ if(!t.hidden&&!t.innerHTML){t.innerHTML=`<h3>أدوات</h3><button type="button" class="p2c"><span class="ii">${PPI}<span class="ar">←</span>${PDI}</span><span class="tx"><b>حوّل الباور بوينت لـ PDF</b><small>ارفع الملف ونزّله PDF جاهز</small></span><span class="go">افتح</span></button>`;t.querySelector('.p2c').onclick=openPdf}}
+window.oykaTools=paintTools;paintTools();
+function openPdf(){
+ const [d]=sheet(`<div class="nm p2s" role="dialog" aria-modal="true" aria-label="حوّل الباور بوينت لـ PDF"><button class="x" type="button" aria-label="قفل">×</button><h2>حوّل الباور بوينت لـ PDF</h2><p class="sub">ارفع ملف الباور بوينت ونزّله PDF جاهز للمذاكرة والطباعة.</p><div class="p2xb"><p class="sub">بيحمّل…</p></div><p class="p2xn">الملف بيتحذف على طول بعد التحويل.</p><input type="file" accept=".ppt,.pptx,application/vnd.openxmlformats-officedocument.presentationml.presentation,application/vnd.ms-powerpoint" hidden></div>`);
+ const box=d.querySelector('.p2xb'),inp=d.querySelector('input[type=file]');let url=null;
+ const drop=()=>{if(url){URL.revokeObjectURL(url);url=null}};
+ new MutationObserver((m,o)=>{if(!d.isConnected){drop();o.disconnect()}}).observe(document.body,{childList:true});
+ function pick(msg){drop();box.innerHTML=(msg?`<div class="p2er">${EXI}<div>${msg}</div></div>`:'')+`<div class="p2xd"><div class="p2xi">${PPI}<span class="ar">←</span>${PDI}</div>${msg?'':'<p>اختار ملف الباور بوينت من موبايلك أو جهازك</p>'}<button type="button" class="cbt pk">${UPI}${msg?'اختار ملف تاني':'اختار الملف'}</button><small>pptx أو ppt، لحد 30 ميجا</small></div>`;box.querySelector('.pk').onclick=()=>{inp.value='';inp.click()}}
+ function bar(f,pct,txt){box.innerHTML=`<div class="cfr">${PPI}<div><b>${esc(f.name)}</b><span>${mb(f.size)} ميجا</span></div></div><div class="p2pg"><i style="width:${pct}%"></i></div><div class="pgt"><span>${txt}</span><b>${pct}%</b></div><p class="p2xn">خليك في الصفحة لحد ما يخلص.</p>`}
+ pdfReady().then(ok=>{if(!d.isConnected)return;if(!ok){box.innerHTML=`<div class="p2xd"><div class="p2xi">${PPI}<span class="ar">←</span>${PDI}</div><p>التحويل هيشتغل قريب</p><small>جرّب تاني بعد شوية.</small></div>`;return}pick()});
+ inp.onchange=()=>{const f=inp.files&&inp.files[0];if(!f)return;
+  if(!/\.pptx?$/i.test(f.name))return pick('<b>الملف ده مش باور بوينت</b>اختار ملف pptx أو ppt.');
+  if(f.size>PMAX)return pick(`<b>الملف أكبر من 30 ميجا</b>الملف ده ${mb(f.size)} ميجا. صغّره أو قسّمه لملفين وجرب تاني.`);
+  bar(f,0,'بيجهّز الملف…');const rd=new FileReader();
+  rd.onerror=()=>pick('<b>الملف مش راضي يتقري</b>جرّب تختاره تاني.');
+  rd.onload=()=>{if(!d.isConnected)return;const b64=String(rd.result).split(',')[1]||'';
+   const x=new XMLHttpRequest();x.open('POST',API);x.responseType='text';
+   x.upload.onprogress=e=>{if(e.lengthComputable&&d.isConnected)bar(f,Math.round(e.loaded*50/e.total),'بيترفع…')};
+   x.upload.onload=()=>{if(d.isConnected)bar(f,55,'بيتحوّل لـ PDF…')};
+   x.onprogress=e=>{if(e.lengthComputable&&e.total&&d.isConnected)bar(f,55+Math.round(e.loaded*45/e.total),'بينزل…')};
+   x.onerror=()=>{if(d.isConnected)pick('<b>النت فصل أو التحويل وقف</b>اتأكد من النت وجرّب تاني.')};
+   x.onload=()=>{if(!d.isConnected)return;let j=null;try{j=JSON.parse(x.responseText)}catch(e){}
+    if(!j||!j.ok||!j.data){const er=j&&j.error||'';return pick(er==='too big'?'<b>الملف أكبر من 30 ميجا</b>صغّره أو قسّمه لملفين وجرب تاني.':er==='slow down'?'<b>حوّلت ملفات كتير الساعة دي</b>استنى شوية وجرب تاني.':'<b>التحويل مش راضي دلوقتي</b>جرّب تاني بعد شوية، ولو فضل كده جرّب ملف أصغر.')}
+    const bin=atob(j.data),u8=new Uint8Array(bin.length);for(let k=0;k<bin.length;k++)u8[k]=bin.charCodeAt(k);
+    const name=f.name.replace(/\.pptx?$/i,'')+'.pdf';drop();url=URL.createObjectURL(new Blob([u8],{type:'application/pdf'}));
+    box.innerHTML=`<div class="p2ok">${CKI}الملف جاهز</div><div class="cfr">${PDI}<div><b>${esc(name)}</b><span>${mb(u8.length)} ميجا</span></div></div><div class="bts"><a class="cbt" href="${url}" download="${esc(name)}">${DNI}نزّل الـ PDF</a><button type="button" class="cbt al ag">حوّل ملف تاني</button></div>`;
+    box.querySelector('.ag').onclick=()=>pick()};
+   x.send(JSON.stringify({action:'pdf',name:f.name.slice(0,150),type:f.type||'',data:b64,device:dev}))};
+  rd.readAsDataURL(f)}}
 function openComments(f,title){
  const [d]=sheet(`<div class="nm cs" role="dialog" aria-modal="true" aria-label="التعليقات"><button class="x" type="button" aria-label="قفل">×</button><h2>${esc(title)}</h2><p class="sub">التعليقات</p><div class="fbq">عندك اقتراح أو فيد باك؟<button type="button" class="fbo">ابعتلنا</button></div><ul></ul><form><input name="t" maxlength="500" required placeholder="اكتب تعليقك يا ${esc(me())}…"><button class="ok">ابعت</button></form><p class="msg" hidden></p><small>${INFO}<span>تعليقك بيظهر لكل اللي بيفتحوا الملف باسمك.</span></small></div>`);
  const ul=d.querySelector('ul'),f0=d.querySelector('form'),msg=d.querySelector('.msg'),sub=d.querySelector('.sub');
@@ -1022,7 +1099,7 @@ async function open(url,title){if(cur)close();
    let ti=toks.findIndex(q=>ci>=q.o&&ci<q.o+q.t.length);
    if(ti<0){let dd=1e9;toks.forEach((q,j)=>{const a=X(q.o),b=X(q.o+q.t.length),d=px<a?a-px:px>b?px-b:0;if(d<dd){dd=d;ti=j}});if(dd>fh*.4)return}
    if(!/[A-Za-z]/.test(toks[ti].t))return;
-   const G=await (tap.g||(tap.g=fetch('/glossary.json?v=202612160937').then(x=>x.json()).catch(()=>{tap.g=null;return{}})));if(cur!==c||s.clientWidth!==W0)return;
+   const G=await (tap.g||(tap.g=fetch('/glossary.json?v=202612160948').then(x=>x.json()).catch(()=>{tap.g=null;return{}})));if(cur!==c||s.clientWidth!==W0)return;
    const nm=t=>t.toLowerCase().replace(/[’']s$/,'').replace(/^[-']+|[-']+$/g,''),forms=t=>{const f=[t];if(/ies$/.test(t))f.push(t.slice(0,-3)+'y');if(/es$/.test(t))f.push(t.slice(0,-2));if(/s$/.test(t)&&!/ss$/.test(t))f.push(t.slice(0,-1));if(/ing$/.test(t))f.push(t.slice(0,-3),t.slice(0,-3)+'e');if(/ed$/.test(t))f.push(t.slice(0,-2),t.slice(0,-1));return f};
    let hit=null,a=ti,b=ti;
    for(const[i,j]of[[ti-2,ti],[ti-1,ti+1],[ti,ti+2],[ti-1,ti],[ti,ti+1],[ti,ti]]){if(i<0||j>=toks.length)continue;const ws=toks.slice(i,j+1).map(q=>nm(q.t)),last=ws.pop();
