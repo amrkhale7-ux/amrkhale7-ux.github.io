@@ -382,6 +382,18 @@ html.dark .meta i,html.dark .chips button{color:var(--ink)}
 .vw-sc{flex:1;overflow:auto;-webkit-overflow-scrolling:touch;padding:10px 8px 24px;overscroll-behavior:contain}
 .vw-pg{margin:0 auto 10px;background:#fff;box-shadow:0 2px 10px rgba(0,0,0,.18);position:relative;-webkit-touch-callout:none;user-select:none;-webkit-user-select:none}
 .vw-pg canvas{display:block;width:100%;height:100%;pointer-events:none}
+.tw-hl{position:absolute;background:rgba(184,137,43,.22);border:2px solid #b8892b;border-radius:4px;pointer-events:none}
+.tw{position:absolute;z-index:3;box-sizing:border-box;background:var(--card);color:var(--ink);border-top:4px solid var(--gold);border-radius:14px;border-bottom:1px solid var(--cline);box-shadow:0 8px 26px rgba(0,0,0,.28);padding:11px 14px 12px;text-align:right;direction:rtl;cursor:auto;-webkit-user-select:text;user-select:text}
+.tw::after{content:"";position:absolute;left:var(--ax);bottom:-9px;margin-left:-9px;border:9px solid transparent;border-bottom:0;border-top-color:var(--gold)}
+.tw.tw-dn::after{bottom:auto;top:-13px;border:9px solid transparent;border-top:0;border-bottom-color:var(--gold)}
+.tw .en{display:block;font:600 13px/1.4 var(--tf);direction:ltr;text-align:left;color:var(--mute);margin-bottom:3px;overflow-wrap:anywhere}
+.tw b{display:block;font:800 19px/1.45 var(--bf);color:var(--burt)}
+.tw b.no{font-size:15px;color:var(--navy)}
+.tw small{display:block;font:500 13px/1.6 var(--bf);color:var(--mute);margin-top:3px}
+.twh{flex:none;display:flex;align-items:center;gap:8px;background:var(--bur);color:#fff;padding:7px 12px;border-bottom:2px solid var(--gold);font:600 13px/1.5 var(--bf)}
+.twh i{font-style:normal;font-weight:800;color:#f3d58a;flex:none}
+.twh span{flex:1}
+.twh button{flex:none;background:none;border:0;color:#fff;font:700 20px/1 var(--bf);width:32px;height:32px;cursor:pointer;padding:0}
 .vw-pg i{position:absolute;inset:0;display:grid;place-items:center;font:600 13px var(--bf);font-style:normal;color:#999}
 .vw-msg{text-align:center;color:var(--mute);padding:40px 10px;font-size:15px}
 
@@ -401,7 +413,7 @@ try{if(localStorage.getItem('oyka_theme')==='dark')document.documentElement.clas
 </script>
 <script>
 /* if this copy of the page is older than the published one, fetch the new one once */
-(function(V){try{fetch('/version.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{if(!j||!j.v||j.v===V)return;const k='oyka_rl_'+j.v;if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1');fetch(location.pathname,{cache:'reload'}).then(()=>location.reload(),()=>{})}).catch(()=>{})}catch(e){}})('202612152339');
+(function(V){try{fetch('/version.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{if(!j||!j.v||j.v===V)return;const k='oyka_rl_'+j.v;if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1');fetch(location.pathname,{cache:'reload'}).then(()=>location.reload(),()=>{})}).catch(()=>{})}catch(e){}})('202612160424');
 </script>
 </head>
 <body>
@@ -840,6 +852,41 @@ async function open(url,title){if(cur)close();
    el.querySelector('.vw-top').insertAdjacentHTML('afterend',`<div class="vr"><span>كمّلت من صفحة ${last}، المكان اللي وقفت عنده</span><button type="button">ابدأ من الأول</button></div>`);
    el.querySelector('.vr button').onclick=()=>{sc.scrollTop=0;el.querySelector('.vr').remove()}}
   where();ready=true;sc.addEventListener('scroll',where,{passive:true});
+  /* tap an English word to see its meaning (glossary from the oyka explain files) */
+  c.tc={};
+  const TWK='oyka_tw_hint',hintOff=()=>{lss(TWK,'1');const h=el.querySelector('.twh');h&&h.remove()};
+  if(!lsg(TWK)){el.querySelector('.vw-top').insertAdjacentHTML('afterend','<div class="twh"><i>جديد</i><span>دوس على أي كلمة إنجليزي تشوف معناها بالمصري</span><button type="button" aria-label="قفل">×</button></div>');el.querySelector('.twh button').onclick=hintOff}
+  const twClose=()=>{sc.querySelectorAll('.tw,.tw-hl').forEach(x=>x.remove())};
+  sc.addEventListener('click',e=>{if(e.target.closest('.tw'))return;const s=e.target.closest('.vw-pg');twClose();if(s)tap(s,e).catch(()=>{})});
+  async function tap(s,e){const n=+s.dataset.n,r=s.getBoundingClientRect(),px=e.clientX-r.left,py=e.clientY-r.top,W0=s.clientWidth;
+   const pg=await doc.getPage(n);c.tc[n]=c.tc[n]||pg.getTextContent();const tc=await c.tc[n];if(cur!==c||s.clientWidth!==W0)return;
+   const vp=pg.getViewport({scale:W0/pg.getViewport({scale:1}).width});
+   let best=null,bd=1e9;
+   for(const it of tc.items){if(!it.str||!/[A-Za-z]/.test(it.str))continue;const t=m.Util.transform(vp.transform,it.transform),fh=Math.hypot(t[2],t[3]),x0=t[4],w=it.width*vp.scale,y1=t[5]-fh,y2=t[5]+fh*.25;
+    const dx=px<x0?x0-px:px>x0+w?px-x0-w:0,dy=py<y1?y1-py:py>y2?py-y2:0,d=Math.hypot(dx,dy);if(d<bd||(d===0&&best&&fh<best.fh)){bd=d;best={it,x0,w,fh,yb:t[5]}}}
+   if(!best||bd>Math.max(6,best.fh*.5))return;
+   const{it,x0,w,fh,yb}=best,str=it.str,ctx=tap.cx||(tap.cx=document.createElement('canvas').getContext('2d'));ctx.font=fh+'px sans-serif';
+   const k=w/(ctx.measureText(str).width||1),X=i=>x0+ctx.measureText(str.slice(0,i)).width*k;
+   let ci=0;for(let i=0;i<str.length;i++){if(X(i+1)>=px){ci=i;break}ci=i}
+   const toks=[];str.replace(/[A-Za-z0-9][A-Za-z0-9'’-]*/g,(t,o)=>{toks.push({t,o})});
+   let ti=toks.findIndex(q=>ci>=q.o&&ci<q.o+q.t.length);
+   if(ti<0){let dd=1e9;toks.forEach((q,j)=>{const a=X(q.o),b=X(q.o+q.t.length),d=px<a?a-px:px>b?px-b:0;if(d<dd){dd=d;ti=j}});if(dd>fh*.4)return}
+   if(!/[A-Za-z]/.test(toks[ti].t))return;
+   const G=await (tap.g||(tap.g=fetch('/glossary.json?v=202612160424').then(x=>x.json()).catch(()=>{tap.g=null;return{}})));if(cur!==c||s.clientWidth!==W0)return;
+   const nm=t=>t.toLowerCase().replace(/[’']s$/,'').replace(/^[-']+|[-']+$/g,''),forms=t=>{const f=[t];if(/ies$/.test(t))f.push(t.slice(0,-3)+'y');if(/es$/.test(t))f.push(t.slice(0,-2));if(/s$/.test(t)&&!/ss$/.test(t))f.push(t.slice(0,-1));if(/ing$/.test(t))f.push(t.slice(0,-3),t.slice(0,-3)+'e');if(/ed$/.test(t))f.push(t.slice(0,-2),t.slice(0,-1));return f};
+   let hit=null,a=ti,b=ti;
+   for(const[i,j]of[[ti-2,ti],[ti-1,ti+1],[ti,ti+2],[ti-1,ti],[ti,ti+1],[ti,ti]]){if(i<0||j>=toks.length)continue;const ws=toks.slice(i,j+1).map(q=>nm(q.t)),last=ws.pop();
+    for(const f of forms(last)){const key=[...ws,f].join(' ');if(G[key]){hit=G[key];a=i;b=j;break}}if(hit)break}
+   const lx=X(toks[a].o),rx=X(toks[b].o+toks[b].t.length),top=yb-fh*.95,bot=yb+fh*.3;
+   const hl=document.createElement('div');hl.className='tw-hl';Object.assign(hl.style,{left:lx-3+'px',top:top-2+'px',width:rx-lx+6+'px',height:bot-top+4+'px'});
+   const label=str.slice(toks[a].o,toks[b].o+toks[b].t.length).replace(/[’']s$/,'');
+   const bb=document.createElement('div');bb.className='tw';bb.setAttribute('role','status');
+   bb.innerHTML=`<span class="en">${esc(label)}</span>`+(hit?`<b>${esc(hit[0])}</b>`+(hit[1]?`<small>${esc(hit[1])}</small>`:''):`<b class="no">الكلمة دي مش في القاموس لسه</b><small>القاموس فيه المصطلحات الطبية اللي في ملفات oyka بس</small>`);
+   const sr=sc.getBoundingClientRect(),vl=Math.max(0,sr.left-r.left+8),vr=Math.min(W0,sr.right-r.left-8),vt=sr.top-r.top+6,bw=Math.min(270,vr-vl),cx=(lx+rx)/2;
+   const left=Math.max(vl,Math.min(vr-bw,cx-bw/2));bb.style.width=bw+'px';bb.style.left=left+'px';bb.style.visibility='hidden';
+   s.append(hl,bb);const h=bb.offsetHeight;let y=top-h-12;if(y<vt){y=bot+14;bb.classList.add('tw-dn')}
+   bb.style.top=y+'px';bb.style.setProperty('--ax',Math.max(18,Math.min(bw-18,cx-left))+'px');bb.style.visibility='';
+   if(hit)hintOff()}
   const rezoom=z=>{const at=sc.scrollTop/(sc.scrollHeight||1);c.zoom=Math.max(1,Math.min(3,z));slots.forEach(s=>{delete s.dataset.r;s.innerHTML=`<i>${s.dataset.n}</i>`;io.unobserve(s)});size();sc.scrollTop=at*sc.scrollHeight;slots.forEach(s=>io.observe(s));where()};
   el.querySelector('.zi').onclick=()=>rezoom(c.zoom+.5);el.querySelector('.zo').onclick=()=>rezoom(c.zoom-.5);
  clearTimeout(slow)}catch(e){clearTimeout(slow);if(cur===c)sc.innerHTML=fb}}
