@@ -543,7 +543,7 @@ try{if(localStorage.getItem('oyka_theme')==='dark')document.documentElement.clas
 </script>
 <script>
 /* if this copy of the page is older than the published one, fetch the new one once */
-(function(V){try{fetch('/version.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{if(!j||!j.v||j.v===V)return;const k='oyka_rl_'+j.v;if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1');fetch(location.pathname,{cache:'reload'}).then(()=>location.reload(),()=>{})}).catch(()=>{})}catch(e){}})('202612161002');
+(function(V){try{fetch('/version.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{if(!j||!j.v||j.v===V)return;const k='oyka_rl_'+j.v;if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1');fetch(location.pathname,{cache:'reload'}).then(()=>location.reload(),()=>{})}).catch(()=>{})}catch(e){}})('202612161014');
 </script>
 </head>
 <body>
@@ -809,8 +809,8 @@ const UPI='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-wid
 const DNI='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 4v12M7 11l5 5 5-5M5 20h14"/></svg>';
 const CKI='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M7.5 12.5l3 3 6-6"/></svg>';
 const EXI='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 7v6M12 16.5v.5"/></svg>';
-let PING=null;const ping=()=>PING||(PING=call({action:'ping'}).catch(()=>({})));
-const pdfReady=()=>PDFOK!==null?Promise.resolve(PDFOK):ping().then(j=>PDFOK=!!(j&&j.pdf));
+let PING=null;const ping=()=>PING||call({action:'ping',t:Date.now()}).then(j=>{if(j&&j.pdf&&j.sync)PING=Promise.resolve(j);return j||{}}).catch(()=>({}));
+const pdfReady=()=>PDFOK?Promise.resolve(true):ping().then(j=>PDFOK=!!(j&&j.pdf));
 window.oykaApi={sync:()=>ping().then(j=>!!(j&&j.sync)),get:call,push:data=>fetch(API,{method:'POST',body:JSON.stringify({action:'push',data,device:dev})}).then(r=>r.json())};
 function paintTools(){const t=document.getElementById('tools');if(!t)return;t.hidden=!document.getElementById('home')||/^#s\d/.test(location.hash);
  if(!t.hidden&&!t.innerHTML){t.innerHTML=`<h3>أدوات</h3><button type="button" class="p2c"><span class="ii">${PPI}<span class="ar">←</span>${PDI}</span><span class="tx"><b>حوّل الباور بوينت لـ PDF</b><small>ارفع الملف ونزّله PDF جاهز</small></span><span class="go">افتح</span></button>`;t.querySelector('.p2c').onclick=openPdf}}
@@ -1182,7 +1182,7 @@ async function open(url,title){if(cur)close();
    let ti=toks.findIndex(q=>ci>=q.o&&ci<q.o+q.t.length);
    if(ti<0){let dd=1e9;toks.forEach((q,j)=>{const a=X(q.o),b=X(q.o+q.t.length),d=px<a?a-px:px>b?px-b:0;if(d<dd){dd=d;ti=j}});if(dd>fh*.4)return}
    if(!/[A-Za-z]/.test(toks[ti].t))return;
-   const G=await (tap.g||(tap.g=fetch('/glossary.json?v=202612161002').then(x=>x.json()).catch(()=>{tap.g=null;return{}})));if(cur!==c||s.clientWidth!==W0)return;
+   const G=await (tap.g||(tap.g=fetch('/glossary.json?v=202612161014').then(x=>x.json()).catch(()=>{tap.g=null;return{}})));if(cur!==c||s.clientWidth!==W0)return;
    const nm=t=>t.toLowerCase().replace(/[’']s$/,'').replace(/^[-']+|[-']+$/g,''),forms=t=>{const f=[t];if(/ies$/.test(t))f.push(t.slice(0,-3)+'y');if(/es$/.test(t))f.push(t.slice(0,-2));if(/s$/.test(t)&&!/ss$/.test(t))f.push(t.slice(0,-1));if(/ing$/.test(t))f.push(t.slice(0,-3),t.slice(0,-3)+'e');if(/ed$/.test(t))f.push(t.slice(0,-2),t.slice(0,-1));return f};
    let hit=null,a=ti,b=ti;
    for(const[i,j]of[[ti-2,ti],[ti-1,ti+1],[ti,ti+2],[ti-1,ti],[ti,ti+1],[ti,ti]]){if(i<0||j>=toks.length)continue;const ws=toks.slice(i,j+1).map(q=>nm(q.t)),last=ws.pop();
