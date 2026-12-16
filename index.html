@@ -142,6 +142,31 @@ footer small{display:block;margin-top:10px;font-size:11px;opacity:.6;direction:l
 .tile b{font:700 15px/1.35 var(--tf);color:var(--navy)}
 .tile small{font-size:13px;color:var(--mute)}
 .tile em{font-style:normal;color:var(--gold);font-weight:700}
+.pfb{display:inline-flex;align-items:center;gap:5px;margin-inline-start:8px;padding:2px 10px;border-radius:999px;background:var(--bur);color:#fff!important;font:700 12px var(--bf);vertical-align:middle;text-decoration:none}
+.pfb svg{width:14px;height:14px}
+.pf{text-align:center}.pf .av{width:74px;height:74px;margin:2px auto 6px;border-radius:50%;background:var(--bur);border:3px solid var(--gold);display:grid;place-items:center;font:800 32px/1 var(--bf);color:#fff}
+.nm.pf h2{margin:0;font:800 21px var(--bf);color:var(--burt)}
+.pf .sub{text-align:center}
+.pf .g{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:12px 0}
+.pf .g div{background:var(--w);border:1px solid var(--cline);border-top:3px solid var(--gold);border-radius:12px;padding:9px 8px;text-align:center}
+.pf .g b{display:block;direction:ltr;font:800 22px/1.25 var(--tf);color:var(--burt)}.pf .g b span{font-size:14px;color:var(--mute)}
+.pf .g small{display:block;font:700 12.5px/1.5 var(--bf);color:var(--navy)}
+.pf .g em{display:block;font:600 11px/1.4 var(--bf);font-style:normal;color:var(--mute);overflow-wrap:anywhere}
+.pf h3{margin:12px 0 6px;font:800 14.5px var(--bf);color:var(--navy);text-align:start}
+.pf .sb{display:flex;align-items:center;gap:10px;background:var(--w);border:1px solid var(--cline);border-radius:12px;padding:8px 10px;margin-bottom:6px;text-align:start}
+html.dark .pf .sb{--sc:var(--scd)!important;--scb:#20232b!important}
+.pf .sb .ic{flex:none;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;box-shadow:0 0 0 2px var(--sc);color:var(--sc);background:var(--scb)}
+.pf .sb .ic svg{width:20px;height:20px}
+.pf .sb .t{flex:1;min-width:0}.pf .sb .t b{display:flex;justify-content:space-between;gap:6px;font:700 13.5px var(--tf);color:var(--sc)}.pf .sb .t b span{font:700 12px var(--bf);color:var(--mute);white-space:nowrap}
+.pf .pbr{display:block;height:7px;border-radius:9px;background:var(--cline);margin-top:5px;overflow:hidden}.pf .pbr i{display:block;height:100%;background:var(--sc);border-radius:9px}
+.pf .ls{list-style:none;margin:0;padding:0;text-align:start}
+.pf .ls li{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:7px 2px;border-bottom:1px dashed var(--cline);font:600 13.5px var(--bf);color:var(--ink)}
+.pf .ls li small{display:block;font:600 11px var(--bf);color:var(--mute)}
+.pf .ls li b{direction:ltr;font:800 14px var(--tf);color:var(--burt);white-space:nowrap}
+.pf .nt{margin:10px 0 0;font:600 11.5px/1.6 var(--bf);color:var(--mute);text-align:center}
+.sndw{text-align:center}
+.snd{display:inline-flex;align-items:center;gap:5px;margin:2px auto 8px;border:1.5px solid var(--cline);background:var(--w);color:var(--navy);border-radius:999px;padding:3px 10px;font:700 12px var(--bf);cursor:pointer}
+.snd svg{width:16px;height:16px;color:var(--burt)}.snd.off{color:var(--mute)}.snd.off svg{color:var(--mute)}
 .tile{border-inline-start-color:var(--sc,var(--bur))}.tile:hover{border-inline-start-color:var(--sc,var(--bur))}
 .tile .n.ic{width:40px;height:40px;background:var(--scb,var(--ivory));box-shadow:0 0 0 2px var(--sc,var(--gold));color:var(--sc,var(--burt))}.tile .n.ic svg{width:24px;height:24px;display:block}
 .tile b{color:var(--sc,var(--navy))}
@@ -422,7 +447,7 @@ try{if(localStorage.getItem('oyka_theme')==='dark')document.documentElement.clas
 </script>
 <script>
 /* if this copy of the page is older than the published one, fetch the new one once */
-(function(V){try{fetch('/version.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{if(!j||!j.v||j.v===V)return;const k='oyka_rl_'+j.v;if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1');fetch(location.pathname,{cache:'reload'}).then(()=>location.reload(),()=>{})}).catch(()=>{})}catch(e){}})('202612160645');
+(function(V){try{fetch('/version.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{if(!j||!j.v||j.v===V)return;const k='oyka_rl_'+j.v;if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1');fetch(location.pathname,{cache:'reload'}).then(()=>location.reload(),()=>{})}).catch(()=>{})}catch(e){}})('202612160700');
 </script>
 </head>
 <body>
@@ -604,7 +629,7 @@ function build(){
  $('q').placeholder=T.search_placeholder||'';
  $('empty').textContent=T.empty||'';
  $('footer').textContent=T.footer||'';
- const secs=(L.sections||[]).filter(s=>s&&s.show!==false&&String(s.name||'').trim());
+ const secs=(L.sections||[]).filter(s=>s&&s.show!==false&&String(s.name||'').trim());window.oykaSecs=secs;window.oykaMeta=smeta;window.oykaIco=sico;
  announce(S.announcement,secs);
  const soon=esc(T.soon||'قريب'),fw=esc(T.files_word||'ملف');
  let files=0,tiles='',html='';const full=[];
@@ -649,7 +674,7 @@ Promise.all(['settings.json','library.json'].map(u=>fetch(u,{cache:'no-cache'}).
 const FORM='https://docs.google.com/forms/d/e/1FAIpQLSfmy7pYyxXunVhtR61ra5X3KtxFfQJO47aAr4AoTzJybTqzRg/formResponse',FIELD='entry.1594490971',KEY='oyka_name';
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 function hello(n){let t=document.querySelector('.hi');if(!t){t=document.createElement('span');t.className='hi';document.querySelector('.intro').appendChild(t)}
- t.innerHTML=`<span class="hn">أهلاً يا ${esc(n)}<a href="#" id="notme">مش أنا؟</a></span><span class="du">اللهم لا سهل إلا ما جعلته سهلاً، وأنت تجعل الحزن إذا شئت سهلاً</span><span class="tm">ومتنساش تيم oyka من دعائك</span>`;document.getElementById('notme').onclick=e=>{e.preventDefault();try{localStorage.removeItem(KEY)}catch(e){}t.remove();ask()}}
+ t.innerHTML=`<span class="hn">أهلاً يا ${esc(n)}<a href="#" id="notme">مش أنا؟</a><a href="#" class="pfb"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7z"/></svg>ملفي</a></span><span class="du">اللهم لا سهل إلا ما جعلته سهلاً، وأنت تجعل الحزن إذا شئت سهلاً</span><span class="tm">ومتنساش تيم oyka من دعائك</span>`;document.getElementById('notme').onclick=e=>{e.preventDefault();try{localStorage.removeItem(KEY)}catch(e){}t.remove();ask()}}
 function ask(){const d=document.createElement('div');d.className='nm-back';d.innerHTML=`<form class="nm" role="dialog" aria-modal="true" aria-label="اسمك"><div class="fl"><svg viewBox="0 0 512 512"><use href="#g-horus"/></svg></div><h2>أهلاً بيك في oyka</h2><p>اكتب اسمك عشان تدخل على الملفات.</p><input name="n" required minlength="2" maxlength="60" autocomplete="name" placeholder="اسمك"><button class="ok">تمام</button><small><svg class="i" style="flex:none;width:14px;height:14px;margin-top:2px"><use href="#i-info"/></svg><span>اسمك بيوصل لصاحب الموقع بس، ومش بيظهر لحد تاني.</span></small></form>`;
  document.body.appendChild(d);document.body.style.overflow='hidden';const f=d.querySelector('form');setTimeout(()=>f.elements.n.focus(),50);
  f.onsubmit=e=>{e.preventDefault();const n=f.elements.n.value.trim().replace(/\s+/g,' ');if(n.length<2)return;
@@ -756,23 +781,55 @@ const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const k=Math.floor(M
 const items=(f,d)=>(d.mcq||[]).map((q,j)=>({...q,f,j}));
 /* one MCQ runner for a file test, the mistakes bank and the mixed exam */
 function runMcq(title,sub,get,opt={}){
- const [d]=sheet(`<div class="nm qs" role="dialog" aria-modal="true" aria-label="${esc(sub)}"><button class="x" type="button" aria-label="قفل">×</button><h2>${esc(title)}</h2><p class="sub">${esc(sub)}</p><div class="body"><p class="sub">بيحمّل…</p></div></div>`);
+ const [d]=sheet(`<div class="nm qs" role="dialog" aria-modal="true" aria-label="${esc(sub)}"><button class="x" type="button" aria-label="قفل">×</button><h2>${esc(title)}</h2><p class="sub">${esc(sub)}</p><div class="sndw">${sndBtn()}</div><div class="body"><p class="sub">بيحمّل…</p></div></div>`);
  const body=d.querySelector('.body');
  get().then(Q0=>{if(!Q0.length){body.innerHTML=`<p class="sub">${esc(opt.empty||'مفيش أسئلة هنا.')}</p>`;return}
   let Q=Q0,i=0,ans=[],t0=Date.now();
   function show(){const q=Q[i],a=ans[i],got=a!==undefined;
    body.innerHTML=`<span class="pb"><i style="width:${Math.round(ans.filter(x=>x!==undefined).length*100/Q.length)}%"></i></span><p class="sub">سؤال ${i+1} من ${Q.length}${opt.from&&opt.from[q.f]?' · '+esc(opt.from[q.f]):''}</p><p class="qq">${esc(q.q)}</p>${q.o.map((o,k)=>`<button type="button" class="op${got&&k===q.a?' right':''}${got&&k===a&&a!==q.a?' wrong':''}" data-k="${k}"${got?' disabled':''}><i>${L4[k]}</i><span>${esc(o)}</span></button>`).join('')}<p class="fbk${got?(a===q.a?' y':' n'):''}"${got?'':' hidden'}>${got?(a===q.a?'صح ✓':'غلط، الإجابة الصح '+L4[q.a]):''}</p><div class="qnav"><button type="button" class="ok alt pvq"${i?'':' disabled'}>السابق</button><button type="button" class="ok nx">${i+1<Q.length?'التالي':'شوف نتيجتك'}</button></div>`;
-   body.querySelectorAll('.op').forEach(b=>b.onclick=()=>{const k=+b.dataset.k;ans[i]=k;mark(q.f,q.j,k===q.a);show();body.querySelector('.nx').focus()});
+   body.querySelectorAll('.op').forEach(b=>b.onclick=()=>{const k=+b.dataset.k;ans[i]=k;beep(k===q.a);mark(q.f,q.j,k===q.a);show();body.querySelector('.nx').focus()});
    body.querySelector('.pvq').onclick=()=>{if(i){i--;show()}};
    body.querySelector('.nx').onclick=()=>{i++;i<Q.length?show():result()};d.querySelector('.qs').scrollTop=0}
   function result(){const k=Q.filter((q,j)=>ans[j]===q.a).length,skip=Q.filter((q,j)=>ans[j]===undefined).length,tm=mm(Date.now()-t0);
-   if(opt.best)ls.set(opt.best,k+'/'+Q.length);paintBest();
+   if(opt.f)saveBest(opt.f,k,Q.length,opt.best?ls.get(opt.best):null);if(opt.best)ls.set(opt.best,k+'/'+Q.length);paintBest();
    const left=opt.bankLeft?opt.bankLeft():null;
    body.innerHTML=`<div class="score"><b>${k} <span>/ ${Q.length}</span></b><p>${esc(cheer(k,Q.length))}</p></div><div class="cells"><div><b>${k}</b><small>صح</small></div><div><b>${Q.length-k-skip}</b><small>غلط</small></div><div><b>${skip?skip:tm}</b><small>${skip?'ما اتحلش':'دقيقة'}</small></div></div>${left!==null?`<p class="sub" style="text-align:center">${left?'فاضل في بنك الغلطات '+left+' سؤال':'بنك الغلطات فاضي، كده أتقنتهم كلهم'}</p>`:''}<div class="qrw">${k<Q.length?'<button type="button" class="ok alt rvw">راجع الغلط</button>':''}${left===0?'':`<button type="button" class="ok again">${opt.again||'حل تاني'}</button>`}</div><ul class="rv" hidden></ul>`;
    const ag=body.querySelector('.again');if(ag)ag.onclick=()=>{if(opt.reload){body.innerHTML='<p class="sub">بيحمّل…</p>';get().then(n=>{if(!n.length){body.innerHTML=`<p class="sub">${esc(opt.empty||'مفيش أسئلة هنا.')}</p>`;return}Q=n;i=0;ans=[];t0=Date.now();show()})}else{i=0;ans=[];t0=Date.now();show()}};
    const r=body.querySelector('.rvw');if(r)r.onclick=()=>{const ul=body.querySelector('.rv');ul.innerHTML=Q.map((q,j)=>ans[j]===q.a?'':`<li><b>${j+1}. ${esc(q.q)}</b>${ans[j]===undefined?'<span class="s">ما اتحلش</span>':`<span class="n">${L4[ans[j]]}. ${esc(q.o[ans[j]])}</span>`}<br><span class="y">${L4[q.a]}. ${esc(q.o[q.a])}</span></li>`).join('');ul.hidden=false;r.remove()}}
   show()}).catch(()=>{body.innerHTML='<p class="sub">الأسئلة مش بتحمّل دلوقتي، جرّب تاني.</p>'})}
-function openMcq(f,title){runMcq(title,'امتحان MCQ',()=>load(f).then(d=>items(f,d)),{best:bestKey(f)})}
+/* light sound on MCQ answers, can be switched off; kept on this device */
+const SNK='oyka_snd',sndOn=()=>ls.get(SNK)!=='0';let AC=null;
+const SPK='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4z" fill="currentColor"/><path d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13"/></svg>';
+const MUT='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4z" fill="currentColor"/><path d="m16 9 6 6M22 9l-6 6"/></svg>';
+const sndBtn=()=>{const on=sndOn();return `<button type="button" class="snd${on?'':' off'}" aria-pressed="${on}">${on?SPK:MUT}<span>${on?'الصوت شغال':'الصوت مقفول'}</span></button>`};
+document.addEventListener('click',e=>{const b=e.target.closest('.snd');if(!b)return;ls.set(SNK,sndOn()?'0':'1');document.querySelectorAll('.snd').forEach(x=>x.outerHTML=sndBtn())});
+function beep(ok){if(!sndOn())return;try{AC=AC||new (window.AudioContext||window.webkitAudioContext)();if(AC.state==='suspended')AC.resume();const t=AC.currentTime;
+ const tone=(f,at,d,type,v)=>{const o=AC.createOscillator(),g=AC.createGain();o.type=type;o.frequency.value=f;g.gain.setValueAtTime(0.0001,t+at);g.gain.linearRampToValueAtTime(v,t+at+.012);g.gain.exponentialRampToValueAtTime(.0001,t+at+d);o.connect(g);g.connect(AC.destination);o.start(t+at);o.stop(t+at+d+.03)};
+ if(ok){tone(660,0,.13,'sine',.09);tone(880,.11,.2,'sine',.09)}else tone(220,0,.28,'triangle',.08)}catch(e){}}
+/* profile: what this visitor did on this device */
+const BBK=f=>'oyka_mcqb_'+f,frac=v=>{const m=/^(\d+)\/(\d+)$/.exec(v||'');return m&&+m[2]?[+m[1],+m[2]]:null};
+function saveBest(f,k,n,prev){const o=frac(ls.get(BBK(f)))||frac(prev);ls.set(BBK(f),!o||k/n>=o[0]/o[1]?k+'/'+n:o[0]+'/'+o[1])}
+function openProfile(){const nm=me(),secs=window.oykaSecs||[],T={};
+ document.querySelectorAll('.card').forEach(c=>{const b=c.querySelector('.dn'),h=c.querySelector('h3');if(b&&!T[b.dataset.f])T[b.dataset.f]=h?h.textContent.trim():b.dataset.f});
+ let all=0,dn=0,rows='',soon=0;
+ secs.forEach((s,i)=>{const fs=[...new Set([...document.querySelectorAll(`section[data-si="${i}"] .dn`)].map(b=>b.dataset.f))];if(!fs.length){soon++;return}
+  const k=fs.filter(f=>done.has(f)).length;all+=fs.length;dn+=k;const m=window.oykaMeta?window.oykaMeta(s.name,i):[0,'heart-beats','#7a1f35','#ec9ab0'];
+  rows+=`<div class="sb" style="--sc:${m[2]};--scd:${m[3]};--scb:${m[2]}14"><span class="ic">${window.oykaIco?window.oykaIco(m[1]):''}</span><span class="t"><b>${esc(s.name)}<span>${k} من ${fs.length} ${fs.length>10||fs.length<3?'ملف':'ملفات'}</span></b><span class="pbr"><i style="width:${Math.round(k*100/fs.length)}%"></i></span></span></div>`});
+ const sc=Object.keys(QI).filter(f=>QI[f].mcq).map(f=>{const l=frac(ls.get(bestKey(f))),b=frac(ls.get(BBK(f)))||l;return l?{f,l,b}:null}).filter(Boolean).sort((x,y)=>y.b[0]/y.b[1]-x.b[0]/x.b[1]);
+ const tests=Object.keys(QI).filter(f=>QI[f].mcq).length,top=sc[0],[sn,sb]=window.oykaStk?window.oykaStk():[0,0];
+ const dd=n=>n===1?'يوم واحد':n===2?'يومين':n<=10?n+' أيام':n+' يوم';
+ const t=f=>esc(T[f]||String(f).split('/').pop().replace(/_oyka\.pdf$/,'').replace(/_/g,' '));
+ sheet(`<div class="nm qs pf" role="dialog" aria-modal="true" aria-label="ملفي"><button class="x" type="button" aria-label="قفل">×</button>
+ <div class="av">${esc((nm.trim()[0]||'؟'))}</div><h2>${esc(nm||'ملفك')}</h2><p class="sub">ده ملفك في oyka، محفوظ على الجهاز ده</p>
+ <div class="g"><div><b>${dn}<span> / ${all}</span></b><small>ملفات خلصتها</small></div>
+ <div><b>${top?top.b[0]+'/'+top.b[1]:'–'}</b><small>أحسن درجة MCQ</small><em>${top?t(top.f):'لسه ما حليتش امتحان'}</em></div>
+ <div><b>${sn}</b><small>${sn===1?'يوم مذاكرة':sn===2?'يومين ورا بعض':'أيام ورا بعض'}</small><em>${sb>1?'أطول سلسلة '+dd(sb):'افتح ملف كل يوم'}</em></div>
+ <div><b>${sc.length}</b><small>امتحانات حليتها</small><em>${tests?'من '+tests:''}</em></div></div>
+ ${rows?`<h3>المواد</h3>${rows}`:''}${soon?`<p class="nt" style="margin-top:4px">${soon===1?'فيه مادة':soon===2?'فيه مادتين':'فيه '+soon+' مواد'} ملفاتها لسه جاية</p>`:''}
+ ${sc.length?`<h3>درجاتك في MCQ</h3><ul class="ls">${sc.map(x=>`<li><span>${t(x.f)}${x.b[0]!==x.l[0]?`<small>آخر مرة ${x.l[0]}/${x.l[1]}</small>`:''}</span><b>${x.b[0]}/${x.b[1]}</b></li>`).join('')}</ul>`:''}
+ <p class="nt">الأرقام دي بتتحسب من اللي عملته على الجهاز ده بس، ومحدش غيرك بيشوفها.</p></div>`)}
+document.addEventListener('click',e=>{if(!e.target.closest('.pfb'))return;e.preventDefault();openProfile()});
+function openMcq(f,title){runMcq(title,'امتحان MCQ',()=>load(f).then(d=>items(f,d)),{best:bestKey(f),f})}
 const PV=[];
 function names(fs){const m={};fs.forEach(([f,t])=>m[f]=t);return m}
 function openBank(n){const fs=PV[n];if(!fs)return;const from=names(fs);
@@ -887,7 +944,7 @@ async function open(url,title){if(cur)close();
    let ti=toks.findIndex(q=>ci>=q.o&&ci<q.o+q.t.length);
    if(ti<0){let dd=1e9;toks.forEach((q,j)=>{const a=X(q.o),b=X(q.o+q.t.length),d=px<a?a-px:px>b?px-b:0;if(d<dd){dd=d;ti=j}});if(dd>fh*.4)return}
    if(!/[A-Za-z]/.test(toks[ti].t))return;
-   const G=await (tap.g||(tap.g=fetch('/glossary.json?v=202612160645').then(x=>x.json()).catch(()=>{tap.g=null;return{}})));if(cur!==c||s.clientWidth!==W0)return;
+   const G=await (tap.g||(tap.g=fetch('/glossary.json?v=202612160700').then(x=>x.json()).catch(()=>{tap.g=null;return{}})));if(cur!==c||s.clientWidth!==W0)return;
    const nm=t=>t.toLowerCase().replace(/[’']s$/,'').replace(/^[-']+|[-']+$/g,''),forms=t=>{const f=[t];if(/ies$/.test(t))f.push(t.slice(0,-3)+'y');if(/es$/.test(t))f.push(t.slice(0,-2));if(/s$/.test(t)&&!/ss$/.test(t))f.push(t.slice(0,-1));if(/ing$/.test(t))f.push(t.slice(0,-3),t.slice(0,-3)+'e');if(/ed$/.test(t))f.push(t.slice(0,-2),t.slice(0,-1));return f};
    let hit=null,a=ti,b=ti;
    for(const[i,j]of[[ti-2,ti],[ti-1,ti+1],[ti,ti+2],[ti-1,ti],[ti,ti+1],[ti,ti]]){if(i<0||j>=toks.length)continue;const ws=toks.slice(i,j+1).map(q=>nm(q.t)),last=ws.pop();
@@ -920,6 +977,7 @@ let st={d:[],b:0};try{const s=JSON.parse(lsg(SK)||'null');if(s&&Array.isArray(s.
 const dn=n=>n===1?'يوم واحد':n===2?'يومين':n<=10?n+' أيام':n+' يوم';
 const unit=n=>n<=1?'يوم':n===2?'يومين':n<=10?'أيام':'يوم';
 function run(){const has=new Set(st.d),t=new Date();let s=has.has(key(t))?0:1;if(!has.has(key(back(t,s))))return 0;let n=0;while(has.has(key(back(t,s+n))))n++;return n}
+window.oykaStk=()=>{const n=run();return [n,Math.max(st.b,n)]};
 function studied(){const k=key(new Date());if(st.d.includes(k))return;st.d.push(k);st.d=st.d.slice(-400);st.b=Math.max(st.b,run());lss(SK,JSON.stringify(st));paint()}
 function place(el){const hi=document.querySelector('.intro .hi'),intro=document.querySelector('.intro');if(hi){if(hi.nextElementSibling!==el)hi.after(el)}else if(intro&&el.parentNode!==intro)intro.appendChild(el)}
 function paint(){let el=document.getElementById('stk');if(!st.d.length){if(el)el.remove();return}
