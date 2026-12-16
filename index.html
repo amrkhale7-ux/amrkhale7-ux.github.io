@@ -188,6 +188,14 @@ html.dark .lbar u,html.dark .lbar em{background:#e6c06a}
 html.dark .lctl .lpp,html.dark .lsp.min .lsh .lpm{background:#e6c06a;color:#2a0f18}
 html.dark .lpt .on button{background:#3a2229;outline-color:#e6c06a}
 @media print{.lsp{display:none}}
+.lvo{display:flex;align-items:center;gap:8px;margin:0 0 6px;flex:none}
+.lvo[hidden]{display:none}
+.lvo label{flex:1;min-width:0;display:flex;align-items:center;gap:8px;font:700 12.5px var(--bf);color:var(--mute)}
+.lvo select{flex:1;min-width:0;font:600 13px var(--bf);color:var(--ink);background:var(--nob);border:1.5px solid var(--cline);border-radius:10px;padding:7px 8px}
+.lvo .lvt{flex:none;font:800 12.5px/1 var(--bf);padding:9px 12px;border-radius:999px;border:1.5px solid var(--gold);background:none;color:var(--burt);cursor:pointer}
+.lhint{margin:0 0 10px;font:600 11.5px/1.5 var(--bf);color:var(--mute);text-align:center;flex:none}
+html.dark .lvo select{background:#262a33;color:#eee}
+html.dark .lvo .lvt{color:#e6c06a}
 footer{background:var(--bur);color:#fff;padding:22px 16px 24px;text-align:center;font-size:14px}
 footer .logo{color:var(--cream);height:34px;font-size:30px;margin:0 auto 8px;width:max-content}
 footer .tagf{display:block;font:500 13px var(--tf);color:var(--cream);direction:ltr;margin-bottom:6px;opacity:.9}
@@ -605,7 +613,7 @@ try{if(localStorage.getItem('oyka_theme')==='dark')document.documentElement.clas
 </script>
 <script>
 /* if this copy of the page is older than the published one, fetch the new one once */
-(function(V){try{fetch('/version.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{if(!j||!j.v||j.v===V)return;const k='oyka_rl_'+j.v;if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1');fetch(location.pathname,{cache:'reload'}).then(()=>location.reload(),()=>{})}).catch(()=>{})}catch(e){}})('202612161113');
+(function(V){try{fetch('/version.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{if(!j||!j.v||j.v===V)return;const k='oyka_rl_'+j.v;if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1');fetch(location.pathname,{cache:'reload'}).then(()=>location.reload(),()=>{})}).catch(()=>{})}catch(e){}})('202612161123');
 </script>
 </head>
 <body>
@@ -869,19 +877,44 @@ async function extract(url){const m=await pdfjs();const d=await m.getDocument({u
   if(!on)return;
   parts[parts.length-1].text.push(...ls.filter(l=>!SKIP.test(l)&&!/^\d{1,3}$/.test(l)&&!/explained summary/i.test(l)))});
  if(!parts.length)pages.forEach((ls,i)=>{const tx=ls.filter(l=>!SKIP.test(l)&&!/^\d{1,3}$/.test(l));if(tx.join('').length>20)parts.push({num:String(parts.length+1).padStart(2,'0'),en:'صفحة '+(i+1),ar:'',page:i+1,text:tx})});
- return parts.map(p=>({num:p.num,en:p.en,ar:p.ar,page:p.page,text:clean([p.en,...p.text].join(' . '))}))}
-/* split text into short pieces of one language, for the voices */
-function pieces(text){const out=[];let buf='',ar=null;
- const push=()=>{const t=buf.trim();if(t&&/[A-Za-z؀-ۿ]/.test(t))out.push({t,ar:!!ar});buf=''};
- for(const w of text.split(' ')){const a=AR.test(w)?true:/[A-Za-z]/.test(w)?false:null;
-  if(a!==null&&ar!==null&&a!==ar)push();if(a!==null)ar=a;buf+=w+' ';
-  if(buf.length>170&&/[.,;:!?،؛]$/.test(w))push();else if(buf.length>230)push()}
- push();return out}
-let VO={en:null,ar:null};
-function voices(){const v=SS?SS.getVoices():[];const pick=(re,pref)=>{const c=v.filter(x=>re.test(x.lang.replace('_','-')));return c.find(x=>pref.some(p=>x.lang.replace('_','-').toLowerCase()===p))||c.find(x=>x.localService)||c[0]||null};
- VO={en:pick(/^en/i,['en-us','en-gb']),ar:pick(/^ar/i,['ar-eg','ar-sa','ar-001'])};return v.length}
+ return parts.map(p=>({num:p.num,en:p.en,ar:p.ar,page:p.page,text:arText(p.ar,p.text)})).filter(p=>p.text)}
+/* the phone voice reads only the Egyptian Arabic explanation («بالمصري» lines) */
+const ARC=/[ء-ي]/g,LAT=/[A-Za-z]/g;
+const isAr=l=>{const a=(l.match(ARC)||[]).length,b=(l.match(LAT)||[]).length;return a>=4&&a>=b};
+function arText(title,lines){const out=[];let cur='';
+ const flush=()=>{const t=cur.trim();if(t)out.push(/[.!؟?:؛]$/.test(t)?t:t+'.');cur=''};
+ for(const l of lines){if(!isAr(l)){flush();continue}
+  const t=l.replace(/^[•▪●◆■►▸✓✔\-–]\s*/,'').replace(/^بالمصري\s*[:：]?\s*/,'');
+  if(/^بالمصري/.test(l)||/[.!؟?]$/.test(cur.trim()))flush();cur+=(cur?' ':'')+t}
+ flush();if(!out.length)return'';return speakAr([(title||'').replace(/\(\d\/\d\)/g,'').trim()].filter(Boolean).map(x=>x+'.').concat(out).join(' '))}
+const LN={A:'إيه',B:'بي',C:'سي',D:'دي',E:'إي',F:'إف',G:'جي',H:'إتش',I:'آي',J:'جيه',K:'كيه',L:'إل',M:'إم',N:'إن',O:'أو',P:'بي',Q:'كيو',R:'آر',S:'إس',T:'تي',U:'يو',V:'في',W:'دبليو',X:'إكس',Y:'واي',Z:'زد'};
+const ABR={HR:'معدل ضربات القلب',BP:'الضغط',SOB:'ضيق النفس',ROM:'مدى الحركة',ADL:'الأنشطة اليومية',ADLs:'الأنشطة اليومية',CR:'التأهيل القلبي',ICU:'العناية المركزة',ECG:'رسم القلب',ROM:'مدى الحركة',MI:'جلطة القلب',DB:'تنفس الحجاب الحاجز',PT:'العلاج الطبيعي'};
+const UN={h:'ساعة',hr:'ساعة',hrs:'ساعة',min:'دقيقة',mins:'دقيقة',sec:'ثانية',s:'ثانية',wk:'أسبوع',wks:'أسابيع',mo:'شهر',kg:'كيلو',cm:'سنتي',mm:'مللي',ml:'مللي',L:'لتر',bpm:'نبضة في الدقيقة',mmHg:'مللي زئبق',Hz:'هيرتز'};
+function speakAr(t){return t
+ .replace(/\(\d\)|\[\d+\]/g,'').replace(/\bMemorize\b/gi,'')
+ .replace(/(\d+(?:\.\d+)?)\s*[–—-]\s*(\d+(?:\.\d+)?)/g,'$1 لـ $2')
+ .replace(/(\d+)\s*\+/g,'$1 أو أكتر').replace(/(\d+(?:\.\d+)?)\s*%/g,'$1 في المية').replace(/(\d+)\s*\/\s*(\d+)/g,'$1 من $2')
+ .replace(/(\d)\s*(mmHg|bpm|hrs|hr|h|mins|min|sec|s|wks|wk|mo|kg|cm|mm|ml|L|Hz)\b/g,(z,d,u)=>d+' '+UN[u])
+ .replace(/≥/g,' على الأقل ').replace(/≤/g,' بالكتير ').replace(/>/g,' أكتر من ').replace(/</g,' أقل من ').replace(/=/g,' يساوي ').replace(/×/g,' في ')
+ .replace(/→|⇒|➜/g,' يعني ').replace(/↑/g,' زيادة ').replace(/↓/g,' نقص ').replace(/&/g,' و ').replace(/·|•|\|/g,'، ').replace(/\s\/\s|\//g,' أو ')
+ .replace(/[()[\]{}"“”«»]/g,'، ').replace(/[◆●▪■□►▸✓✔★☆─━│_*#]/g,' ')
+ .replace(/\b[A-Z]{2,5}s?\d*\b/g,w=>ABR[w]||w.replace(/s$/,'').replace(/[A-Z]/g,c=>LN[c]+' ').trim())
+ .replace(/\s*([،,.:؛])(\s*[،,.:؛])+/g,'$1').replace(/\s+([،,.:؛!؟])/g,'$1').replace(/^[،,.\s]+/,'').replace(/\s+/g,' ').trim()}
+/* whole sentences, joined up to ~200 characters, so the voice pauses only where a sentence ends */
+function pieces(text){const out=[];let buf='';
+ const sent=text.split(/(?<=[.!؟?:؛])\s+/);
+ for(let x of sent){while(x.length>220){let k=x.lastIndexOf('،',210);if(k<80)k=x.lastIndexOf(' ',210);if(k<1)k=210;if(buf){out.push(buf);buf=''}out.push(x.slice(0,k+1).trim());x=x.slice(k+1).trim()}
+  if(buf&&buf.length+x.length>200){out.push(buf);buf=''}buf+=(buf?' ':'')+x}
+ if(buf)out.push(buf);return out.filter(t=>/[ء-ي]/.test(t)).map(t=>({t,ar:true}))}
+let VO={ar:null},AV=[];
+const BADV=/\b(Albert|Bad News|Bahh|Bells|Boing|Bubbles|Cellos|Deranged|Good News|Hysterical|Jester|Junior|Kathy|Organ|Princess|Ralph|Superstar|Trinoids|Whisper|Wobble|Zarvox|Fred|Eddy|Flo|Grandma|Grandpa|Reed|Rocko|Sandy|Shelley)\b/i;
+const vq=v=>{const n=v.name+' '+v.voiceURI;return /premium/i.test(n)?3:/enhanced|neural|natural|wavenet|online/i.test(n)?2:/google|microsoft|samsung/i.test(n)?1:0};
+const vscore=v=>{const l=v.lang.replace('_','-').toLowerCase();return vq(v)*40+(l==='ar-eg'?12:l==='ar-sa'?8:l==='ar-001'?6:0)+(v.default?3:0)-(BADV.test(v.name)?200:0)};
+const vlabel=v=>v.name.replace(/\s*\((enhanced|premium)\)/i,'')+(vq(v)===3?' (أحسن جودة)':vq(v)===2?' (جودة عالية)':'')+' · '+v.lang.replace('_','-');
+function voices(){const v=SS?SS.getVoices():[];AV=v.filter(x=>/^ar/i.test(x.lang)).sort((a,b)=>vscore(b)-vscore(a));
+ const want=lsg('oyka_ls_voice');VO={ar:AV.find(x=>x.voiceURI===want)||AV[0]||null};return v.length}
 if(SS){voices();SS.addEventListener?SS.addEventListener('voiceschanged',()=>{voices();if(P&&P.mode==='tts')paint()}):SS.onvoiceschanged=voices}
-const CPS=13.5;
+const CPS=12;
 let wake=null;const keepOn=on=>{try{if(on&&!wake&&navigator.wakeLock)navigator.wakeLock.request('screen').then(w=>{wake=w;w.addEventListener('release',()=>{wake=null})}).catch(()=>{});else if(!on&&wake){wake.release();wake=null}}catch(e){}};
 const SPK='<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3 9v6h4l5 4V5L7 9H3zm13.5 3a4.5 4.5 0 0 0-2.5-4v8a4.5 4.5 0 0 0 2.5-4zM14 3.2v2.1a7 7 0 0 1 0 13.4v2.1a9 9 0 0 0 0-17.6z"/></svg>';
 const I_PLAY='<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M8 5v14l11-7z"/></svg>',I_PAUSE='<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg>';
@@ -918,10 +951,12 @@ function build(){const p=P,el=p.el;const many=p.parts.length>1;
  <div class="lbar" role="slider" tabindex="0" aria-label="مكانك في الملف" aria-valuemin="0" aria-valuemax="100">${many?p.parts.slice(1).map(pt=>`<s style="left:${(frac(pt)*100).toFixed(2)}%"></s>`).join(''):''}<u></u><em></em></div><div class="ltm"><span class="la"></span><span class="lb"></span></div>
  <div class="lctl"><button type="button" class="lsk" data-d="-15" aria-label="ارجع 15 ثانية">${I_BK}<small>15</small></button><button type="button" class="lpp" aria-label="شغّل">${I_PLAY}</button><button type="button" class="lsk" data-d="15" aria-label="قدّم 15 ثانية">${I_FW}<small>15</small></button></div>
  <div class="lspd">${[1,1.5,2].map(r=>`<button type="button" data-r="${r}" aria-pressed="${r===p.rate}">${r}x</button>`).join('')}</div>
+ ${p.mode==='tts'?`<div class="lvo" hidden><label><span>الصوت</span><select aria-label="اختار الصوت"></select></label><button type="button" class="lvt">جرّب</button></div><p class="lhint">بيقرا الشرح المصري بس، بصوت الموبايل</p>`:''}
  ${many?`<h4>أجزاء الملف</h4><ol class="lpt">${p.parts.map((pt,k)=>`<li><button type="button" data-k="${k}"><span class="n">${esc(pt.num)}</span><span class="t"><b>${esc(pt.en)}</b>${pt.ar?`<small>${esc(pt.ar)}</small>`:''}</span><span class="d">${fmt(dur(pt))}</span></button></li>`).join('')}</ol>`:''}`;
  el.querySelector('.lpp').onclick=toggle;
  el.querySelectorAll('.lsk').forEach(b=>b.onclick=()=>skip(+b.dataset.d));
  el.querySelectorAll('.lspd button').forEach(b=>b.onclick=()=>setRate(+b.dataset.r));
+ const vs=el.querySelector('.lvo select');if(vs){vs.onchange=()=>{const v=AV.find(x=>x.voiceURI===vs.value);if(!v)return;VO.ar=v;lss('oyka_ls_voice',v.voiceURI);if(p.playing){SS.cancel();say()}else preview()};el.querySelector('.lvt').onclick=preview}
  el.querySelectorAll('.lpt button').forEach(b=>b.onclick=()=>jump(+b.dataset.k));
  const bar=el.querySelector('.lbar');bar.onclick=e=>{const r=bar.getBoundingClientRect();seekFrac(Math.min(1,Math.max(0,(e.clientX-r.left)/r.width)))};
  bar.onkeydown=e=>{if(e.key==='ArrowRight'||e.key==='ArrowUp'){skip(15);e.preventDefault()}else if(e.key==='ArrowLeft'||e.key==='ArrowDown'){skip(-15);e.preventDefault()}};
@@ -931,7 +966,10 @@ const dur=pt=>P.mode==='rec'?(pt.t1-pt.t0):(pt.c1-pt.c0)/CPS;
 function paint(){const p=P;if(!p)return;const s=p.el.querySelector('.src');
  if(p.mode==='rec'){s.textContent='تسجيل الفريق 🎙';s.className='src tm'}else{s.textContent='صوت الموبايل';s.className='src'}
  const no=p.el.querySelector('.lno');if(no&&p.mode==='tts'){const needAr=p.segs&&p.segs.some(x=>x.ar);
-  no.hidden=!(needAr&&!VO.ar&&SS.getVoices().length);no.textContent='موبايلك مفيهوش صوت عربي، فهيقرا الإنجليزي بس. تقدر تنزّل صوت عربي من إعدادات الموبايل (تحويل النص لكلام).'}}
+  no.hidden=!(needAr&&!VO.ar&&SS.getVoices().length);no.textContent='موبايلك مفيهوش صوت عربي. على الآيفون: الإعدادات ← تسهيلات الاستخدام ← المحتوى المنطوق ← الأصوات ← العربية، ونزّل صوت. على أندرويد: إعدادات تحويل النص لكلام ← ضيف العربي.'}
+ const sel=p.el.querySelector('.lvo select');if(sel&&p.mode==='tts'){const row=p.el.querySelector('.lvo');row.hidden=!AV.length;
+  const key=AV.map(v=>v.voiceURI).join('|');if(sel.dataset.k!==key){sel.dataset.k=key;sel.innerHTML=AV.map(v=>`<option value="${esc(v.voiceURI)}">${esc(vlabel(v))}</option>`).join('')}
+  if(VO.ar)sel.value=VO.ar.voiceURI}}
 function curK(){const p=P;if(p.mode==='rec'){const t=p.au.currentTime;let k=0;p.parts.forEach((pt,j)=>{if(t>=pt.t0)k=j});return k}return p.segs[p.i]?p.segs[p.i].k:0}
 function upd(){const p=P;if(!p||!p.parts)return;const el=p.el;const k=curK(),pt=p.parts[k];
  let pos,tot;if(p.mode==='rec'){pos=p.au.currentTime;tot=p.au.duration||0}else{pos=p.cur/CPS;tot=p.total/CPS}
@@ -945,14 +983,19 @@ function upd(){const p=P;if(!p||!p.parts)return;const el=p.el;const k=curK(),pt=
  if(p.lastK!==k){p.lastK=k;const li=el.querySelector('.lpt li.on');if(li&&!el.classList.contains('min')){const ol=li.parentElement;ol.scrollTop=li.offsetTop-ol.offsetTop-ol.clientHeight/2+li.offsetHeight/2}
   if(pt.page){const vw=$q('.vw');if(vw&&vw.dataset.url===p.url){const pg=vw.querySelector(`.vw-pg[data-n="${pt.page}"]`),sc=vw.querySelector('.vw-sc');if(pg&&sc&&p.playing)sc.scrollTop=pg.offsetTop-6}}}
  try{if(navigator.mediaSession){navigator.mediaSession.playbackState=p.playing?'playing':'paused'}}catch(e){}}
+function utt(t){const u=new SpeechSynthesisUtterance(t);const v=VO.ar;if(v)u.voice=v;u.lang=v?v.lang:'ar-EG';u.rate=P?P.rate:1;u.pitch=1;return u}
+function preview(){const p=P;if(!p||!SS)return;if(p.playing){p.playing=false;p.tok++;keepOn(false);upd()}SS.cancel();try{SS.speak(utt('أهلًا، ده صوتي وأنا بشرحلك الملف بالمصري.'))}catch(e){}}
+/* two sentences are queued at a time so there's no gap between them */
 function say(){const p=P;if(!p||!p.playing)return;const tok=++p.tok;
- while(p.i<p.segs.length&&p.segs[p.i].ar&&!VO.ar&&SS.getVoices().length)p.i++;
- if(p.i>=p.segs.length){p.playing=false;p.i=0;p.cur=0;lss('oyka_ls_'+p.url,'0');keepOn(false);upd();return}
- const s=p.segs[p.i];p.cur=s.c;lss('oyka_ls_'+p.url,String(p.i));upd();
- const u=new SpeechSynthesisUtterance(s.t);const v=s.ar?VO.ar:VO.en;if(v)u.voice=v;u.lang=v?v.lang:(s.ar?'ar-EG':'en-US');u.rate=p.rate;
- u.onboundary=e=>{if(tok===p.tok&&e.charIndex>=0){p.cur=s.c+e.charIndex;upd()}};
- const next=()=>{if(tok!==p.tok||P!==p)return;p.i++;say()};u.onend=next;u.onerror=e=>{if(tok!==p.tok)return;if(e.error==='interrupted'||e.error==='canceled')return;next()};
- try{SS.speak(u)}catch(e){next()}}
+ if(!VO.ar&&SS.getVoices().length){p.playing=false;keepOn(false);paint();upd();return}
+ if(p.i>=p.segs.length){p.i=0}
+ let q=p.i;const put=i=>{const s=p.segs[i];if(!s)return;q=i;const u=utt(s.t);
+  u.onstart=()=>{if(tok!==p.tok||P!==p)return;p.i=i;p.cur=s.c;lss('oyka_ls_'+p.url,String(i));upd()};
+  u.onboundary=e=>{if(tok===p.tok&&p.i===i&&e.charIndex>=0){p.cur=s.c+e.charIndex;upd()}};
+  const done=()=>{if(tok!==p.tok||P!==p)return;if(i>=p.segs.length-1){p.playing=false;p.i=0;p.cur=0;lss('oyka_ls_'+p.url,'0');keepOn(false);upd();return}p.i=i+1;if(q<i+2&&q+1<p.segs.length)put(q+1)};
+  u.onend=done;u.onerror=e=>{if(tok!==p.tok)return;if(e.error==='interrupted'||e.error==='canceled')return;done()};
+  try{SS.speak(u)}catch(e){done()}};
+ const s0=p.segs[p.i];p.cur=s0.c;upd();put(p.i);if(p.i+1<p.segs.length)put(p.i+1)}
 function toggle(){const p=P;if(!p||!p.parts)return;
  if(p.mode==='rec'){if(p.au.paused){p.au.play().catch(()=>{});p.playing=true;keepOn(true)}else{p.au.pause();p.playing=false;keepOn(false)}upd();return}
  if(p.playing){p.playing=false;p.tok++;SS.cancel();keepOn(false);upd()}else{p.playing=true;keepOn(true);SS.cancel();say()}}
@@ -1393,7 +1436,7 @@ async function open(url,title){if(cur)close();
    let ti=toks.findIndex(q=>ci>=q.o&&ci<q.o+q.t.length);
    if(ti<0){let dd=1e9;toks.forEach((q,j)=>{const a=X(q.o),b=X(q.o+q.t.length),d=px<a?a-px:px>b?px-b:0;if(d<dd){dd=d;ti=j}});if(dd>fh*.4)return}
    if(!/[A-Za-z]/.test(toks[ti].t))return;
-   const G=await (tap.g||(tap.g=fetch('/glossary.json?v=202612161113').then(x=>x.json()).catch(()=>{tap.g=null;return{}})));if(cur!==c||s.clientWidth!==W0)return;
+   const G=await (tap.g||(tap.g=fetch('/glossary.json?v=202612161123').then(x=>x.json()).catch(()=>{tap.g=null;return{}})));if(cur!==c||s.clientWidth!==W0)return;
    const nm=t=>t.toLowerCase().replace(/[’']s$/,'').replace(/^[-']+|[-']+$/g,''),forms=t=>{const f=[t];if(/ies$/.test(t))f.push(t.slice(0,-3)+'y');if(/es$/.test(t))f.push(t.slice(0,-2));if(/s$/.test(t)&&!/ss$/.test(t))f.push(t.slice(0,-1));if(/ing$/.test(t))f.push(t.slice(0,-3),t.slice(0,-3)+'e');if(/ed$/.test(t))f.push(t.slice(0,-2),t.slice(0,-1));return f};
    let hit=null,a=ti,b=ti;
    for(const[i,j]of[[ti-2,ti],[ti-1,ti+1],[ti,ti+2],[ti-1,ti],[ti,ti+1],[ti,ti]]){if(i<0||j>=toks.length)continue;const ws=toks.slice(i,j+1).map(q=>nm(q.t)),last=ws.pop();
