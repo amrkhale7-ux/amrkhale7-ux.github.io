@@ -180,6 +180,38 @@ html.dark .tbx{background:#8fd6a014;border-color:#8fd6a055}html.dark .tbx strong
 .pf .tch .bars i{display:block;width:100%;max-width:34px;border-radius:6px 6px 2px 2px;background:var(--cline)}.pf .tch .bars div:last-child i{background:var(--bur)}
 .pf .tch .bars span{font:700 10.5px var(--tf);color:var(--mute);margin-top:3px}.pf .tch .bars div:last-child span{color:var(--burt)}
 .pf .tch p{margin:4px 0 0;font:700 12.5px var(--bf);color:#2f7a3e}.pf .tch p.sl{color:#9a6f1c}html.dark .pf .tch p{color:#8fd6a0}html.dark .pf .tch p.sl{color:#e6c06a}
+.pf .lead{margin:-2px 0 8px;font:600 12.5px/1.6 var(--bf);color:var(--mute);text-align:start}
+.wk2{display:flex;align-items:center;gap:10px;background:var(--w);border:1px solid var(--cline);border-radius:12px;padding:9px 10px;margin-bottom:7px;text-align:start}
+.wk2 .sc{flex:none;width:50px;height:48px;border-radius:10px;display:grid;place-items:center;direction:ltr;font:800 14px/1 var(--tf);color:var(--noc);background:var(--nob)}
+.wk2 .sc.mid{color:#9a6f1c;background:#f6ecd4}
+.wk2 .t{flex:1;min-width:0}
+.wk2 .t b{display:block;font:700 13.5px/1.4 var(--tf);color:var(--navy);overflow-wrap:anywhere}
+.wk2 .t small{display:block;font:600 11.5px/1.5 var(--bf);color:var(--mute)}
+.pf .rv{flex:none;border:0;border-radius:999px;background:var(--bur);color:#fff;font:700 13px/1 var(--bf);padding:9px 14px;cursor:pointer}
+.pf .rv.al{background:transparent;color:var(--burt);border:1.5px solid var(--bur)}
+.bkb{display:flex;align-items:center;justify-content:space-between;gap:10px;background:var(--nob);border-radius:12px;padding:10px 12px;margin:2px 0 4px;text-align:start}
+.bkb span{font:700 13px/1.5 var(--bf);color:var(--noc)}
+.pf .gr{background:var(--w);border:1px solid var(--cline);border-radius:12px;padding:10px 12px;margin-bottom:8px;text-align:start}
+.pf .gr b{font:700 13.5px var(--tf);color:var(--navy)}
+.pf .gr svg{display:block;width:100%;height:auto;margin:6px 0 2px;direction:ltr}
+.pf .gr svg .v{font:800 12px var(--tf);fill:var(--burt)}
+.pf .gr svg .l{font:700 10.5px var(--bf);fill:var(--mute)}
+.pf .gr p{margin:2px 0 0;font:700 12.5px var(--bf);color:#2f7a3e}
+.pf .gr p.s4f{color:#9a6f1c}
+.mvb{display:flex;gap:8px;flex-wrap:wrap}
+.mvb>.rv{flex:1}
+.mvb .mv{flex:1 1 100%;background:var(--w);border:1px solid var(--cline);border-radius:14px;padding:12px;text-align:center}
+.mv .st{display:flex;align-items:center;gap:8px;font:800 13.5px/1.5 var(--bf);color:var(--navy);margin-bottom:8px;text-align:start}
+.mv .st em{flex:none;font-style:normal;width:24px;height:24px;border-radius:50%;background:var(--gold);color:#fff;display:grid;place-items:center;font:800 13px var(--tf)}
+.mv .st.ok2{justify-content:center;color:var(--okc)}
+.mv .code{direction:ltr;text-align:center;letter-spacing:4px;font:800 28px/1 var(--tf);color:var(--burt);background:var(--bg);border:2px dashed var(--gold);border-radius:12px;padding:14px 0;margin:4px 0 10px;user-select:all}
+.mv .inp{display:block;box-sizing:border-box;width:100%;text-align:center;letter-spacing:3px;font:700 20px/1 var(--tf);color:var(--navy);background:var(--bg);border:1.5px solid var(--cline);border-radius:12px;padding:12px 0;margin:4px 0 10px;text-transform:uppercase}
+.mv .rv{width:100%;padding:12px}
+.mv small{display:block;font:600 11.5px/1.6 var(--bf);color:var(--mute);margin-top:8px}
+.pf .mvs{flex:1 1 100%;margin:4px 0 8px;font:600 13px/1.6 var(--bf);color:var(--mute)}
+.pf .mvs.er{color:var(--noc)}
+html.dark .wk2 .sc.mid{color:#e6c06a;background:#e6c06a1f}html.dark .pf .gr p{color:#8fd6a0}html.dark .pf .gr p.s4f{color:#e6c06a}html.dark .pf .rv.al{color:#ec9ab0;border-color:#ec9ab0}
+
 .sndw{text-align:center}
 .snd{display:inline-flex;align-items:center;gap:5px;margin:2px auto 8px;border:1.5px solid var(--cline);background:var(--w);color:var(--navy);border-radius:999px;padding:3px 10px;font:700 12px var(--bf);cursor:pointer}
 .snd svg{width:16px;height:16px;color:var(--burt)}.snd.off{color:var(--mute)}.snd.off svg{color:var(--mute)}
@@ -511,7 +543,7 @@ try{if(localStorage.getItem('oyka_theme')==='dark')document.documentElement.clas
 </script>
 <script>
 /* if this copy of the page is older than the published one, fetch the new one once */
-(function(V){try{fetch('/version.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{if(!j||!j.v||j.v===V)return;const k='oyka_rl_'+j.v;if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1');fetch(location.pathname,{cache:'reload'}).then(()=>location.reload(),()=>{})}).catch(()=>{})}catch(e){}})('202612160948');
+(function(V){try{fetch('/version.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{if(!j||!j.v||j.v===V)return;const k='oyka_rl_'+j.v;if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1');fetch(location.pathname,{cache:'reload'}).then(()=>location.reload(),()=>{})}).catch(()=>{})}catch(e){}})('202612161002');
 </script>
 </head>
 <body>
@@ -777,7 +809,9 @@ const UPI='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-wid
 const DNI='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 4v12M7 11l5 5 5-5M5 20h14"/></svg>';
 const CKI='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M7.5 12.5l3 3 6-6"/></svg>';
 const EXI='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 7v6M12 16.5v.5"/></svg>';
-const pdfReady=()=>PDFOK!==null?Promise.resolve(PDFOK):call({action:'ping'}).then(j=>PDFOK=!!(j&&j.pdf)).catch(()=>false);
+let PING=null;const ping=()=>PING||(PING=call({action:'ping'}).catch(()=>({})));
+const pdfReady=()=>PDFOK!==null?Promise.resolve(PDFOK):ping().then(j=>PDFOK=!!(j&&j.pdf));
+window.oykaApi={sync:()=>ping().then(j=>!!(j&&j.sync)),get:call,push:data=>fetch(API,{method:'POST',body:JSON.stringify({action:'push',data,device:dev})}).then(r=>r.json())};
 function paintTools(){const t=document.getElementById('tools');if(!t)return;t.hidden=!document.getElementById('home')||/^#s\d/.test(location.hash);
  if(!t.hidden&&!t.innerHTML){t.innerHTML=`<h3>أدوات</h3><button type="button" class="p2c"><span class="ii">${PPI}<span class="ar">←</span>${PDI}</span><span class="tx"><b>حوّل الباور بوينت لـ PDF</b><small>ارفع الملف ونزّله PDF جاهز</small></span><span class="go">افتح</span></button>`;t.querySelector('.p2c').onclick=openPdf}}
 window.oykaTools=paintTools;paintTools();
@@ -973,15 +1007,64 @@ function openProfile(){const nm=me(),secs=window.oykaSecs||[],T={};
   return `<div class="tch"><b>${esc(T[x.f]||String(x.f).split('/').pop().replace(/_oyka\.pdf$/,'').replace(/_/g,' '))}</b><div class="bars">${x.a.map(y=>`<div><i style="height:${Math.max(6,Math.round(y.s*62/mx))}px"></i><span>${cl(y.s)}</span></div>`).join('')}</div><p${x.a.length>1&&a1>a0?' class="sl"':''}>${x.a.length<2?'حله تاني عشان تشوف بقيت أسرع ولا لأ':a1<a0?'بقيت أسرع بـ'+dur(a0-a1)+' من أول مرة':a1===a0?'نفس وقت أول مرة':'أول مرة كانت أسرع بـ'+dur(a1-a0)}</p></div>`}).join(''):'';
  const dd=n=>n===1?'يوم واحد':n===2?'يومين':n<=10?n+' أيام':n+' يوم';
  const t=f=>esc(T[f]||String(f).split('/').pop().replace(/_oyka\.pdf$/,'').replace(/_/g,' '));
- sheet(`<div class="nm qs pf" role="dialog" aria-modal="true" aria-label="ملفي"><button class="x" type="button" aria-label="قفل">×</button>
+ const qn=n=>n===1?'سؤال واحد':n===2?'سؤالين':n<=10?n+' أسئلة':n+' سؤال',dg=n=>n===1?'درجة واحدة':n===2?'درجتين':n<=10?n+' درجات':n+' درجة';
+ const wk=sc.filter(x=>x.l[0]<x.l[1]).sort((p,q)=>p.l[0]/p.l[1]-q.l[0]/q.l[1]).slice(0,3);
+ const bkf=Object.keys(bank).filter(f=>QI[f]&&(bank[f]||[]).length),bkn=bkf.reduce((a,f)=>a+bank[f].length,0);
+ const wsec=wk.length||bkn?`<h3>نقط ضعفك</h3>${wk.length?`<p class="lead">${wk.length===1?'ده الملف اللي درجتك فيه أقل، راجعه قبل الفاينال.':`دي أقل ${wk.length===2?'ملفين':'3 ملفات'} في درجاتك، راجعهم قبل الفاينال.`}</p>`:''}${wk.map(x=>{const m=(bank[x.f]||[]).length;return `<div class="wk2"><span class="sc${x.l[0]/x.l[1]>=.6?' mid':''}">${x.l[0]}/${x.l[1]}</span><span class="t"><b>${t(x.f)}</b><small>${m?qn(m)+' في بنك الغلطات':'آخر مرة حليته'}</small></span><button type="button" class="rv" data-rv="${esc(x.f)}">راجعه</button></div>`}).join('')}${bkn?`<div class="bkb"><span>بنك الغلطات فيه ${qn(bkn)}${bkf.length>1?' من '+(bkf.length===2?'ملفين':bkf.length+' ملفات'):''}</span><button type="button" class="rv" data-bk="1">حلهم</button></div>`:''}`:'';
+ const ORD=['أول','تاني','تالت','رابع','خامس','سادس','سابع','تامن','تاسع','عاشر','حداشر','اتناشر'];
+ const trl=Object.keys(QI).filter(f=>QI[f].mcq).map(f=>{const all=times(f).filter(y=>y.n>0);return {f,all:all.length,a:all.slice(-5)}}).filter(x=>x.a.length);const tr1=trl.length;trl.splice(0,trl.length,...trl.filter(x=>x.a.length>1).sort((p,q)=>q.a[q.a.length-1].d-p.a[p.a.length-1].d).slice(0,4));
+ const chart=x=>{const a=x.a,N=a.length,W=320,H=100,px=26,py=16,X=i=>px+(W-2*px)*(N===1?.5:i/(N-1)),Y=y=>H-py-(H-2*py)*y.k/y.n,d=a.map((y,i)=>(i?'L':'M')+X(i).toFixed(1)+' '+Y(y).toFixed(1)).join(' ');
+  return `<svg viewBox="0 0 ${W} ${H+14}" aria-hidden="true"><line x1="${px}" x2="${W-px}" y1="${H-py}" y2="${H-py}" stroke="var(--cline)" stroke-width="1.5"/><line x1="${px}" x2="${W-px}" y1="${py}" y2="${py}" stroke="var(--cline)" stroke-dasharray="4 4"/>${N>1?`<path d="${d}" fill="none" stroke="var(--bur)" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>`:''}${a.map((y,i)=>`<circle cx="${X(i)}" cy="${Y(y)}" r="${i===N-1?6:4.5}" fill="${i===N-1?'var(--bur)':'var(--w)'}" stroke="var(--bur)" stroke-width="2.5"/><text x="${X(i)}" y="${Y(y)-10}" text-anchor="middle" class="v">${y.k}</text><text x="${X(i)}" y="${H+10}" text-anchor="middle" class="l">${i===N-1&&N>1?'آخر مرة':(ORD[x.all-N+i]||'')+' مرة'}</text>`).join('')}</svg>`};
+ const trsec=!trl.length?(tr1?'<h3>درجاتك بتتحسن إزاي</h3><p class="lead">حل أي امتحان مرة تانية، وهتشوف هنا درجتك في كل مرة.</p>':''):'<h3>درجاتك بتتحسن إزاي</h3><p class="lead">كل نقطة مرة حليت فيها امتحان الملف.</p>'+trl.map(x=>{const a=x.a,f0=a[0],f1=a[a.length-1],df=Math.round(f1.k*f0.n/f1.n)-f0.k,fr=x.all>a.length?' في آخر '+a.length+' مرات':' من أول مرة';
+  return `<div class="gr"><b>${t(x.f)}</b>${chart(x)}<p${a.length<2||df<=0?' class="s4f"':''}>${a.length<2?'حله تاني عشان تشوف اتحسنت ولا لأ':df>0?'زودت '+dg(df)+fr:df<0?'نقصت '+dg(-df)+fr+'، راجعه وحله تاني':'نفس الدرجة'+fr}</p></div>`}).join('');
+ const [pd,pclose]=sheet(`<div class="nm qs pf" role="dialog" aria-modal="true" aria-label="ملفي"><button class="x" type="button" aria-label="قفل">×</button>
  <div class="av">${esc((nm.trim()[0]||'؟'))}</div><h2>${esc(nm||'ملفك')}</h2><p class="sub">ده ملفك في oyka، محفوظ على الجهاز ده</p>
  <div class="g"><div><b>${dn}<span> / ${all}</span></b><small>ملفات خلصتها</small></div>
  <div><b>${top?top.b[0]+'/'+top.b[1]:'–'}</b><small>أحسن درجة MCQ</small><em>${top?t(top.f):'لسه ما حليتش امتحان'}</em></div>
  <div><b>${sn}</b><small>${sn===1?'يوم مذاكرة':sn===2?'يومين ورا بعض':'أيام ورا بعض'}</small><em>${sb>1?'أطول سلسلة '+dd(sb):'افتح ملف كل يوم'}</em></div>
  <div><b>${sc.length}</b><small>امتحانات حليتها</small><em>${tests?'من '+tests:''}</em></div></div>
- ${rows?`<h3>المواد</h3>${rows}`:''}${soon?`<p class="nt" style="margin-top:4px">${soon===1?'فيه مادة':soon===2?'فيه مادتين':'فيه '+soon+' مواد'} ملفاتها لسه جاية</p>`:''}
- ${tsec}${sc.length?`<h3>درجاتك في MCQ</h3><ul class="ls">${sc.map(x=>`<li><span>${t(x.f)}${x.b[0]!==x.l[0]?`<small>آخر مرة ${x.l[0]}/${x.l[1]}</small>`:''}</span><b>${x.b[0]}/${x.b[1]}</b></li>`).join('')}</ul>`:''}
- <p class="nt">الأرقام دي بتتحسب من اللي عملته على الجهاز ده بس، ومحدش غيرك بيشوفها.</p></div>`)}
+ ${wsec}${rows?`<h3>المواد</h3>${rows}`:''}${soon?`<p class="nt" style="margin-top:4px">${soon===1?'فيه مادة':soon===2?'فيه مادتين':'فيه '+soon+' مواد'} ملفاتها لسه جاية</p>`:''}
+ ${trsec}${tsec}${sc.length?`<h3>درجاتك في MCQ</h3><ul class="ls">${sc.map(x=>`<li><span>${t(x.f)}${x.b[0]!==x.l[0]?`<small>آخر مرة ${x.l[0]}/${x.l[1]}</small>`:''}</span><b>${x.b[0]}/${x.b[1]}</b></li>`).join('')}</ul>`:''}
+ <h3>انقل تقدمك لجهاز تاني</h3><p class="lead">درجاتك والملفات اللي خلصتها وبنك الغلطات محفوظين على الجهاز ده بس. تقدر تنقلهم لجهاز تاني بكود.</p><div class="mvb"><button type="button" class="rv al" data-mv="get">خد كود</button><button type="button" class="rv al" data-mv="put">عندي كود</button></div>
+ <p class="nt">الأرقام دي بتتحسب من اللي عملته على الجهاز ده بس، ومحدش غيرك بيشوفها.</p></div>`);
+ pd.addEventListener('click',e=>{const r=e.target.closest('[data-rv]'),k=e.target.closest('[data-bk]'),m=e.target.closest('[data-mv]');
+  if(r){const f=r.dataset.rv;pclose();(bank[f]||[]).length?bankRun([f],t):openMcq(f,T[f]||t(f))}
+  else if(k){pclose();bankRun(bkf,t)}
+  else if(m)moveUi(pd.querySelector('.mvb'),m.dataset.mv)})}
+function bankRun(fs,t){const from={};fs.forEach(f=>from[f]=t(f));
+ const get=()=>Promise.all(fs.filter(f=>(bank[f]||[]).length).map(f=>load(f).then(d=>{const s=new Set(bank[f]||[]);return items(f,d).filter(q=>s.has(q.j))}))).then(a=>a.flat());
+ runMcq('بنك الغلطات','الأسئلة اللي غلطت فيها',get,{from,reload:true,again:'حل الباقي',empty:'بنك الغلطات فاضي دلوقتي.',bankLeft:()=>fs.reduce((s,f)=>s+(bank[f]||[]).length,0)})}
+/* move progress to another device with a one-hour code */
+const MVK=/^oyka_(done|streak|wrong|mcq_|mcqb_|mcqt_|pg_)/;
+function progData(){const o={};try{for(let i=0;i<localStorage.length;i++){const k=localStorage.key(i);if(MVK.test(k))o[k]=localStorage.getItem(k)}}catch(e){}return o}
+const jp=(v,d)=>{try{const x=JSON.parse(v);return x==null?d:x}catch(e){return d}};
+function mergeProg(o){let nd=0,nt=0,nw=0;
+ for(const [k,v] of Object.entries(o)){if(!MVK.test(k)||typeof v!=='string')continue;const cur=ls.get(k);
+  if(k==='oyka_done'){const a=new Set(jp(cur,[])),b=jp(v,[]);if(Array.isArray(b))b.forEach(x=>{if(!a.has(x)){a.add(x);nd++}});ls.set(k,JSON.stringify([...a]))}
+  else if(k==='oyka_wrong'){const a=jp(cur,{}),b=jp(v,{});for(const f in b){if(!Array.isArray(b[f]))continue;const s=new Set(a[f]||[]);b[f].forEach(j=>{if(!s.has(j)){s.add(j);nw++}});a[f]=[...s].sort((x,y)=>x-y)}ls.set(k,JSON.stringify(a))}
+  else if(k==='oyka_streak'){const a=jp(cur,{d:[],b:0}),b=jp(v,{d:[],b:0});ls.set(k,JSON.stringify({d:[...new Set([...(a.d||[]),...(b.d||[])])].sort(),b:Math.max(+a.b||0,+b.b||0)}))}
+  else if(k.startsWith('oyka_mcqt_')){const a=jp(cur,[]),b=jp(v,[]),seen=new Set(a.map(x=>x&&x.d));if(Array.isArray(b))b.forEach(x=>{if(x&&!seen.has(x.d)){a.push(x);seen.add(x.d)}});a.sort((x,y)=>x.d-y.d);ls.set(k,JSON.stringify(a.slice(-12)))}
+  else if(k.startsWith('oyka_mcqb_')){const a=frac(cur),b=frac(v);if(b&&(!a||b[0]/b[1]>a[0]/a[1]))ls.set(k,v)}
+  else if(k.startsWith('oyka_mcq_')){if(!cur){ls.set(k,v);nt++}}
+  else if(!cur)ls.set(k,v)}
+ return [nd,nt,nw]}
+function moveUi(box,mode){box.innerHTML='<p class="mvs">ثانية واحدة…</p>';const A=window.oykaApi;
+ const fail=m=>{box.innerHTML=`<p class="mvs er">${m}</p><button type="button" class="rv al" data-mv="${mode}">جرّب تاني</button>`};
+ (A?A.sync():Promise.resolve(false)).then(ok=>{if(!ok){box.innerHTML='<p class="mvs">نقل التقدم هيشتغل قريب.</p>';return}
+  if(mode==='get'){const o=progData();if(!Object.keys(o).length){box.innerHTML='<p class="mvs">لسه مفيش تقدم على الجهاز ده تنقله.</p>';return}
+   A.push(JSON.stringify(o)).then(j=>{if(!j||!j.ok||!j.code)return fail(j&&j.error==='slow down'?'خدت أكواد كتير الساعة دي، استنى شوية.':j&&j.error==='too big'?'التقدم ده أكبر من إنه يتنقل بكود.':'الكود مطلعش، جرّب تاني.');
+    box.innerHTML=`<div class="mv"><div class="st"><em>1</em>دخّل الكود ده على الجهاز التاني</div><div class="code">${esc(j.code)}</div><button type="button" class="rv cpy">انسخ الكود</button><small>الكود ده شغال لمدة ساعة ولمرة واحدة. على الجهاز التاني افتح «ملفي» واختار «عندي كود».</small></div>`;
+    box.querySelector('.cpy').onclick=e=>{try{navigator.clipboard.writeText(j.code).then(()=>e.target.textContent='اتنسخ')}catch(x){}}},()=>fail('مفيش نت، جرّب تاني.'))}
+  else{box.innerHTML=`<div class="mv"><div class="st"><em>2</em>اكتب الكود اللي طلعلك على الجهاز التاني</div><input class="inp" maxlength="9" dir="ltr" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="K7M-294" aria-label="الكود"><button type="button" class="rv go2">انقل تقدمي</button><p class="mvs er" hidden></p><small>درجاتك والملفات اللي خلصتها هنا مش هتتمسح، التقدم الجديد بيتضاف عليها.</small></div>`;
+   const inp=box.querySelector('.inp'),er=box.querySelector('.er'),go=box.querySelector('.go2');inp.focus();
+   const run=()=>{const c=inp.value.toUpperCase().replace(/[^A-Z0-9]/g,'');if(c.length!==6){er.hidden=false;er.textContent='الكود 6 حروف وأرقام زي K7M-294';return}
+    go.disabled=true;er.hidden=true;A.get({action:'pull',code:c,device:ls.get('oyka_dev')||''}).then(j=>{go.disabled=false;
+     if(!j||!j.ok||!j.data){er.hidden=false;er.textContent=j&&j.error==='slow down'?'جرّبت كتير الساعة دي، استنى شوية.':'الكود ده غلط أو خلص وقته. خد كود جديد من الجهاز التاني.';return}
+     let o;try{o=JSON.parse(j.data)}catch(x){o=null}if(!o){er.hidden=false;er.textContent='الكود مش راضي يتنقل، خد كود جديد.';return}
+     const [nd,nt,nw]=mergeProg(o),parts=[];if(nd)parts.push(nd===1?'ملف خلصته':nd===2?'ملفين خلصتهم':nd+' ملفات خلصتها');if(nt)parts.push(nt===1?'امتحان':nt===2?'امتحانين':nt+' امتحانات');if(nw)parts.push(qn(nw)+' في بنك الغلطات');
+     box.innerHTML=`<div class="mv"><div class="st ok2">اتنقل تقدمك</div><p class="mvs">${parts.length?'اتضاف: '+parts.join('، ')+'.':'التقدم اللي في الكود كان موجود هنا أصلاً.'}</p><button type="button" class="rv rl">تمام</button></div>`;box.querySelector('.rl').onclick=()=>location.reload()},()=>{go.disabled=false;er.hidden=false;er.textContent='مفيش نت، جرّب تاني.'})};
+   go.onclick=run;inp.onkeydown=e=>{if(e.key==='Enter')run()}}})}
+const qn=n=>n===1?'سؤال واحد':n===2?'سؤالين':n<=10?n+' أسئلة':n+' سؤال';
 document.addEventListener('click',e=>{if(!e.target.closest('.pfb'))return;e.preventDefault();openProfile()});
 function openMcq(f,title){const b=document.querySelector(`.dn[data-f="${CSS.escape(f)}"]`),h=b&&b.closest('section')&&b.closest('section').querySelector('.sh h2');
  runMcq(title,'امتحان MCQ',()=>load(f).then(d=>shuffle(items(f,d))),{best:bestKey(f),f,sec:h?h.textContent.trim():'',reload:true})}
@@ -1099,7 +1182,7 @@ async function open(url,title){if(cur)close();
    let ti=toks.findIndex(q=>ci>=q.o&&ci<q.o+q.t.length);
    if(ti<0){let dd=1e9;toks.forEach((q,j)=>{const a=X(q.o),b=X(q.o+q.t.length),d=px<a?a-px:px>b?px-b:0;if(d<dd){dd=d;ti=j}});if(dd>fh*.4)return}
    if(!/[A-Za-z]/.test(toks[ti].t))return;
-   const G=await (tap.g||(tap.g=fetch('/glossary.json?v=202612160948').then(x=>x.json()).catch(()=>{tap.g=null;return{}})));if(cur!==c||s.clientWidth!==W0)return;
+   const G=await (tap.g||(tap.g=fetch('/glossary.json?v=202612161002').then(x=>x.json()).catch(()=>{tap.g=null;return{}})));if(cur!==c||s.clientWidth!==W0)return;
    const nm=t=>t.toLowerCase().replace(/[’']s$/,'').replace(/^[-']+|[-']+$/g,''),forms=t=>{const f=[t];if(/ies$/.test(t))f.push(t.slice(0,-3)+'y');if(/es$/.test(t))f.push(t.slice(0,-2));if(/s$/.test(t)&&!/ss$/.test(t))f.push(t.slice(0,-1));if(/ing$/.test(t))f.push(t.slice(0,-3),t.slice(0,-3)+'e');if(/ed$/.test(t))f.push(t.slice(0,-2),t.slice(0,-1));return f};
    let hit=null,a=ti,b=ti;
    for(const[i,j]of[[ti-2,ti],[ti-1,ti+1],[ti,ti+2],[ti-1,ti],[ti,ti+1],[ti,ti]]){if(i<0||j>=toks.length)continue;const ws=toks.slice(i,j+1).map(q=>nm(q.t)),last=ws.pop();
