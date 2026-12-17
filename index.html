@@ -156,7 +156,7 @@ footer .devby{display:inline-flex;align-items:center;gap:8px;margin-top:12px;col
 .pf .g em{display:block;font:600 11px/1.4 var(--bf);font-style:normal;color:var(--mute);overflow-wrap:anywhere}
 .pf h3{margin:12px 0 6px;font:800 14.5px var(--bf);color:var(--navy);text-align:start}
 .pf .sb{display:flex;align-items:center;gap:10px;background:var(--w);border:1px solid var(--cline);border-radius:12px;padding:8px 10px;margin-bottom:6px;text-align:start}
-html.dark .pf .sb{--sc:var(--scd)!important;--scb:#20232b!important}
+html.dark .pf .sb{--sc:var(--scd)!important;--scb:var(--w0)!important}
 .pf .sb .ic{flex:none;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;box-shadow:0 0 0 2px var(--sc);color:var(--sc);background:var(--scb)}
 .pf .sb .ic svg{width:20px;height:20px}
 .pf .sb .t{flex:1;min-width:0}.pf .sb .t b{display:flex;justify-content:space-between;gap:6px;font:700 13.5px var(--tf);color:var(--sc)}.pf .sb .t b span{font:700 12px var(--bf);color:var(--mute);white-space:nowrap}
@@ -226,7 +226,7 @@ html.dark .wk2 .sc.mid{color:#e6c06a;background:#e6c06a1f}html.dark .pf .gr p{co
 .tile{border-inline-start-color:var(--sc,var(--bur))}.tile:hover{border-inline-start-color:var(--sc,var(--bur))}
 .tile .n.ic{width:40px;height:40px;background:var(--scb,var(--ivory));box-shadow:0 0 0 2px var(--sc,var(--gold));color:var(--sc,var(--burt))}.tile .n.ic svg{width:24px;height:24px;display:block}
 .tile b{color:var(--sc,var(--navy))}
-html.dark .tile{--sc:var(--scd)!important;--scb:#20232b!important}
+html.dark .tile{--sc:var(--scd)!important;--scb:var(--w0)!important}
 .es{text-align:center;padding:26px 18px 30px;background:var(--w);border:1.5px dashed var(--gold);border-radius:16px;margin:6px 0 14px}
 .es svg{width:86px;height:86px;color:var(--gold)}
 .es h3{margin:10px 0 4px;font:800 19px var(--bf);color:var(--burt)}
@@ -362,8 +362,8 @@ html.dark .tile{--sc:var(--scd)!important;--scb:#20232b!important}
 .nm .msg.err{color:var(--burt)}
 
 /* features: dark mode, exam countdown, done mark, MCQ test, written cards */
-html.dark{--bg:#14161c!important;--card:#1d2028!important;--cline:#323743!important;--ivory:#1a1d24!important;--navy:#ece6da!important;--ink:#e6e2d8!important;--mute:#a9a59c!important;--w:#252932;--w0:#20232b;--bur:#9a2b46!important;--bur2:#b03955!important;--olive:#66783a!important;--burt:#ec9ab0;--olt:#b5c97a;--okb:#1c3a25;--okc:#8fd6a0;--nob:#42201f;--noc:#f2a29b;color-scheme:dark}
-html.dark .cover .logo{color:#e8a3b5}
+html.dark{--bg:#0a0a0a!important;--card:#161513!important;--cline:#2f2b24!important;--ivory:#11100e!important;--navy:#f0cf7e!important;--ink:#ece8df!important;--mute:#a6a094!important;--w:#1f1d19;--w0:#1a1815;--bur:#9c2c47!important;--bur2:#b33a57!important;--olive:#677a39!important;--gold:#e2bb62!important;--burt:#eda3b5;--olt:#bfd283;--okb:#14301e;--okc:#8edba2;--nob:#3d1a1a;--noc:#f7a29b;color-scheme:dark}
+html.dark .cover .logo{color:var(--gold)}
 html.dark .nm-back{background:rgba(0,0,0,.65)}
 html.dark .strip{box-shadow:0 6px 16px -12px #000}
 html.dark .meta i,html.dark .chips button{color:var(--ink)}
@@ -551,7 +551,7 @@ try{if(localStorage.getItem('oyka_theme')==='dark')document.documentElement.clas
 </script>
 <script>
 /* if this copy of the page is older than the published one, fetch the new one once */
-(function(V){try{fetch('/version.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{if(!j||!j.v||j.v===V)return;const k='oyka_rl_'+j.v;if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1');fetch(location.pathname,{cache:'reload'}).then(()=>location.reload(),()=>{})}).catch(()=>{})}catch(e){}})('202612170520');
+(function(V){try{fetch('/version.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{if(!j||!j.v||j.v===V)return;const k='oyka_rl_'+j.v;if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1');fetch(location.pathname,{cache:'reload'}).then(()=>location.reload(),()=>{})}).catch(()=>{})}catch(e){}})('202612170610');
 </script>
 </head>
 <body>
@@ -924,7 +924,7 @@ const root=document.documentElement;
 /* dark mode */
 const thm=document.getElementById('thm');
 function theme(d){root.classList.toggle('dark',d);thm.setAttribute('aria-pressed',d);thm.setAttribute('aria-label',d?'الوضع العادي':'الوضع الليلي');
- const m=document.querySelector('meta[name=theme-color]');if(m){if(!m.dataset.l)m.dataset.l=m.content;m.content=d?'#14161c':m.dataset.l}}
+ const m=document.querySelector('meta[name=theme-color]');if(m){if(!m.dataset.l)m.dataset.l=m.content;m.content=d?'#0a0a0a':m.dataset.l}}
 theme(root.classList.contains('dark'));
 thm.onclick=()=>{const d=!root.classList.contains('dark');theme(d);ls.set('oyka_theme',d?'dark':'light')};
 /* exam countdown */
