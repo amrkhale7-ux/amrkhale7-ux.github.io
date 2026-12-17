@@ -75,6 +75,17 @@ collections:
               - { name: bold, label: "كلمة في الأول بخط تقيل (زي: جديد:)", widget: string, required: false }
               - { name: link, label: "لينك زرار «شوفه» (اختياري، زي /#s1s لقسم Pt cardio سكاشن)", widget: string, required: false }
               - { name: link_text, label: "كلام الزرار (لو سبته فاضي هيبقى «شوفه»)", widget: string, required: false }
+          - name: news
+            label: "الإشعارات (أخبار وحاجات جديدة في الموقع، بتظهر في خانة «إشعارات» تحت. الملفات والتجميعات الجديدة بتظهر لوحدها)"
+            widget: list
+            required: false
+            summary: "{{fields.date}} · {{fields.title}}"
+            fields:
+              - { name: date, label: التاريخ, widget: datetime, time_format: false, format: "YYYY-MM-DD", default: '{{now}}' }
+              - { name: title, label: العنوان, widget: string }
+              - { name: text, label: الكلام (اختياري), widget: text, required: false }
+              - { name: link, label: "لينك جوه الموقع (اختياري، زي /#s1l)", widget: string, required: false }
+              - { name: show, label: يظهر, widget: boolean, default: true, required: false }
           - name: site
             label: بيانات الموقع في جوجل
             widget: object

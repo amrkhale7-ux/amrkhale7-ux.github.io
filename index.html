@@ -551,7 +551,7 @@ try{if(localStorage.getItem('oyka_theme')==='dark')document.documentElement.clas
 </script>
 <script>
 /* if this copy of the page is older than the published one, fetch the new one once */
-(function(V){try{fetch('/version.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{if(!j||!j.v||j.v===V)return;const k='oyka_rl_'+j.v;if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1');fetch(location.pathname,{cache:'reload'}).then(()=>location.reload(),()=>{})}).catch(()=>{})}catch(e){}})('202612170615');
+(function(V){try{fetch('/version.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{if(!j||!j.v||j.v===V)return;const k='oyka_rl_'+j.v;if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1');fetch(location.pathname,{cache:'reload'}).then(()=>location.reload(),()=>{})}).catch(()=>{})}catch(e){}})('202612170640');
 </script>
 </head>
 <body>
@@ -1463,15 +1463,22 @@ if(document.querySelector('#list section[data-si]'))load().then(paint);
 .tsr{display:flex;align-items:center;gap:10px;width:100%;border:1.5px solid var(--cline);background:var(--w);border-radius:12px;padding:9px 12px;margin:0 0 7px;cursor:pointer;color:var(--ink);font:inherit;text-align:start}
 .tsr .tx{flex:1;min-width:0}.tsr b{display:block;font:700 14px var(--bf)}.tsr small{font:600 12px var(--bf);color:var(--mute)}
 .tsr .go{flex:none;background:var(--bur);color:#fff;border-radius:999px;padding:5px 13px;font:700 12.5px var(--bf)}
+.dark .ntd{color:var(--gold)}.ntd{font:800 12.5px var(--bf);color:var(--bur);margin:12px 2px 6px}
+.ntr{display:flex;gap:10px;align-items:flex-start;width:100%;border:1.5px solid var(--cline);background:var(--w);border-radius:13px;padding:10px 12px;margin:0 0 8px;cursor:pointer;color:var(--ink);font:inherit;text-align:start;position:relative}
+.ntr.nl{cursor:default}
+.ntr.nu{border-color:var(--gold)}.ntr.nu::after{content:"";position:absolute;top:10px;left:10px;width:9px;height:9px;border-radius:50%;background:var(--bur)}
+.ntr .ic{flex:none;display:grid;place-items:center;width:34px;height:34px;border-radius:10px;background:var(--bur);color:#fff}.ntr .ic svg{width:19px;height:19px}
+.ntr .ic.c{background:var(--olive)}.ntr .ic.n{background:var(--gold);color:#1b1410}
+.ntr .tx{flex:1;min-width:0;padding-left:12px}.ntr b{display:block;font:700 14px/1.45 var(--bf);color:var(--navy)}.ntr small{display:block;font:600 12px/1.6 var(--bf);color:var(--mute);margin-top:2px}
 .bnav{display:none}
 @media (max-width:820px){
 .bnav{position:fixed;left:0;right:0;bottom:0;z-index:45;display:flex;justify-content:space-around;background:var(--ivory);border-top:2px solid var(--gold);padding:7px 2px calc(5px + env(safe-area-inset-bottom));box-shadow:0 -6px 18px rgba(27,20,25,.10);direction:rtl}
-.bnav button{flex:1;display:flex;flex-direction:column;align-items:center;gap:3px;border:0;background:none;color:var(--mute);font:700 11px var(--bf);padding:3px 0;cursor:pointer;position:relative;-webkit-tap-highlight-color:transparent}
+.bnav button{flex:1;display:flex;flex-direction:column;align-items:center;gap:3px;border:0;background:none;color:var(--mute);font:700 10.5px var(--bf);padding:3px 0;white-space:nowrap;min-width:0;cursor:pointer;position:relative;-webkit-tap-highlight-color:transparent}
 .bnav svg{width:23px;height:23px}
 .bnav button[aria-current="page"]{color:var(--bur)}
 .dark .bnav button[aria-current="page"]{color:var(--burt)}
 .bnav button[aria-current="page"]::before{content:"";position:absolute;top:-8px;width:30px;height:3px;border-radius:0 0 3px 3px;background:var(--gold)}
-.bnav .bdg{position:absolute;top:-1px;left:calc(50% + 5px);min-width:17px;height:17px;border-radius:9px;background:var(--bur);color:#fff;font:800 10px/17px var(--tf);padding:0 4px;box-sizing:border-box}
+.bnav .bdg{direction:ltr;position:absolute;top:-1px;left:calc(50% + 5px);min-width:17px;height:17px;border-radius:9px;background:var(--bur);color:#fff;font:800 10px/17px var(--tf);padding:0 4px;box-sizing:border-box}
 body.hasbnav{padding-bottom:calc(66px + env(safe-area-inset-bottom))}
 .inst{bottom:calc(76px + env(safe-area-inset-bottom))}
 }
@@ -1485,16 +1492,19 @@ const I={home:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke
  sub:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5a2 2 0 0 1 2-2h13v15H6a2 2 0 0 0-2 2z"/><path d="M4 20a2 2 0 0 0 2 2h13v-4"/><path d="M9 8h6"/></svg>',
  test:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2.5"/><path d="m8 9 1.5 1.5L12 8M8 15l1.5 1.5L12 14M14.5 9.5H17M14.5 15.5H17"/></svg>',
  star:SV.STAR,
- me:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg>'};
-const TABS=[['home','الرئيسية'],['sub','المواد'],['test','الاختبارات'],['star','المحفوظة'],['me','ملفي']];
+ me:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg>',
+ bell:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9a6 6 0 0 1 12 0c0 6 2.5 8 2.5 8h-17S6 15 6 9"/><path d="M10 20.5a2.2 2.2 0 0 0 4 0"/></svg>',
+ card:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="14" height="14" rx="2.5"/><path d="M7 3h11a3 3 0 0 1 3 3v11"/></svg>',
+ spark:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.9 5.6L19.5 10l-5.6 1.9L12 17.5l-1.9-5.6L4.5 10l5.6-1.4z"/><path d="M19 16l.7 2 2 .7-2 .7-.7 2-.7-2-2-.7 2-.7z"/></svg>'};
+const TABS=[['home','الرئيسية'],['sub','المواد'],['test','الاختبارات'],['star','المحفوظة'],['bell','إشعارات'],['me','ملفي']];
 let open=null;
 const nav=document.createElement('nav');nav.className='bnav';nav.setAttribute('aria-label','التنقل');
-nav.innerHTML=TABS.map(([k,t])=>`<button type="button" data-tab="${k}">${I[k]}<span>${t}</span>${k==='star'?'<i class="bdg" hidden></i>':''}</button>`).join('');
+nav.innerHTML=TABS.map(([k,t])=>`<button type="button" data-tab="${k}">${I[k]}<span>${t}</span>${k==='star'||k==='bell'?'<i class="bdg" hidden></i>':''}</button>`).join('');
 document.body.appendChild(nav);document.body.classList.add('hasbnav');
 const inSec=()=>{const s=document.querySelector('#list section[data-si]:not([hidden])');return !!s&&!document.querySelector('#q').value.trim()};
 function paint(){const t=open&&document.querySelector('.nm-back')?open:(open=null,inSec()?'sub':'home');
  nav.querySelectorAll('button').forEach(b=>{if(b.dataset.tab===t)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current')});
- const n=SV.all().length,bd=nav.querySelector('.bdg');bd.textContent=n>99?'99+':n;bd.hidden=!n}
+ const n=SV.all().length,bd=nav.querySelector('[data-tab="star"] .bdg');bd.textContent=n>99?'99+':n;bd.hidden=!n}
 new MutationObserver(paint).observe(document.body,{childList:true});addEventListener('hashchange',()=>setTimeout(paint));document.addEventListener('oyka:saved',paint);document.addEventListener('oyka:built',()=>setTimeout(paint,50));
 const sheet=html=>{const d=document.createElement('div');d.className='nm-back';d.innerHTML=html;document.body.appendChild(d);document.body.style.overflow='hidden';
  const close=()=>{d.remove();if(!document.querySelector('.nm-back'))document.body.style.overflow=''};d.addEventListener('click',e=>{if(e.target===d||e.target.closest('.x'))close()});return [d,close]};
@@ -1505,6 +1515,7 @@ nav.onclick=e=>{const b=e.target.closest('[data-tab]');if(!b)return;const k=b.da
  else if(k==='sub'){home();const s=document.getElementById('strip')||document.getElementById('list');setTimeout(()=>scrollTo({top:Math.max(0,s.getBoundingClientRect().top+scrollY-8),behavior:'smooth'}),30)}
  else if(k==='test'){open='test';openTests()}
  else if(k==='star'){open='star';openSaved()}
+ else if(k==='bell'){open='bell';openNotif()}
  else if(k==='me'){if(A().openProfile){open='me';A().openProfile()}}
  paint()};
 function title(f){const c=[...document.querySelectorAll('.qz')].find(z=>z.dataset.f===f),h=c&&c.closest('.card').querySelector('h3');return h?h.textContent.trim():String(f).split('/').pop().replace(/_oyka\.pdf$/,'').replace(/_/g,' ')}
@@ -1513,6 +1524,41 @@ function openTests(){const QI=A().QI||{},ls=A().ls,bk=A().bestKey;let h='';
   h+=`<div class="tsg"><h3>${esc(nm)}</h3>${fs.map(f=>{const b=ls&&bk?ls.get(bk(f)):null;return `<button type="button" class="tsr" data-tf="${esc(f)}"><span class="tx"><b>${esc(title(f))}</b><small>${QI[f].mcq} سؤال${b?' · آخر نتيجة '+esc(b):' · لسه ما اتحلش'}</small></span><span class="go">ابدأ</span></button>`}).join('')}</div>`});
  const [d,close]=sheet(`<div class="nm qs" role="dialog" aria-modal="true" aria-label="الاختبارات"><button class="x" type="button" aria-label="قفل">×</button><h2>الاختبارات</h2><p class="sub">كل امتحانات الـ MCQ في مكان واحد</p><div class="body">${h||'<p class="sub">لسه مفيش اختبارات.</p>'}</div></div>`);
  d.onclick=e=>{const r=e.target.closest('[data-tf]');if(!r)return;close();open=null;A().openMcq(r.dataset.tf,title(r.dataset.tf))}}
+/* oyka notifications: new files, flash cards and news from settings.json */
+const MON=['يناير','فبراير','مارس','أبريل','مايو','يونيو','يوليو','أغسطس','سبتمبر','أكتوبر','نوفمبر','ديسمبر'];
+const dkey=t=>{const d=new Date(t);return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')};
+const ago=s=>{const t=dkey(Date.now()),y=dkey(Date.now()-864e5);if(s===t)return 'النهارده';if(s===y)return 'امبارح';const p=s.split('-');return (+p[2])+' '+MON[+p[1]-1]};
+let NT=null;
+function ntLoad(){return NT||(NT=Promise.all(['settings.json','library.json','quiz/compilations.json'].map(u=>fetch(u,{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null))).then(([st,lib,cm])=>{
+ const G=[],QI=A().QI||{},PL={lectures:'المحاضرات',sections:'السكاشن'},day=s=>String(s||'').slice(0,10);
+ ((lib&&lib.sections)||[]).forEach(s=>{if(s.show===false)return;const by={};
+  (s.files||[]).forEach(f=>{const d=day(f.added);if(!/^\d{4}-\d\d-\d\d$/.test(d)||!f.file)return;const k=d+'|'+(f.part||'');(by[k]=by[k]||[]).push(f)});
+  Object.entries(by).forEach(([k,fs])=>{const [d,p]=k.split('|'),n=fs.length,q=fs.filter(f=>QI[f.file]&&QI[f.file].mcq).length;
+   G.push({d,t:'f',sec:s.name,part:p,ids:fs.map(f=>'f|'+f.file),h:(n===1?'ملف جديد':n===2?'ملفين جداد':n+' ملفات جديدة')+' في '+s.name+(PL[p]?' · '+PL[p]:''),
+    b:fs.map(f=>f.title_en||f.title_ar||'').filter(Boolean).join('، ')+(q?(q===n?(n===1?' · ومعاه امتحان MCQ وأسئلة مكتوبة':' · ومعاهم امتحانات MCQ وأسئلة مكتوبة'):' · '+q+' منهم معاهم امتحان MCQ'):'')})})});
+ Object.entries(cm||{}).forEach(([sub,ds])=>{const by={};(ds||[]).forEach(dk=>{const d=day(dk.added);if(!/^\d{4}-\d\d-\d\d$/.test(d))return;(by[d]=by[d]||[]).push(dk)});
+  Object.entries(by).forEach(([d,ds])=>{const c=ds.reduce((a,x)=>a+(x.cards||[]).length,0);
+   G.push({d,t:'c',sec:sub,part:'lectures',ids:ds.map(x=>'c|'+sub+'|'+x.en),h:'تجميعات جديدة في '+sub+' · فلاش كارد',b:ds.length+(ds.length>10?' مجموعة':' مجموعات')+'، '+c+' كارت: '+ds.slice(0,3).map(x=>x.ar||x.en).join('، ')+(ds.length>3?' وغيرهم':'')})})});
+ ((st&&st.news)||[]).forEach(x=>{const d=day(x.date),h=String(x.title||'').trim();if(!/^\d{4}-\d\d-\d\d$/.test(d)||!h||x.show===false)return;
+  G.push({d,t:'n',ids:['n|'+d+'|'+h],h,b:String(x.text||'').trim(),u:String(x.link||'').trim()})});
+ G.sort((a,b)=>a.d<b.d?1:a.d>b.d?-1:({n:0,f:1,c:2}[a.t]-{n:0,f:1,c:2}[b.t]));
+ let seen=null;try{seen=JSON.parse(localStorage.getItem('oyka_nt')||'null')}catch(e){}
+ if(!Array.isArray(seen)){const lim=dkey(Date.now()-3*864e5);seen=G.filter(g=>g.d<lim).flatMap(g=>g.ids);try{localStorage.setItem('oyka_nt',JSON.stringify(seen))}catch(e){}}
+ return {G:G.slice(0,40),seen:new Set(seen)}}))}
+const unread=g=>g.ids.some(i=>!NTS.seen.has(i));let NTS=null;
+function ntBadge(){const b=nav.querySelector('[data-tab="bell"] .bdg');if(!b||!NTS)return;const n=NTS.G.filter(unread).length;b.textContent=n>9?'9+':n;b.hidden=!n}
+ntLoad().then(x=>{NTS=x;ntBadge()});
+const goSec=(name,part)=>{const el=[...document.querySelectorAll('.sinfo[data-sec]')].find(e=>e.dataset.sec===name);if(!el)return;
+ location.hash='#s'+(+el.dataset.si+1)+(part==='sections'?'s':part==='lectures'?'l':'');setTimeout(()=>scrollTo({top:0,behavior:'smooth'}),60)};
+function openNotif(){const [d,close]=sheet(`<div class="nm qs" role="dialog" aria-modal="true" aria-label="الإشعارات"><button class="x" type="button" aria-label="قفل">×</button><h2>الإشعارات</h2><p class="sub">كل حاجة جديدة نزلت على الموقع</p><div class="body"><p class="sub">…</p></div></div>`);
+ ntLoad().then(x=>{NTS=x;const body=d.querySelector('.body');
+  if(!x.G.length){body.innerHTML=`<div class="svz">${I.bell}<p>لسه مفيش إشعارات.</p></div>`;return}
+  let last='';body.innerHTML=x.G.map((g,i)=>{const hd=g.d!==last?`<p class="ntd">${ago(g.d)}</p>`:'';last=g.d;const go=g.t!=='n'||/^[/#]/.test(g.u);
+   return hd+`<button type="button" class="ntr${unread(g)?' nu':''}${go?'':' nl'}" data-i="${i}"><span class="ic ${g.t}">${g.t==='f'?I.sub:g.t==='c'?I.card:I.spark}</span><span class="tx"><b>${esc(g.h)}</b>${g.b?`<small>${esc(g.b)}</small>`:''}</span></button>`}).join('');
+  const all=new Set(x.seen);x.G.forEach(g=>g.ids.forEach(i=>all.add(i)));x.seen=all;try{localStorage.setItem('oyka_nt',JSON.stringify([...all]))}catch(e){}ntBadge();
+  body.onclick=e=>{const r=e.target.closest('.ntr');if(!r)return;const g=x.G[+r.dataset.i];
+   if(g.t==='n'){if(/^[/#]/.test(g.u)){close();open=null;paint();location.href=g.u}return}
+   close();open=null;goSec(g.sec,g.part);paint()}})}
 const strip=h=>{const t=document.createElement('div');t.innerHTML=h;return t.textContent};
 function openSaved(){let flt='all';
  const [d,close]=sheet(`<div class="nm qs" role="dialog" aria-modal="true" aria-label="الأسئلة المحفوظة"><button class="x" type="button" aria-label="قفل">×</button><h2>الأسئلة المحفوظة</h2><p class="sub"></p><div class="body"></div></div>`);
@@ -1534,7 +1580,7 @@ function openSaved(){let flt='all';
   else if(x.t==='w')A().load(x.f).then(dd=>{const q=(dd.written||[])[x.j];box.innerHTML=q?`<ul>${q.a.map(y=>`<li>${esc(y)}</li>`).join('')}</ul>`:''});
   else D().load().then(()=>{const dk=((D().CM()||{})[x.sub]||[])[x.di],c=dk&&dk.cards[x.j];box.innerHTML=c?D().body(c):''})};
  draw()}
-window.oykaSaved=openSaved;window.oykaTests=openTests;paint();
+window.oykaSaved=openSaved;window.oykaTests=openTests;window.oykaNotif=openNotif;paint();
 })();
 </script>
 </body>
