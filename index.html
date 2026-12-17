@@ -551,7 +551,7 @@ try{if(localStorage.getItem('oyka_theme')==='dark')document.documentElement.clas
 </script>
 <script>
 /* if this copy of the page is older than the published one, fetch the new one once */
-(function(V){try{fetch('/version.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{if(!j||!j.v||j.v===V)return;const k='oyka_rl_'+j.v;if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1');fetch(location.pathname,{cache:'reload'}).then(()=>location.reload(),()=>{})}).catch(()=>{})}catch(e){}})('202612170640');
+(function(V){try{fetch('/version.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{if(!j||!j.v||j.v===V)return;const k='oyka_rl_'+j.v;if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1');fetch(location.pathname,{cache:'reload'}).then(()=>location.reload(),()=>{})}).catch(()=>{})}catch(e){}})('202612170650');
 </script>
 </head>
 <body>
@@ -1470,6 +1470,12 @@ if(document.querySelector('#list section[data-si]'))load().then(paint);
 .ntr .ic{flex:none;display:grid;place-items:center;width:34px;height:34px;border-radius:10px;background:var(--bur);color:#fff}.ntr .ic svg{width:19px;height:19px}
 .ntr .ic.c{background:var(--olive)}.ntr .ic.n{background:var(--gold);color:#1b1410}
 .ntr .tx{flex:1;min-width:0;padding-left:12px}.ntr b{display:block;font:700 14px/1.45 var(--bf);color:var(--navy)}.ntr small{display:block;font:600 12px/1.6 var(--bf);color:var(--mute);margin-top:2px}
+.ntr small[dir=ltr]{text-align:right}.ntq{display:block;width:fit-content;margin-top:5px;font:700 11.5px var(--bf);font-style:normal;color:var(--olt);background:color-mix(in srgb,var(--olive) 18%,transparent);border-radius:6px;padding:2px 8px}
+.ntt{display:flex;gap:6px;margin:10px 0 4px}
+.ntt button{flex:1;position:relative;border:1.5px solid var(--cline);background:var(--w);color:var(--navy);border-radius:999px;padding:8px 10px;font:700 13.5px var(--bf);cursor:pointer}
+.ntt button[aria-pressed="true"]{background:var(--bur);border-color:var(--bur);color:#fff}
+.ntt i{direction:ltr;display:inline-block;margin-inline-start:6px;min-width:18px;height:18px;border-radius:9px;background:var(--bur);color:#fff;font:800 10.5px/18px var(--tf);font-style:normal;padding:0 4px;box-sizing:border-box;vertical-align:1px}
+.ntt i[hidden]{display:none}
 .bnav{display:none}
 @media (max-width:820px){
 .bnav{position:fixed;left:0;right:0;bottom:0;z-index:45;display:flex;justify-content:space-around;background:var(--ivory);border-top:2px solid var(--gold);padding:7px 2px calc(5px + env(safe-area-inset-bottom));box-shadow:0 -6px 18px rgba(27,20,25,.10);direction:rtl}
@@ -1530,12 +1536,12 @@ const dkey=t=>{const d=new Date(t);return d.getFullYear()+'-'+String(d.getMonth(
 const ago=s=>{const t=dkey(Date.now()),y=dkey(Date.now()-864e5);if(s===t)return 'النهارده';if(s===y)return 'امبارح';const p=s.split('-');return (+p[2])+' '+MON[+p[1]-1]};
 let NT=null;
 function ntLoad(){return NT||(NT=Promise.all(['settings.json','library.json','quiz/compilations.json'].map(u=>fetch(u,{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null))).then(([st,lib,cm])=>{
- const G=[],QI=A().QI||{},PL={lectures:'المحاضرات',sections:'السكاشن'},day=s=>String(s||'').slice(0,10);
+ const G=[],PL={lectures:'المحاضرات',sections:'السكاشن'},day=s=>String(s||'').slice(0,10);
  ((lib&&lib.sections)||[]).forEach(s=>{if(s.show===false)return;const by={};
   (s.files||[]).forEach(f=>{const d=day(f.added);if(!/^\d{4}-\d\d-\d\d$/.test(d)||!f.file)return;const k=d+'|'+(f.part||'');(by[k]=by[k]||[]).push(f)});
-  Object.entries(by).forEach(([k,fs])=>{const [d,p]=k.split('|'),n=fs.length,q=fs.filter(f=>QI[f.file]&&QI[f.file].mcq).length;
+  Object.entries(by).forEach(([k,fs])=>{const [d,p]=k.split('|'),n=fs.length;
    G.push({d,t:'f',sec:s.name,part:p,ids:fs.map(f=>'f|'+f.file),h:(n===1?'ملف جديد':n===2?'ملفين جداد':n+' ملفات جديدة')+' في '+s.name+(PL[p]?' · '+PL[p]:''),
-    b:fs.map(f=>f.title_en||f.title_ar||'').filter(Boolean).join('، ')+(q?(q===n?(n===1?' · ومعاه امتحان MCQ وأسئلة مكتوبة':' · ومعاهم امتحانات MCQ وأسئلة مكتوبة'):' · '+q+' منهم معاهم امتحان MCQ'):'')})})});
+    fl:fs.map(f=>f.file),b:fs.map(f=>f.title_en||f.title_ar||'').filter(Boolean).join('، ')})})});
  Object.entries(cm||{}).forEach(([sub,ds])=>{const by={};(ds||[]).forEach(dk=>{const d=day(dk.added);if(!/^\d{4}-\d\d-\d\d$/.test(d))return;(by[d]=by[d]||[]).push(dk)});
   Object.entries(by).forEach(([d,ds])=>{const c=ds.reduce((a,x)=>a+(x.cards||[]).length,0);
    G.push({d,t:'c',sec:sub,part:'lectures',ids:ds.map(x=>'c|'+sub+'|'+x.en),h:'تجميعات جديدة في '+sub+' · فلاش كارد',b:ds.length+(ds.length>10?' مجموعة':' مجموعات')+'، '+c+' كارت: '+ds.slice(0,3).map(x=>x.ar||x.en).join('، ')+(ds.length>3?' وغيرهم':'')})})});
@@ -1550,12 +1556,19 @@ function ntBadge(){const b=nav.querySelector('[data-tab="bell"] .bdg');if(!b||!N
 ntLoad().then(x=>{NTS=x;ntBadge()});
 const goSec=(name,part)=>{const el=[...document.querySelectorAll('.sinfo[data-sec]')].find(e=>e.dataset.sec===name);if(!el)return;
  location.hash='#s'+(+el.dataset.si+1)+(part==='sections'?'s':part==='lectures'?'l':'');setTimeout(()=>scrollTo({top:0,behavior:'smooth'}),60)};
-function openNotif(){const [d,close]=sheet(`<div class="nm qs" role="dialog" aria-modal="true" aria-label="الإشعارات"><button class="x" type="button" aria-label="قفل">×</button><h2>الإشعارات</h2><p class="sub">كل حاجة جديدة نزلت على الموقع</p><div class="body"><p class="sub">…</p></div></div>`);
- ntLoad().then(x=>{NTS=x;const body=d.querySelector('.body');
-  if(!x.G.length){body.innerHTML=`<div class="svz">${I.bell}<p>لسه مفيش إشعارات.</p></div>`;return}
-  let last='';body.innerHTML=x.G.map((g,i)=>{const hd=g.d!==last?`<p class="ntd">${ago(g.d)}</p>`:'';last=g.d;const go=g.t!=='n'||/^[/#]/.test(g.u);
-   return hd+`<button type="button" class="ntr${unread(g)?' nu':''}${go?'':' nl'}" data-i="${i}"><span class="ic ${g.t}">${g.t==='f'?I.sub:g.t==='c'?I.card:I.spark}</span><span class="tx"><b>${esc(g.h)}</b>${g.b?`<small>${esc(g.b)}</small>`:''}</span></button>`}).join('');
-  const all=new Set(x.seen);x.G.forEach(g=>g.ids.forEach(i=>all.add(i)));x.seen=all;try{localStorage.setItem('oyka_nt',JSON.stringify([...all]))}catch(e){}ntBadge();
+function qn(g){if(!g.fl)return '';const QI=A().QI||{},n=g.fl.length,q=g.fl.filter(f=>QI[f]&&QI[f].mcq).length;return q?(q===n?(n===1?'ومعاه امتحان MCQ':'ومعاهم امتحانات MCQ'):q+' منهم معاهم امتحان MCQ'):''}
+function openNotif(){let tab='f';
+ const [d,close]=sheet(`<div class="nm qs" role="dialog" aria-modal="true" aria-label="الإشعارات"><button class="x" type="button" aria-label="قفل">×</button><h2>الإشعارات</h2><div class="ntt"><button type="button" data-nt="f" aria-pressed="true">الملفات اللي نزلت<i></i></button><button type="button" data-nt="n" aria-pressed="false">جديد في الموقع<i></i></button></div><div class="body"><p class="sub">…</p></div></div>`);
+ const body=d.querySelector('.body');
+ const mark=gs=>{gs.forEach(g=>g.ids.forEach(i=>NTS.seen.add(i)));try{localStorage.setItem('oyka_nt',JSON.stringify([...NTS.seen]))}catch(e){}ntBadge()};
+ function draw(){const x=NTS,inT=g=>tab==='n'?g.t==='n':g.t!=='n',L=x.G.filter(inT);
+  d.querySelectorAll('[data-nt]').forEach(bt=>{const k=bt.dataset.nt,n=x.G.filter(g=>(k==='n'?g.t==='n':g.t!=='n')&&unread(g)).length;bt.setAttribute('aria-pressed',k===tab);const i=bt.querySelector('i');i.textContent=n>9?'9+':n;i.hidden=!n||k===tab});
+  if(!L.length){body.innerHTML=`<div class="svz">${I.bell}<p>${tab==='n'?'لسه مفيش حاجة جديدة في الموقع.':'لسه مفيش ملفات جديدة.'}</p></div>`;return}
+  let last='';body.innerHTML=L.map(g=>{const i=x.G.indexOf(g),hd=g.d!==last?`<p class="ntd">${ago(g.d)}</p>`:'';last=g.d;const go=g.t!=='n'||/^[/#]/.test(g.u);
+   return hd+`<button type="button" class="ntr${unread(g)?' nu':''}${go?'':' nl'}" data-i="${i}"><span class="ic ${g.t}">${g.t==='f'?I.sub:g.t==='c'?I.card:I.spark}</span><span class="tx"><b>${esc(g.h)}</b>${g.b?`<small${g.t==='f'?' dir="ltr"':''}>${esc(g.b)}</small>`:''}${qn(g)?`<em class="ntq">${esc(qn(g))}</em>`:''}</span></button>`}).join('');
+  mark(L)}
+ ntLoad().then(x=>{NTS=x;draw();
+  d.querySelector('.ntt').onclick=e=>{const bt=e.target.closest('[data-nt]');if(!bt||bt.dataset.nt===tab)return;tab=bt.dataset.nt;draw()};
   body.onclick=e=>{const r=e.target.closest('.ntr');if(!r)return;const g=x.G[+r.dataset.i];
    if(g.t==='n'){if(/^[/#]/.test(g.u)){close();open=null;paint();location.href=g.u}return}
    close();open=null;goSec(g.sec,g.part);paint()}})}
