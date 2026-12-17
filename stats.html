@@ -679,7 +679,13 @@ function dev(){let d='';try{d=localStorage.getItem('oyka_dev')||''}catch(e){}
 function call(body,sig){return fetch(api,{method:'POST',body:JSON.stringify(body),signal:sig}).then(r=>r.json())}
 
 /* sample payload, only used with ?demo=data */
-const SAMPLE={ok:true,generated:"2026-12-17T13:20:00Z",totals:{opens:1284,students:213,files:26,depthAvg:61},
+const SAMPLE={ok:true,generated:"2026-12-17T13:20:00Z",likes:{available:true},
+ students:[{name:'منة أحمد',dev4:'9c31',opens:48,last:'2026-12-17T10:40:00Z',likes:4},
+           {name:'محمود سيد',dev4:'77aa',opens:39,last:'2026-12-17T08:15:00Z',likes:1},
+           {name:'',dev4:'a41f',opens:27,last:'2026-12-16T19:05:00Z',likes:0},
+           {name:'سارة إبراهيم',dev4:'5be2',opens:21,last:'2026-12-16T17:30:00Z',likes:2},
+           {name:'يوسف علي',dev4:'0d18',opens:14,last:'2026-12-14T12:00:00Z',likes:0},
+           {name:'نورهان مصطفى',dev4:'e3c7',opens:9,last:'2026-12-12T09:20:00Z',likes:3}],totals:{opens:1284,students:213,files:26,depthAvg:61},
  top:[{file:'/files/Venous_Examination_oyka.pdf',section:'Pt internal',opens:186},
       {file:'/files/Obesity_Section_oyka.pdf',section:'Pt internal',opens:164},
       {file:'/files/Arterial_Examination_oyka.pdf',section:'Pt internal',opens:151},
@@ -693,10 +699,15 @@ const SAMPLE={ok:true,generated:"2026-12-17T13:20:00Z",totals:{opens:1284,studen
  quiz:{attempts:342,students:121,avg:84,finished:209,finishedShare:61},
  written:{attempts:198,students:74,avg:52,finished:87,finishedShare:44},
  timeline:[{day:'2026-12-04',opens:38},{day:'2026-12-05',opens:44},{day:'2026-12-06',opens:51},{day:'2026-12-07',opens:39},{day:'2026-12-08',opens:62},{day:'2026-12-09',opens:71},{day:'2026-12-10',opens:58},{day:'2026-12-11',opens:66},{day:'2026-12-12',opens:74},{day:'2026-12-13',opens:69},{day:'2026-12-14',opens:88},{day:'2026-12-15',opens:96},{day:'2026-12-16',opens:84},{day:'2026-12-17',opens:92}]};
-const EMPTY={ok:true,totals:{opens:0,students:0,files:0,depthAvg:0},top:[],sections:[],funnel:[{pct:25,students:0,share:0},{pct:50,students:0,share:0},{pct:75,students:0,share:0},{pct:100,students:0,share:0}],
+const EMPTY={ok:true,likes:{available:true},students:[],totals:{opens:0,students:0,files:0,depthAvg:0},top:[],sections:[],funnel:[{pct:25,students:0,share:0},{pct:50,students:0,share:0},{pct:75,students:0,share:0},{pct:100,students:0,share:0}],
  quiz:{attempts:0,students:0,avg:0,finished:0,finishedShare:0},written:{attempts:0,students:0,avg:0,finished:0,finishedShare:0},
  timeline:Array.from({length:14},(_,i)=>({day:'',opens:0}))};
 
+function shortTime(t){
+ const d=new Date(t);if(isNaN(d))return '';
+ const p=n=>String(n).padStart(2,'0');
+ return p(d.getDate())+'/'+p(d.getMonth()+1)+' · '+p(d.getHours())+':'+p(d.getMinutes());
+}
 function name(f){const s=String(f||'').split('/').pop().replace(/_oyka\.pdf$/,'').replace(/_/g,' ');return s||'ملف'}
 function bar(p,cls){return '<span class="sbar'+(cls||'')+'"><i style="width:'+Math.max(0,Math.min(100,Math.round(p)))+'%"></i></span>'}
 
@@ -718,6 +729,19 @@ function render(d){
  const fun=(d.funnel||[]).map(x=>'<div class="drow"><span class="dl">'+x.pct+'%</span>'+bar(x.share)+'<b class="num">'+x.share+'%</b></div>').join('');
  const tl=(d.timeline||[]).map(x=>'<span class="tb" style="height:'+Math.max(3,Math.round(x.opens/tmax*100))+'%" title="'+esc(x.day)+' · '+x.opens+'"><em>'+(x.opens||'')+'</em></span>').join('');
  const q=d.quiz||{},w=d.written||{};
+ const st=Array.isArray(d.students)?d.students:[];
+ const lk=d.likes||{};
+ const stmx=Math.max(1,...st.map(x=>+x.opens||0));
+ const strows=st.map(x=>{
+  const nm=x.name?esc(x.name):'بدون اسم <small style="opacity:.7">(جهاز '+esc(x.dev4||'')+')</small>';
+  const lkx=(x.likes===null||x.likes===undefined)?'':(x.likes?(' · '+(x.likes===1?'لايك واحد':num(x.likes)+' لايكات')):' · مفيش لايكات');
+  const when=x.last?('آخر ظهور: '+shortTime(x.last)):'';
+  return '<div class="row"><span class="tt"><b>'+nm+'</b><small>'+esc(when)+lkx+'</small></span>'+bar((+x.opens||0)/stmx*100)+'<b class="num">'+num(x.opens)+'</b></div>';
+ }).join('');
+ const studentsPanel='<section class="pnl"><h2>الطلبة<small>أكتر اللي بيفتحوا</small></h2>'+
+  (st.length?strows:'<p class="note" style="margin:0">مفيش طلبة متسجلين لسه.</p>')+
+  (lk.available===false?'<p class="note" style="margin:12px 0 0">اللايكات مش متاحة دلوقتي: '+esc(lk.reason||'مفيش شيت لايكات')+'</p>':'')+
+  '<p class="note" style="margin:12px 0 0">الاسم هو اللي الطالب كتبه بنفسه أول مرة. اللي مكتبش اسم بيظهر "بدون اسم" مع آخر ٤ حروف من الجهاز.</p></section>';
  $('view').innerHTML=
   '<div class="kpis">'+kpi.map(k=>'<div class="kpi"><small>'+k[0]+'</small><b>'+k[1]+'</b><span>'+k[2]+'</span></div>').join('')+'</div>'+
   '<section class="pnl"><h2>أكتر الملفات اللي بتتفتح<small>عدد الفتحات</small></h2>'+(rows||'<p class="note" style="margin:0">مفيش فتحات لسه.</p>')+'</section>'+
@@ -728,6 +752,7 @@ function render(d){
    '<div><b>'+num(w.attempts)+'</b><small>جلسة Written · '+num(w.finishedShare)+'% كملوا الكروت · متوسط '+num(w.avg)+'%</small></div></div>'+
    '<div style="margin-top:10px">'+bar(q.finishedShare)+'<small style="font:600 11.5px var(--bf);color:var(--mute);display:block;margin:4px 0 6px">MCQ اتخلص '+num(q.finishedShare)+'%</small>'+bar(w.finishedShare,' ol')+'<small style="font:600 11.5px var(--bf);color:var(--mute);display:block;margin-top:4px">Written اتخلص '+num(w.finishedShare)+'%</small></div></section>'+
   '<section class="pnl"><h2>فتحات على مدار ١٤ يوم</h2><div class="tl">'+tl+'</div><div class="tlx"><span>من ١٤ يوم</span><span>النهارده</span></div></section></div>'+
+  studentsPanel+
   '<div class="foot"><span>آخر تحديث: '+esc(String(d.generated||'').replace('T',' ').slice(0,16))+'</span><button type="button" id="out">اطلع من اللوحة</button></div>';
  const out=$('out');if(out)out.onclick=()=>{try{localStorage.removeItem(LS)}catch(e){}location.search='';location.reload()};
 }
