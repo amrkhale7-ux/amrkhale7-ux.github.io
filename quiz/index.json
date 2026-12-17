@@ -78,5 +78,50 @@
   "q": "/quiz/Diabetes_Mellitus_oyka.json",
   "mcq": 30,
   "written": 20
+ },
+ "/files/Arterial_Examination_oyka.pdf": {
+  "q": "/quiz/Arterial_Examination_oyka.json",
+  "mcq": 30,
+  "written": 20
+ },
+ "/files/Venous_Examination_oyka.pdf": {
+  "q": "/quiz/Venous_Examination_oyka.json",
+  "mcq": 30,
+  "written": 20
+ },
+ "/files/Vital_Signs_oyka.pdf": {
+  "q": "/quiz/Vital_Signs_oyka.json",
+  "mcq": 30,
+  "written": 20
+ },
+ "/files/Obesity_Section_oyka.pdf": {
+  "q": "/quiz/Obesity_Section_oyka.json",
+  "mcq": 30,
+  "written": 20
+ },
+ "/files/Exercise_Prescription_oyka.pdf": {
+  "q": "/quiz/Exercise_Prescription_oyka.json",
+  "mcq": 30,
+  "written": 20
+ },
+ "/files/Balance_and_Falls_in_Elderly_oyka.pdf": {
+  "q": "/quiz/Balance_and_Falls_in_Elderly_oyka.json",
+  "mcq": 30,
+  "written": 20
+ },
+ "/files/Balance_Assessment_oyka.pdf": {
+  "q": "/quiz/Balance_Assessment_oyka.json",
+  "mcq": 30,
+  "written": 20
+ },
+ "/files/PT_Management_of_Balance_Disorder_oyka.pdf": {
+  "q": "/quiz/PT_Management_of_Balance_Disorder_oyka.json",
+  "mcq": 30,
+  "written": 20
+ },
+ "/files/Cardiopulmonary_Physical_Examination_oyka.pdf": {
+  "q": "/quiz/Cardiopulmonary_Physical_Examination_oyka.json",
+  "mcq": 30,
+  "written": 20
  }
 }

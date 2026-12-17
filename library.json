@@ -170,6 +170,87 @@
           "file": "/files/Diabetes_Mellitus_oyka.pdf",
           "pages": 34,
           "added": "2026-12-17"
+        },
+        {
+          "part": "sections",
+          "kind": "explain",
+          "title_en": "Arterial Examination",
+          "title_ar": "",
+          "file": "/files/Arterial_Examination_oyka.pdf",
+          "pages": 26,
+          "added": "2026-12-17"
+        },
+        {
+          "part": "sections",
+          "kind": "explain",
+          "title_en": "Venous Examination",
+          "title_ar": "",
+          "file": "/files/Venous_Examination_oyka.pdf",
+          "pages": 25,
+          "added": "2026-12-17"
+        },
+        {
+          "part": "sections",
+          "kind": "explain",
+          "title_en": "Vital Signs",
+          "title_ar": "",
+          "file": "/files/Vital_Signs_oyka.pdf",
+          "pages": 26,
+          "added": "2026-12-17"
+        },
+        {
+          "part": "sections",
+          "kind": "explain",
+          "title_en": "Obesity",
+          "title_ar": "",
+          "file": "/files/Obesity_Section_oyka.pdf",
+          "pages": 24,
+          "added": "2026-12-17"
+        },
+        {
+          "part": "sections",
+          "kind": "explain",
+          "title_en": "Exercise Prescription",
+          "title_ar": "",
+          "file": "/files/Exercise_Prescription_oyka.pdf",
+          "pages": 19,
+          "added": "2026-12-17"
+        },
+        {
+          "part": "sections",
+          "kind": "explain",
+          "title_en": "Balance and Falls in Elderly",
+          "title_ar": "",
+          "file": "/files/Balance_and_Falls_in_Elderly_oyka.pdf",
+          "pages": 23,
+          "added": "2026-12-17"
+        },
+        {
+          "part": "sections",
+          "kind": "explain",
+          "title_en": "Balance Assessment",
+          "title_ar": "",
+          "file": "/files/Balance_Assessment_oyka.pdf",
+          "pages": 22,
+          "added": "2026-12-17"
+        },
+        {
+          "part": "sections",
+          "kind": "explain",
+          "title_en": "PT Management of Balance Disorder",
+          "title_ar": "",
+          "file": "/files/PT_Management_of_Balance_Disorder_oyka.pdf",
+          "pages": 22,
+          "added": "2026-12-17"
+        },
+        {
+          "part": "sections",
+          "kind": "explain",
+          "title_en": "Cardiopulmonary Physical Examination",
+          "title_ar": "",
+          "file": "/files/Cardiopulmonary_Physical_Examination_oyka.pdf",
+          "pages": 22,
+          "added": "2026-12-17"
         }
       ]
     },
