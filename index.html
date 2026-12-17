@@ -551,7 +551,7 @@ try{if(localStorage.getItem('oyka_theme')==='dark')document.documentElement.clas
 </script>
 <script>
 /* if this copy of the page is older than the published one, fetch the new one once */
-(function(V){try{fetch('/version.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{if(!j||!j.v||j.v===V)return;const k='oyka_rl_'+j.v;if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1');fetch(location.pathname,{cache:'reload'}).then(()=>location.reload(),()=>{})}).catch(()=>{})}catch(e){}})('202612170440');
+(function(V){try{fetch('/version.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{if(!j||!j.v||j.v===V)return;const k='oyka_rl_'+j.v;if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1');fetch(location.pathname,{cache:'reload'}).then(()=>location.reload(),()=>{})}).catch(()=>{})}catch(e){}})('202612170520');
 </script>
 </head>
 <body>
@@ -889,6 +889,32 @@ setTimeout(()=>clearInterval(wait),20000);
 })();
 </script>
 <script>
+/* oyka x: saved questions + swipe for cards, shared by MCQ, Written cards and lecture flash cards */
+(function(){
+const K='oyka_saved',get=()=>{try{const a=JSON.parse(localStorage.getItem(K)||'[]');return Array.isArray(a)?a.filter(x=>x&&x.k):[]}catch(e){return []}},put=a=>{try{localStorage.setItem(K,JSON.stringify(a))}catch(e){}};
+const STAR='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.8-4.5 4.2 1.1 6.1L12 16.8l-5.4 2.9 1.1-6.1L3.2 9.4l6.1-.8z"/></svg>';
+const reg={},e2=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const has=k=>get().some(x=>x.k===k);
+function toggle(o){const a=get(),i=a.findIndex(x=>x.k===o.k);if(i>=0)a.splice(i,1);else a.unshift({...o,d:Date.now()});put(a.slice(0,600));document.dispatchEvent(new Event('oyka:saved'));return i<0}
+const btn=o=>{reg[o.k]=o;const on=has(o.k);return `<button type="button" class="qtb svb${on?' on':''}" data-sk="${e2(o.k)}" aria-pressed="${on}">${STAR}<span>${on?'محفوظ':'احفظ'}</span></button>`};
+document.addEventListener('click',e=>{const b=e.target.closest('.svb[data-sk]');if(!b)return;e.stopPropagation();const o=reg[b.dataset.sk]||{k:b.dataset.sk},on=toggle(o);
+ document.querySelectorAll(`.svb[data-sk="${CSS.escape(b.dataset.sk)}"]`).forEach(x=>{x.classList.toggle('on',on);x.setAttribute('aria-pressed',on);const s=x.querySelector('span');if(s)s.textContent=on?'محفوظ':'احفظ'})});
+window.oykaSave={all:get,has,toggle,btn,remove:k=>{put(get().filter(x=>x.k!==k));document.dispatchEvent(new Event('oyka:saved'))},STAR};
+/* swipe a flash card: right = I know it, left = not yet */
+window.oykaSwipe=function(el,onR,onL){if(!el||!window.PointerEvent)return;let x0=null,y0=0,dx=0,moved=false,pid=null;
+ el.style.touchAction='pan-y';const lab=document.createElement('span');lab.className='swl';lab.setAttribute('aria-hidden','true');el.appendChild(lab);
+ el.addEventListener('pointerdown',e=>{if(e.button>0)return;x0=e.clientX;y0=e.clientY;dx=0;moved=false;pid=e.pointerId;el.style.transition='none'});
+ el.addEventListener('pointermove',e=>{if(x0===null||e.pointerId!==pid)return;dx=e.clientX-x0;
+  if(!moved){if(Math.abs(dx)>10&&Math.abs(dx)>Math.abs(e.clientY-y0)*1.2){moved=true;try{el.setPointerCapture(pid)}catch(_){}}else return}
+  el.style.transform=`translateX(${dx}px) rotate(${dx/24}deg)`;el.classList.toggle('swr',dx>0);el.classList.toggle('swn',dx<0);lab.textContent=dx>0?'عرفتها ✓':'لسه';lab.style.opacity=Math.min(1,Math.abs(dx)/90)});
+ const end=()=>{if(x0===null)return;x0=null;if(!moved)return;el.style.transition='transform .22s ease';
+  if(Math.abs(dx)>90){const r=dx>0;el.style.transform=`translateX(${r?520:-520}px) rotate(${r?16:-16}deg)`;setTimeout(()=>r?onR():onL(),190)}
+  else{el.style.transform='';lab.style.opacity=0;el.classList.remove('swr','swn')}};
+ el.addEventListener('pointerup',end);el.addEventListener('pointercancel',end);
+ el.addEventListener('click',e=>{if(moved){e.stopImmediatePropagation();e.preventDefault();moved=false}},true)};
+})();
+</script>
+<script>
 /* dark mode, exam countdown, done mark, MCQ tests and written cards */
 (function(){
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -926,6 +952,7 @@ function sheet(html){const d=document.createElement('div');d.className='nm-back'
 const QI={},QC={};
 function load(f){return QC[f]||(QC[f]=fetch(QI[f].q).then(r=>{if(!r.ok)throw 0;return r.json()}))}
 const L4='ABCD';
+const GRD='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.5"/></svg>',FLG='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 21V4"/><path d="M5 4h11l-2 4 2 4H5" fill="currentColor" fill-opacity=".25"/></svg>';
 const bestKey=f=>'oyka_mcq_'+f;
 function cheer(k,n){const p=k/n,nm=me()?' يا '+me():'';return p>=.9?'ممتاز'+nm:p>=.7?'كويس أوي'+nm:p>=.5?'محتاج مراجعة بسيطة'+nm:'راجع الملف تاني وجرّب'+nm}
 function mm(s){s=Math.round(s/1000);return Math.floor(s/60)+':'+String(s%60).padStart(2,'0')}
@@ -940,21 +967,25 @@ function runMcq(title,sub,get,opt={}){
  const [d]=sheet(`<div class="nm qs" role="dialog" aria-modal="true" aria-label="${esc(sub)}"><button class="x" type="button" aria-label="قفل">×</button><h2>${esc(title)}</h2><p class="sub">${esc(sub)}</p><div class="body"><p class="sub">بيحمّل…</p></div></div>`);
  const body=d.querySelector('.body');
  get().then(Q0=>{if(!Q0.length){body.innerHTML=`<p class="sub">${esc(opt.empty||'مفيش أسئلة هنا.')}</p>`;return}
-  let Q=Q0,i=0,ans=[],rm=[],t0=Date.now();const tick=setInterval(()=>{if(!d.isConnected){clearInterval(tick);return}const c=d.querySelector('.stw b');if(c)c.textContent=clock(Date.now()-t0)},1000);
+  let Q=Q0,i=0,ans=[],rm=[],t0=Date.now(),pal=false,fl=new Set();const SV=window.oykaSave;const tick=setInterval(()=>{if(!d.isConnected){clearInterval(tick);return}const c=d.querySelector('.stw b');if(c)c.textContent=clock(Date.now()-t0)},1000);
   function show(){const q=Q[i],a=ans[i],got=a!==undefined;
-   body.innerHTML=`<span class="pb"><i style="width:${Math.round(ans.filter(x=>x!==undefined).length*100/Q.length)}%"></i></span><div class="nqt"><span class="nqn">سؤال <b>${i+1}</b> من ${Q.length}</span><span class="stw" title="الوقت من أول الامتحان">${SWI}<b>${clock(Date.now()-t0)}</b></span>${sndBtn(1)}</div>${opt.from&&opt.from[q.f]?`<p class="sub nqf">من ملف ${esc(opt.from[q.f])}</p>`:''}<p class="qq nqq">${esc(q.q)}</p>${q.o.map((o,k)=>`<button type="button" class="op${got&&k===q.a?' right':''}${got&&k===a&&a!==q.a?' wrong':''}" data-k="${k}"${got?' disabled':''}><i>${L4[k]}</i><span>${esc(o)}</span></button>`).join('')}<p class="fbk${got?(a===q.a?' y':' n'):''}"${got?'':' hidden'}>${got?(a===q.a?'صح ✓':'غلط، الإجابة الصح '+L4[q.a]):''}</p>${rm[i]==='ask'?`<div class="wkb"><span>جاوبتها صح. تشيلها من بنك الغلطات؟</span><div><button type="button" class="ok wkr">شيلها</button><button type="button" class="ok alt wkk">سيبها</button></div></div>`:rm[i]?`<p class="wkn">${rm[i]==='out'?'اتشالت من بنك الغلطات':'لسه في بنك الغلطات'}</p>`:''}<div class="qnav"><button type="button" class="ok alt pvq"${i?'':' disabled'}>السابق</button><button type="button" class="ok nx">${i+1<Q.length?'التالي':'شوف نتيجتك'}</button></div>`;
+   body.innerHTML=`<span class="pb"><i style="width:${Math.round(ans.filter(x=>x!==undefined).length*100/Q.length)}%"></i></span><div class="nqt"><span class="nqn">سؤال <b>${i+1}</b> من ${Q.length}</span><span class="stw" title="الوقت من أول الامتحان">${SWI}<b>${clock(Date.now()-t0)}</b></span>${sndBtn(1)}</div><div class="qtl"><button type="button" class="qtb pal${pal?' on':''}" aria-expanded="${pal}">${GRD}<span>كل الأسئلة</span></button><button type="button" class="qtb flg${fl.has(i)?' on':''}" aria-pressed="${fl.has(i)}">${FLG}<span>${fl.has(i)?'متعلّم عليه':'مش متأكد'}</span></button>${SV?SV.btn({k:'m|'+q.f+'|'+q.j,t:'m',f:q.f,j:q.j,q:q.q,ti:opt.from&&opt.from[q.f]||title}):''}</div>${pal?palHtml():''}${opt.from&&opt.from[q.f]?`<p class="sub nqf">من ملف ${esc(opt.from[q.f])}</p>`:''}<p class="qq nqq">${esc(q.q)}</p>${q.o.map((o,k)=>`<button type="button" class="op${got&&k===q.a?' right':''}${got&&k===a&&a!==q.a?' wrong':''}" data-k="${k}"${got?' disabled':''}><i>${L4[k]}</i><span>${esc(o)}</span></button>`).join('')}<p class="fbk${got?(a===q.a?' y':' n'):''}"${got?'':' hidden'}>${got?(a===q.a?'صح ✓':'غلط، الإجابة الصح '+L4[q.a]):''}</p>${got&&a!==q.a&&q.x&&q.x.w&&q.x.w[a]?`<div class="qex"><b>ليه ${L4[a]} غلط؟</b><p>${esc(q.x.w[a])}</p>${q.x.r?`<b class="y">والصح ${L4[q.a]} لأن</b><p>${esc(q.x.r)}</p>`:''}${q.x.p?`<span class="src">من الملف: ${esc(q.x.p)}</span>`:''}</div>`:''}${rm[i]==='ask'?`<div class="wkb"><span>جاوبتها صح. تشيلها من بنك الغلطات؟</span><div><button type="button" class="ok wkr">شيلها</button><button type="button" class="ok alt wkk">سيبها</button></div></div>`:rm[i]?`<p class="wkn">${rm[i]==='out'?'اتشالت من بنك الغلطات':'لسه في بنك الغلطات'}</p>`:''}<div class="qnav"><button type="button" class="ok alt pvq"${i?'':' disabled'}>السابق</button><button type="button" class="ok nx">${i+1<Q.length?'التالي':'شوف نتيجتك'}</button></div>`;
    body.querySelectorAll('.op').forEach(b=>b.onclick=()=>{const k=+b.dataset.k;ans[i]=k;beep(k===q.a);if(k===q.a&&(bank[q.f]||[]).includes(q.j))rm[i]='ask';else mark(q.f,q.j,k===q.a);show();body.querySelector('.nx').focus()});
    const wr=body.querySelector('.wkr');if(wr)wr.onclick=()=>{mark(q.f,q.j,true);rm[i]='out';show()};
    const wk=body.querySelector('.wkk');if(wk)wk.onclick=()=>{rm[i]='keep';show()};
    body.querySelector('.pvq').onclick=()=>{if(i){i--;show()}};
+   body.querySelector('.pal').onclick=()=>{pal=!pal;show()};body.querySelector('.flg').onclick=()=>{fl.has(i)?fl.delete(i):fl.add(i);show()};
+   body.querySelectorAll('.qpn').forEach(b=>b.onclick=()=>{i=+b.dataset.j;pal=false;show();d.querySelector('.qs').scrollTop=0});
    body.querySelector('.nx').onclick=()=>{i++;i<Q.length?show():result()};d.querySelector('.qs').scrollTop=0}
+  function palHtml(){return `<div class="qpal"><div class="qpg">${Q.map((x,j)=>{const a=ans[j],st=a===undefined?'':a===x.a?' r':' w';return `<button type="button" class="qpn${st}${j===i?' cur':''}${fl.has(j)?' f':''}" data-j="${j}" aria-label="سؤال ${j+1}">${j+1}</button>`}).join('')}</div><p class="qpl"><span><i class="r"></i>صح</span><span><i class="w"></i>غلط</span><span><i class="f"></i>مش متأكد</span><span><i></i>لسه</span></p></div>`}
   function result(){const k=Q.filter((q,j)=>ans[j]===q.a).length,skip=Q.filter((q,j)=>ans[j]===undefined).length,tm=mm(Date.now()-t0);
    if(opt.f)saveBest(opt.f,k,Q.length,opt.best?ls.get(opt.best):null);if(opt.best)ls.set(opt.best,k+'/'+Q.length);paintBest();
    const pend=Q.map((q,j)=>rm[j]==='ask'?q:null).filter(Boolean),left=opt.bankLeft?opt.bankLeft():null,secs=Math.round((Date.now()-t0)/1000),tb=opt.f&&!skip?timeBox(opt.f,secs,k,Q.length):'';
-   body.innerHTML=`<div class="score"><b>${k} <span>/ ${Q.length}</span></b><p>${esc(cheer(k,Q.length))}</p></div><div class="cells"><div><b>${k}</b><small>صح</small></div><div><b>${Q.length-k-skip}</b><small>غلط</small></div><div><b>${skip?skip:tm}</b><small>${skip?'ما اتحلش':'دقيقة'}</small></div></div>${pend.length?`<div class="wkb wka"><span>${pend.length===1?'سؤال واحد جاوبته':pend.length+' أسئلة جاوبتهم'} صح ولسه في بنك الغلطات</span><div><button type="button" class="ok wkr">${pend.length===1?'شيله':'شيلهم'}</button></div></div>`:''}${left!==null?`<p class="sub" style="text-align:center">${left?'فاضل في بنك الغلطات '+left+' سؤال':'بنك الغلطات فاضي، كده أتقنتهم كلهم'}</p>`:''}${tb}<button type="button" class="shr">${PICI}<span>اعمل صورة للنتيجة</span></button><small class="shrn">صورة طولية مقاس الستوري، تشاركها أو تنزلها على موبايلك</small><div class="qrw">${k<Q.length?'<button type="button" class="ok alt rvw">راجع الغلط</button>':''}${left===0?'':`<button type="button" class="ok again">${opt.again||'حل تاني'}</button>`}</div><ul class="rv" hidden></ul>`;
+   body.innerHTML=`<div class="score"><b>${k} <span>/ ${Q.length}</span></b><p>${esc(cheer(k,Q.length))}</p></div><div class="cells"><div><b>${k}</b><small>صح</small></div><div><b>${Q.length-k-skip}</b><small>غلط</small></div><div><b>${skip?skip:tm}</b><small>${skip?'ما اتحلش':'دقيقة'}</small></div></div>${pend.length?`<div class="wkb wka"><span>${pend.length===1?'سؤال واحد جاوبته':pend.length+' أسئلة جاوبتهم'} صح ولسه في بنك الغلطات</span><div><button type="button" class="ok wkr">${pend.length===1?'شيله':'شيلهم'}</button></div></div>`:''}${fl.size?`<div class="flb"><span>علّمت على ${fl.size===1?'سؤال واحد':fl.size===2?'سؤالين':fl.size+' أسئلة'} إنك مش متأكد منه${fl.size>1?'م':''}</span><button type="button" class="ok alt fqr">راجعهم</button></div>`:''}${left!==null?`<p class="sub" style="text-align:center">${left?'فاضل في بنك الغلطات '+left+' سؤال':'بنك الغلطات فاضي، كده أتقنتهم كلهم'}</p>`:''}${tb}<button type="button" class="shr">${PICI}<span>اعمل صورة للنتيجة</span></button><small class="shrn">صورة طولية مقاس الستوري، تشاركها أو تنزلها على موبايلك</small><div class="qrw">${k<Q.length?'<button type="button" class="ok alt rvw">راجع الغلط</button>':''}${left===0?'':`<button type="button" class="ok again">${opt.again||'حل تاني'}</button>`}</div><ul class="rv" hidden></ul>`;
    body.querySelector('.shr').onclick=()=>picSheet({k,n:Q.length,wrong:Q.length-k-skip,secs,cheer:cheer(k,Q.length),title,top:opt.f?'امتحان MCQ'+(opt.sec?' · '+opt.sec:''):sub});
    const wa=body.querySelector('.wka .wkr');if(wa)wa.onclick=()=>{pend.forEach(q=>mark(q.f,q.j,true));Q.forEach((q,j)=>{if(rm[j]==='ask')rm[j]='out'});result()};
-   const ag=body.querySelector('.again');if(ag)ag.onclick=()=>{if(opt.reload){body.innerHTML='<p class="sub">بيحمّل…</p>';get().then(n=>{if(!n.length){body.innerHTML=`<p class="sub">${esc(opt.empty||'مفيش أسئلة هنا.')}</p>`;return}Q=n;i=0;ans=[];rm=[];t0=Date.now();show()})}else{i=0;ans=[];rm=[];t0=Date.now();show()}};
+   const ag=body.querySelector('.again');if(ag)ag.onclick=()=>{if(opt.reload){body.innerHTML='<p class="sub">بيحمّل…</p>';get().then(n=>{if(!n.length){body.innerHTML=`<p class="sub">${esc(opt.empty||'مفيش أسئلة هنا.')}</p>`;return}Q=n;i=0;ans=[];rm=[];t0=Date.now();fl=new Set();pal=false;show()})}else{i=0;ans=[];rm=[];t0=Date.now();fl=new Set();pal=false;show()}};
+   const fr=body.querySelector('.fqr');if(fr)fr.onclick=()=>{const ul=body.querySelector('.rv');ul.innerHTML=[...fl].sort((x,y)=>x-y).map(j=>{const q=Q[j];return `<li><b>${j+1}. ${esc(q.q)}</b>${ans[j]===undefined?'<span class="s">ما اتحلش</span>':`<span class="${ans[j]===q.a?'y':'n'}">${L4[ans[j]]}. ${esc(q.o[ans[j]])}</span>`}${ans[j]===q.a?'':`<br><span class="y">${L4[q.a]}. ${esc(q.o[q.a])}</span>`}</li>`}).join('');ul.hidden=false;fr.remove()};
    const r=body.querySelector('.rvw');if(r)r.onclick=()=>{const ul=body.querySelector('.rv');ul.innerHTML=Q.map((q,j)=>ans[j]===q.a?'':`<li><b>${j+1}. ${esc(q.q)}</b>${ans[j]===undefined?'<span class="s">ما اتحلش</span>':`<span class="n">${L4[ans[j]]}. ${esc(q.o[ans[j]])}</span>`}<br><span class="y">${L4[q.a]}. ${esc(q.o[q.a])}</span></li>`).join('');ul.hidden=false;r.remove()}}
   show()}).catch(()=>{body.innerHTML='<p class="sub">الأسئلة مش بتحمّل دلوقتي، جرّب تاني.</p>'})}
 /* light sound on MCQ answers, can be switched off; kept on this device */
@@ -1103,17 +1134,18 @@ function openCards(f,title){
  const body=d.querySelector('.body');
  load(f).then(data=>{const all=(data.written||[]).map((w,j)=>({...w,j}));let Q=all,i=0,flip=false,known=new Set();
   function show(){const q=Q[i];
-   body.innerHTML=`<span class="pb"><i style="width:${Math.round(i*100/Q.length)}%"></i></span><p class="sub">كارت ${i+1} من ${Q.length}</p><button type="button" class="fc${flip?' ans':''}">${flip?`<em>الإجابة النموذجية</em><ul>${q.a.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:`<em>السؤال ${q.j+1}</em><p class="qq">${esc(q.q)}</p><span class="tap">دوس على الكارت عشان تشوف الإجابة</span>`}</button><div class="qrw"><button type="button" class="ok alt pv"${i?'':' disabled'}>اللي فات</button><button type="button" class="ok alt no">لسه</button><button type="button" class="ok yes">عرفتها ✓</button></div>`;
+   body.innerHTML=`<span class="pb"><i style="width:${Math.round(i*100/Q.length)}%"></i></span><div class="cdt2"><p class="sub">كارت ${i+1} من ${Q.length}</p>${window.oykaSave?oykaSave.btn({k:'w|'+f+'|'+q.j,t:'w',f,j:q.j,q:q.q,ti:title}):''}</div><button type="button" class="fc${flip?' ans':''}">${flip?`<em>الإجابة النموذجية</em><ul>${q.a.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:`<em>السؤال ${q.j+1}</em><p class="qq">${esc(q.q)}</p><span class="tap">دوس على الكارت عشان تشوف الإجابة</span>`}</button><p class="swh"><i class="y">→ عرفتها</i>اسحب الكارت<i class="n">لسه ←</i></p><div class="qrw"><button type="button" class="ok alt pv"${i?'':' disabled'}>اللي فات</button><button type="button" class="ok alt no">لسه</button><button type="button" class="ok yes">عرفتها ✓</button></div>`;
    body.querySelector('.fc').onclick=()=>{flip=!flip;show()};
    body.querySelector('.pv').onclick=()=>{if(i){i--;flip=false;show()}};
    const nx=k=>{k?known.add(q.j):known.delete(q.j);i++;flip=false;i<Q.length?show():end()};
-   body.querySelector('.no').onclick=()=>nx(false);body.querySelector('.yes').onclick=()=>nx(true)}
+   body.querySelector('.no').onclick=()=>nx(false);body.querySelector('.yes').onclick=()=>nx(true);if(window.oykaSwipe)oykaSwipe(body.querySelector('.fc'),()=>nx(true),()=>nx(false))}
   function end(){const k=Q.filter(q=>known.has(q.j)).length,left=Q.filter(q=>!known.has(q.j));
    body.innerHTML=`<div class="score"><b>${k} <span>/ ${Q.length}</span></b><p>${k===Q.length?'حافظ الكروت كلها'+(me()?' يا '+esc(me()):''):'عرفت '+k+' من '+Q.length+' كارت'}</p></div><div class="qrw">${left.length?'<button type="button" class="ok alt lft">راجع اللي لسه ('+left.length+')</button>':''}<button type="button" class="ok again">من الأول</button></div>`;
    body.querySelector('.again').onclick=()=>{Q=all;i=0;flip=false;known=new Set();show()};
    const l=body.querySelector('.lft');if(l)l.onclick=()=>{Q=left;i=0;flip=false;show()}}
   show()}).catch(()=>{body.innerHTML='<p class="sub">الأسئلة مش بتحمّل دلوقتي، جرّب تاني.</p>'})}
 function paintBest(){document.querySelectorAll('.qrow[data-m="mcq"]').forEach(r=>{const b=ls.get(bestKey(r.dataset.f)),s=r.querySelector('small');s.textContent=QI[r.dataset.f].mcq+' سؤال'+(b?' · آخر نتيجة '+b:'')})}
+window.oykaMcqApi={run:runMcq,load,items,openMcq,openProfile,QI,bestKey,ls};
 document.addEventListener('click',e=>{const b=e.target.closest('[data-m][data-f]');if(!b||!QI[b.dataset.f])return;const t=b.dataset.t||'';b.dataset.m==='mcq'?openMcq(b.dataset.f,t):openCards(b.dataset.f,t)});
 document.addEventListener('oyka:built',ev=>{const S=ev.detail.S;
  /* countdown */
@@ -1362,21 +1394,147 @@ function openDeck(sub,i){const d=(CM[sub]||[])[i];if(!d)return;
  const [el]=sheet(`<div class="nm qs" role="dialog" aria-modal="true" aria-label="تجميعة ${esc(d.ar)}"><button class="x" type="button" aria-label="قفل">×</button><h2>${esc(d.en)}</h2><p class="sub">تجميعة ${esc(d.ar)} من محاضرات ${esc(sub)}</p><div class="body"></div></div>`);
  const bx=el.querySelector('.body'),all=d.cards.map((c,j)=>({...c,j}));let Q=all,k=0,flip=false,ar=false,known=new Set();
  function show(){const c=Q[k];
-  bx.innerHTML=`<span class="pb"><i style="width:${Math.round(k*100/Q.length)}%"></i></span><p class="sub">كارت ${k+1} من ${Q.length}</p><div class="fc ckf${flip?' ans':''}" role="button" tabindex="0" aria-label="${flip?'رجّع الكارت':'اقلب الكارت'}">${flip?`<em>${esc(c.lec)}</em><div class="ckb"><div class="ckc">${c.title}</div>${body(c)}</div>`:`<em>${esc(d.ar)}</em><p class="ct">${c.title}</p><p class="cl">من محاضرة <b>${esc(c.lec)}</b></p><span class="tap">افتكر اللي فيه، وبعدين دوس على الكارت عشان تشوفه</span>`}</div>${flip&&c.ar?`<button type="button" class="cka">${ar?'اخفي بالمصري':'بالمصري'}</button>${ar?`<div class="ckar">${c.ar}</div>`:''}`:''}<div class="qrw"><button type="button" class="ok alt pv"${k?'':' disabled'}>اللي فات</button><button type="button" class="ok alt no">لسه</button><button type="button" class="ok yes">عرفتها ✓</button></div>`;
+  bx.innerHTML=`<span class="pb"><i style="width:${Math.round(k*100/Q.length)}%"></i></span><div class="cdt2"><p class="sub">كارت ${k+1} من ${Q.length}</p>${window.oykaSave?oykaSave.btn({k:'c|'+sub+'|'+i+'|'+c.j,t:'c',sub,di:i,j:c.j,q:String(c.title).replace(/<[^>]*>/g,''),ti:d.en+' · '+c.lec}):''}</div><div class="fc ckf${flip?' ans':''}" role="button" tabindex="0" aria-label="${flip?'رجّع الكارت':'اقلب الكارت'}">${flip?`<em>${esc(c.lec)}</em><div class="ckb"><div class="ckc">${c.title}</div>${body(c)}</div>`:`<em>${esc(d.ar)}</em><p class="ct">${c.title}</p><p class="cl">من محاضرة <b>${esc(c.lec)}</b></p><span class="tap">افتكر اللي فيه، وبعدين دوس على الكارت عشان تشوفه</span>`}</div><p class="swh"><i class="y">→ عرفتها</i>اسحب الكارت<i class="n">لسه ←</i></p>${flip&&c.ar?`<button type="button" class="cka">${ar?'اخفي بالمصري':'بالمصري'}</button>${ar?`<div class="ckar">${c.ar}</div>`:''}`:''}<div class="qrw"><button type="button" class="ok alt pv"${k?'':' disabled'}>اللي فات</button><button type="button" class="ok alt no">لسه</button><button type="button" class="ok yes">عرفتها ✓</button></div>`;
   const fc=bx.querySelector('.fc');fc.onclick=()=>{flip=!flip;ar=false;show()};fc.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();fc.click()}};
   const ab=bx.querySelector('.cka');if(ab)ab.onclick=()=>{ar=!ar;show()};
   bx.querySelector('.pv').onclick=()=>{if(k){k--;flip=false;ar=false;show()}};
   const nx=y=>{y?known.add(c.j):known.delete(c.j);k++;flip=false;ar=false;k<Q.length?show():end()};
-  bx.querySelector('.no').onclick=()=>nx(false);bx.querySelector('.yes').onclick=()=>nx(true);
+  bx.querySelector('.no').onclick=()=>nx(false);bx.querySelector('.yes').onclick=()=>nx(true);if(window.oykaSwipe)oykaSwipe(fc,()=>nx(true),()=>nx(false));
   el.querySelector('.qs').scrollTop=0}
  function end(){const n=Q.filter(c=>known.has(c.j)).length,left=Q.filter(c=>!known.has(c.j));
   bx.innerHTML=`<div class="score"><b>${n} <span>/ ${Q.length}</span></b><p>${n===Q.length?'حافظ التجميعة كلها':'عرفت '+n+' من '+Q.length+' كارت'}</p></div><div class="qrw">${left.length?'<button type="button" class="ok alt lft">راجع اللي لسه ('+left.length+')</button>':''}<button type="button" class="ok again">من الأول</button></div>`;
   bx.querySelector('.again').onclick=()=>{Q=all;k=0;flip=false;known=new Set();show()};
   const l=bx.querySelector('.lft');if(l)l.onclick=()=>{Q=left;k=0;flip=false;show()}}
  show()}
+window.oykaDeckApi={load,body,CM:()=>CM};
 document.addEventListener('click',e=>{const r=e.target.closest('.qrow.cmp');if(!r)return;load().then(()=>openDeck(r.dataset.cs,+r.dataset.ci))});
 document.addEventListener('oyka:built',()=>load().then(paint));
 if(document.querySelector('#list section[data-si]'))load().then(paint);
+})();
+</script>
+<style id="oyka-x">
+.qtl{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 2px}
+.qtb{display:inline-flex;align-items:center;gap:5px;border:1.5px solid var(--cline);background:var(--w);color:var(--navy);border-radius:999px;padding:5px 11px;font:700 12.5px var(--bf);cursor:pointer;line-height:1.2}
+.qtb svg{width:16px;height:16px;flex:none}
+.qtb.on{border-color:var(--gold);background:#fbf1d8;color:#7a5410}
+.qtb.flg.on{border-color:#d9822b;background:#fdebd6;color:#8a4a0c}
+.dark .qtb.on{background:#3a2f17;color:#f3d58a}.dark .qtb.flg.on{background:#43290f;color:#f6b56d}
+.svb.on svg{fill:currentColor}
+.qpal{border:1.5px solid var(--cline);background:var(--w);border-radius:14px;padding:10px;margin:8px 0 4px}
+.qpg{display:grid;grid-template-columns:repeat(6,1fr);gap:6px;direction:ltr}
+.qpn{position:relative;height:38px;border-radius:10px;border:1.5px solid var(--cline);background:var(--card,#fff);color:var(--ink);font:800 14px var(--tf);cursor:pointer;padding:0}
+.qpn.r{background:var(--okb);border-color:var(--okc);color:var(--okc)}
+.qpn.w{background:var(--nob);border-color:var(--noc);color:var(--noc)}
+.qpn.cur{outline:2.5px solid var(--gold);outline-offset:1px}
+.qpn.f::after{content:"";position:absolute;top:-4px;right:-4px;width:11px;height:11px;border-radius:50%;background:#e08a2c;border:2px solid var(--w)}
+.qpl{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 12px;margin:9px 0 0;font:600 11.5px var(--bf);color:var(--mute)}
+.qpl span{display:inline-flex;align-items:center;gap:4px}.qpl i{width:11px;height:11px;border-radius:4px;border:1.5px solid var(--cline);background:var(--w)}
+.qpl i.r{background:var(--okb);border-color:var(--okc)}.qpl i.w{background:var(--nob);border-color:var(--noc)}.qpl i.f{border-radius:50%;background:#e08a2c;border-color:#e08a2c}
+.qex{border-radius:12px;border:1.5px solid var(--noc);background:var(--nob);padding:10px 12px;margin:8px 0 2px;direction:rtl;text-align:right}
+.qex b{display:block;font:800 13.5px var(--bf);color:var(--noc)}
+.qex b.y{color:var(--okc);margin-top:8px}
+.qex p{margin:3px 0 0;font:600 14px/1.65 var(--bf);color:var(--ink)}
+.qex .src{display:block;margin-top:7px;font:600 11.5px var(--bf);color:var(--mute)}
+.flb{display:flex;align-items:center;justify-content:space-between;gap:10px;border:1.5px solid #e08a2c;background:#fdebd6;border-radius:12px;padding:9px 12px;margin:10px 0;color:#8a4a0c;font:700 13.5px var(--bf)}
+.dark .flb{background:#43290f;color:#f6b56d}
+.flb .ok{flex:none}
+.cdt2{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:6px}.cdt2 .sub{margin:0}
+.fc{position:relative;user-select:none;-webkit-user-select:none}
+.fc.swr{border-color:var(--okc)}.fc.swn{border-color:var(--noc)}
+.swl{position:absolute;top:12px;padding:4px 12px;border-radius:999px;font:800 14px var(--bf);opacity:0;pointer-events:none;direction:rtl;border:2px solid}
+.fc.swr .swl{left:12px;color:var(--okc);border-color:var(--okc);background:var(--okb);transform:rotate(-8deg)}
+.fc.swn .swl{right:12px;color:var(--noc);border-color:var(--noc);background:var(--nob);transform:rotate(8deg)}
+.swh{display:flex;align-items:center;justify-content:center;gap:8px;margin:8px 0 0;font:600 12px var(--bf);color:var(--mute)}
+.swh i{font-style:normal;font-weight:800}.swh .n{color:var(--noc)}.swh .y{color:var(--okc)}
+.svl{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0}
+.svl button{border:1.5px solid var(--cline);background:var(--w);color:var(--navy);border-radius:999px;padding:5px 13px;font:700 13px var(--bf);cursor:pointer}
+.svl button[aria-pressed="true"]{background:var(--bur);border-color:var(--bur);color:#fff}
+.svr{border:1.5px solid var(--cline);background:var(--w);border-radius:13px;margin:0 0 8px;overflow:hidden}
+.svr>button.h{display:flex;gap:10px;align-items:flex-start;width:100%;border:0;background:none;padding:10px 12px;text-align:start;cursor:pointer;color:var(--ink);font:inherit}
+.svr .tg{flex:none;font:800 10.5px var(--tf);border-radius:6px;padding:3px 6px;background:var(--bur);color:#fff;margin-top:2px}
+.svr .tg.w{background:var(--olive)}.svr .tg.c{background:var(--gold)}
+.svr .tx{flex:1;min-width:0}.svr .tx b{display:block;direction:ltr;text-align:left;font:700 14px/1.5 var(--bf)}.svr .tx small{display:block;font:600 11.5px var(--bf);color:var(--mute);margin-top:2px}
+.svr .st{flex:none;width:30px;height:30px;border:0;background:none;color:var(--gold);padding:3px;cursor:pointer}.svr .st svg{width:22px;height:22px;fill:currentColor}
+.svr .an{border-top:1px dashed var(--cline);padding:9px 12px 11px;direction:ltr;text-align:left;font:600 14px/1.6 var(--bf);color:var(--ink)}
+.svr .an ul{margin:0;padding-left:18px}.svr .an .y{color:var(--okc);font-weight:800}
+.svgo{width:100%;margin:2px 0 12px}
+.svz{text-align:center;color:var(--mute);font:600 14px/1.7 var(--bf);padding:24px 6px}.svz svg{width:34px;height:34px;color:var(--gold)}
+.tsg h3{display:flex;align-items:center;gap:6px;font:800 15px var(--bf);color:var(--bur);margin:14px 0 6px}.dark .tsg h3{color:var(--burt)}
+.tsr{display:flex;align-items:center;gap:10px;width:100%;border:1.5px solid var(--cline);background:var(--w);border-radius:12px;padding:9px 12px;margin:0 0 7px;cursor:pointer;color:var(--ink);font:inherit;text-align:start}
+.tsr .tx{flex:1;min-width:0}.tsr b{display:block;font:700 14px var(--bf)}.tsr small{font:600 12px var(--bf);color:var(--mute)}
+.tsr .go{flex:none;background:var(--bur);color:#fff;border-radius:999px;padding:5px 13px;font:700 12.5px var(--bf)}
+.bnav{display:none}
+@media (max-width:820px){
+.bnav{position:fixed;left:0;right:0;bottom:0;z-index:45;display:flex;justify-content:space-around;background:var(--ivory);border-top:2px solid var(--gold);padding:7px 2px calc(5px + env(safe-area-inset-bottom));box-shadow:0 -6px 18px rgba(27,20,25,.10);direction:rtl}
+.bnav button{flex:1;display:flex;flex-direction:column;align-items:center;gap:3px;border:0;background:none;color:var(--mute);font:700 11px var(--bf);padding:3px 0;cursor:pointer;position:relative;-webkit-tap-highlight-color:transparent}
+.bnav svg{width:23px;height:23px}
+.bnav button[aria-current="page"]{color:var(--bur)}
+.dark .bnav button[aria-current="page"]{color:var(--burt)}
+.bnav button[aria-current="page"]::before{content:"";position:absolute;top:-8px;width:30px;height:3px;border-radius:0 0 3px 3px;background:var(--gold)}
+.bnav .bdg{position:absolute;top:-1px;left:calc(50% + 5px);min-width:17px;height:17px;border-radius:9px;background:var(--bur);color:#fff;font:800 10px/17px var(--tf);padding:0 4px;box-sizing:border-box}
+body.hasbnav{padding-bottom:calc(66px + env(safe-area-inset-bottom))}
+.inst{bottom:calc(76px + env(safe-area-inset-bottom))}
+}
+</style>
+<script>
+/* oyka x: bottom bar on phones, tests list, saved questions page */
+(function(){
+const SV=window.oykaSave,A=()=>window.oykaMcqApi||{},D=()=>window.oykaDeckApi||{};if(!SV)return;
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const I={home:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11 12 3l9 8"/><path d="M5 10v10h5v-6h4v6h5V10"/></svg>',
+ sub:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5a2 2 0 0 1 2-2h13v15H6a2 2 0 0 0-2 2z"/><path d="M4 20a2 2 0 0 0 2 2h13v-4"/><path d="M9 8h6"/></svg>',
+ test:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2.5"/><path d="m8 9 1.5 1.5L12 8M8 15l1.5 1.5L12 14M14.5 9.5H17M14.5 15.5H17"/></svg>',
+ star:SV.STAR,
+ me:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg>'};
+const TABS=[['home','الرئيسية'],['sub','المواد'],['test','الاختبارات'],['star','المحفوظة'],['me','ملفي']];
+let open=null;
+const nav=document.createElement('nav');nav.className='bnav';nav.setAttribute('aria-label','التنقل');
+nav.innerHTML=TABS.map(([k,t])=>`<button type="button" data-tab="${k}">${I[k]}<span>${t}</span>${k==='star'?'<i class="bdg" hidden></i>':''}</button>`).join('');
+document.body.appendChild(nav);document.body.classList.add('hasbnav');
+const inSec=()=>{const s=document.querySelector('#list section[data-si]:not([hidden])');return !!s&&!document.querySelector('#q').value.trim()};
+function paint(){const t=open&&document.querySelector('.nm-back')?open:(open=null,inSec()?'sub':'home');
+ nav.querySelectorAll('button').forEach(b=>{if(b.dataset.tab===t)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current')});
+ const n=SV.all().length,bd=nav.querySelector('.bdg');bd.textContent=n>99?'99+':n;bd.hidden=!n}
+new MutationObserver(paint).observe(document.body,{childList:true});addEventListener('hashchange',()=>setTimeout(paint));document.addEventListener('oyka:saved',paint);document.addEventListener('oyka:built',()=>setTimeout(paint,50));
+const sheet=html=>{const d=document.createElement('div');d.className='nm-back';d.innerHTML=html;document.body.appendChild(d);document.body.style.overflow='hidden';
+ const close=()=>{d.remove();if(!document.querySelector('.nm-back'))document.body.style.overflow=''};d.addEventListener('click',e=>{if(e.target===d||e.target.closest('.x'))close()});return [d,close]};
+const closeAll=()=>{document.querySelectorAll('.nm-back').forEach(x=>x.remove());document.body.style.overflow=''};
+const home=()=>{if(inSec()){location.hash='';history.replaceState(null,'',location.pathname);dispatchEvent(new HashChangeEvent('hashchange'))}};
+nav.onclick=e=>{const b=e.target.closest('[data-tab]');if(!b)return;const k=b.dataset.tab;closeAll();open=null;
+ if(k==='home'){home();scrollTo({top:0,behavior:'smooth'})}
+ else if(k==='sub'){home();const s=document.getElementById('strip')||document.getElementById('list');setTimeout(()=>scrollTo({top:Math.max(0,s.getBoundingClientRect().top+scrollY-8),behavior:'smooth'}),30)}
+ else if(k==='test'){open='test';openTests()}
+ else if(k==='star'){open='star';openSaved()}
+ else if(k==='me'){if(A().openProfile){open='me';A().openProfile()}}
+ paint()};
+function title(f){const c=[...document.querySelectorAll('.qz')].find(z=>z.dataset.f===f),h=c&&c.closest('.card').querySelector('h3');return h?h.textContent.trim():String(f).split('/').pop().replace(/_oyka\.pdf$/,'').replace(/_/g,' ')}
+function openTests(){const QI=A().QI||{},ls=A().ls,bk=A().bestKey;let h='';
+ document.querySelectorAll('#list section[data-si]').forEach(s=>{const nm=s.querySelector('.sh h2').textContent.trim(),fs=[...new Set([...s.querySelectorAll('.qz')].map(z=>z.dataset.f))].filter(f=>QI[f]&&QI[f].mcq);if(!fs.length)return;
+  h+=`<div class="tsg"><h3>${esc(nm)}</h3>${fs.map(f=>{const b=ls&&bk?ls.get(bk(f)):null;return `<button type="button" class="tsr" data-tf="${esc(f)}"><span class="tx"><b>${esc(title(f))}</b><small>${QI[f].mcq} سؤال${b?' · آخر نتيجة '+esc(b):' · لسه ما اتحلش'}</small></span><span class="go">ابدأ</span></button>`}).join('')}</div>`});
+ const [d,close]=sheet(`<div class="nm qs" role="dialog" aria-modal="true" aria-label="الاختبارات"><button class="x" type="button" aria-label="قفل">×</button><h2>الاختبارات</h2><p class="sub">كل امتحانات الـ MCQ في مكان واحد</p><div class="body">${h||'<p class="sub">لسه مفيش اختبارات.</p>'}</div></div>`);
+ d.onclick=e=>{const r=e.target.closest('[data-tf]');if(!r)return;close();open=null;A().openMcq(r.dataset.tf,title(r.dataset.tf))}}
+const strip=h=>{const t=document.createElement('div');t.innerHTML=h;return t.textContent};
+function openSaved(){let flt='all';
+ const [d,close]=sheet(`<div class="nm qs" role="dialog" aria-modal="true" aria-label="الأسئلة المحفوظة"><button class="x" type="button" aria-label="قفل">×</button><h2>الأسئلة المحفوظة</h2><p class="sub"></p><div class="body"></div></div>`);
+ const body=d.querySelector('.body');
+ function draw(){const all=SV.all(),m=all.filter(x=>x.t==='m'),list=flt==='all'?all:all.filter(x=>x.t===flt);
+  d.querySelector('.sub').textContent=all.length?(all.length===1?'سؤال واحد':all.length===2?'سؤالين':all.length+' سؤال')+' حفظتهم على الموبايل ده':'';
+  if(!all.length){body.innerHTML=`<div class="svz">${SV.STAR}<p>لسه ما حفظتش أي سؤال.<br>دوس «احفظ» على أي سؤال MCQ أو كارت، وهتلاقيه هنا.</p></div>`;return}
+  const cnt=t=>all.filter(x=>x.t===t).length;
+  body.innerHTML=`<div class="svl">${[['all','الكل',all.length],['m','MCQ',cnt('m')],['w','Written',cnt('w')],['c','تجميعات',cnt('c')]].filter(x=>x[0]==='all'||x[2]).map(([k,t,n])=>`<button type="button" data-fl="${k}" aria-pressed="${flt===k}">${t} ${n}</button>`).join('')}</div>${m.length&&(flt==='all'||flt==='m')?`<button type="button" class="ok svgo">حل الـ MCQ المحفوظة (${m.length})</button>`:''}`+
+   list.map(x=>`<div class="svr" data-k="${esc(x.k)}"><button type="button" class="h"><span class="tg ${x.t}">${x.t==='m'?'MCQ':x.t==='w'?'Written':'تجميعة'}</span><span class="tx"><b>${esc(x.q)}</b><small>${esc(x.ti||'')}</small></span></button></div>`).join('');
+  body.querySelectorAll('.svr').forEach(r=>{const x=list.find(y=>y.k===r.dataset.k);r.querySelector('.h').insertAdjacentHTML('beforeend',`<span class="st" role="button" tabindex="0" aria-label="شيله من المحفوظة">${SV.STAR}</span>`)})}
+ body.onclick=e=>{const fb=e.target.closest('[data-fl]');if(fb){flt=fb.dataset.fl;draw();return}
+  const st=e.target.closest('.st');if(st){SV.remove(st.closest('.svr').dataset.k);draw();return}
+  if(e.target.closest('.svgo')){const m=SV.all().filter(x=>x.t==='m'),from={};m.forEach(x=>from[x.f]=x.ti);close();open=null;
+   A().run('الأسئلة المحفوظة','MCQ اللي حفظتها',()=>Promise.all([...new Set(m.map(x=>x.f))].map(f=>A().load(f).then(dd=>A().items(f,dd).filter(q=>m.some(x=>x.f===f&&x.j===q.j))))).then(a=>a.flat()),{from,reload:true,empty:'مفيش أسئلة MCQ محفوظة.'});return}
+  const h=e.target.closest('.svr>.h');if(!h)return;const r=h.parentElement,an=r.querySelector('.an');if(an){an.remove();return}
+  const x=SV.all().find(y=>y.k===r.dataset.k);if(!x)return;const box=document.createElement('div');box.className='an';box.textContent='…';r.appendChild(box);
+  if(x.t==='m')A().load(x.f).then(dd=>{const q=(dd.mcq||[])[x.j];box.innerHTML=q?`<span class="y">${'ABCD'[q.a]}. ${esc(q.o[q.a])}</span>`:''});
+  else if(x.t==='w')A().load(x.f).then(dd=>{const q=(dd.written||[])[x.j];box.innerHTML=q?`<ul>${q.a.map(y=>`<li>${esc(y)}</li>`).join('')}</ul>`:''});
+  else D().load().then(()=>{const dk=((D().CM()||{})[x.sub]||[])[x.di],c=dk&&dk.cards[x.j];box.innerHTML=c?D().body(c):''})};
+ draw()}
+window.oykaSaved=openSaved;window.oykaTests=openTests;paint();
 })();
 </script>
 </body>
