@@ -552,7 +552,7 @@ try{if(localStorage.getItem('oyka_theme')==='dark')document.documentElement.clas
 </script>
 <script>
 /* if this copy of the page is older than the published one, fetch the new one once */
-(function(V){try{fetch('/version.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{if(!j||!j.v||j.v===V)return;const k='oyka_rl_'+j.v;if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1');fetch(location.pathname,{cache:'reload'}).then(()=>location.reload(),()=>{})}).catch(()=>{})}catch(e){}})('202612170705');
+(function(V){try{fetch('/version.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{if(!j||!j.v||j.v===V)return;const k='oyka_rl_'+j.v;if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1');fetch(location.pathname,{cache:'reload'}).then(()=>location.reload(),()=>{})}).catch(()=>{})}catch(e){}})('202612170745');
 </script>
 </head>
 <body>
@@ -1346,6 +1346,7 @@ link();if(iosSafari)maybe();
 .ckb .ckp{margin:3px 0}
 .ckb .cknb{background:#7a1f3512;border-left:3px solid #a8324f;padding:5px 9px;border-radius:6px;margin:7px 0}
 .ckb .hy,.ckb .hp{font-weight:700;color:var(--navy)}
+.ckb b.ckl{color:var(--olt);font-weight:800}
 .ckb .hg{font-weight:700;color:var(--olt)}
 .ckb .hr{font-weight:700;color:#a8324f}
 .dark .ckb .hr{color:#ff6961}
@@ -1365,17 +1366,19 @@ link();if(iosSafari)maybe();
 /* compilations: the same heading (Definitions, Causes, Goals…) collected from every lecture of a subject, as flash cards */
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const nCards=n=>n===1?'كارت واحد':n===2?'كارتين':n<=10?n+' كروت':n+' كارت';
-const nLecs=n=>n===1?'من محاضرة واحدة':n===2?'من محاضرتين':'من '+n+' محاضرات';
+const nLecs=(n,sec)=>sec?(n===1?'من سكشن واحد':n===2?'من سكشنين':'من '+n+' سكاشن'):(n===1?'من محاضرة واحدة':n===2?'من محاضرتين':'من '+n+' محاضرات');
+const isSec=d=>d&&d.part==='sections';
 let CM=null,req=null;
 function load(){return req||(req=fetch('/quiz/compilations.json',{cache:'no-cache'}).then(r=>r.ok?r.json():{}).then(d=>CM=d||{}).catch(()=>{req=null;return CM={}}))}
 function paint(){if(!CM)return;let any=false;
- document.querySelectorAll('#list section[data-si]').forEach(sec=>{const h=sec.querySelector('.sh h2');if(!h)return;const decks=CM[h.textContent.trim()];if(!decks||!decks.length)return;
-  const kb=sec.querySelector('.pv[data-part="lectures"] .kb[data-kind="flashcards"]');if(!kb||kb.querySelector('.cmp'))return;
-  const rows=decks.map((d,i)=>{const lecs=new Set(d.cards.map(c=>c.lec)).size,k=(d.en+' '+d.ar+' تجميعات تجميعة flash cards '+d.cards.map(c=>c.title.replace(/<[^>]+>/g,'')+' '+c.lec).join(' ')).toLowerCase();
-   return `<button type="button" class="qrow cmp" data-cs="${esc(h.textContent.trim())}" data-ci="${i}" data-k="${esc(k)}"><span class="t"><b>${esc(d.en)}</b><small>${esc(d.ar)} · ${nCards(d.cards.length)} ${nLecs(lecs)}</small></span><span class="go">افتح</span></button>`}).join('');
+ document.querySelectorAll('#list section[data-si]').forEach(sec=>{const h=sec.querySelector('.sh h2');if(!h)return;const all=CM[h.textContent.trim()];if(!all||!all.length)return;
+  ['lectures','sections'].forEach(part=>{const sp=part==='sections',decks=all.map((d,i)=>({d,i})).filter(x=>isSec(x.d)===sp);if(!decks.length)return;
+  const kb=sec.querySelector('.pv[data-part="'+part+'"] .kb[data-kind="flashcards"]');if(!kb||kb.querySelector('.cmp'))return;
+  const rows=decks.map(({d,i})=>{const lecs=new Set(d.cards.map(c=>c.lec)).size,k=(d.en+' '+d.ar+' تجميعات تجميعة flash cards '+(sp?'سكاشن سكشن sections ':'')+d.cards.map(c=>c.title.replace(/<[^>]+>/g,'')+' '+c.lec).join(' ')).toLowerCase();
+   return `<button type="button" class="qrow cmp" data-cs="${esc(h.textContent.trim())}" data-ci="${i}" data-k="${esc(k)}"><span class="t"><b>${esc(d.en)}</b><small>${esc(d.ar)} · ${nCards(d.cards.length)} ${nLecs(lecs,sp)}</small></span><span class="go">افتح</span></button>`}).join('');
   const kz=kb.querySelector('.kz');if(kz)kz.remove();
   kb.querySelector('.kh').insertAdjacentHTML('afterend',`<div class="qlist">${rows}</div>`);
-  const sm=kb.querySelector('.kh small');if(sm)sm.textContent=decks.length;any=true});
+  const sm=kb.querySelector('.kh small');if(sm)sm.textContent=decks.length;any=true})});
  if(any&&window.oykaRender)window.oykaRender()}
 function body(c){let h='',tb='';
  (c.body||[]).forEach(l=>{const t=l[0];
@@ -1392,10 +1395,10 @@ function sheet(html){const d=document.createElement('div');d.className='nm-back'
  const close=()=>{d.remove();if(!document.querySelector('.nm-back'))document.body.style.overflow=''};
  d.addEventListener('click',e=>{if(e.target===d||e.target.closest('.x'))close()});return [d,close]}
 function openDeck(sub,i){const d=(CM[sub]||[])[i];if(!d)return;
- const [el]=sheet(`<div class="nm qs" role="dialog" aria-modal="true" aria-label="تجميعة ${esc(d.ar)}"><button class="x" type="button" aria-label="قفل">×</button><h2>${esc(d.en)}</h2><p class="sub">تجميعة ${esc(d.ar)} من محاضرات ${esc(sub)}</p><div class="body"></div></div>`);
+ const [el]=sheet(`<div class="nm qs" role="dialog" aria-modal="true" aria-label="تجميعة ${esc(d.ar)}"><button class="x" type="button" aria-label="قفل">×</button><h2>${esc(d.en)}</h2><p class="sub">تجميعة ${esc(d.ar)} من ${isSec(d)?'سكاشن':'محاضرات'} ${esc(sub)}</p><div class="body"></div></div>`);
  const bx=el.querySelector('.body'),all=d.cards.map((c,j)=>({...c,j}));let Q=all,k=0,flip=false,ar=false,known=new Set();
  function show(){const c=Q[k];
-  bx.innerHTML=`<span class="pb"><i style="width:${Math.round(k*100/Q.length)}%"></i></span><div class="cdt2"><p class="sub">كارت ${k+1} من ${Q.length}</p>${window.oykaSave?oykaSave.btn({k:'c|'+sub+'|'+i+'|'+c.j,t:'c',sub,di:i,j:c.j,q:String(c.title).replace(/<[^>]*>/g,''),ti:d.en+' · '+c.lec}):''}</div><div class="fc ckf${flip?' ans':''}" role="button" tabindex="0" aria-label="${flip?'رجّع الكارت':'اقلب الكارت'}">${flip?`<em>${esc(c.lec)}</em><div class="ckb"><div class="ckc">${c.title}</div>${body(c)}</div>`:`<em>${esc(d.ar)}</em><p class="ct">${c.title}</p><p class="cl">من محاضرة <b>${esc(c.lec)}</b></p><span class="tap">افتكر اللي فيه، وبعدين دوس على الكارت عشان تشوفه</span>`}</div><p class="swh"><i class="y">→ عرفتها</i>اسحب الكارت<i class="n">لسه ←</i></p>${flip&&c.ar?`<button type="button" class="cka">${ar?'اخفي بالمصري':'بالمصري'}</button>${ar?`<div class="ckar">${c.ar}</div>`:''}`:''}<div class="qrw"><button type="button" class="ok alt pv"${k?'':' disabled'}>اللي فات</button><button type="button" class="ok alt no">لسه</button><button type="button" class="ok yes">عرفتها ✓</button></div>`;
+  bx.innerHTML=`<span class="pb"><i style="width:${Math.round(k*100/Q.length)}%"></i></span><div class="cdt2"><p class="sub">كارت ${k+1} من ${Q.length}</p>${window.oykaSave?oykaSave.btn({k:'c|'+sub+'|'+i+'|'+c.j,t:'c',sub,di:i,j:c.j,q:String(c.title).replace(/<[^>]*>/g,''),ti:d.en+' · '+c.lec}):''}</div><div class="fc ckf${flip?' ans':''}" role="button" tabindex="0" aria-label="${flip?'رجّع الكارت':'اقلب الكارت'}">${flip?`<em>${esc(c.lec)}</em><div class="ckb"><div class="ckc">${c.title}</div>${body(c)}</div>`:`<em>${esc(d.ar)}</em><p class="ct">${c.title}</p><p class="cl">من ${isSec(d)?'سكشن':'محاضرة'} <b>${esc(c.lec)}</b></p><span class="tap">افتكر اللي فيه، وبعدين دوس على الكارت عشان تشوفه</span>`}</div><p class="swh"><i class="y">→ عرفتها</i>اسحب الكارت<i class="n">لسه ←</i></p>${flip&&c.ar?`<button type="button" class="cka">${ar?'اخفي بالمصري':'بالمصري'}</button>${ar?`<div class="ckar">${c.ar}</div>`:''}`:''}<div class="qrw"><button type="button" class="ok alt pv"${k?'':' disabled'}>اللي فات</button><button type="button" class="ok alt no">لسه</button><button type="button" class="ok yes">عرفتها ✓</button></div>`;
   const fc=bx.querySelector('.fc');fc.onclick=()=>{flip=!flip;ar=false;show()};fc.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();fc.click()}};
   const ab=bx.querySelector('.cka');if(ab)ab.onclick=()=>{ar=!ar;show()};
   bx.querySelector('.pv').onclick=()=>{if(k){k--;flip=false;ar=false;show()}};
@@ -1567,9 +1570,9 @@ function ntLoad(){return NT||(NT=Promise.all(['settings.json','library.json','qu
   Object.entries(by).forEach(([k,fs])=>{const [d,p]=k.split('|'),n=fs.length;
    G.push({d,t:'f',sec:s.name,part:p,ids:fs.map(f=>'f|'+f.file),h:(n===1?'ملف جديد':n===2?'ملفين جداد':n+' ملفات جديدة')+' في '+s.name+(PL[p]?' · '+PL[p]:''),
     fl:fs.map(f=>f.file),b:fs.map(f=>f.title_en||f.title_ar||'').filter(Boolean).join('، ')})})});
- Object.entries(cm||{}).forEach(([sub,ds])=>{const by={};(ds||[]).forEach(dk=>{const d=day(dk.added);if(!/^\d{4}-\d\d-\d\d$/.test(d))return;(by[d]=by[d]||[]).push(dk)});
-  Object.entries(by).forEach(([d,ds])=>{const c=ds.reduce((a,x)=>a+(x.cards||[]).length,0);
-   G.push({d,t:'c',sec:sub,part:'lectures',ids:ds.map(x=>'c|'+sub+'|'+x.en),h:'تجميعات جديدة في '+sub+' · فلاش كارد',b:ds.length+(ds.length>10?' مجموعة':' مجموعات')+'، '+c+' كارت: '+ds.slice(0,3).map(x=>x.ar||x.en).join('، ')+(ds.length>3?' وغيرهم':'')})})});
+ Object.entries(cm||{}).forEach(([sub,ds])=>{const by={};(ds||[]).forEach(dk=>{const d=day(dk.added);if(!/^\d{4}-\d\d-\d\d$/.test(d))return;const k=d+'|'+(dk.part==='sections'?'sections':'lectures');(by[k]=by[k]||[]).push(dk)});
+  Object.entries(by).forEach(([k,ds])=>{const [d,p]=k.split('|'),c=ds.reduce((a,x)=>a+(x.cards||[]).length,0);
+   G.push({d,t:'c',sec:sub,part:p,ids:ds.map(x=>'c|'+sub+'|'+(p==='sections'?'s|':'')+x.en),h:'تجميعات جديدة في '+sub+(p==='sections'?' · السكاشن':'')+' · فلاش كارد',b:ds.length+(ds.length>10?' مجموعة':' مجموعات')+'، '+c+' كارت: '+ds.slice(0,3).map(x=>x.ar||x.en).join('، ')+(ds.length>3?' وغيرهم':'')})})});
  ((st&&st.news)||[]).forEach(x=>{const d=day(x.date),h=String(x.title||'').trim();if(!/^\d{4}-\d\d-\d\d$/.test(d)||!h||x.show===false)return;
   G.push({d,t:'n',ids:['n|'+d+'|'+h],h,b:String(x.text||'').trim(),u:String(x.link||'').trim()})});
  G.sort((a,b)=>a.d<b.d?1:a.d>b.d?-1:({n:0,f:1,c:2}[a.t]-{n:0,f:1,c:2}[b.t]));
