@@ -365,6 +365,8 @@ html.dark .tile{--sc:var(--scd)!important;--scb:var(--w0)!important}
 html.dark{--bg:#000000!important;--card:#1c1c1e!important;--cline:#38383a!important;--ivory:#1c1c1e!important;--navy:#ffffff!important;--ink:#ffffff!important;--mute:#98989f!important;--w:#2c2c2e;--w0:#2c2c2e;--bur:#9c2c47!important;--bur2:#b33a57!important;--olive:#6b7f3a!important;--gold:#a9bd6b!important;--burt:#f0a3b5;--olt:#c3d68a;--okb:#0f2e19;--okc:#30d158;--nob:#3a1513;--noc:#ff6961;color-scheme:dark}
 /* top header keeps the brand identity in every theme */
 html.dark .cover,html.dark .ann{--bur:#7a1f35;--bur2:#9b2f4a;--olive:#5b6b32;--gold:#b8892b;--ivory:#faf7f0;--cream:#f5ecdd;--navy:#1b2a4a;--ink:#2b2b2b;--mute:#6b6b6b;--w:#fff;--w0:#fff;--burt:#7a1f35;--olt:#5b6b32;color-scheme:light}
+/* dark mode: header background goes dark, brand colours stay; logo a lighter burgundy so it reads on dark */
+html.dark .cover{--ivory:#1c1c1e;--w0:#26262a;--w:#2c2c2e;--burt:#c94c6a}
 htmlhtml.dark .nm-back{background:rgba(0,0,0,.65)}
 html.dark .strip{box-shadow:0 6px 16px -12px #000}
 html.dark .meta i,html.dark .chips button{color:var(--ink)}
@@ -552,7 +554,7 @@ try{if(localStorage.getItem('oyka_theme')==='dark')document.documentElement.clas
 </script>
 <script>
 /* if this copy of the page is older than the published one, fetch the new one once */
-(function(V){try{fetch('/version.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{if(!j||!j.v||j.v===V)return;const k='oyka_rl_'+j.v;if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1');fetch(location.pathname,{cache:'reload'}).then(()=>location.reload(),()=>{})}).catch(()=>{})}catch(e){}})('202612170745');
+(function(V){try{fetch('/version.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{if(!j||!j.v||j.v===V)return;const k='oyka_rl_'+j.v;if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1');fetch(location.pathname,{cache:'reload'}).then(()=>location.reload(),()=>{})}).catch(()=>{})}catch(e){}})('202612170708');
 </script>
 </head>
 <body>
