@@ -657,6 +657,10 @@ body{background:var(--bg)}
    <p class="msg" id="lerr" hidden></p>
   </div>
  </div>
+ <div id="boot" class="gate">
+  <h2>بفتح الأرقام…</h2>
+  <p>بجيب بياناتك من السكربت، ثانية واحدة.</p>
+ </div>
  <div id="view" hidden></div>
 </div>
 <script>
@@ -672,7 +676,7 @@ const num=n=>(+n||0).toLocaleString('en-US');
 const trial=t=>{const el=$('trial');if(!t){el.hidden=true;return}el.innerHTML='<b>وضع تجريبي.</b> '+t;el.hidden=false};
 function dev(){let d='';try{d=localStorage.getItem('oyka_dev')||''}catch(e){}
  if(!d){d=Array.from(crypto.getRandomValues(new Uint8Array(12)),b=>b.toString(16).padStart(2,'0')).join('');try{localStorage.setItem('oyka_dev',d)}catch(e){}}return d}
-function call(body){return fetch(api,{method:'POST',body:JSON.stringify(body)}).then(r=>r.json())}
+function call(body,sig){return fetch(api,{method:'POST',body:JSON.stringify(body),signal:sig}).then(r=>r.json())}
 
 /* sample payload, only used with ?demo=data */
 const SAMPLE={ok:true,generated:"2026-12-17T13:20:00Z",totals:{opens:1284,students:213,files:26,depthAvg:61},
@@ -729,17 +733,28 @@ function render(d){
 }
 
 function load(token){
- return call({t:'stats',token:token,device:dev()}).then(j=>{
-  if(!j||!j.ok){throw new Error(j&&j.error||'bad')}
+ $('boot').hidden=false;$('gate').hidden=true;$('view').hidden=true;
+ const ctl=(typeof AbortController!=='undefined')?new AbortController():null;
+ const to=ctl?setTimeout(()=>{try{ctl.abort()}catch(e){}},15000):null;
+ const stop=()=>{if(to)clearTimeout(to);$('boot').hidden=true};
+ return call({t:'stats',token:token,device:dev()},ctl?ctl.signal:undefined).then(j=>{
+  stop();
+  if(!j||!j.ok){
+   const e=(j&&j.error)||'';
+   if(e==='login'){try{localStorage.removeItem(LS)}catch(x){};gate('الجلسة خلصت، اكتب الباسورد تاني.');}
+   else gate('السكربت رد بحاجة مش متوقعة، جرّب تحديث الصفحة.');
+   return;
+  }
   $('gate').hidden=true;$('view').hidden=false;render(j);
- }).catch(e=>{
-  try{localStorage.removeItem(LS)}catch(x){}
-  gate(e&&e.message==='login'?'الجلسة خلصت، اكتب الباسورد تاني.':'مش عارف أجيب الأرقام دلوقتي، جرّب تاني.');
+ }).catch(()=>{
+  stop();
+  /* the link and the token stay: a bad connection is not a wrong password */
+  gate('مش عارف أوصل للسكربت دلوقتي. اللينك والتوكن محفوظين، حدّث الصفحة وجرّب تاني.');
  });
 }
 
 function gate(msg){
- $('view').hidden=true;$('gate').hidden=false;
+ $('view').hidden=true;$('boot').hidden=true;$('gate').hidden=false;
  const err=$('err'),h=$('hint'),set=$('setlink');
  $('pass').hidden=!api;$('go').hidden=!api;set.hidden=!!api;
  $('sub').textContent=api?'اكتب الباسورد اللي انت حاطه في السكربت. الباسورد بيتحفظ على الجهاز ده بس.':'الصق لينك السكريبت مرة واحدة. بيتحفظ على الجهاز ده بس، ومش هتحتاج ترفع الملفات تاني.';
@@ -764,7 +779,7 @@ $('go').onclick=()=>{
   b.disabled=false;
   if(!j||!j.ok){gate(j&&j.error==='wrong password'?'الباسورد غلط.':j&&j.error==='slow down'?'جرّبت كتير، استنى شوية.':j&&j.error==='password not set'?'السكربت لسه مفيهوش باسورد (ADMIN_PASSWORD).':'مش عارف أدخّلك دلوقتي.');return}
   try{localStorage.setItem(LS,j.token)}catch(e){}
-  load(j.token);
+  $('boot').hidden=true;load(j.token);
  }).catch(()=>{b.disabled=false;gate('مفيش نت، جرّب تاني.')});
 };
 $('pass').addEventListener('keydown',e=>{if(e.key==='Enter')$('go').click()});
