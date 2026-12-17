@@ -68,5 +68,15 @@
   "q": "/quiz/Obesity_oyka.json",
   "mcq": 30,
   "written": 20
+ },
+ "/files/Hypertension_oyka.pdf": {
+  "q": "/quiz/Hypertension_oyka.json",
+  "mcq": 30,
+  "written": 20
+ },
+ "/files/Diabetes_Mellitus_oyka.pdf": {
+  "q": "/quiz/Diabetes_Mellitus_oyka.json",
+  "mcq": 30,
+  "written": 20
  }
 }

@@ -551,7 +551,7 @@ try{if(localStorage.getItem('oyka_theme')==='dark')document.documentElement.clas
 </script>
 <script>
 /* if this copy of the page is older than the published one, fetch the new one once */
-(function(V){try{fetch('/version.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{if(!j||!j.v||j.v===V)return;const k='oyka_rl_'+j.v;if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1');fetch(location.pathname,{cache:'reload'}).then(()=>location.reload(),()=>{})}).catch(()=>{})}catch(e){}})('202612162008');
+(function(V){try{fetch('/version.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{if(!j||!j.v||j.v===V)return;const k='oyka_rl_'+j.v;if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1');fetch(location.pathname,{cache:'reload'}).then(()=>location.reload(),()=>{})}).catch(()=>{})}catch(e){}})('202612170010');
 </script>
 </head>
 <body>
@@ -1210,13 +1210,13 @@ async function open(url,title){if(cur)close();
    let ti=toks.findIndex(q=>ci>=q.o&&ci<q.o+q.t.length);
    if(ti<0){let dd=1e9;toks.forEach((q,j)=>{const a=X(q.o),b=X(q.o+q.t.length),d=px<a?a-px:px>b?px-b:0;if(d<dd){dd=d;ti=j}});if(dd>fh*.4)return}
    if(!/[A-Za-z]/.test(toks[ti].t))return;
-   const G=await (tap.g||(tap.g=fetch('/glossary.json?v=202612162008').then(x=>x.json()).catch(()=>{tap.g=null;return{}})));if(cur!==c||s.clientWidth!==W0)return;
+   const G=await (tap.g||(tap.g=fetch('/glossary.json?v=202612170010').then(x=>x.json()).catch(()=>{tap.g=null;return{}})));if(cur!==c||s.clientWidth!==W0)return;
    const nm=t=>t.toLowerCase().replace(/[’']s$/,'').replace(/^[-']+|[-']+$/g,''),forms=t=>{const f=[t];if(/ies$/.test(t))f.push(t.slice(0,-3)+'y');if(/es$/.test(t))f.push(t.slice(0,-2));if(/s$/.test(t)&&!/ss$/.test(t))f.push(t.slice(0,-1));if(/ing$/.test(t))f.push(t.slice(0,-3),t.slice(0,-3)+'e');if(/ed$/.test(t))f.push(t.slice(0,-2),t.slice(0,-1));return f};
    let hit=null,a=ti,b=ti,wd=null;
    for(const[i,j]of[[ti-2,ti],[ti-1,ti+1],[ti,ti+2],[ti-1,ti],[ti,ti+1],[ti,ti]]){if(i<0||j>=toks.length)continue;const ws=toks.slice(i,j+1).map(q=>nm(q.t)),last=ws.pop();
     for(const f of forms(last)){const key=[...ws,f].join(' ');if(G[key]){hit=G[key];a=i;b=j;break}}if(hit)break}
    /* not a medical term: look the plain word up in the general word list */
-   if(!hit){const D=await (tap.w||(tap.w=fetch('/words.json?v=202612162008').then(x=>x.json()).catch(()=>{tap.w=null;return{}})));if(cur!==c||s.clientWidth!==W0)return;
+   if(!hit){const D=await (tap.w||(tap.w=fetch('/words.json?v=202612170010').then(x=>x.json()).catch(()=>{tap.w=null;return{}})));if(cur!==c||s.clientWidth!==W0)return;
     const t0=nm(toks[ti].t);for(const f of [t0,...forms(t0).slice(1)])if(D[f]){wd=D[f];break}}
    const lx=X(toks[a].o),rx=X(toks[b].o+toks[b].t.length),top=yb-fh*.95,bot=yb+fh*.3;
    const hl=document.createElement('div');hl.className='tw-hl';Object.assign(hl.style,{left:lx-3+'px',top:top-2+'px',width:rx-lx+6+'px',height:bot-top+4+'px'});

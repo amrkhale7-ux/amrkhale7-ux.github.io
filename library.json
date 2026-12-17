@@ -152,6 +152,24 @@
           "file": "/files/Obesity_oyka.pdf",
           "pages": 32,
           "added": "2026-12-16"
+        },
+        {
+          "part": "lectures",
+          "kind": "explain",
+          "title_en": "Hypertension",
+          "title_ar": "",
+          "file": "/files/Hypertension_oyka.pdf",
+          "pages": 30,
+          "added": "2026-12-17"
+        },
+        {
+          "part": "lectures",
+          "kind": "explain",
+          "title_en": "Diabetes Mellitus",
+          "title_ar": "",
+          "file": "/files/Diabetes_Mellitus_oyka.pdf",
+          "pages": 34,
+          "added": "2026-12-17"
         }
       ]
     },
