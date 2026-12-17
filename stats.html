@@ -586,7 +586,6 @@ body{background:var(--bg)}
 .gate button:disabled{opacity:.6}
 .gate .msg{margin:10px 0 0;font:700 13px var(--bf);color:var(--noc)}
 .gate small{display:block;margin-top:12px;font:600 11.5px/1.7 var(--bf);color:var(--mute)}
-.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:10px;margin:0 0 14px}
 .kpi{background:var(--card);border:1px solid var(--cline);border-inline-start:4px solid var(--bur);border-radius:var(--r);padding:12px 14px}
 .kpi:nth-child(2){border-inline-start-color:var(--olive)}
 .kpi:nth-child(3){border-inline-start-color:var(--gold)}
@@ -636,7 +635,14 @@ body{background:var(--bg)}
  .kpi b{font-size:22px}
  .tl{height:92px}
  .gate{margin-top:24px}
+ .sub{margin:14px 0 2px}
 }
+.sub{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;margin:14px 0 2px;padding-top:11px;border-top:1px dashed var(--cline)}
+.sub b{font:800 13px var(--bf);color:var(--burt)}
+.sub small{font:600 11.5px var(--bf);color:var(--mute)}
+.row.old{opacity:.72}
+.row.old .tt b{font-weight:600}
+.row.old .num{font-weight:700;color:var(--mute)}
 </style>
 </head>
 <body>
@@ -664,7 +670,7 @@ body{background:var(--bg)}
  <div id="view" hidden></div>
 </div>
 <script>
-const API='';
+const API='https://script.google.com/macros/s/AKfycbzab1CLWp8GoISrnsi0kLalOeW85VtJ2BwWlIat_62yvQZ2gWncGkX5b6OWCVUymCUW/exec';
 const LS='oyka_adm',LSURL='oyka_stats_url';
 const qs=new URLSearchParams(location.search);
 const demo=qs.get('demo')||'';
@@ -687,12 +693,16 @@ const SAMPLE={ok:true,generated:"2026-12-17T13:20:00Z",likes:{available:true},
    {name:'',dev4:'a41f',likes:11,last:'2026-12-15T21:05:00Z'},
    {name:'يوسف علي',dev4:'0d18',likes:9,last:'2026-12-14T12:00:00Z'},
    {name:'نورهان مصطفى',dev4:'e3c7',likes:7,last:'2026-12-12T09:20:00Z'}]},
- students:[{name:'منة أحمد',dev4:'9c31',opens:48,last:'2026-12-17T10:40:00Z',likes:4},
-           {name:'محمود سيد',dev4:'77aa',opens:39,last:'2026-12-17T08:15:00Z',likes:1},
-           {name:'',dev4:'a41f',opens:27,last:'2026-12-16T19:05:00Z',likes:0},
-           {name:'سارة إبراهيم',dev4:'5be2',opens:21,last:'2026-12-16T17:30:00Z',likes:2},
-           {name:'يوسف علي',dev4:'0d18',opens:14,last:'2026-12-14T12:00:00Z',likes:0},
-           {name:'نورهان مصطفى',dev4:'e3c7',opens:9,last:'2026-12-12T09:20:00Z',likes:3}],totals:{opens:1284,students:213,files:26,depthAvg:61},
+ students:[{name:'منة أحمد',dev4:'9c31',opens:48,first:'2026-11-02T09:10:00Z',last:'2026-12-17T10:40:00Z',likes:4},
+           {name:'محمود سيد',dev4:'77aa',opens:39,first:'2026-11-04T18:20:00Z',last:'2026-12-17T08:15:00Z',likes:1},
+           {name:'',dev4:'a41f',opens:27,first:'2026-11-19T21:05:00Z',last:'2026-12-16T19:05:00Z',likes:0},
+           {name:'سارة إبراهيم',dev4:'5be2',opens:21,first:'2026-11-21T12:00:00Z',last:'2026-12-16T17:30:00Z',likes:2},
+           {name:'يوسف علي',dev4:'0d18',opens:14,first:'2026-12-01T08:00:00Z',last:'2026-12-14T12:00:00Z',likes:0},
+           {name:'نورهان مصطفى',dev4:'e3c7',opens:9,first:'2026-12-05T09:20:00Z',last:'2026-12-12T09:20:00Z',likes:3},
+           {name:'أحمد جمال',dev4:'b7d0',opens:6,first:'2026-12-08T20:45:00Z',last:'2026-12-15T22:10:00Z',likes:1},
+           {name:'هبة الله صابر',dev4:'2f9a',opens:4,first:'2026-12-11T11:30:00Z',last:'2026-12-13T19:40:00Z',likes:0},
+           {name:'كريم مصطفى',dev4:'61cc',opens:2,first:'2026-12-16T13:05:00Z',last:'2026-12-16T13:40:00Z',likes:0},
+           {name:'',dev4:'8e04',opens:1,first:'2026-12-17T09:15:00Z',last:'2026-12-17T09:15:00Z',likes:0}],totals:{opens:1284,students:213,files:26,depthAvg:61},
  top:[{file:'/files/Venous_Examination_oyka.pdf',section:'Pt internal',opens:186},
       {file:'/files/Obesity_Section_oyka.pdf',section:'Pt internal',opens:164},
       {file:'/files/Arterial_Examination_oyka.pdf',section:'Pt internal',opens:151},
@@ -705,8 +715,9 @@ const SAMPLE={ok:true,generated:"2026-12-17T13:20:00Z",likes:{available:true},
  funnel:[{pct:25,students:166,share:78},{pct:50,students:130,share:61},{pct:75,students:94,share:44},{pct:100,students:62,share:29}],
  quiz:{attempts:342,students:121,avg:84,finished:209,finishedShare:61},
  written:{attempts:198,students:74,avg:52,finished:87,finishedShare:44},
+ oldVisits:{available:true,total:74,list:[{name:'Hamdi Mahmoud',time:'2026-12-15T15:25:36Z'},{name:'amr khaled',time:'2026-12-15T16:00:20Z'},{name:'ميرو',time:'2026-12-15T16:14:52Z'},{name:'Hassan Dahi',time:'2026-12-15T17:02:36Z'},{name:'Mohamed Taha Mohamed Tawfiek',time:'2026-12-15T17:26:33Z'},{name:'Mennatullah',time:'2026-12-15T17:49:34Z'},{name:'بسمله',time:'2026-12-15T18:26:43Z'},{name:'Mariem Ahmed',time:'2026-12-15T21:17:24Z'},{name:'amor',time:'2026-12-16T06:55:04Z'},{name:'Jana Khaled',time:'2026-12-16T16:18:14Z'}]},
  timeline:[{day:'2026-12-04',opens:38},{day:'2026-12-05',opens:44},{day:'2026-12-06',opens:51},{day:'2026-12-07',opens:39},{day:'2026-12-08',opens:62},{day:'2026-12-09',opens:71},{day:'2026-12-10',opens:58},{day:'2026-12-11',opens:66},{day:'2026-12-12',opens:74},{day:'2026-12-13',opens:69},{day:'2026-12-14',opens:88},{day:'2026-12-15',opens:96},{day:'2026-12-16',opens:84},{day:'2026-12-17',opens:92}]};
-const EMPTY={ok:true,likes:{available:true},likers:{available:true,total:0,people:0,list:[]},students:[],totals:{opens:0,students:0,files:0,depthAvg:0},top:[],sections:[],funnel:[{pct:25,students:0,share:0},{pct:50,students:0,share:0},{pct:75,students:0,share:0},{pct:100,students:0,share:0}],
+const EMPTY={ok:true,oldVisits:{available:true,total:0,list:[]},likes:{available:true},likers:{available:true,total:0,people:0,list:[]},students:[],totals:{opens:0,students:0,files:0,depthAvg:0},top:[],sections:[],funnel:[{pct:25,students:0,share:0},{pct:50,students:0,share:0},{pct:75,students:0,share:0},{pct:100,students:0,share:0}],
  quiz:{attempts:0,students:0,avg:0,finished:0,finishedShare:0},written:{attempts:0,students:0,avg:0,finished:0,finishedShare:0},
  timeline:Array.from({length:14},(_,i)=>({day:'',opens:0}))};
 
@@ -727,28 +738,46 @@ function render(d){
   return;
  }
  const mx=Math.max(1,...(d.top||[]).map(x=>x.opens));
- const smx=Math.max(1,...(d.sections||[]).map(x=>x.opens));
- const tmax=Math.max(1,...(d.timeline||[]).map(x=>x.opens));
- const kpi=[['فتحات الملفات',num(t.opens),'من أول ما التسجيل اتظبط'],['طلبة مختلفين',num(t.students),'بجهاز واحد على الأقل'],
-  ['متوسط قراية الملف',t.depthAvg+'%','أعلى صفحة وصلها كل طالب'],['ملفات اتفتحت',num(t.files),'من إجمالي ملفات الموقع']];
  const rows=(d.top||[]).map(x=>'<div class="row"><span class="tt"><b>'+esc(name(x.file))+'</b><small>'+esc(x.section||'')+'</small></span>'+bar(x.opens/mx*100)+'<b class="num">'+num(x.opens)+'</b></div>').join('');
- const secs=(d.sections||[]).map(x=>'<div class="row"><span class="tt"><b>'+esc(x.section)+'</b></span>'+bar(x.opens/smx*100,' ol')+'<b class="num">'+num(x.opens)+'</b></div>').join('');
- const fun=(d.funnel||[]).map(x=>'<div class="drow"><span class="dl">'+x.pct+'%</span>'+bar(x.share)+'<b class="num">'+x.share+'%</b></div>').join('');
- const tl=(d.timeline||[]).map(x=>'<span class="tb" style="height:'+Math.max(3,Math.round(x.opens/tmax*100))+'%" title="'+esc(x.day)+' · '+x.opens+'"><em>'+(x.opens||'')+'</em></span>').join('');
  const q=d.quiz||{},w=d.written||{};
+
+ /* 1 · every student who registered, with when and how many times they came in */
  const st=Array.isArray(d.students)?d.students:[];
- const lk=d.likes||{};
  const stmx=Math.max(1,...st.map(x=>+x.opens||0));
+ const times=n=>n===1?'دخل مرة واحدة':(n===2?'دخل مرتين':(n>=3&&n<=10?'دخل '+num(n)+' مرات':'دخل '+num(n)+' مرة'));
  const strows=st.map(x=>{
   const nm=x.name?esc(x.name):'بدون اسم <small style="opacity:.7">(جهاز '+esc(x.dev4||'')+')</small>';
-  const lkx=(x.likes===null||x.likes===undefined)?'':(x.likes?(' · '+(x.likes===1?'لايك واحد':num(x.likes)+' لايكات')):' · مفيش لايكات');
-  const when=x.last?('آخر ظهور: '+shortTime(x.last)):'';
-  return '<div class="row"><span class="tt"><b>'+nm+'</b><small>'+esc(when)+lkx+'</small></span>'+bar((+x.opens||0)/stmx*100)+'<b class="num">'+num(x.opens)+'</b></div>';
+  const reg=x.first?('اتسجل: '+shortTime(x.first)):'';
+  return '<div class="row"><span class="tt"><b>'+nm+'</b><small>'+esc(reg)+' · '+times(+x.opens||0)+'</small></span>'+bar((+x.opens||0)/stmx*100)+'<b class="num">'+num(x.opens)+'</b></div>';
  }).join('');
- const studentsPanel='<section class="pnl"><h2>الطلبة<small>أكتر اللي بيفتحوا</small></h2>'+
+ /* 1b · the visits from the Google Form, before the new script started: name + time only, no opens */
+ const ov=d.oldVisits||{};
+ const ovList=Array.isArray(ov.list)?ov.list:[];
+ const ovrows=ovList.map(x=>'<div class="row old"><span class="tt"><b>'+(x.name?esc(x.name):'بدون اسم')+'</b><small>'+(x.time?('اتسجل: '+shortTime(x.time)):'')+'</small></span><b class="num">—</b></div>').join('');
+ const oldBlock=(ov.available===true)
+  ? (ovList.length?'<div class="sub"><b>قبل النظام</b><small>'+num(ov.total||ovList.length)+' زيارة من فورم التسجيل</small></div>'+ovrows:'')
+  : '<div class="sub"><b>قبل النظام</b></div><p class="note" style="margin:0">مش قادر أقرا شيت الفورم: '+esc(ov.reason||'مفيش شيت متسجل')+'</p>';
+ const studentsPanel='<section class="pnl"><h2>الطلبة اللي سجلو<small>'+num(st.length)+' طالب</small></h2>'+
   (st.length?strows:'<p class="note" style="margin:0">مفيش طلبة متسجلين لسه.</p>')+
-  (lk.available!==true?'<p class="note" style="margin:12px 0 0">اللايكات مش متاحة دلوقتي: '+esc(lk.reason||'السكريبت الحالي مش بيرسل بيانات اللايكات، محتاج تحديث Code.gs')+'</p>':'')+
-  '<p class="note" style="margin:12px 0 0">الاسم هو اللي الطالب كتبه بنفسه أول مرة. اللي مكتبش اسم بيظهر "بدون اسم" مع آخر ٤ حروف من الجهاز.</p></section>';
+  oldBlock+
+  '<p class="note" style="margin:12px 0 0">اتسجل = أول مرة اتفتح فيها ملف من الجهاز ده. الاسم هو اللي الطالب كتبه بنفسه، واللي مكتبش اسم بيظهر "بدون اسم" مع آخر ٤ حروف من الجهاز.</p></section>';
+
+ /* 2 · two plain numbers */
+ const numbersPanel='<div class="two">'+
+  '<section class="pnl"><h2>عدد الملفات اللي اتفتحت</h2><div class="done" style="grid-template-columns:1fr"><div><b>'+num(t.files)+'</b><small>ملف مختلف اتفتح</small></div></div></section>'+
+  '<section class="pnl"><h2>عدد الطلبة المختلفين</h2><div class="done" style="grid-template-columns:1fr"><div><b>'+num(t.students)+'</b><small>طالب بجهاز مختلف</small></div></div></section>'+
+  '</div>';
+
+ /* 3 · the files that get opened most */
+ const topPanel='<section class="pnl"><h2>أكتر الملفات اللي بتتفتح<small>عدد الفتحات</small></h2>'+(rows||'<p class="note" style="margin:0">مفيش فتحات لسه.</p>')+'</section>';
+
+ /* 4 · exams */
+ const examPanel='<section class="pnl"><h2>الامتحانات</h2><div class="done">'+
+  '<div><b>'+num(q.attempts)+'</b><small>محاولة MCQ · '+num(q.finishedShare)+'% خلصوها · متوسط '+num(q.avg)+'%</small></div>'+
+  '<div><b>'+num(w.attempts)+'</b><small>جلسة Written · '+num(w.finishedShare)+'% كملوا الكروت · متوسط '+num(w.avg)+'%</small></div></div>'+
+  '<div style="margin-top:10px">'+bar(q.finishedShare)+'<small style="font:600 11.5px var(--bf);color:var(--mute);display:block;margin:4px 0 6px">MCQ اتخلص '+num(q.finishedShare)+'%</small>'+bar(w.finishedShare,' ol')+'<small style="font:600 11.5px var(--bf);color:var(--mute);display:block;margin-top:4px">Written اتخلص '+num(w.finishedShare)+'%</small></div></section>';
+
+ /* 5 · who gave the most likes */
  const lkr=d.likers||{};
  const lkList=Array.isArray(lkr.list)?lkr.list:[];
  const lkmx=Math.max(1,...lkList.map(x=>+x.likes||0));
@@ -766,17 +795,9 @@ function render(d){
     : '<p class="note" style="margin:0">اللايكات مش متاحة دلوقتي: '+esc(lkr.reason||'السكريبت الحالي مش بيرسل بيانات اللايكات، محتاج تحديث Code.gs')+'</p>')+
   (lkOk?'<p class="note" style="margin:12px 0 0">العدد من تاب loves في شيت التفاعل، من أول يوم لحد دلوقتي — مش من يوم ما السكريبت الجديد اشتغل.</p>':'')+
   '</section>';
+
  $('view').innerHTML=
-  '<div class="kpis">'+kpi.map(k=>'<div class="kpi"><small>'+k[0]+'</small><b>'+k[1]+'</b><span>'+k[2]+'</span></div>').join('')+'</div>'+
-  '<section class="pnl"><h2>أكتر الملفات اللي بتتفتح<small>عدد الفتحات</small></h2>'+(rows||'<p class="note" style="margin:0">مفيش فتحات لسه.</p>')+'</section>'+
-  '<div class="two"><section class="pnl"><h2>الفتحات لكل مادة</h2>'+(secs||'<p class="note" style="margin:0">مفيش.</p>')+'</section>'+
-  '<section class="pnl"><h2>الطلبة بيقفوا فين في القراية</h2>'+fun+'<p class="note" style="margin:10px 0 0;border-style:solid;padding:8px 10px">النسبة من الطلبة اللي فتحوا ملف، مش من كل الفتحات.</p></section></div>'+
-  '<div class="two"><section class="pnl"><h2>الامتحانات</h2><div class="done">'+
-   '<div><b>'+num(q.attempts)+'</b><small>محاولة MCQ · '+num(q.finishedShare)+'% خلصوها · متوسط '+num(q.avg)+'%</small></div>'+
-   '<div><b>'+num(w.attempts)+'</b><small>جلسة Written · '+num(w.finishedShare)+'% كملوا الكروت · متوسط '+num(w.avg)+'%</small></div></div>'+
-   '<div style="margin-top:10px">'+bar(q.finishedShare)+'<small style="font:600 11.5px var(--bf);color:var(--mute);display:block;margin:4px 0 6px">MCQ اتخلص '+num(q.finishedShare)+'%</small>'+bar(w.finishedShare,' ol')+'<small style="font:600 11.5px var(--bf);color:var(--mute);display:block;margin-top:4px">Written اتخلص '+num(w.finishedShare)+'%</small></div></section>'+
-  '<section class="pnl"><h2>فتحات على مدار ١٤ يوم</h2><div class="tl">'+tl+'</div><div class="tlx"><span>من ١٤ يوم</span><span>النهارده</span></div></section></div>'+
-  studentsPanel+likersPanel+
+  studentsPanel+numbersPanel+topPanel+examPanel+likersPanel+
   '<div class="foot"><span>آخر تحديث: '+esc(String(d.generated||'').replace('T',' ').slice(0,16))+'</span><button type="button" id="out">اطلع من اللوحة</button></div>';
  const out=$('out');if(out)out.onclick=()=>{try{localStorage.removeItem(LS)}catch(e){}location.search='';location.reload()};
 }
@@ -833,11 +854,18 @@ $('go').onclick=()=>{
 };
 $('pass').addEventListener('keydown',e=>{if(e.key==='Enter')$('go').click()});
 
-if(demo==='data'){trial('الأرقام تحت متأليفة للعرض بس.');$('gate').hidden=true;$('view').hidden=false;render(SAMPLE)}
-else if(demo==='empty'){trial('الحالة دي هي اللي هتشوفها قبل أول حدث.');$('gate').hidden=true;$('view').hidden=false;render(EMPTY)}
+if(demo==='data'){trial('الأرقام تحت متأليفة للعرض بس.');$('boot').hidden=true;$('gate').hidden=true;$('view').hidden=false;render(SAMPLE)}
+else if(demo==='empty'){trial('الحالة دي هي اللي هتشوفها قبل أول حدث.');$('boot').hidden=true;$('gate').hidden=true;$('view').hidden=false;render(EMPTY)}
 else{
- let t='';try{t=localStorage.getItem(LS)||''}catch(e){}
- if(t)load(t);else gate('');
+ const start=()=>{let t='';try{t=localStorage.getItem(LS)||''}catch(e){}
+  if(t)load(t);else gate('');
+ };
+ if(!api){
+  fetch('settings.json',{cache:'no-store'}).then(r=>r.json()).then(s=>{
+   const u=String((s&&s.site&&s.site.stats_url)||'').trim();
+   if(/^https:\/\/script\.google\.com\/macros\/s\/[A-Za-z0-9_\-]+\/exec$/.test(u)){api=u;try{localStorage.setItem(LSURL,u)}catch(e){}}
+  }).catch(()=>{}).then(start);
+ }else start();
 }
 </script>
 </body>
