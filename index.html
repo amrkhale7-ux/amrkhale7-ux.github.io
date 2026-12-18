@@ -71,7 +71,7 @@ svg.i{width:20px;height:20px;flex:none;fill:none;stroke:currentColor;stroke-widt
 .div b{display:block;width:46px;height:1.5px;background:currentColor}
 .intro{text-align:center}.intro.wrap{padding-top:18px;padding-bottom:14px}
 h1{font-size:clamp(20px,2.6vw,26px);line-height:1.35;margin:0 0 4px;font-weight:800;color:var(--ink)}
-.lead{margin:0 auto;color:var(--mute);max-width:36em;font-size:15px}
+.lead{margin:0 auto;color:var(--mute);max-width:36em;font-size:15px}.intro .lead:empty{display:none}
 .stats{display:none!important}
 .stats{display:flex;gap:26px;flex-wrap:wrap;justify-content:center;margin-top:18px}
 .stats:empty{display:none}
@@ -557,7 +557,7 @@ try{if(localStorage.getItem('oyka_theme')==='dark')document.documentElement.clas
 </script>
 <script>
 /* if this copy of the page is older than the published one, fetch the new one once */
-(function(V){try{fetch('/version.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{if(!j||!j.v||j.v===V)return;const k='oyka_rl_'+j.v;if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1');fetch(location.pathname,{cache:'reload'}).then(()=>location.reload(),()=>{})}).catch(()=>{})}catch(e){}})('202612180410');
+(function(V){try{fetch('/version.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{if(!j||!j.v||j.v===V)return;const k='oyka_rl_'+j.v;if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1');fetch(location.pathname,{cache:'reload'}).then(()=>location.reload(),()=>{})}).catch(()=>{})}catch(e){}})('202612180420');
 </script>
 </head>
 <body>
@@ -595,7 +595,7 @@ try{if(localStorage.getItem('oyka_theme')==='dark')document.documentElement.clas
  <div class="hang r" aria-hidden="true"><b></b><i></i><b class="s"></b><span><svg viewBox="0 0 512 512"><use href="#g-sabres"/></svg></span></div>
 </header>
 <div class="intro wrap">
- <h1 id="heading">ملفات المذاكرة كلها في مكان واحد</h1>
+ <h1 id="heading">ملفات oyka للمذاكرة في مكان واحد</h1>
  <p class="lead" id="lead"></p>
  <div class="stats" id="stats"></div>
 </div>
