@@ -1793,14 +1793,6 @@ body.hasbnav{background:var(--hm-paper)}
 .intro .hi .tm{margin-top:2px;font:400 .875rem/1.6 var(--hm-body);color:var(--hm-olive-ink)}
 
 /* signature: the nearest exam, from the subjects' own countdowns */
-.hm-next{display:grid;grid-template-columns:auto 1fr;align-items:center;gap:4px 18px;margin:18px 0 0;padding:18px 20px;border-radius:var(--hm-r);background:var(--hm-band);color:var(--hm-band-ink);text-align:start}
-.hm-next[hidden]{display:none}
-.hm-next .hm-d{grid-row:span 2;font:700 3.5rem/1 var(--hm-display);color:var(--hm-band-ink);font-variant-numeric:tabular-nums}
-.hm-next .hm-t{font:700 1.0625rem/1.4 var(--hm-body)}
-.hm-next .hm-t bdi{font-family:var(--hm-display);font-size:.95em}
-.hm-next button{justify-self:start;min-height:44px;padding:0 18px;border-radius:999px;border:0;background:var(--hm-band-soft);color:#5a1426;font:700 .9375rem var(--hm-body);cursor:pointer;transition:transform var(--hm-dur) var(--hm-ease)}
-.hm-next button:active{transform:scale(.97)}
-.hm-next button:focus-visible{outline-color:var(--hm-band-soft)!important}
 
 /* filters: one search, then the subjects */
 .strip{background:color-mix(in oklab,var(--hm-paper) 92%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--hm-rule);box-shadow:none}
@@ -1845,7 +1837,7 @@ footer .instl{min-height:44px}
 .bnav button{font:600 11px var(--hm-body);color:var(--hm-ink-2)}
 .bnav button[aria-current="page"]{color:var(--hm-accent);font-weight:700}
 
-@media (prefers-reduced-motion:reduce){#home .tile,.hm-next button{transition:none}#home .tile:active,.hm-next button:active{transform:none}}
+@media (prefers-reduced-motion:reduce){#home .tile{transition:none}#home .tile:active{transform:none}}
 @media (max-width:760px){
   .strip .bar{flex-wrap:wrap!important;row-gap:10px}
   .strip .search{flex:1 1 0!important;order:1}
@@ -2070,33 +2062,7 @@ footer .devby .wa{color:#f5ecdd}
 @media (prefers-reduced-motion:reduce){.pt,.btn,.qb,.dn,.lk,.cb,.qrow,.op,.tsr,.ntr,.nm .ok{transition:none!important}.pt:active,.btn:active,.qb:active,.dn:active,.qrow:active,.op:active,.tsr:active,.ntr:active,.nm .ok:active{transform:none!important}}
 
 </style>
-<script id="hallmark-js">
-/* Hallmark preview: the nearest exam, read from the subjects' own countdowns (.cdt); opens that subject through its own tile */
-(function(){
-  function daysOf(t){if(/النهارده/.test(t))return 0;if(/بكرة/.test(t))return 1;var m=t.match(/(\d+)/);return m?+m[1]:null}
-  function draw(){
-    var intro=document.querySelector('.intro');if(!intro)return;
-    var best=null;
-    document.querySelectorAll('#home .tile').forEach(function(tile){var c=tile.querySelector('.cdt');if(!c||c.hidden)return;var n=daysOf(c.textContent||'');if(n==null)return;if(!best||n<best.n)best={n:n,tile:tile,name:(tile.querySelector('b')||{}).textContent||''}});
-    var box=document.getElementById('hm-next');
-    if(!box){box=document.createElement('div');box.id='hm-next';box.className='hm-next';box.setAttribute('role','note');var hi=intro.querySelector('.hi');(hi||intro.lastElementChild).insertAdjacentElement('afterend',box)}
-    var home=document.getElementById('home');
-    if(!best||!home||home.hidden){box.hidden=true;return}
-    var unit=best.n===0?'':best.n===1?'':best.n>=3&&best.n<=10?'أيام':'يوم';
-    var lead=best.n===0?'امتحان <bdi></bdi> النهارده':best.n===1?'امتحان <bdi></bdi> بكرة':unit+' على امتحان <bdi></bdi>';
-    box.innerHTML='<span class="hm-d">'+(best.n<=1?(best.n===0?'٠':'١'):best.n)+'</span><span class="hm-t">'+lead+'</span><button type="button">افتح المادة</button>';
-    box.querySelector('bdi').textContent=best.name;
-    box.querySelector('button').onclick=function(){best.tile.click()};
-    box.hidden=false;
-  }
-  var t;function later(){clearTimeout(t);t=setTimeout(draw,150)}
-  var list=document.getElementById('list');if(list)new MutationObserver(later).observe(list,{subtree:true,childList:true,characterData:true,attributes:true,attributeFilter:['hidden']});
-  later();
-  /* the band belongs to the home view only */
-  setInterval(function(){var b=document.getElementById('hm-next'),h=document.getElementById('home');if(b&&(!h||h.hidden)&&!b.hidden)b.hidden=true;else if(b&&h&&!h.hidden&&b.hidden)later()},500);
-})();
 
-</script>
 <style id="apple-motion">
 /* Apple motion · from emilkowalski/skills apple-design (WWDC "Designing Fluid Interfaces")
  * one layer on top of Hallmark: press feedback, springs, sheets that drag, a bottom-bar indicator that travels,
@@ -2113,10 +2079,10 @@ footer .devby .wa{color:#f5ecdd}
 
 @media (prefers-reduced-motion:no-preference){
   /* 1. press: shrinks the instant the finger lands, springs back slower on release */
-  html:not(.am-off) :is(.pt,.btn,.qb,.dn,.lk,.cb,.qrow,.op,.tsr,.ntr,.nm .ok,#home .tile,.hm-next button,.svb,.thm,.qtb,.vw-top button,.nm .x){
+  html:not(.am-off) :is(.pt,.btn,.qb,.dn,.lk,.cb,.qrow,.op,.tsr,.ntr,.nm .ok,#home .tile,.svb,.thm,.qtb,.vw-top button,.nm .x){
     transition:transform .42s var(--am-spring)!important;-webkit-tap-highlight-color:transparent
   }
-  html:not(.am-off) :is(.pt,.btn,.qb,.dn,.lk,.cb,.qrow,.tsr,.ntr,.nm .ok,.hm-next button,.svb,.thm,.qtb,.vw-top button,.nm .x):active,
+  html:not(.am-off) :is(.pt,.btn,.qb,.dn,.lk,.cb,.qrow,.tsr,.ntr,.nm .ok,.svb,.thm,.qtb,.vw-top button,.nm .x):active,
   html:not(.am-off) .op:not(:disabled):active{transform:scale(.96)!important;transition:transform .08s var(--am-press)!important}
   html:not(.am-off) #home .tile:active,html:not(.am-off) .pt:active,html:not(.am-off) .qrow:active{transform:scale(.975)!important;transition:transform .08s var(--am-press)!important}
   html:not(.am-off) .bnav button svg{transition:transform .42s var(--am-spring)}
