@@ -559,6 +559,18 @@ try{if(localStorage.getItem('oyka_theme')==='dark')document.documentElement.clas
 /* if this copy of the page is older than the published one, fetch the new one once */
 (function(V){try{fetch('/version.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{if(!j||!j.v||j.v===V)return;const k='oyka_rl_'+j.v;if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1');fetch(location.pathname,{cache:'reload'}).then(()=>location.reload(),()=>{})}).catch(()=>{})}catch(e){}})('202612181000');
 </script>
+<style>
+/* بنك الغلطات وامتحان شامل: كروت زي الخمسة اللي فوق، وزرار ابدأ ظاهر على الكارت دايماً */
+.kcs .pt.xc b{direction:rtl;text-align:center}
+.pt.xc .go{display:inline-block;margin-top:5px;background:var(--olive);color:#fff;border-radius:999px;padding:4px 16px;font:700 12.5px var(--bf);line-height:1.5}
+.pt.xc:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+</style>
+<style>
+/* تغيير الشاشة: فيد خفيف بالـ opacity بس — مفيش transform ولا حركة بتعمل layout */
+@keyframes xfade{from{opacity:.001}to{opacity:1}}
+#home:not([hidden]),#list section[data-si]:not([hidden]){animation:xfade 150ms linear both}
+@media (prefers-reduced-motion:reduce){#home:not([hidden]),#list section[data-si]:not([hidden]){animation:none}}
+</style>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -713,7 +725,7 @@ function render(){
   for(const pv of sec.querySelectorAll('.pv')){let pm=0;
    const partOk=w?true:pv.dataset.part===fp;
    for(const kb of pv.querySelectorAll('.kb')){let k=0;
-    const kk=kb.dataset.kind,kindOk=w?(fk==='all'||kk===fk||kk==='imp'):kk==='imp'?true:FIVE.includes(kk)?fk===kk:fk==='all';
+    const kk=kb.dataset.kind,kindOk=w?(fk==='all'||kk===fk||kk==='imp'):kk==='imp'?true:FIVE.includes(kk)?fk===kk:false;
     for(const c of kb.querySelectorAll('.card,.qrow')){const ok=mine&&partOk&&kindOk&&(!w||c.dataset.k.includes(w));c.hidden=!ok;if(ok)k++}
     kb.hidden=!mine||!partOk||!kindOk||(w?!k:false);pm+=k}
    pv.hidden=!mine||!partOk||(w?!pm:false);m+=pm}
@@ -728,7 +740,12 @@ function kcount(){const T=S.texts||{},soon=esc(T.soon||'قريب'),fw=esc(T.file
  for(const kc of document.querySelectorAll('#list .kc')){const kb=kc.closest('.pv').querySelector(`.kb[data-kind="${kc.dataset.kind}"]`);if(!kb)continue;
   const n=kb.querySelectorAll('.card,.qrow').length,sm=kc.querySelector('small');if(+sm.dataset.n===n)continue;sm.dataset.n=n;
   sm.innerHTML=n?n+' '+(kc.dataset.kind==='flashcards'?(n===1?'تجميعة':n<=10?'تجميعات':'تجميعة'):fw):`<em>${soon}</em>`}}
-new MutationObserver(()=>{clearTimeout(kcount.t);kcount.t=setTimeout(kcount,60)}).observe(document.getElementById('list'),{childList:true,subtree:true});
+/* بنك الغلطات وامتحان شامل بقوا كروت زي الخمسة: السطر المخفي هو اللي بيحسب، والكارت بيعرض نفس الكلام */
+function syncXC(){for(const c of document.querySelectorAll('.kc.xc')){const pv=c.closest('.pv');if(!pv)continue;
+ const row=pv.querySelector(`.kb[data-kind="${c.dataset.x}"] .qrow.x`);if(!row)continue;
+ const rs=row.querySelector('small'),cs=c.querySelector('small');if(!rs||!cs)continue;
+ const t=row.classList.contains('off')?'لسه مفيش غلطات':(rs.textContent||'');if(cs.textContent!==t)cs.textContent=t}}
+new MutationObserver(()=>{clearTimeout(kcount.t);kcount.t=setTimeout(()=>{kcount();syncXC()},60)}).observe(document.getElementById('list'),{childList:true,subtree:true});
 function press(el,k){el.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x.dataset.k===k))}
 function chips(el,arr,get,set){el.innerHTML=arr.map(([k,v])=>`<button type="button" data-k="${esc(k)}" aria-pressed="${get()===k}">${esc(v)}</button>`).join('');
  el.onclick=e=>{const b=e.target.closest('button');if(!b)return;set(b.dataset.k);press(el,b.dataset.k);render()}}
@@ -774,7 +791,9 @@ window.oykaNav=window.oykaNav||(function(){
 })();
 function go(k,top,p,kd){ft=k;fp=k==='all'?'':(p||'');fk=fp&&fp!=='important'&&FIVE.includes(kd)?kd:'all';press($('types'),ft);press($('kinds'),fk);
  const h=ft==='all'?'':'#s'+(+ft+1)+(fp?fp[0]:'')+(fk!=='all'?'-'+fk:'');if(location.hash!==h)window.oykaNav(h);
- render();if(top!==false){const y=$('strip').getBoundingClientRect().top+scrollY;if(scrollY>y)scrollTo(0,y)}}
+ /* الشريط مش بيتحرك لما شاشة تتفتح، فبنقرا مكانه قبل ما نغيّر الـ DOM: قراية واحدة على layout نضيف بدل ما نجبر المتصفح يعمل layout كامل بعد التغيير */
+ const y=top!==false?$('strip').getBoundingClientRect().top+scrollY:0;
+ render();if(top!==false&&scrollY>y)scrollTo(0,y)}
 function fromHash(){const m=/^#s(\d+)([lsi])?(?:-([a-z]+))?$/.exec(location.hash);return m?[String(+m[1]-1),m[2]==='s'?'sections':m[2]==='l'?'lectures':m[2]==='i'?'important':'',m[2]&&FIVE.includes(m[3])?m[3]:'all']:['all','','all']}
 function stats_tag(id){id=String(id||'').trim().toUpperCase();if(!/^G-[A-Z0-9]{4,15}$/.test(id)||window.gtag)return;
  window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments)};gtag('js',new Date());gtag('config',id);
@@ -805,7 +824,8 @@ function build(){
    (fl.length?`<div class="parts">${PARTS.map(([p,pl])=>{const c=fl.filter(f=>f._p===p).length;return `<button type="button" class="pt${p==='sections'?' s':p==='important'?' i':''}" data-part="${p}" data-si="${si}"><b>${esc(pl)}</b><small>${c?c+' '+fw:`<em>${soon}</em>`}</small></button>`}).join('')}</div>`:`<div class="es">${sico('sands-of-time')}<h3>الملفات جاية قريب</h3><p>لسه بنجهز ملفات المادة دي. أول ما تنزل هتلاقيها هنا، وهيطلعلك شريط فوق يقولك.</p>${fs?`<a href="#" data-go="${fs[0]}">ذاكر ${esc(fs[1])} لحد ما تنزل ←</a>`:''}</div>`)+
    PARTS.map(([p])=>{const pf=fl.filter(f=>f._p===p);
    if(p==='important')return `<div class="pv" data-part="${p}" hidden><div class="kb" data-kind="imp">${pf.length?`<div class="grid">${pf.map(card).join('')}</div>`:`<div class="es">${sico('sands-of-time')}<h3>لسه مفيش ملفات هنا</h3><p>الـ Important points بتاعة المادة دي هتنزل هنا قريب.</p></div>`}</div></div>`;
-   return `<div class="pv" data-part="${p}" hidden><div class="parts kcs">${FIVE.map(k=>{const c=pf.filter(f=>f._k===k).length;return `<button type="button" class="pt kc" data-kind="${k}" data-part="${p}" data-si="${si}"><b>${esc(KL[k])}</b><small data-n="${c}">${c?c+' '+fw:`<em>${soon}</em>`}</small></button>`}).join('')}</div>`+
+   return `<div class="pv" data-part="${p}" hidden><div class="parts kcs">${FIVE.map(k=>{const c=pf.filter(f=>f._k===k).length;return `<button type="button" class="pt kc" data-kind="${k}" data-part="${p}" data-si="${si}"><b>${esc(KL[k])}</b><small data-n="${c}">${c?c+' '+fw:`<em>${soon}</em>`}</small></button>`}).join('')+
+   `<button type="button" class="pt kc xc" data-x="mistakes" data-n="${si}" data-si="${si}"><b>${esc(KL.mistakes)}</b><small>لسه مفيش غلطات</small><span class="go">ابدأ</span></button><button type="button" class="pt kc xc" data-x="mixed" data-n="${si}" data-si="${si}"><b>${esc(KL.mixed)}</b><small>…</small><span class="go">ابدأ</span></button>`}</div>`+
    KINDS.map(([k,label])=>{const kf=pf.filter(f=>f._k===k);
     return `<div class="kb" data-kind="${k}"><h3 class="kh"><i></i>${esc(label)}<small>${kf.length||''}</small></h3>${kf.length?`<div class="grid">${kf.map(card).join('')}</div>`:`<p class="kz">${soon}</p>`}</div>`}).join('')+`</div>`}).join('')+`</section>`});
  if(!secs.length)html=`<div class="none"><div class="em">${EMB}</div><h2>${esc(T.no_files_title||'قريب جداً')}</h2><p>${esc(T.no_files||'')}</p></div>`;
@@ -823,8 +843,8 @@ function build(){
  const [hi,hp,hk]=fromHash();
  full.some(([k])=>k===hi)?go(hi,false,hp,hk):go('all',false);
 
- for(const el of document.querySelectorAll('.sz')){const f=el.dataset.f;if(!f.startsWith('/'))continue;
-  fetch(f,{method:'HEAD'}).then(r=>{const b=+r.headers.get('content-length');if(r.ok&&b){el.textContent=(b/1048576).toFixed(1)+' MB';el.hidden=false}}).catch(()=>{})}
+ (window.requestIdleCallback||function(f){return setTimeout(f,300)})(()=>{for(const el of document.querySelectorAll('.sz')){const f=el.dataset.f;if(!f.startsWith('/'))continue;
+  fetch(f,{method:'HEAD'}).then(r=>{const b=+r.headers.get('content-length');if(r.ok&&b){el.textContent=(b/1048576).toFixed(1)+' MB';el.hidden=false}}).catch(()=>{})}})
  window.oykaRender=render;document.dispatchEvent(new CustomEvent('oyka:built',{detail:{S,L}}));
 }
 /* owner analytics: one small POST per real event, never awaited, never blocking */
@@ -1202,7 +1222,7 @@ function openMixed(n){const fs=PV[n];if(!fs)return;const from=names(fs),total=fs
 function paintX(){document.querySelectorAll('.qrow.x[data-x="mistakes"]').forEach(r=>{const fs=PV[+r.dataset.n]||[],n=fs.reduce((s,[f])=>s+(bank[f]||[]).length,0),files=fs.filter(([f])=>(bank[f]||[]).length).length;
   r.querySelector('small').textContent=n?(n===1?'سؤال واحد غلطت فيه':n===2?'سؤالين غلطت فيهم':n+' سؤال غلطت فيهم')+(files===1?' من ملف واحد':' من '+files+' ملفات'):'لسه مفيش غلطات. أي سؤال تغلط فيه في MCQ هيتجمع هنا';
   r.classList.toggle('off',!n);r.querySelector('.go').textContent=n?'حلهم':'فاضي';const sm=r.closest('.kb').querySelector('.kh small');sm.textContent=n||''})}
-document.addEventListener('click',e=>{const r=e.target.closest('.qrow.x');if(!r)return;r.dataset.x==='mixed'?openMixed(+r.dataset.n):openBank(+r.dataset.n)});
+document.addEventListener('click',e=>{const r=e.target.closest('.qrow.x,.kc.xc');if(!r)return;e.preventDefault();r.dataset.x==='mixed'?openMixed(+r.dataset.n):openBank(+r.dataset.n)});
 function openCards(f,title){
  const [d]=sheet(`<div class="nm qs" role="dialog" aria-modal="true" aria-label="أسئلة Written"><button class="x" type="button" aria-label="قفل">×</button><h2>${esc(title)}</h2><p class="sub">أسئلة Written</p><div class="body"><p class="sub">بيحمّل…</p></div></div>`);
  const body=d.querySelector('.body');
@@ -1229,7 +1249,9 @@ document.addEventListener('oyka:built',ev=>{const S=ev.detail.S;
   box.insertAdjacentHTML('afterbegin',`<div class="ib cd">${x.n>=2?`<b>${x.n}</b>`:''}<span><strong>${x.n===0?'الفاينل النهارده':x.n===1?'الفاينل بكرة':(x.n<=10?'أيام':'يوم')+' على الفاينل'}</strong><small>${esc(x.when)}${x.time?' · الساعة '+esc(x.time):''}</small></span></div>`)});
  paintDone();
  /* questions taken from the explain files */
- fetch('/quiz/index.json',{cache:'no-cache'}).then(r=>r.ok?r.json():{}).then(idx=>{Object.assign(QI,idx);
+ const qidx=window.__qidx||(window.__qidx=fetch('/quiz/index.json',{cache:'no-cache'}).then(r=>r.ok?r.json():{}).catch(()=>({})));
+ const onIdle=window.requestIdleCallback||function(f){return setTimeout(f,120)};
+ qidx.then(idx=>{onIdle(()=>{Object.assign(QI,idx);
   document.querySelectorAll('.qz').forEach(z=>{const q=QI[z.dataset.f];if(!q)return;const t=z.closest('.card').querySelector('h3').textContent;
    z.innerHTML=`${q.mcq?`<button type="button" class="qb" data-m="mcq" data-f="${esc(z.dataset.f)}" data-t="${esc(t)}">MCQ <small>${q.mcq}</small></button>`:''}<button type="button" class="qb" data-m="written" data-f="${esc(z.dataset.f)}" data-t="${esc(t)}">Written <small>${q.written}</small></button>`;z.hidden=false});
   document.querySelectorAll('#list .pv').forEach(pv=>{const cs=[...pv.querySelectorAll('.card')].filter(c=>{const z=c.querySelector('.qz');return z&&QI[z.dataset.f]});if(!cs.length)return;
@@ -1244,7 +1266,7 @@ document.addEventListener('oyka:built',ev=>{const S=ev.detail.S;
    put('mixed',`<button type="button" class="qrow x" data-x="mixed" data-n="${n}" data-k="امتحان شامل mixed exam"><span class="t"><b>امتحان من كل الملفات</b><small>${tot} سؤال من ${cs.filter(c=>QI[c.querySelector('.qz').dataset.f].mcq).length} ملفات، بترتيب عشوائي</small></span><span class="go">ابدأ</span></button>`);
    const mk=pv.querySelector('.kb[data-kind="mixed"] .kh small');if(mk)mk.textContent=tot});
   paintX();
-  paintBest();if(window.oykaRender)window.oykaRender()}).catch(()=>{})});
+  paintBest();if(window.oykaRender)window.oykaRender()})})});
 })();
 </script>
 <script>
