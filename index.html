@@ -557,7 +557,7 @@ try{if(localStorage.getItem('oyka_theme')==='dark')document.documentElement.clas
 </script>
 <script>
 /* if this copy of the page is older than the published one, fetch the new one once */
-(function(V){try{fetch('/version.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{if(!j||!j.v||j.v===V)return;const k='oyka_rl_'+j.v;if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1');fetch(location.pathname,{cache:'reload'}).then(()=>location.reload(),()=>{})}).catch(()=>{})}catch(e){}})('202612180830');
+(function(V){try{fetch('/version.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{if(!j||!j.v||j.v===V)return;const k='oyka_rl_'+j.v;if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1');fetch(location.pathname,{cache:'reload'}).then(()=>location.reload(),()=>{})}).catch(()=>{})}catch(e){}})('202612180930');
 </script>
 </head>
 <body>
@@ -723,8 +723,47 @@ function render(){
 function press(el,k){el.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x.dataset.k===k))}
 function chips(el,arr,get,set){el.innerHTML=arr.map(([k,v])=>`<button type="button" data-k="${esc(k)}" aria-pressed="${get()===k}">${esc(v)}</button>`).join('');
  el.onclick=e=>{const b=e.target.closest('button');if(!b)return;set(b.dataset.k);press(el,b.dataset.k);render()}}
+/* every move inside the site is a real step in the browser's history, so the phone's back (and the swipe from the edge) goes back one step */
+window.oykaNav=window.oykaNav||(function(){
+ var H=history,P=location.pathname+location.search,pend=null,to=null;
+ function lv(h){var m=/^#s(\d+)([ls])?$/.exec(h||'');return m?(m[2]?2:1):0}
+ function hs(){return location.hash==='#'?'':location.hash}
+ function st(){return H.state||{}}
+ function u(h){return h||P}
+ function live(){return [].some.call(document.querySelectorAll('.nm-back'),function(b){return !!b.querySelector('.x')})}
+ function over(){var s=st();return (s.oykaView&&!document.querySelector('.vw')?1:0)+(s.sh&&!live()?1:0)}
+ function after(n,fn){if(n<=0){fn();return}pend=fn;H.go(-n)}
+ /* opened straight on a subject (a shared link or the installed app reopening): put the screens before it under it */
+ (function(){var s=st();if(s.o)return;var h=hs(),t=lv(h);
+  if(!t){H.replaceState({o:1,d:0},'');return}
+  var m=/^#s(\d+)/.exec(h);H.replaceState({o:1,d:0},'',P);H.pushState({o:1,d:1},'','#s'+m[1]);if(t===2)H.pushState({o:1,d:2},'',h)})();
+ function nav(h,fire,cb){
+  h=h==='#'?'':(h||'');to=h;var s=st(),c=s.o?s.d|0:lv(hs()),t=lv(h),ov=over();
+  if(h===hs()&&!ov){if(cb)cb();return}
+  var done=function(){if(fire)dispatchEvent(new HashChangeEvent('hashchange'));if(cb)cb()};
+  if(t>c)after(ov,function(){var cc=(st().d|0);
+    if(t-cc>1&&/^#s\d+/.test(h))H.pushState({o:1,d:cc+1},'',/^#s\d+/.exec(h)[0]);
+    H.pushState({o:1,d:t},'',u(h));done()});
+  else after(ov+(c-t),function(){if(hs()!==h)H.replaceState({o:1,d:t},'',u(h));done()})
+ }
+ addEventListener('popstate',function(){
+  if(pend){var f=pend;pend=null;f();return}
+  to=hs();
+  /* back while a sheet is open closes it, the same as its × */
+  if(live()&&!st().sh){var bs=[].filter.call(document.querySelectorAll('.nm-back'),function(b){return !!b.querySelector('.x')});bs[bs.length-1].querySelector('.x').click();
+   if(live())H.pushState(Object.assign({},st(),{sh:1}),'')}
+ });
+ /* a sheet that opens is a step too; closing it by its × or the backdrop takes that step back */
+ new MutationObserver(function(){if(pend)return;var s=st();
+  if(live()){if(!s.sh&&!s.oykaView)H.pushState(Object.assign({},s,{o:1,d:s.d|0,sh:1}),'')}
+  else if(s.sh&&!s.oykaView){pend=function(){};H.back()}
+ }).observe(document.body,{childList:true});
+ nav.target=function(){return to==null?hs():to};
+ nav.depth=function(){var s=st();return (s.d|0)+(s.sh?1:0)+(s.oykaView?1:0)};
+ return nav
+})();
 function go(k,top,p){ft=k;fp=k==='all'?'':(p||'');fk='all';press($('types'),ft);press($('kinds'),fk);
- const h=ft==='all'?'':'#s'+(+ft+1)+(fp?fp[0]:'');if(location.hash!==h)history.replaceState(null,'',h||location.pathname);
+ const h=ft==='all'?'':'#s'+(+ft+1)+(fp?fp[0]:'');if(location.hash!==h)window.oykaNav(h);
  render();if(top!==false){const y=$('strip').getBoundingClientRect().top+scrollY;if(scrollY>y)scrollTo(0,y)}}
 function fromHash(){const m=/^#s(\d+)([ls])?$/.exec(location.hash);return m?[String(+m[1]-1),m[2]==='s'?'sections':m[2]==='l'?'lectures':'']:['all','']}
 function stats_tag(id){id=String(id||'').trim().toUpperCase();if(!/^G-[A-Z0-9]{4,15}$/.test(id)||window.gtag)return;
@@ -1215,7 +1254,7 @@ let cur=null;
 const PK=u=>'oyka_pg_'+u,lsg=k=>{try{return localStorage.getItem(k)}catch(e){return null}},lss=(k,v)=>{try{v?localStorage.setItem(k,v):localStorage.removeItem(k)}catch(e){}};
 function close(fromPop){if(!cur)return;const c=cur;cur=null;c.io&&c.io.disconnect();c.el.remove();c.doc&&c.doc.destroy();if(!document.querySelector('.nm-back,.vw'))document.body.style.overflow='';
  if(!fromPop&&history.state&&history.state.oykaView)history.back()}
-addEventListener('popstate',()=>close(true));
+addEventListener('popstate',()=>{if(!(history.state&&history.state.oykaView))close(true)});
 async function open(url,title){if(cur)close();
  const el=document.createElement('div');el.className='vw';el.setAttribute('role','dialog');el.setAttribute('aria-modal','true');el.setAttribute('aria-label',title);
  const fb=`<p class="vw-msg">الملف ما اتفتحش هنا.</p><p class="vw-msg"><a class="btn" href="${esc(url)}" target="_blank" rel="noopener">افتحه في المتصفح</a></p>`;
@@ -1223,7 +1262,7 @@ async function open(url,title){if(cur)close();
  const slow=setTimeout(()=>{const m=el.querySelector('.vw-sc .vw-msg');if(m&&cur&&cur.el===el&&!el.querySelector('.vw-pg'))m.insertAdjacentHTML('afterend',`<p class="vw-msg"><a class="btn" href="${esc(url)}" target="_blank" rel="noopener">بياخد وقت؟ افتحه في المتصفح</a></p>`)},15000);
  el.addEventListener('contextmenu',e=>e.preventDefault());
  document.body.appendChild(el);document.body.style.overflow='hidden';
- const c=cur={el,zoom:1};history.pushState({oykaView:1},'');
+ const c=cur={el,zoom:1};history.pushState(Object.assign({},history.state,{oykaView:1}),'');
  el.querySelector('.vx').onclick=()=>close();
  const sc=el.querySelector('.vw-sc'),vn=el.querySelector('.vn');
  try{const m=await pdfjs();const doc=await m.getDocument({url}).promise;if(cur!==c){doc.destroy();return}c.doc=doc;
@@ -1569,10 +1608,10 @@ new MutationObserver(paint).observe(document.body,{childList:true});addEventList
 const sheet=html=>{const d=document.createElement('div');d.className='nm-back';d.innerHTML=html;document.body.appendChild(d);document.body.style.overflow='hidden';
  const close=()=>{d.remove();if(!document.querySelector('.nm-back'))document.body.style.overflow=''};d.addEventListener('click',e=>{if(e.target===d||e.target.closest('.x'))close()});return [d,close]};
 const closeAll=()=>{document.querySelectorAll('.nm-back').forEach(x=>x.remove());document.body.style.overflow=''};
-const home=()=>{if(inSec()){location.hash='';history.replaceState(null,'',location.pathname);dispatchEvent(new HashChangeEvent('hashchange'))}};
+const home=cb=>{if(inSec())window.oykaNav('',true,cb);else if(cb)cb()};
 nav.onclick=e=>{const b=e.target.closest('[data-tab]');if(!b)return;const k=b.dataset.tab;closeAll();open=null;
- if(k==='home'){home();scrollTo({top:0,behavior:'smooth'})}
- else if(k==='sub'){home();const s=document.getElementById('strip')||document.getElementById('list');setTimeout(()=>scrollTo({top:Math.max(0,s.getBoundingClientRect().top+scrollY-8),behavior:'smooth'}),30)}
+ if(k==='home'){home(()=>scrollTo({top:0,behavior:'smooth'}))}
+ else if(k==='sub'){home(()=>{const s=document.getElementById('strip')||document.getElementById('list');setTimeout(()=>scrollTo({top:Math.max(0,s.getBoundingClientRect().top+scrollY-8),behavior:'smooth'}),30)})}
  else if(k==='test'){open='test';openTests()}
  else if(k==='star'){open='star';openSaved()}
  else if(k==='bell'){open='bell';openNotif()}
@@ -1609,7 +1648,7 @@ const unread=g=>g.ids.some(i=>!NTS.seen.has(i));let NTS=null;
 function ntBadge(){const b=nav.querySelector('[data-tab="bell"] .bdg');if(!b||!NTS)return;const n=NTS.G.filter(unread).length;b.textContent=n>9?'9+':n;b.hidden=!n}
 ntLoad().then(x=>{NTS=x;ntBadge()});
 const goSec=(name,part)=>{const el=[...document.querySelectorAll('.sinfo[data-sec]')].find(e=>e.dataset.sec===name);if(!el)return;
- location.hash='#s'+(+el.dataset.si+1)+(part==='sections'?'s':part==='lectures'?'l':'');setTimeout(()=>scrollTo({top:0,behavior:'smooth'}),60)};
+ window.oykaNav('#s'+(+el.dataset.si+1)+(part==='sections'?'s':part==='lectures'?'l':''),true);setTimeout(()=>scrollTo({top:0,behavior:'smooth'}),60)};
 function qn(g){if(!g.fl)return '';const QI=A().QI||{},n=g.fl.length,q=g.fl.filter(f=>QI[f]&&QI[f].mcq).length;return q?(q===n?(n===1?'ومعاه امتحان MCQ':'ومعاهم امتحانات MCQ'):q+' منهم معاهم امتحان MCQ'):''}
 function openNotif(){let tab='f';
  const [d,close]=sheet(`<div class="nm qs" role="dialog" aria-modal="true" aria-label="الإشعارات"><button class="x" type="button" aria-label="قفل">×</button><h2>الإشعارات</h2><div class="ntt"><button type="button" data-nt="f" aria-pressed="true">الملفات اللي نزلت<i></i></button><button type="button" data-nt="n" aria-pressed="false">جديد في الموقع<i></i></button></div><div class="body"><p class="sub">…</p></div></div>`);
@@ -1987,6 +2026,429 @@ footer .devby .wa{color:#f5ecdd}
   setInterval(function(){var b=document.getElementById('hm-next'),h=document.getElementById('home');if(b&&(!h||h.hidden)&&!b.hidden)b.hidden=true;else if(b&&h&&!h.hidden&&b.hidden)later()},500);
 })();
 
+</script>
+<style id="apple-motion">
+/* Apple motion · from emilkowalski/skills apple-design (WWDC "Designing Fluid Interfaces")
+ * one layer on top of Hallmark: press feedback, springs, sheets that drag, a bottom-bar indicator that travels,
+ * translucent bottom bar, gentle theme change. Off under prefers-reduced-motion (fades only).
+ * html.am-off turns the whole layer off (used by the preview's before/after switch). */
+:root{
+  /* critically damped spring (Apple damping 1.0), sampled for CSS (Safari 17.2+); older browsers get the iOS sheet curve */
+  --am-spring:cubic-bezier(.32,.72,0,1);
+  --am-press:cubic-bezier(.23,1,.32,1)
+}
+@supports (transition-timing-function:linear(0,1)){
+  :root{--am-spring:linear(0,0.0281,0.0953,0.1823,0.2765,0.3702,0.4588,0.5396,0.6117,0.6749,0.7294,0.7759,0.8153,0.8484,0.8759,0.8988,0.9177,0.9333,0.946,0.9564,0.9648,0.9717,0.9773,0.9818,0.9854,0.9883,0.9907,0.9925,0.9941,0.9953,0.9962,0.997,0.9976,0.9981,0.9985,0.9988,1)}
+}
+
+@media (prefers-reduced-motion:no-preference){
+  /* 1. press: shrinks the instant the finger lands, springs back slower on release */
+  html:not(.am-off) :is(.pt,.btn,.qb,.dn,.lk,.cb,.qrow,.op,.tsr,.ntr,.nm .ok,#home .tile,.hm-next button,.svb,.thm,.qtb,.vw-top button,.nm .x){
+    transition:transform .42s var(--am-spring)!important;-webkit-tap-highlight-color:transparent
+  }
+  html:not(.am-off) :is(.pt,.btn,.qb,.dn,.lk,.cb,.qrow,.tsr,.ntr,.nm .ok,.hm-next button,.svb,.thm,.qtb,.vw-top button,.nm .x):active,
+  html:not(.am-off) .op:not(:disabled):active{transform:scale(.96)!important;transition:transform .08s var(--am-press)!important}
+  html:not(.am-off) #home .tile:active,html:not(.am-off) .pt:active,html:not(.am-off) .qrow:active{transform:scale(.975)!important;transition:transform .08s var(--am-press)!important}
+  html:not(.am-off) .bnav button svg{transition:transform .42s var(--am-spring)}
+  html:not(.am-off) .bnav button:active svg{transform:scale(.86);transition:transform .08s var(--am-press)}
+
+  /* 2. flash card: pivots under the finger like a real card */
+  html:not(.am-off) .fc{transform-origin:50% 120%;will-change:transform}
+
+  /* 3. theme: day and night cross-fade instead of a flash */
+  html:not(.am-off)::view-transition-old(root),html:not(.am-off)::view-transition-new(root){animation-duration:.32s;animation-timing-function:cubic-bezier(.4,0,.2,1)}
+}
+@media (prefers-reduced-motion:reduce){
+  html:not(.am-off)::view-transition-old(root),html:not(.am-off)::view-transition-new(root){animation-duration:.2s}
+}
+
+/* 4. the bottom bar: one indicator that travels between tabs */
+html:not(.am-off) .bnav{isolation:isolate}
+html.am-off .bnav .am-ind{display:none}
+html:not(.am-off) .bnav .am-ind{position:absolute;top:0;left:0;margin:0!important;padding:0;pointer-events:none;z-index:-1;will-change:transform}
+html:not(.am-off) .bnav button[aria-current="page"]::before{display:none!important}
+html:not(.am-off) .bnav button[aria-current="page"],html:not(.am-off) .bnav button[aria-current="page"]:hover{background:none!important}
+/* phone: the gold line on top of the bar, as before */
+html:not(.am-off) .bnav .am-ind.line{height:3px;border-radius:0 0 3px 3px;background:var(--gold)}
+/* tablet and laptop: the soft burgundy pill, as before */
+html:not(.am-off) .bnav .am-ind.pill{border-radius:14px;background:color-mix(in srgb,var(--bur) 13%,transparent)}
+html:not(.am-off) .bnav:not(.am-ready) .am-ind{opacity:0}
+
+/* 5. material: the light bar turns to frosted glass, the page scrolls under it */
+html:not(.am-off):not(.dark) .bnav{background:color-mix(in srgb,var(--hm-paper,#f6f3ec) 90%,transparent);-webkit-backdrop-filter:blur(24px) saturate(180%);backdrop-filter:blur(24px) saturate(180%)}
+@media (prefers-reduced-transparency:reduce){
+  html:not(.am-off):not(.dark) .bnav{background:var(--hm-paper,#f6f3ec);-webkit-backdrop-filter:none;backdrop-filter:none}
+  html:not(.am-off).dark .bnav{background:#1c1c1e;-webkit-backdrop-filter:none;backdrop-filter:none}
+}
+
+/* 6. sheets: the grabber is a real handle now */
+html:not(.am-off) .nm.am-grab{cursor:grab}
+html:not(.am-off) .vw.am-drag .vw-top{touch-action:none}
+/* a sheet or reader on its way out: no clicks reach it */
+.am-out{pointer-events:none!important}
+</style>
+<script id="apple-motion-js">
+/* Apple motion for oyka (see the note in style#apple-motion).
+   Springs use Apple's two numbers: damping (1 = no bounce) and response (seconds).
+   Every animation starts from what is on screen now, so a tap or a drag can catch it mid-way. */
+(function(){
+"use strict";
+var root=document.documentElement;
+var RM=matchMedia('(prefers-reduced-motion: reduce)');
+var on=function(){return !root.classList.contains('am-off')};
+var calm=function(){return RM.matches};
+var now=function(){return performance.now()};
+
+/* ---------- a small interruptible spring ---------- */
+function spring(o){
+  /* o: from, to, v (px/s), damping, response, step(x), done(), until(x) = stop early once it is out of sight */
+  var w=2*Math.PI/(o.response||.4),z=o.damping==null?1:o.damping,k=w*w,c=2*z*w;
+  var x=o.from,v=o.v||0,to=o.to,last=now(),id=0,live=true;
+  function tick(){
+    var t=now(),dt=Math.min(.064,(t-last)/1000);last=t;
+    var n=Math.max(1,Math.ceil(dt/.004)),h=dt/n;
+    for(var i=0;i<n;i++){var a=-k*(x-to)-c*v;v+=a*h;x+=v*h}
+    if(o.until&&o.until(x)){o.step(x);live=false;if(o.done)o.done();return}
+    if(Math.abs(x-to)<.4&&Math.abs(v)<8){x=to;v=0;o.step(x);live=false;if(o.done)o.done();return}
+    o.step(x);id=requestAnimationFrame(tick)
+  }
+  id=requestAnimationFrame(tick);
+  return{stop:function(){cancelAnimationFrame(id);live=false},get x(){return x},get v(){return v},get live(){return live}}
+}
+/* spring as a CSS curve for one-shot moves (WAAPI), sampled from the same maths */
+var LIN=(function(){try{return CSS.supports('transition-timing-function','linear(0,1)')}catch(e){return false}})();
+function curve(z){
+  if(!LIN)return'cubic-bezier(.32,.72,0,1)';
+  z=z==null?1:z;var w=2*Math.PI,T=z>=1?1.48:3.2/(z*w)+.15,p=[];
+  for(var i=0;i<=40;i++){var t=T*i/40,x;
+    if(z>=1)x=1-(1+w*t)*Math.exp(-w*t);
+    else{var wd=w*Math.sqrt(1-z*z);x=1-Math.exp(-z*w*t)*(Math.cos(wd*t)+(z*w/wd)*Math.sin(wd*t))}
+    p.push(+x.toFixed(4))}
+  p[p.length-1]=1;return'linear('+p.join(',')+')'
+}
+function settle(response,z){z=z==null?1:z;return Math.round(1000*response*(z>=1?1.48:3.2/(z*2*Math.PI)+.15))}
+var C1=curve(1),C8=curve(.8),C6=curve(.6);
+function anim(el,frames,ms,easing){try{return el.animate(frames,{duration:ms,easing:easing||C1,fill:'none'})}catch(e){return null}}
+/* where the gesture is going (Apple's projection, from the WWDC sample code) */
+function project(v,d){d=d||.998;return (v/1000)*d/(1-d)}
+function rubber(over,dim){var c=.55;return (over*dim*c)/(dim+c*Math.abs(over))}
+function velocity(hist){
+  if(hist.length<2)return 0;var a=hist[hist.length-1],b=a;
+  for(var i=hist.length-2;i>=0;i--){b=hist[i];if(a.t-b.t>90)break}
+  var dt=(a.t-b.t)/1000;return dt>0?(a.p-b.p)/dt:0
+}
+function buzz(p){try{if(navigator.vibrate)navigator.vibrate(p)}catch(e){}}
+
+/* iOS only shows :active while something listens for touches */
+document.addEventListener('touchstart',function(){},{passive:true});
+
+/* ---------- sheets and the file reader: in and out along the same path ---------- */
+var nativeRemove=Element.prototype.remove;
+var FREEZE=['position','top','right','bottom','left','zIndex','display','flexDirection','alignItems','justifyContent','padding','backgroundColor','overflow'];
+function dim(el){var m=(getComputedStyle(el).backgroundColor.match(/[\d.]+/g)||[0,0,0,.5]).map(Number);if(m.length<4)m[3]=1;return m}
+function isModal(back){return getComputedStyle(back).alignItems==='center'}
+function sheetOf(back){return back.querySelector(':scope > .nm')||back.firstElementChild}
+
+function enter(el){
+  if(!on()||el.__amIn)return;el.__amIn=1;
+  if(el.classList.contains('vw')){
+    if(calm()){anim(el,[{opacity:0},{opacity:1}],200,'ease-out');return}
+    el.__amA=anim(el,[{transform:'translateY(100%)'},{transform:'translateY(0)'}],settle(.42),C1);
+    readerDrag(el);return
+  }
+  var s=sheetOf(el);if(!s)return;
+  if(calm()){anim(el,[{opacity:0},{opacity:1}],200,'ease-out');return}
+  el.__amBg=anim(el,[{backgroundColor:'rgba(0,0,0,0)'},{backgroundColor:getComputedStyle(el).backgroundColor}],300,'ease-out');
+  if(isModal(el)){el.__amModal=true;s.__amA=anim(s,[{opacity:0,transform:'scale(.96)'},{opacity:1,transform:'scale(1)'}],settle(.32),C1)}
+  else{s.__amA=anim(s,[{transform:'translateY(100%)'},{transform:'translateY(0)'}],settle(.38),C1);sheetDrag(el,s)}
+}
+function liveY(el){var m=getComputedStyle(el).transform;if(!m||m==='none')return 0;try{return new DOMMatrixReadOnly(m).m42}catch(e){return 0}}
+function exit(el){
+  if(el.__amGone)return;el.__amGone=1;
+  var cs=getComputedStyle(el);FREEZE.forEach(function(p){el.style[p]=cs[p]});
+  var isVw=el.classList.contains('vw');
+  el.classList.remove('nm-back','vw');el.classList.add('am-out');el.setAttribute('aria-hidden','true');try{el.inert=true}catch(e){}
+  /* let the page know right away that the sheet is closing (the bottom bar listens for body changes) */
+  var tn=document.createTextNode('');document.body.appendChild(tn);document.body.removeChild(tn);
+  var fin=function(){nativeRemove.call(el)};
+  if(instant()){fin();return}
+  if(calm()){var a0=anim(el,[{opacity:1},{opacity:0}],150,'ease-out');a0?a0.onfinish=fin:fin();return}
+  if(isVw){
+    var y=el.__amY!=null?el.__amY:liveY(el);if(el.__amA)el.__amA.cancel();
+    if(y>=el.getBoundingClientRect().height-1){fin();return}
+    var a1=anim(el,[{transform:'translateY('+y+'px)'},{transform:'translateY(100%)'}],settle(.36),C1);
+    if(a1){a1.onfinish=fin;el.style.transform='translateY(100%)'}else fin();return
+  }
+  var s=sheetOf(el);
+  if(el.__amBg)el.__amBg.cancel();
+  var c=dim(el);anim(el,[{backgroundColor:'rgba('+c.join(',')+')'},{backgroundColor:'rgba('+c[0]+','+c[1]+','+c[2]+',0)'}],260,'ease-out');el.style.backgroundColor='rgba('+c[0]+','+c[1]+','+c[2]+',0)';
+  if(!s){setTimeout(fin,240);return}
+  if(el.__amModal){
+    var a2=anim(s,[{opacity:1,transform:'scale(1)'},{opacity:0,transform:'scale(.97)'}],160,'ease-out');a2?a2.onfinish=fin:fin();return
+  }
+  var y0=s.__amY!=null?s.__amY:liveY(s);if(s.__amA)s.__amA.cancel();
+  if(y0>=s.getBoundingClientRect().height-1){setTimeout(fin,240);return}
+  var a3=anim(s,[{transform:'translateY('+y0+'px)'},{transform:'translateY(105%)'}],settle(.32),C1);
+  if(a3){a3.onfinish=fin;s.style.transform='translateY(105%)'}else fin()
+}
+Element.prototype.remove=function(){
+  if(this.__amGone)return;
+  if(on()&&this.isConnected&&this.classList&&(this.classList.contains('nm-back')||this.classList.contains('vw')))return exit(this);
+  return nativeRemove.call(this)
+};
+
+/* drag a sheet down to close it; it follows the finger 1:1, resists going up, and the flick decides */
+function sheetDrag(back,s){
+  var x=back.querySelector('.x');if(!x)return; /* the name box has no close button, so it stays put */
+  back.__amModal=false;s.classList.add('am-grab');
+  var y=0,sp=null,start=null,hist=[],drag=false,h=1,rgb=null;
+  function set(v){y=v;s.__amY=v;s.style.transform='translateY('+v+'px)';if(!rgb)rgb=dim(back);var f=Math.max(0,Math.min(1,1-v/h));back.style.backgroundColor='rgba('+rgb[0]+','+rgb[1]+','+rgb[2]+','+(rgb[3]*f).toFixed(3)+')'}
+  function begin(cx,cy,fromHandle){
+    if(!on())return;if(s.__amA){y=liveY(s);s.__amA.cancel();s.__amA=null;set(y)}
+    if(sp){sp.stop();sp=null}
+    h=s.getBoundingClientRect().height||1;start={x:cx,y:cy,y0:y,handle:fromHandle,top:s.scrollTop<=0};hist=[];drag=false
+  }
+  function move(cx,cy,ev){
+    if(!start)return;var dx=cx-start.x,dy=cy-start.y;
+    if(!drag){
+      if(!start.handle&&(!start.top||dy<=0||Math.abs(dx)>Math.abs(dy)))return void(Math.abs(dx)+Math.abs(dy)>6&&(start=null));
+      if(Math.abs(dx)>Math.abs(dy)&&Math.abs(dx)>6){start=null;return}
+      drag=true
+    }
+    if(ev&&ev.cancelable)ev.preventDefault();
+    var t=start.y0+dy;set(t<0?rubber(t,h):t);hist.push({t:now(),p:cy});if(hist.length>8)hist.shift()
+  }
+  function end(){
+    if(!start)return;var was=drag;start=null;drag=false;if(!was)return;
+    var v=velocity(hist),dest=y+project(v,.99);
+    if(dest>h*.5&&v>-50){
+      sp=spring({from:y,to:h+40,v:Math.max(v,600),damping:1,response:.3,step:set,until:function(p){return p>=h},done:function(){sp=null;x.click()}})
+    }else{
+      sp=spring({from:y,to:0,v:v,damping:1,response:.32,step:set,done:function(){sp=null;s.style.transform='';s.__amY=null;back.style.backgroundColor=''}})
+    }
+  }
+  s.addEventListener('touchstart',function(e){if(e.touches.length!==1)return;var t=e.touches[0],r=s.getBoundingClientRect();begin(t.clientX,t.clientY,t.clientY-r.top<34)},{passive:true});
+  s.addEventListener('touchmove',function(e){var t=e.touches[0];if(t)move(t.clientX,t.clientY,e)},{passive:false});
+  s.addEventListener('touchend',end);s.addEventListener('touchcancel',end);
+  /* mouse: only the handle strip at the top */
+  s.addEventListener('pointerdown',function(e){if(e.pointerType!=='mouse'||e.button)return;var r=s.getBoundingClientRect();if(e.clientY-r.top>34)return;begin(e.clientX,e.clientY,true);
+    var mm=function(ev){move(ev.clientX,ev.clientY,ev)},mu=function(){removeEventListener('pointermove',mm);removeEventListener('pointerup',mu);end()};
+    addEventListener('pointermove',mm);addEventListener('pointerup',mu)});
+}
+/* the reader: pull its burgundy bar down to close, same feel */
+function readerDrag(el){
+  var bar=el.querySelector('.vw-top'),x=el.querySelector('.vx');if(!bar||!x)return;el.classList.add('am-drag');
+  var y=0,sp=null,st=null,hist=[],h=1;
+  function set(v){y=v;el.__amY=v;el.style.transform='translateY('+v+'px)'}
+  bar.addEventListener('pointerdown',function(e){if(!on()||e.target.closest('button')||fromEdge(e))return;
+    if(el.__amA){y=liveY(el);el.__amA.cancel();el.__amA=null;set(y)}if(sp){sp.stop();sp=null}
+    h=innerHeight;st={y:e.clientY,y0:y};hist=[];try{bar.setPointerCapture(e.pointerId)}catch(_){}});
+  bar.addEventListener('pointermove',function(e){if(!st)return;var t=st.y0+e.clientY-st.y;set(t<0?rubber(t,h):t);hist.push({t:now(),p:e.clientY});if(hist.length>8)hist.shift()});
+  var end=function(){if(!st)return;st=null;var v=velocity(hist),dest=y+project(v,.99);
+    if(dest>h*.4&&v>-50)sp=spring({from:y,to:h+40,v:Math.max(v,600),damping:1,response:.3,step:set,until:function(p){return p>=h},done:function(){x.click()}});
+    else sp=spring({from:y,to:0,v:v,damping:1,response:.32,step:set,done:function(){el.style.transform='';el.__amY=null}})};
+  bar.addEventListener('pointerup',end);bar.addEventListener('pointercancel',end);
+}
+
+/* ---------- flash cards: swipe with real momentum ---------- */
+var origSwipe=window.oykaSwipe;
+var lastCard={kind:'',t:0};
+window.oykaSwipe=function(el,onR,onL){
+  if(!on()&&origSwipe)return origSwipe(el,onR,onL);
+  if(!el||!window.PointerEvent)return;
+  var x=0,sp=null,st=null,moved=false,hist=[],pid=null,gone=false;
+  el.style.touchAction='pan-y';var lab=document.createElement('span');lab.className='swl';lab.setAttribute('aria-hidden','true');el.appendChild(lab);
+  function set(v){x=v;el.style.transform=v?'translateX('+v+'px) rotate('+(v/24)+'deg)':'';el.classList.toggle('swr',v>4);el.classList.toggle('swn',v<-4);
+    if(Math.abs(v)>4)lab.textContent=v>0?'عرفتها ✓':'لسه';lab.style.opacity=Math.min(1,Math.abs(v)/90)}
+  el.addEventListener('pointerdown',function(e){if(e.button>0||gone||fromEdge(e))return;if(sp){sp.stop();sp=null}
+    st={x:e.clientX-x,y:e.clientY,x0:e.clientX};pid=e.pointerId;moved=x!==0;hist=[]});
+  el.addEventListener('pointermove',function(e){if(!st||e.pointerId!==pid)return;
+    if(!moved){var dx=e.clientX-st.x0;if(Math.abs(dx)>10&&Math.abs(dx)>Math.abs(e.clientY-st.y)*1.2){moved=true;try{el.setPointerCapture(pid)}catch(_){}}else return}
+    set(e.clientX-st.x);hist.push({t:now(),p:e.clientX});if(hist.length>8)hist.shift()});
+  function end(){if(!st)return;st=null;if(!moved)return;el.__amSw=now();
+    var v=velocity(hist),w=el.getBoundingClientRect().width||300,dest=x+project(v,.99);
+    if(Math.abs(dest)>w*.4&&(v===0||Math.sign(v)===Math.sign(dest))){
+      var r=dest>0;gone=true;buzz(8);lastCard={kind:r?'yes':'no',t:now()};
+      if(calm()){r?onR():onL();return}
+      var called=false,call=function(){if(called)return;called=true;r?onR():onL()};
+      sp=spring({from:x,to:(r?1:-1)*(innerWidth+w),v:v||(r?900:-900),damping:1,response:.32,step:function(n){set(n);if(Math.abs(n)>w*1.1)call()},done:call})
+    }else if(calm()){set(0);lab.style.opacity=0}
+    else sp=spring({from:x,to:0,v:v,damping:.75,response:.4,step:set,done:function(){sp=null;set(0)}})}
+  el.addEventListener('pointerup',end);el.addEventListener('pointercancel',end);
+  el.addEventListener('click',function(e){if(moved){e.stopImmediatePropagation();e.preventDefault();moved=false}},true)
+};
+
+/* what the person just pressed, so the new card or answer knows how to arrive */
+var lastOp={t:0,k:null};
+document.addEventListener('click',function(e){
+  var t=e.target;if(!t||!t.closest)return;
+  if(t.closest('.op'))lastOp={t:now(),k:t.closest('.op').dataset.k};
+  if(t.closest('.fc')){var f=t.closest('.fc');if(!(f.__amSw&&now()-f.__amSw<500))lastCard={kind:'flip',t:now()}}
+  else if(t.closest('.qrw .yes'))lastCard={kind:'yes',t:now()};
+  else if(t.closest('.qrw .no'))lastCard={kind:'no',t:now()};
+  else if(t.closest('.qrw .pv'))lastCard={kind:'prev',t:now()};
+  var sv=t.closest('.svb,.dn');if(sv&&on()&&!calm())setTimeout(function(){
+    var b=document.querySelector('.svb[data-sk="'+(sv.dataset.sk?CSS.escape(sv.dataset.sk):'~')+'"]')||sv;
+    var turnedOn=b.classList.contains('on')||b.getAttribute('aria-pressed')==='true'||b.classList.contains('done')||b.classList.contains('y');
+    var ic=b.querySelector('svg')||b;if(turnedOn)anim(ic,[{transform:'scale(.6)'},{transform:'scale(1)'}],settle(.4,.55),C6)},0);
+},true);
+document.addEventListener('keydown',function(e){if((e.key==='Enter'||e.key===' ')&&e.target&&e.target.closest&&e.target.closest('.fc'))lastCard={kind:'flip',t:now()}},true);
+
+function cardIn(fc){
+  if(!on()||now()-lastCard.t>900)return;var k=lastCard.kind;lastCard.t=0;
+  if(calm()){anim(fc,[{opacity:.4},{opacity:1}],160,'ease-out');return}
+  if(k==='flip')anim(fc,[{transform:'perspective(900px) rotateY(-70deg)',opacity:.3},{transform:'perspective(900px) rotateY(0)',opacity:1}],settle(.34),C1);
+  else if(k==='prev')anim(fc,[{transform:'translateX(-36px)',opacity:0},{transform:'translateX(0)',opacity:1}],settle(.34),C1);
+  else anim(fc,[{transform:'translateY(10px) scale(.94)',opacity:0},{transform:'translateY(0) scale(1)',opacity:1}],settle(.36),C1)
+}
+function answerIn(box){
+  if(!on()||now()-lastOp.t>900)return;var k=lastOp.k;lastOp.t=0;
+  var mine=box.querySelector('.op[data-k="'+k+'"]'),right=box.querySelector('.op.right'),fb=box.querySelector('.fbk:not([hidden])');
+  if(!mine)return;var ok=mine.classList.contains('right');buzz(ok?10:[14,60,14]);
+  if(calm())return;
+  if(ok){var i=mine.querySelector('i');if(i)anim(i,[{transform:'scale(.5)'},{transform:'scale(1)'}],settle(.4,.55),C6)}
+  else{
+    anim(mine,[{transform:'translateX(0)'},{transform:'translateX(-7px)'},{transform:'translateX(6px)'},{transform:'translateX(-4px)'},{transform:'translateX(2px)'},{transform:'translateX(0)'}],340,'ease-out');
+    if(right){var j=right.querySelector('i');if(j)anim(j,[{transform:'scale(.5)'},{transform:'scale(1)'}],settle(.4,.55),C6)}
+  }
+  if(fb)anim(fb,[{opacity:0,transform:'translateY(6px)'},{opacity:1,transform:'translateY(0)'}],settle(.3),C1)
+}
+
+/* ---------- moving between screens: forward comes in from the left (Arabic reads right to left), back from the right ---------- */
+function here(){var h=window.oykaNav&&oykaNav.target?oykaNav.target():location.hash;return h==='#'?'':h}
+function depth(){var m=/^#s(\d+)([ls])?$/.exec(here());return m?(m[2]?2:1):0}
+var lastDepth=depth(),lastHash=here();
+function screenChange(){
+  var h=here();if(h===lastHash)return;var d=depth(),fwd=d>=lastDepth;lastHash=h;lastDepth=d;
+  var sw=now()-swipedBack<1500;swipedBack=0;var mn=mainEl();if(sw&&mn){mn.style.transform='';mn.style.boxShadow='';mn.style.willChange=''}
+  var q=document.getElementById('q');if(!on()||(q&&q.value.trim()))return;
+  var el=d===0?document.getElementById('home'):document.querySelector('#list section[data-si]:not([hidden])');
+  if(!el||el.hidden)return;
+  if(instant()&&!sw)return; /* Safari's own swipe already showed the way back */
+  if(calm()){anim(el,[{opacity:0},{opacity:1}],160,'ease-out');return}
+  if(sw){anim(el,[{opacity:.5,transform:'translateX(-30%)'},{opacity:1,transform:'translateX(0)'}],settle(.36),C1);return}
+  anim(el,[{opacity:0,transform:'translateX('+(fwd?-28:28)+'px)'},{opacity:1,transform:'translateX(0)'}],settle(.38),C1)
+}
+
+/* ---------- swipe in from the left edge to go back one step, like iPhone apps ----------
+   In Safari the browser already does this itself (every step is in its history now), so here we only stay out of its way.
+   In the app installed on the home screen there is no browser around the page, so we do it: the screen, sheet or file follows the finger. */
+var EDGE=24,edgeSwipe=0,swipedBack=0,instantUntil=0;
+function app(){return navigator.standalone===true}
+function instant(){return now()<instantUntil}
+function fromEdge(e){return e.pointerType==='touch'&&e.clientX<=EDGE&&app()}
+function mainEl(){return document.querySelector('body > main')||document.querySelector('main')}
+function topLayer(){
+  var vw=document.querySelector('.vw');if(vw)return{k:'vw',el:vw,x:vw.querySelector('.vx')};
+  var bs=[].filter.call(document.querySelectorAll('.nm-back'),function(b){return !!b.querySelector('.x')});
+  if(bs.length){var b=bs[bs.length-1],s=sheetOf(b);if(s)return{k:'sh',el:s,back:b,x:b.querySelector('.x')}}
+  var nd=window.oykaNav&&oykaNav.depth?oykaNav.depth():depth();var m=mainEl();
+  if(nd>0&&depth()>0&&m)return{k:'sc',el:m};
+  return null
+}
+var eg=null;
+document.addEventListener('touchstart',function(e){
+  eg=null;if(e.touches.length!==1)return;var t=e.touches[0];if(t.clientX>EDGE)return;
+  var L=app()?topLayer():null;
+  eg={x:t.clientX,y:t.clientY,L:L,lock:0,hist:[],w:innerWidth,pos:0,sp:null,rgb:null};
+},{passive:true,capture:true});
+document.addEventListener('touchmove',function(e){
+  if(!eg)return;var t=e.touches[0];if(!t)return;var dx=t.clientX-eg.x,dy=t.clientY-eg.y;
+  if(!eg.L){if(dx>20&&dx>Math.abs(dy))edgeSwipe=now();return}
+  if(!eg.lock){
+    if(Math.abs(dy)>10&&Math.abs(dy)>Math.abs(dx)){eg=null;return}
+    if(dx>8&&dx>Math.abs(dy)){eg.lock=1;edgeStart(eg)}else return
+  }
+  if(e.cancelable)e.preventDefault();e.stopPropagation();
+  edgeSet(eg,Math.max(0,dx));eg.hist.push({t:now(),p:t.clientX});if(eg.hist.length>8)eg.hist.shift()
+},{passive:false,capture:true});
+function edgeEnd(e){
+  var g=eg;eg=null;if(!g)return;
+  if(!g.L){if(now()-edgeSwipe<400||(e&&e.type==='touchcancel'))instantUntil=now()+1500;return}
+  if(!g.lock)return;if(e)e.stopPropagation();
+  var v=velocity(g.hist),dest=g.pos+project(v,.99);
+  if((dest>g.w*.45&&v>-80)||(v>500&&g.pos>20)){
+    if(calm()){edgeDone(g);return}
+    g.sp=spring({from:g.pos,to:g.w+40,v:Math.max(v,700),damping:1,response:.3,step:function(p){edgeSet(g,p)},until:function(p){return p>=g.w},done:function(){edgeDone(g)}})
+  }else{
+    if(calm()){edgeReset(g);return}
+    g.sp=spring({from:g.pos,to:0,v:v,damping:1,response:.34,step:function(p){edgeSet(g,p)},done:function(){edgeReset(g)}})
+  }
+}
+document.addEventListener('touchend',edgeEnd,true);document.addEventListener('touchcancel',edgeEnd,true);
+function edgeStart(g){
+  var el=g.L.el;
+  if(el.__amA){el.__amA.cancel();el.__amA=null}
+  el.style.transition='none';el.style.willChange='transform';
+  if(g.L.k==='sh'){el.style.transform='none';g.rgb=dim(g.L.back)}
+  if(g.L.k==='sc')el.style.boxShadow='-10px 0 30px rgba(0,0,0,.18)';
+  buzz(4)
+}
+function edgeSet(g,p){
+  g.pos=p;g.L.el.style.transform='translateX('+p+'px)';
+  if(g.L.k==='sh'&&g.rgb){var f=Math.max(0,1-p/g.w),c=g.rgb;g.L.back.style.backgroundColor='rgba('+c[0]+','+c[1]+','+c[2]+','+(c[3]*f).toFixed(3)+')'}
+}
+function edgeReset(g){var el=g.L.el;el.style.transform='';el.style.transition='';el.style.willChange='';if(g.L.k==='sc')el.style.boxShadow='';if(g.L.k==='sh')g.L.back.style.backgroundColor=''}
+function edgeDone(g){
+  instantUntil=now()+800;
+  if(g.L.k==='sc'){swipedBack=now();history.back();
+    setTimeout(function(){var el=g.L.el;if(el.style.transform){el.style.transform='';el.style.boxShadow='';el.style.willChange='';el.style.transition=''}},900);return}
+  if(g.L.x)g.L.x.click()
+}
+
+/* ---------- one observer for everything that appears ---------- */
+var mo=new MutationObserver(function(list){
+  var sc=false;
+  for(var i=0;i<list.length;i++){var r=list[i];
+    if(r.type==='attributes'){if(r.attributeName==='hidden')sc=true;continue}
+    for(var j=0;j<r.addedNodes.length;j++){var n=r.addedNodes[j];if(n.nodeType!==1)continue;
+      if(n.classList.contains('nm-back')||n.classList.contains('vw'))enter(n);
+      var fc=n.classList.contains('fc')?n:n.querySelector&&n.querySelector('.fc');if(fc)cardIn(fc);
+      if(n.querySelector&&n.querySelector('.op.right,.op.wrong'))answerIn(n.parentElement||n);
+      else if(n.classList.contains('op')&&(n.classList.contains('right')||n.classList.contains('wrong'))&&r.target)answerIn(r.target)
+    }}
+  if(sc)screenChange()
+});
+function watch(){mo.observe(document.body,{childList:true,subtree:true,attributes:true,attributeFilter:['hidden']})}
+watch();
+
+/* ---------- bottom bar: one indicator that travels to the tab you picked ---------- */
+function barInd(){
+  var nav=document.querySelector('.bnav');if(!nav||nav.__am)return!!nav;nav.__am=1;
+  var ind=document.createElement('span');ind.className='am-ind';ind.setAttribute('aria-hidden','true');nav.insertBefore(ind,nav.firstChild);
+  var cur={x:0,y:0,w:0,h:0},sx=null,sy=null,first=true;
+  function target(){
+    var b=nav.querySelector('button[aria-current="page"]');if(!b)return null;
+    var col=getComputedStyle(nav).flexDirection==='column',pill=col||nav.getBoundingClientRect().bottom<innerHeight-6;
+    ind.className='am-ind '+(pill?'pill':'line');
+    var nr=nav.getBoundingClientRect(),br=b.getBoundingClientRect(),cl=nav.clientLeft,ct=nav.clientTop;
+    if(pill)return{x:br.left-nr.left-cl,y:br.top-nr.top-ct,w:br.width,h:br.height};
+    return{x:br.left-nr.left-cl+br.width/2-15,y:-ct,w:30,h:3}
+  }
+  function draw(){ind.style.width=cur.w+'px';ind.style.height=cur.h+'px';ind.style.transform='translate('+cur.x+'px,'+cur.y+'px)'}
+  function go(jump){
+    var t=target();if(!t){ind.style.opacity=0;return}ind.style.opacity='';
+    cur.w=t.w;cur.h=t.h;
+    if(jump||first||!on()||calm()){if(sx)sx.stop();if(sy)sy.stop();cur.x=t.x;cur.y=t.y;draw();first=false;nav.classList.add('am-ready');return}
+    var vx=sx&&sx.live?sx.v:0,vy=sy&&sy.live?sy.v:0;if(sx)sx.stop();if(sy)sy.stop();
+    sx=spring({from:cur.x,to:t.x,v:vx,damping:1,response:.36,step:function(v){cur.x=v;draw()}});
+    sy=spring({from:cur.y,to:t.y,v:vy,damping:1,response:.36,step:function(v){cur.y=v;draw()}})
+  }
+  new MutationObserver(function(){go(false)}).observe(nav,{attributes:true,subtree:true,attributeFilter:['aria-current']});
+  addEventListener('resize',function(){go(true)});
+  go(true);return true
+}
+if(!barInd()){var tries=0,iv=setInterval(function(){if(barInd()||++tries>40)clearInterval(iv)},150)}
+
+/* ---------- day and night: a soft cross-fade, never a flash ---------- */
+document.addEventListener('click',function(e){
+  var b=e.target&&e.target.closest&&e.target.closest('#thm');if(!b||e.__am||!on()||!document.startViewTransition)return;
+  e.stopImmediatePropagation();e.preventDefault();
+  document.startViewTransition(function(){var ev=new MouseEvent('click',{bubbles:true,cancelable:true});ev.__am=1;b.dispatchEvent(ev)})
+},true);
+
+window.oykaMotion={spring:spring,project:project};
+})();
 </script>
 </body>
 </html>
