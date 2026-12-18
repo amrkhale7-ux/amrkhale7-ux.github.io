@@ -1,1 +1,230 @@
-{"mcq": [], "written": [{"q": "Inspect for clinical signs in arterial examination (lower limb).", "a": ["Expose groin to toes · inspect both legs and compare, including the back", "General inspection first: stable? breathless? in pain? aids around the bed", "Pallor (chalky white), cyanosis → decreased arterial flow", "Scars → previous surgery (bypass)", "Hair loss, shiny skin → PVD", "Pigmentation → previous stasis problems", "Missing toes or limb → previous amputation", "Ulcers between the toes and on the back of the legs → arterial: painful, at the ends of the digits", "Gangrene → necrosis from poor limb perfusion (black extremities)", "Muscle wasting → chronic PVD"]}, {"q": "Describe the Capillary Refill Test (CRT).", "a": ["Aim: assess microcirculation (peripheral blood flow and colour)", "Position: supine · first make sure there is no pain in the fingers or toes", "Press the tip of the toe or finger until it blanches → release → count seconds", "Normal: < 2 s lower limb · < 2–3 s upper limb", "Slide: 2–3 s on a warm day, up to 5 s on a cold day", "Delayed return → compromised microcirculation", "Cyanotic foot that does not blanch → bad sign"]}, {"q": "Describe Buerger's test.", "a": ["Aim: arterial adequacy by skin colour on elevation and dependency", "Supine → elevate the leg 45° · patient moves the ankle → watch pallor for 2 min", "Then sit up and dangle the feet → time the return of colour", "Normal: mild pallor only within 2 min · pink again in 10–15 s", "Mild: pallor on elevation within 60 s · filling on dependency 20–30 s", "Moderate: pallor on elevation within 30 s · filling on dependency 30–45 s", "Severe: pallor on elevation within 15 s · filling on dependency > 45 s", "Severe → foot turns dusky red (rubor) on dependency"]}, {"q": "Mention the deep and superficial veins of the lower limb.", "a": ["Superficial → great (long) saphenous · small (short) saphenous", "Deep → iliac · femoral · popliteal · tibial", "Perforating veins → connect superficial to deep", "Venous return: respiration · competent valves · calf muscle pump", "Varicose veins appear where superficial joins deep: long, short saphenous, perforators"]}, {"q": "Compare the course of the great and small saphenous veins.", "a": ["GSV → starts at the medial end of the dorsal venous arch", "GSV → passes in front of the medial malleolus, up the medial leg, knee and thigh", "GSV → ends in the femoral vein at the saphenofemoral junction (groin)", "SSV → starts at the lateral end of the dorsal venous arch", "SSV → passes behind the lateral malleolus, up the posterior calf", "SSV → ends in the popliteal vein at the saphenopopliteal junction"]}, {"q": "How do you assess respiration in vital signs (rate, rhythm, depth, pattern)?", "a": ["Chest exposed, patient relaxed and unaware (fingers kept on the radial pulse)", "Count 60 s (or 30 s × 2 if regular)", "Rate: adult 12–20 breaths/min · newborn 30–60 · 1 year 25–35 · preschool 20–25", "Tachypnea > 24 (fever, anaemia) · bradypnea < 10 (alcohol, morphine)", "Rhythm: regular · irregular → hypo- or hyperventilation", "Depth: hyperpnea ↑ (acidosis) · oligopnea ↓ (inhibited respiratory centre)", "Pattern: male abdominothoracic · female thoracoabdominal", "Factors: age, exercise, metabolism, body position"]}, {"q": "Mention OPQRST of pain.", "a": ["O → Onset: when did it start, sudden or gradual?", "P → Provocation / palliation: what worsens it, what relieves it?", "Q → Quality: sharp, dull, burning, stabbing", "R → Region / radiation: where is it, does it spread?", "S → Severity: 0–10 scale", "T → Time: duration, constant or intermittent", "Nonverbal patient → visual (faces) pain scale"]}, {"q": "Mention waist circumference and the waist–hip ratio (WHR).", "a": ["Central (visceral, apple) obesity → risk of CVD and type 2 DM", "High-risk waist: men > 102 cm · women > 88 cm", "High waist → check fasting TG: > 177 mg/dL = visceral fat", "WHR = waist ÷ widest part of the hips", "Normal (slide): men < 0.9 · women < 0.7", "Value: separates central from peripheral obesity, better than BMI", "Apple (android) → above the waist, higher risk · pear (gynoid) → hips and thighs"]}, {"q": "What happens when calories are reduced suddenly?", "a": ["Loss of nutrients (vitamins and minerals)", "Gallstones → liver puts extra cholesterol into the bile", "Nausea → few nutrients, little carbohydrate and sodium", "Fatigue → blood sugar drops", "Headaches → low blood glucose", "Constipation → less carbohydrate and fibre", "Muscle loss → body uses muscle for energy", "Safe rule: cut 500–1000 kcal/day → lose 0.5–1 kg/week"]}, {"q": "Mention the methods of assessing aerobic exercise intensity.", "a": ["METs → light 1.1–2.9 · moderate 3–5.9 · vigorous ≥ 6", "VO2max / VO2R → VO2R = VO2max − 1 MET · ACSM: > 60 % VO2R", "Target heart rate (Karvonen)", "RPE (rating of perceived exertion)"]}, {"q": "1 MET = ? What is its unit, and what does mL/kg/min mean?", "a": ["1 MET = energy used sitting at rest", "1 MET = 3.5 mL O₂/kg/min = 1 kcal/kg/h", "Unit mL/kg/min = mL of oxygen per kg body weight per minute", "Dividing by weight lets us compare people of different sizes", "Example: 5 MET = 5 × 3.5 = 17.5 mL/kg/min (moderate)"]}, {"q": "Define RPE and mention the exercise prescription scales.", "a": ["RPE → how hard the person feels he or she is exercising", "Borg scale 6–20 · modified (CR-10) scale 0–10", "Borg 6–20: 6 no exertion · 7–10 very light · Modified 0–10: 0 nothing · 1 very light", "Borg 6–20: 11–12 light · 13–14 somewhat hard · Modified 0–10: 2 light · 3 moderate · 4 somewhat hard", "Borg 6–20: 15–16 hard · 17–18 very hard · Modified 0–10: 5–6 hard · 7–8 very hard", "Borg 6–20: 19 extremely hard · 20 maximal · Modified 0–10: 9 very, very hard · 10 maximal", "Useful when HR is blunted (β-blockers) · frailty training: Borg 11–13"]}, {"q": "Mention the exercise prescription rules (formulas).", "a": ["FITT → Frequency · Intensity · Time · Type", "HRmax = 220 − age", "THR = (HRmax − HRrest) × % intensity + HRrest (Karvonen)", "VO2R = VO2max − 1 MET · VO2max = 15 × (HRmax ÷ HRrest)", "Time → 30–60 min/day moderate or 20–60 min/day vigorous", "Progression → +5–10 min every 1–2 weeks, then frequency and intensity", "Resistance → 15–20 reps · 1–3 sets · < 8 strength · 8–15 both · > 15 endurance", "Example: 40 y, HRrest 70, 60 % → (180 − 70) × 0.6 + 70 = 136 b/min"]}, {"q": "Define balance and mention its types.", "a": ["Balance → keeping the line of gravity within the base of support", "Steady state (static) → stable position in standing or sitting", "Reactive → recover from an unexpected perturbation", "Proactive (anticipatory) → activate balance before the movement", "Systems: visual · vestibular · proprioception · motor · CNS"]}, {"q": "Describe static and dynamic vestibular assessment.", "a": ["Static → rotate the head then stop suddenly → motion sickness = inner ear inflammation", "Static → hot tube or vibrating fork behind the ear → motion sickness", "Static → presence of tinnitus", "Dynamic → reading while walking: cannot keep visual fixation", "Dynamic → marching in place, eyes closed: deviates from the start position"]}, {"q": "Describe Romberg's test.", "a": ["Balance needs 2 of 3 senses: proprioception, vestibular, vision", "Tests position sense → dorsal columns of the spinal cord", "Stand erect, feet together, hands by the sides, eyes open → then close the eyes", "Positive → sways, falls, opens the eyes or steps"]}, {"q": "Describe the Timed Up and Go test. Which part takes the longest?", "a": ["Purpose → balance, gait, mobility and fall risk in the elderly", "Rise from a chair → walk 3 m (10 ft) → turn → walk back → sit down", "≤ 10 s normal · < 20 s mildly dependent · > 30 s fall risk", "Longest part → the turn (and the sit-down after it)", "Turning needs dynamic balance on a narrow, shifting base of support"]}, {"q": "Give examples of training motor strategies for balance.", "a": ["General → gradually increase sway in different directions on a firm surface", "Ankle → stand on one leg, trunk erect", "Ankle → sway between close objects (wall and table) · metronome pacing", "Hip → walk on a balance board or a line", "Hip → tandem and single-leg stance with trunk bending", "Stepping → treadmill with sudden stop and start or speed change", "Ankle sway forward → gastrocnemius → hamstrings → paraspinals"]}, {"q": "Define dyspnea and mention its types and grades.", "a": ["Dyspnea → shortness of breath, in the patient's own words", "Exertional → with effort", "Orthopnea → on lying down, relieved by sitting", "PND → 1–2 h after lying, wakes the patient", "Platypnea → on standing · trepopnea → lying on one side", "Grades: 1 no limitation · 2 mild · 3 marked · 4 at rest"]}, {"q": "What is PND (paroxysmal nocturnal dyspnea)?", "a": ["Sudden breathlessness that wakes the patient 1–2 h after lying down", "Patient sits up or stands for relief", "Cause → typically left-sided heart failure (pulmonary congestion)", "PND → comes after a delay · orthopnea → comes at once on lying"]}]}
+{
+ "mcq": [],
+ "written": [
+  {
+   "q": "Inspection for clinical signs in arterial examination of the lower limb",
+   "a": [
+    "Expose the patient from the groin to the toes and inspect both legs, comparing sides and including the back of the legs.",
+    "General inspection first: Is the patient stable, breathless or in pain?",
+    "Any aids around the bed (walking aids, oxygen)?",
+    "Pallor (chalky white) · cyanosis — Decreased arterial flow",
+    "Scars — Previous surgery (bypass)",
+    "Hair loss · shiny skin — Peripheral vascular disease (PVD)",
+    "Pigmentation — Previous venous stasis problems",
+    "Missing toes or limb — Previous amputation",
+    "Ulcers between the toes / back of the legs — Arterial ulcer: painful, at the ends of the digits",
+    "Gangrene (black extremities) — Necrosis from poor limb perfusion",
+    "Muscle wasting — Chronic PVD"
+   ]
+  },
+  {
+   "q": "Capillary Refill Test (CRT)",
+   "a": [
+    "Aim: Assess the microcirculation (peripheral blood flow and skin colour).",
+    "Technique: Patient supine; first make sure there is no pain in the fingers or toes.",
+    "Press the tip of the toe or finger until it blanches → release → count the seconds until colour returns.",
+    "Lower limb < 2 s · upper limb < 2–3 s — Normal",
+    "2–3 s on a warm day, up to 5 s on a cold day — Can still be normal (temperature effect)",
+    "Delayed return — Compromised microcirculation",
+    "Cyanotic foot that does not blanch — Bad sign"
+   ]
+  },
+  {
+   "q": "Buerger's test",
+   "a": [
+    "Aim: Assess arterial adequacy by skin colour on elevation and dependency.",
+    "Technique: Patient supine → elevate the leg to 45° while the patient moves the ankle → watch for pallor for 2 minutes.",
+    "Then the patient sits up and dangles the feet → time the return of colour.",
+    "Normal: only mild pallor within 2 minutes; pink again in 10–15 s.",
+    "Mild — Within 60 s — 20–30 s",
+    "Moderate — Within 30 s — 30–45 s",
+    "Severe — Within 15 s — > 45 s",
+    "Severe ischaemia → the foot turns dusky red (rubor) on dependency."
+   ]
+  },
+  {
+   "q": "Deep and superficial veins of the lower limb",
+   "a": [
+    "Great (long) saphenous vein · Small (short) saphenous vein — Iliac · femoral · popliteal · tibial",
+    "Perforating veins connect the superficial to the deep system.",
+    "Varicose veins appear where superficial joins deep: long saphenous, short saphenous and perforators.",
+    "Factors of venous return: Respiration",
+    "Competent valves",
+    "Calf muscle pump"
+   ]
+  },
+  {
+   "q": "Course of the great and small saphenous veins",
+   "a": [
+    "Starts — Great saphenous (GSV): Medial end of the dorsal venous arch; Small saphenous (SSV): Lateral end of the dorsal venous arch",
+    "Passes — Great saphenous (GSV): In front of the medial malleolus, up the medial leg, knee and thigh; Small saphenous (SSV): Behind the lateral malleolus, up the posterior calf",
+    "Ends — Great saphenous (GSV): Femoral vein at the saphenofemoral junction (groin); Small saphenous (SSV): Popliteal vein at the saphenopopliteal junction",
+    "The exact course is standard anatomy; the section file gives only the vein names."
+   ]
+  },
+  {
+   "q": "Respiratory assessment in vital signs (rate, rhythm, depth, pattern)",
+   "a": [
+    "Technique: Chest exposed, patient relaxed and unaware that you are counting (keep your fingers on the radial pulse).",
+    "Count for 60 s (or 30 s × 2 if regular).",
+    "Rate — Adult 12–20 breaths/min · newborn 30–60 · 1 year 25–35 · preschool 20–25 — Tachypnea > 24 (fever, anaemia) · bradypnea < 10 (alcohol, morphine)",
+    "Rhythm — Regular — Irregular → hypo- or hyperventilation",
+    "Depth — Normal depth — Hyperpnea ↑ (acidosis) · oligopnea ↓ (inhibited respiratory centre)",
+    "Pattern — Male abdominothoracic · female thoracoabdominal — —",
+    "Factors affecting respiration: Age · exercise · metabolism · body position."
+   ]
+  },
+  {
+   "q": "OPQRST of pain",
+   "a": [
+    "O — Onset — When did it start? Sudden or gradual?",
+    "P — Provocation / palliation — What makes it worse? What relieves it?",
+    "Q — Quality — Sharp, dull, burning, stabbing",
+    "R — Region / radiation — Where is it? Does it spread?",
+    "S — Severity — 0–10 scale",
+    "T — Time — Duration · constant or intermittent",
+    "Nonverbal patient → use a visual (faces) pain scale."
+   ]
+  },
+  {
+   "q": "Waist circumference and waist–hip ratio (WHR)",
+   "a": [
+    "Waist circumference: Central (visceral, apple) obesity → risk of CVD and type 2 DM.",
+    "High-risk waist: men > 102 cm · women > 88 cm.",
+    "High waist → check fasting TG: > 177 mg/dL = visceral fat.",
+    "Waist–hip ratio: WHR = waist ÷ widest part of the hips. Normal (section slide): men < 0.9 · women < 0.7.",
+    "Fat above the waist · higher risk — Fat on the hips and thighs · lower risk",
+    "Value: separates central from peripheral obesity, better than BMI.",
+    "Many books give women < 0.8 or 0.85; 0.7 is what the section slide says."
+   ]
+  },
+  {
+   "q": "Effects of a sudden reduction of calories",
+   "a": [
+    "Loss of nutrients — Fewer vitamins and minerals",
+    "Gallstones — Liver puts extra cholesterol into the bile",
+    "Nausea — Few nutrients, little carbohydrate and sodium",
+    "Fatigue — Blood sugar drops",
+    "Headaches — Low blood glucose",
+    "Constipation — Less carbohydrate and fibre",
+    "Muscle loss — Body uses muscle for energy",
+    "Safe rule: Cut 500–1000 kcal/day → lose 0.5–1 kg per week."
+   ]
+  },
+  {
+   "q": "Methods of assessing aerobic exercise intensity",
+   "a": [
+    "METs — Light 1.1–2.9 · moderate 3–5.9 · vigorous ≥ 6",
+    "VO2max / VO2R — VO2R = VO2max − 1 MET · ACSM: > 60 % VO2R",
+    "Target heart rate — Karvonen formula",
+    "RPE — Rating of perceived exertion (Borg scales)"
+   ]
+  },
+  {
+   "q": "1 MET = ? Its unit, and the meaning of mL/kg/min",
+   "a": [
+    "1 MET = energy used while sitting at rest.",
+    "1 MET = 3.5 mL O₂/kg/min = 1 kcal/kg/h.",
+    "Unit mL/kg/min = millilitres of oxygen used per kilogram of body weight per minute.",
+    "Dividing by body weight lets us compare people of different sizes.",
+    "Example: 5 MET = 5 × 3.5 = 17.5 mL/kg/min (moderate)."
+   ]
+  },
+  {
+   "q": "RPE and the exercise prescription scales",
+   "a": [
+    "Definition: RPE = how hard the person feels he or she is exercising.",
+    "6 no exertion · 7–10 very light — 0 nothing · 1 very light",
+    "11–12 light · 13–14 somewhat hard — 2 light · 3 moderate · 4 somewhat hard",
+    "15–16 hard · 17–18 very hard — 5–6 hard · 7–8 very hard",
+    "19 extremely hard · 20 maximal — 9 very, very hard · 10 maximal",
+    "Useful when HR is blunted (β-blockers); frailty training uses Borg 11–13.",
+    "The file names the two scales; the word for each number is the standard Borg anchor."
+   ]
+  },
+  {
+   "q": "Exercise prescription rules (formulas)",
+   "a": [
+    "FITT — Frequency · Intensity · Time · Type",
+    "Max heart rate — HRmax = 220 − age",
+    "Target HR (Karvonen) — THR = (HRmax − HRrest) × % intensity + HRrest",
+    "VO2 — VO2R = VO2max − 1 MET · VO2max = 15 × (HRmax ÷ HRrest)",
+    "Time — 30–60 min/day moderate or 20–60 min/day vigorous",
+    "Progression — +5–10 min every 1–2 weeks, then frequency and intensity",
+    "Resistance — 15–20 reps · 1–3 sets · < 8 strength · 8–15 both · > 15 endurance",
+    "Example: 40 years, HRrest 70, 60 % → (180 − 70) × 0.6 + 70 = 136 beats/min."
+   ]
+  },
+  {
+   "q": "Definition and types of balance",
+   "a": [
+    "Definition: Balance = keeping the line of gravity within the base of support.",
+    "Steady state (static) — Keep a stable position in standing or sitting",
+    "Reactive — Recover from an unexpected perturbation",
+    "Proactive (anticipatory) — Activate balance before the movement",
+    "Systems of balance: Visual · vestibular · proprioception · motor · CNS."
+   ]
+  },
+  {
+   "q": "Static and dynamic vestibular assessment",
+   "a": [
+    "Rotate the head then stop suddenly → motion sickness = inner-ear inflammation — Reading while walking → cannot keep visual fixation",
+    "Hot tube or vibrating fork behind the ear → motion sickness — Marching in place, eyes closed → deviates from the start position",
+    "Presence of tinnitus"
+   ]
+  },
+  {
+   "q": "Romberg's test",
+   "a": [
+    "Principle: Balance needs 2 of 3 senses: proprioception, vestibular, vision.",
+    "Tests position sense → dorsal columns of the spinal cord.",
+    "Technique: Patient stands erect, feet together, hands by the sides, eyes open → then closes the eyes.",
+    "Positive test: The patient sways, falls, opens the eyes or steps."
+   ]
+  },
+  {
+   "q": "Timed Up and Go test — which part takes the longest?",
+   "a": [
+    "Purpose: Balance, gait, mobility and fall risk in the elderly.",
+    "Technique: Rise from a chair → walk 3 m (10 ft) → turn → walk back → sit down.",
+    "≤ 10 s — Normal",
+    "< 20 s — Mildly dependent",
+    "> 30 s — Fall risk",
+    "Longest part: The turn (and the sit-down after it): turning needs dynamic balance on a narrow, shifting base of support.",
+    "The file gives the steps and times, not the slowest part; the turn is the standard answer."
+   ]
+  },
+  {
+   "q": "Training motor strategies for balance",
+   "a": [
+    "General — Gradually increase sway in different directions on a firm surface",
+    "Ankle — Stand on one leg, trunk erect · sway between close objects (wall and table) · metronome pacing",
+    "Hip — Walk on a balance board or a line · tandem and single-leg stance with trunk bending",
+    "Stepping — Treadmill with sudden stop and start or speed change",
+    "Ankle sway forward activates: gastrocnemius → hamstrings → paraspinals."
+   ]
+  },
+  {
+   "q": "Dyspnea: definition, types and grades",
+   "a": [
+    "Definition: Dyspnea = shortness of breath, described in the patient's own words.",
+    "Exertional — With effort",
+    "Orthopnea — On lying down, relieved by sitting",
+    "Paroxysmal nocturnal (PND) — 1–2 h after lying, wakes the patient",
+    "Platypnea — On standing",
+    "Trepopnea — Lying on one side",
+    "Grades: 1 no limitation · 2 mild · 3 marked · 4 at rest."
+   ]
+  },
+  {
+   "q": "PND (paroxysmal nocturnal dyspnea)",
+   "a": [
+    "Sudden breathlessness that wakes the patient 1–2 h after lying down.",
+    "The patient sits up or stands for relief.",
+    "Cause: typically left-sided heart failure (pulmonary congestion).",
+    "PND comes after a delay; orthopnea comes at once on lying down.",
+    "PNI in the list was read as PND; the cause line is standard knowledge, not in the section file."
+   ]
+  }
+ ]
+}
