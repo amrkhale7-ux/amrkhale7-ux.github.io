@@ -2346,7 +2346,7 @@ function screenChange(){
   if(instant()&&!sw)return; /* Safari's own swipe already showed the way back */
   if(calm()){anim(el,[{opacity:0},{opacity:1}],160,'ease-out');return}
   if(sw||!fwd)return; /* going back: the screen is simply there, nothing slides in */
-  anim(el,[{opacity:0,transform:'translateX(-28px)'},{opacity:1,transform:'translateX(0)'}],settle(.38),C1)
+  anim(el,[{opacity:0},{opacity:1}],160,'ease-out')
 }
 
 /* ---------- swipe in from the left edge to go back one step, like iPhone apps ----------
