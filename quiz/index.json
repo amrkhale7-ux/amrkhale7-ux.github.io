@@ -123,5 +123,15 @@
   "q": "/quiz/Cardiopulmonary_Physical_Examination_oyka.json",
   "mcq": 30,
   "written": 20
+ },
+ "/files/Doctor_Important_Questions_Internal_oyka.pdf": {
+  "q": "/quiz/Doctor_Important_Questions_Internal_oyka.json",
+  "mcq": 0,
+  "written": 20
+ },
+ "/files/Cardiopulmonary_Questions_Model_Answers_oyka.pdf": {
+  "q": "/quiz/Cardiopulmonary_Questions_Model_Answers_oyka.json",
+  "mcq": 0,
+  "written": 37
  }
 }

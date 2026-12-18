@@ -557,7 +557,7 @@ try{if(localStorage.getItem('oyka_theme')==='dark')document.documentElement.clas
 </script>
 <script>
 /* if this copy of the page is older than the published one, fetch the new one once */
-(function(V){try{fetch('/version.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{if(!j||!j.v||j.v===V)return;const k='oyka_rl_'+j.v;if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1');fetch(location.pathname,{cache:'reload'}).then(()=>location.reload(),()=>{})}).catch(()=>{})}catch(e){}})('202612180420');
+(function(V){try{fetch('/version.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{if(!j||!j.v||j.v===V)return;const k='oyka_rl_'+j.v;if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1');fetch(location.pathname,{cache:'reload'}).then(()=>location.reload(),()=>{})}).catch(()=>{})}catch(e){}})('202612180630');
 </script>
 </head>
 <body>
@@ -1179,17 +1179,17 @@ document.addEventListener('oyka:built',ev=>{const S=ev.detail.S;
  /* questions taken from the explain files */
  fetch('/quiz/index.json',{cache:'no-cache'}).then(r=>r.ok?r.json():{}).then(idx=>{Object.assign(QI,idx);
   document.querySelectorAll('.qz').forEach(z=>{const q=QI[z.dataset.f];if(!q)return;const t=z.closest('.card').querySelector('h3').textContent;
-   z.innerHTML=`<button type="button" class="qb" data-m="mcq" data-f="${esc(z.dataset.f)}" data-t="${esc(t)}">MCQ <small>${q.mcq}</small></button><button type="button" class="qb" data-m="written" data-f="${esc(z.dataset.f)}" data-t="${esc(t)}">Written <small>${q.written}</small></button>`;z.hidden=false});
+   z.innerHTML=`${q.mcq?`<button type="button" class="qb" data-m="mcq" data-f="${esc(z.dataset.f)}" data-t="${esc(t)}">MCQ <small>${q.mcq}</small></button>`:''}<button type="button" class="qb" data-m="written" data-f="${esc(z.dataset.f)}" data-t="${esc(t)}">Written <small>${q.written}</small></button>`;z.hidden=false});
   document.querySelectorAll('#list .pv').forEach(pv=>{const cs=[...pv.querySelectorAll('.card')].filter(c=>{const z=c.querySelector('.qz');return z&&QI[z.dataset.f]});if(!cs.length)return;
    for(const m of ['mcq','written']){const kb=pv.querySelector(`.kb[data-kind="${m}"]`);if(!kb)continue;
-    const rows=cs.map(c=>{const f=c.querySelector('.qz').dataset.f,t=c.querySelector('h3').textContent,q=QI[f];
+    const rows=cs.map(c=>{const f=c.querySelector('.qz').dataset.f,t=c.querySelector('h3').textContent,q=QI[f];if(!q[m])return '';
      return `<button type="button" class="qrow" data-m="${m}" data-f="${esc(f)}" data-t="${esc(t)}" data-k="${esc(c.dataset.k+' '+m)}"><span class="t"><b>${esc(t)}</b><small>${m==='mcq'?q.mcq+' سؤال':q.written+' كارت بالإجابة النموذجية'}</small></span><span class="go">${m==='mcq'?'ابدأ':'افتح'}</span></button>`}).join('');
     const kz=kb.querySelector('.kz');if(kz)kz.remove();kb.querySelector('.kh').insertAdjacentHTML('afterend',`<div class="qlist">${rows}</div>`);
     const sm=kb.querySelector('.kh small');sm.textContent=kb.querySelectorAll('.card,.qrow').length}
    const n=PV.push(cs.map(c=>{const f=c.querySelector('.qz').dataset.f;return [f,c.querySelector('h3').textContent]}))-1,tot=PV[n].reduce((s,[f])=>s+(QI[f].mcq||0),0);
    const put=(m,html)=>{const kb=pv.querySelector(`.kb[data-kind="${m}"]`);if(!kb)return;const kz=kb.querySelector('.kz');if(kz)kz.remove();kb.querySelector('.kh').insertAdjacentHTML('afterend',`<div class="qlist">${html}</div>`)};
    put('mistakes',`<button type="button" class="qrow x" data-x="mistakes" data-n="${n}" data-k="بنك الغلطات mistakes"><span class="t"><b>حل الأسئلة اللي غلطت فيها</b><small></small></span><span class="go">حلهم</span></button>`);
-   put('mixed',`<button type="button" class="qrow x" data-x="mixed" data-n="${n}" data-k="امتحان شامل mixed exam"><span class="t"><b>امتحان من كل الملفات</b><small>${tot} سؤال من ${cs.length} ملفات، بترتيب عشوائي</small></span><span class="go">ابدأ</span></button>`);
+   put('mixed',`<button type="button" class="qrow x" data-x="mixed" data-n="${n}" data-k="امتحان شامل mixed exam"><span class="t"><b>امتحان من كل الملفات</b><small>${tot} سؤال من ${cs.filter(c=>QI[c.querySelector('.qz').dataset.f].mcq).length} ملفات، بترتيب عشوائي</small></span><span class="go">ابدأ</span></button>`);
    const mk=pv.querySelector('.kb[data-kind="mixed"] .kh small');if(mk)mk.textContent=tot});
   paintX();
   paintBest();if(window.oykaRender)window.oykaRender()}).catch(()=>{})});

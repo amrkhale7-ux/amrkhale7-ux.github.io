@@ -121,6 +121,15 @@
           "file": "/files/All_Sections_Outlines_oyka.pdf",
           "pages": 24,
           "added": "2026-12-15"
+        },
+        {
+          "part": "sections",
+          "kind": "summary",
+          "title_en": "Questions & Model Answers",
+          "title_ar": "",
+          "file": "/files/Cardiopulmonary_Questions_Model_Answers_oyka.pdf",
+          "pages": 20,
+          "added": "2026-12-18"
         }
       ]
     },
@@ -251,6 +260,15 @@
           "file": "/files/Cardiopulmonary_Physical_Examination_oyka.pdf",
           "pages": 22,
           "added": "2026-12-17"
+        },
+        {
+          "part": "sections",
+          "kind": "summary",
+          "title_en": "Doctor's Important Questions",
+          "title_ar": "",
+          "file": "/files/Doctor_Important_Questions_Internal_oyka.pdf",
+          "pages": 10,
+          "added": "2026-12-18"
         }
       ]
     },
