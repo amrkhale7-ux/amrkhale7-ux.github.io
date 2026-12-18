@@ -568,8 +568,8 @@ try{if(localStorage.getItem('oyka_theme')==='dark')document.documentElement.clas
 <style>
 /* تغيير الشاشة: فيد خفيف بالـ opacity بس — مفيش transform ولا حركة بتعمل layout */
 @keyframes xfade{from{opacity:.001}to{opacity:1}}
-#home:not([hidden]),#list section[data-si]:not([hidden]){animation:xfade 150ms linear both}
-@media (prefers-reduced-motion:reduce){#home:not([hidden]),#list section[data-si]:not([hidden]){animation:none}}
+html.navfwd #home:not([hidden]),html.navfwd #list section[data-si]:not([hidden]){animation:xfade 150ms linear both}
+@media (prefers-reduced-motion:reduce){html.navfwd #home:not([hidden]),html.navfwd #list section[data-si]:not([hidden]){animation:none}}
 </style>
 <style>
 /* شارة جديد على كارت الملف */
@@ -797,9 +797,8 @@ window.oykaNav=window.oykaNav||(function(){
  }
  addEventListener('popstate',function(){
   if(pend){var f=pend;pend=null;f();return}
-  /* سحبة واحدة = خطوة واحدة: لو سفاري عمل الرجوع بنفسه، أي رجوع تاني في نفس اللحظة بيتشال */
-  if(now()-backAt<450){backAt=0;return}
-  backAt=now();
+  /* الرجوع: بنعلّمه ومفيش فيد ولا تأخير — الشاشة اللي فاتت بترسم في نفس الفريم */
+  window.__oykaBack=Date.now();
   to=hs();
   /* back while a sheet is open closes it, the same as its × */
   if(live()&&!st().sh){var bs=[].filter.call(document.querySelectorAll('.nm-back'),function(b){return !!b.querySelector('.x')});bs[bs.length-1].querySelector('.x').click();
@@ -814,7 +813,7 @@ window.oykaNav=window.oykaNav||(function(){
  nav.depth=function(){var s=st();return (s.d|0)+(s.sh?1:0)+(s.oykaView?1:0)};
  return nav
 })();
-function go(k,top,p,kd){ft=k;fp=k==='all'?'':(p||'');fk=fp&&fp!=='important'&&FIVE.includes(kd)?kd:'all';press($('types'),ft);press($('kinds'),fk);
+function go(k,top,p,kd){const back=Date.now()-(window.__oykaBack||0)<300;document.documentElement.classList.toggle('navfwd',!back);ft=k;fp=k==='all'?'':(p||'');fk=fp&&fp!=='important'&&FIVE.includes(kd)?kd:'all';press($('types'),ft);press($('kinds'),fk);
  const h=ft==='all'?'':'#s'+(+ft+1)+(fp?fp[0]:'')+(fk!=='all'?'-'+fk:'');if(location.hash!==h)window.oykaNav(h);
  /* الشريط مش بيتحرك لما شاشة تتفتح، فبنقرا مكانه قبل ما نغيّر الـ DOM: قراية واحدة على layout نضيف بدل ما نجبر المتصفح يعمل layout كامل بعد التغيير */
  const y=top!==false?$('strip').getBoundingClientRect().top+scrollY:0;
@@ -2426,7 +2425,7 @@ function edgeSet(g,p){
 function edgeReset(g){var el=g.L.el;el.style.transform='';el.style.transition='';el.style.willChange='';if(g.L.k==='sc')el.style.boxShadow='';if(g.L.k==='sh')g.L.back.style.backgroundColor=''}
 function edgeDone(g){
   instantUntil=now()+800;
-  if(g.L.k==='sc'){if(!app()){edgeReset(g);return}swipedBack=now();backAt=now();history.back();
+  if(g.L.k==='sc'){if(!app()){edgeReset(g);return}swipedBack=now();window.__oykaBack=Date.now();history.back();
     setTimeout(function(){var el=g.L.el;if(el.style.transform){el.style.transform='';el.style.boxShadow='';el.style.willChange='';el.style.transition=''}},900);return}
   if(g.L.x)g.L.x.click()
 }
