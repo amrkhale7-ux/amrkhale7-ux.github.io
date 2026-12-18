@@ -319,7 +319,7 @@ html.dark .tile{--sc:var(--scd)!important;--scb:var(--w0)!important}
 .stk .wk i{flex:1;display:flex;flex-direction:column;align-items:center;gap:2px;font:700 10px var(--bf);font-style:normal;color:var(--mute)}
 .stk .wk i::before{content:'';width:18px;height:18px;border-radius:50%;border:2px solid var(--cline);box-sizing:border-box}
 .stk .wk i.on::before{background:var(--gold);border-color:var(--gold)}
-.stk .wk i.now::before{border-color:var(--bur);border-style:dashed}
+.stk .wk i.now::before{border-color:var(--bur);border-style:dashed}@media (max-width:600px){.stk{gap:9px;padding:7px 10px;margin-top:8px;border-radius:9px}.stk .sn{width:44px;height:44px;border-width:2px}.stk .sn b{font-size:17px}.stk .sn small{font-size:9px}.stk strong{font-size:13px;line-height:1.35}.stk .st>span{font-size:11px;line-height:1.4}.stk .wk{gap:4px;margin-top:4px}.stk .wk i{font-size:9px;gap:1px}.stk .wk i::before{width:13px;height:13px;border-width:1.5px}}
 .inst{position:fixed;left:10px;right:10px;bottom:12px;z-index:40;max-width:440px;margin:0 auto;background:var(--card);border:1px solid var(--cline);border-top:4px solid var(--gold);border-radius:16px;box-shadow:0 8px 28px rgba(0,0,0,.25);padding:14px;direction:rtl}
 .inst .hd{display:flex;align-items:center;gap:12px}
 .inst .ic{flex:none;width:52px;height:52px;border-radius:12px;overflow:hidden;border:1.5px solid #c9a24a}
@@ -557,7 +557,7 @@ try{if(localStorage.getItem('oyka_theme')==='dark')document.documentElement.clas
 </script>
 <script>
 /* if this copy of the page is older than the published one, fetch the new one once */
-(function(V){try{fetch('/version.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{if(!j||!j.v||j.v===V)return;const k='oyka_rl_'+j.v;if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1');fetch(location.pathname,{cache:'reload'}).then(()=>location.reload(),()=>{})}).catch(()=>{})}catch(e){}})('202612170711');
+(function(V){try{fetch('/version.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{if(!j||!j.v||j.v===V)return;const k='oyka_rl_'+j.v;if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1');fetch(location.pathname,{cache:'reload'}).then(()=>location.reload(),()=>{})}).catch(()=>{})}catch(e){}})('202612180400');
 </script>
 </head>
 <body>
