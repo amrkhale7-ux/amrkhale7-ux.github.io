@@ -571,6 +571,22 @@ try{if(localStorage.getItem('oyka_theme')==='dark')document.documentElement.clas
 #home:not([hidden]),#list section[data-si]:not([hidden]){animation:xfade 150ms linear both}
 @media (prefers-reduced-motion:reduce){#home:not([hidden]),#list section[data-si]:not([hidden]){animation:none}}
 </style>
+<style>
+/* شارة جديد على كارت الملف */
+.card .meta i.new{background:var(--gold);color:#3a2a05;font-weight:800;border-radius:6px;padding:1px 7px}
+
+</style>
+<style>
+/* العد التنازلي: شريط رفيع فوق القسم بدل كارت كبير — نفس التاريخ ونفس الرقم */
+.sinfo{display:block!important;margin:0 0 10px!important}
+.sinfo:empty{display:none!important}
+.sinfo>.ib.cd{display:flex!important;align-items:baseline!important;gap:6px!important;background:none!important;border:0!important;border-bottom:1px solid var(--cline)!important;border-radius:0!important;padding:5px 0!important;margin:0!important}
+.sinfo>.ib.cd>b{font:700 14px/1.2 var(--tf)!important;color:var(--burt)!important}
+.sinfo>.ib.cd>span{display:flex!important;flex-direction:row!important;flex-wrap:wrap!important;gap:0 6px!important;align-items:baseline!important}
+.sinfo>.ib.cd strong{font:700 12.5px/1.5 var(--bf)!important;color:var(--burt)!important}
+.sinfo>.ib.cd small{font:600 11.5px/1.5 var(--bf)!important;color:var(--mute)!important}
+.sinfo>.ib.cd small:before{content:"· ";color:var(--mute)}
+</style>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -656,6 +672,9 @@ const sico=k=>`<svg viewBox="0 0 512 512" aria-hidden="true"><path fill="current
 function smeta(name,i){const n=String(name||'');return SMAP.find(m=>m[0].test(n))||SMAP[i%SMAP.length]}
 const PARTS=[['lectures','Lectures'],['sections','Sections'],['important','Important points']];
 const FIVE=['explain','summary','mcq','written','flashcards'];
+/* خريطة كلمات عربي → إنجليزي للبحث: مفيش أي خدمة خارجية، الكلمات هنا وخلاص */
+const AR2EN=[['ضغط','pressure'],['قلب','heart|cardio|cardiac'],['تنفس','respir|breath'],['فشل','failure'],['عضل','muscle'],['عصب','nerve|neuro'],['عظام','bone|ortho'],['عضم','bone|ortho'],['صدر','chest|thorac'],['دم','blood|hemato'],['مناع','immun'],['هضم','gastro|digest'],['كبد','liver|hepato'],['كلى','renal|kidney'],['جلد','skin|derm'],['عين','eye|visio|ophthal'],['سمع','ear|hearing|audio'],['توازن','balance'],['مشي','gait'],['تمرين','exercise'],['تمارين','exercise'],['احصاء','statistic'],['إحصاء','statistic'],['صحة','health'],['اسعاف','first aid'],['إسعاف','first aid'],['تأهيل','rehab'],['كهرب','electro'],['اطفال','pediatric'],['أطفال','pediatric'],['نسا','gyneco'],['جراح','surg'],['دوا','pharma|drug'],['تغذية','nutrition'],['حرارة','temperature|thermo'],['الم','pain'],['ألم','pain'],['ورم','tumor|cancer'],['كسر','fracture'],['مفصل','joint'],['عمود','spine|vertebr'],['حوض','pelv'],['رقبة','neck|cervic'],['بطن','abdomen|abdom'],['مخ','brain|cerebr'],['اعصاب','nerve'],['أعصاب','nerve'],['امتحان','exam'],['ملف','file'],['سكشن','section'],['محاضرة','lecture']];
+function arEN(q){let out=[];for(const [a,e] of AR2EN)if(q.includes(a))out.push(e);return out.join('|')}
 const PL=Object.fromEntries(PARTS);
 const KINDS=[['explain','explain'],['summary','Summary out line'],['mcq','Mcq'],['written','Written'],['flashcards','Flash cards'],['mistakes','بنك الغلطات'],['mixed','امتحان شامل']];
 const KL=Object.fromEntries(KINDS);
@@ -689,13 +708,15 @@ function announce(a,secs){const el=$('ann');a=a||{};let bd=String(a.bold||'').tr
  el.innerHTML=`<span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 10v4h3l6 4V6L6 10H3zm13.5 2a4.5 4.5 0 0 0-2.5-4v8a4.5 4.5 0 0 0 2.5-4zM14 3.2v2.1a7 7 0 0 1 0 13.4v2.1a9 9 0 0 0 0-17.6z"/></svg></span><p>${bd?`<b>${esc(bd)}</b> `:''}${esc(tx).replace(/[A-Za-z][A-Za-z0-9 .'&;-]{0,22}[A-Za-z0-9]/g,m=>`<bdi>${m}</bdi>`)}</p>${u?`<a href="${esc(u)}"${/^https:/.test(u)?' target="_blank" rel="noopener"':''}>${esc(bt||'شوفه')}</a>`:''}<button type="button" class="ax" aria-label="اقفل الإعلان">×</button>`;
  el.querySelector('.ax').onclick=()=>{el.hidden=true;try{localStorage.setItem('oyka_ann_x',key)}catch(e){}};
  el.hidden=false}
+/* الملف اللي نزل في آخر ٣ أيام بياخد شارة «جديد» */
+function isNew(d){if(!d)return false;const t=new Date(String(d)+'T00:00:00');if(isNaN(t))return false;const days=(Date.now()-t.getTime())/86400000;return days>=-1&&days<=3}
 function card(f){
  const cover=safe(f.cover),file=safe(f.file),subs=(f.subjects||[]).map(String),T=S.texts||{};
  const key=[f.title_en,f.title_ar,file,f._sec,PL[f._p],KL[f._k],...subs].join(' ').toLowerCase();
  return `<article class="card" data-sec="${esc(f._si)}" data-kind="${esc(f._k)}" data-k="${esc(key)}">
  <div class="cv">${cover?`<img loading="lazy" src="${esc(cover)}" alt="${esc(f.title_ar||f.title_en)}">`:`<div class="ph">${EMB}<span>${esc(f.title_en||f.title_ar)}</span></div>`}</div>
  <div class="bd"><h3>${esc(f.title_en)}</h3><p>${esc(f.title_ar)}</p>
- <div class="meta">${f.pages?`<i>${esc(f.pages)} ${esc(T.pages_word||'صفحة')}</i>`:''}<i class="sz" data-f="${esc(file)}" hidden></i>${subs.map(s=>`<i>${esc(s)}</i>`).join('')}<span class="soc"><button type="button" class="cb" data-f="${esc(file)}" aria-label="${esc(T.comments_word||'التعليقات')}"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/></svg><span>0</span></button><button type="button" class="lk" data-f="${esc(file)}" aria-pressed="false" aria-label="لاف"><svg viewBox="0 0 24 24"><path d="M12 20.5s-7.5-4.6-9.3-9.1C1.5 8.3 3.4 5 6.7 5c2 0 3.5 1.1 4.3 2.6h2C13.8 6.1 15.3 5 17.3 5c3.3 0 5.2 3.3 4 6.4-1.8 4.5-9.3 9.1-9.3 9.1z"/></svg><span>0</span></button></span></div>
+ <div class="meta">${f.pages?`<i>${esc(f.pages)} ${esc(T.pages_word||'صفحة')}</i>`:''}<i class="sz" data-f="${esc(file)}" hidden></i>${subs.map(s=>`<i>${esc(s)}</i>`).join('')}${isNew(f.added)?`<i class="new">${esc(T.new_word||'جديد')}</i>`:''}<span class="soc"><button type="button" class="cb" data-f="${esc(file)}" aria-label="${esc(T.comments_word||'التعليقات')}"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/></svg><span>0</span></button><button type="button" class="lk" data-f="${esc(file)}" aria-pressed="false" aria-label="لاف"><svg viewBox="0 0 24 24"><path d="M12 20.5s-7.5-4.6-9.3-9.1C1.5 8.3 3.4 5 6.7 5c2 0 3.5 1.1 4.3 2.6h2C13.8 6.1 15.3 5 17.3 5c3.3 0 5.2 3.3 4 6.4-1.8 4.5-9.3 9.1-9.3 9.1z"/></svg><span>0</span></button></span></div>
  <div class="acts"><a class="btn" href="${esc(file)}" data-view="${esc(file)}">${ico('open')}${esc(T.open||'افتح')}</a><a class="btn dl" href="${esc(file)}" download>${ico('down')}${esc(T.download||'تحميل')}</a></div><div class="qz" data-f="${esc(file)}" hidden></div><button type="button" class="dn" data-f="${esc(file)}" aria-pressed="false"><span>علّم إنك خلصته</span></button></div></article>`;
 }
 /* first page of the PDF as its cover, when no cover image was uploaded */
@@ -714,6 +735,7 @@ function covers(){const boxes=document.querySelectorAll('.cv[data-pdf]');if(!box
  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){io.unobserve(e.target);thumb(e.target)}}),{rootMargin:'300px'});boxes.forEach(b=>io.observe(b))}
 function render(){
  const w=$('q').value.trim().toLowerCase(),home=$('home'),T=S.texts||{};let n=0;
+ const wx=w?arEN(w):'';let wre=null;try{wre=wx?new RegExp(wx,'i'):null}catch(e){wre=null}
  const inSec=ft!=='all';
  if(home)home.hidden=!!w||inSec;
  for(const sec of document.querySelectorAll('#list section')){
@@ -726,7 +748,7 @@ function render(){
    const partOk=w?true:pv.dataset.part===fp;
    for(const kb of pv.querySelectorAll('.kb')){let k=0;
     const kk=kb.dataset.kind,kindOk=w?(fk==='all'||kk===fk||kk==='imp'):kk==='imp'?true:FIVE.includes(kk)?fk===kk:false;
-    for(const c of kb.querySelectorAll('.card,.qrow')){const ok=mine&&partOk&&kindOk&&(!w||c.dataset.k.includes(w));c.hidden=!ok;if(ok)k++}
+    for(const c of kb.querySelectorAll('.card,.qrow')){const ok=mine&&partOk&&kindOk&&(!w||c.dataset.k.includes(w)||(wre&&wre.test(c.dataset.k)));c.hidden=!ok;if(ok)k++}
     kb.hidden=!mine||!partOk||!kindOk||(w?!k:false);pm+=k}
    pv.hidden=!mine||!partOk||(w?!pm:false);m+=pm}
   sec.hidden=w?!m:!(inSec&&mine);n+=m}
@@ -775,6 +797,9 @@ window.oykaNav=window.oykaNav||(function(){
  }
  addEventListener('popstate',function(){
   if(pend){var f=pend;pend=null;f();return}
+  /* سحبة واحدة = خطوة واحدة: لو سفاري عمل الرجوع بنفسه، أي رجوع تاني في نفس اللحظة بيتشال */
+  if(now()-backAt<450){backAt=0;return}
+  backAt=now();
   to=hs();
   /* back while a sheet is open closes it, the same as its × */
   if(live()&&!st().sh){var bs=[].filter.call(document.querySelectorAll('.nm-back'),function(b){return !!b.querySelector('.x')});bs[bs.length-1].querySelector('.x').click();
@@ -1177,11 +1202,15 @@ function bankRun(fs,t){const from={};fs.forEach(f=>from[f]=t(f));
  const get=()=>Promise.all(fs.filter(f=>(bank[f]||[]).length).map(f=>load(f).then(d=>{const s=new Set(bank[f]||[]);return items(f,d).filter(q=>s.has(q.j))}))).then(a=>a.flat());
  runMcq('بنك الغلطات','الأسئلة اللي غلطت فيها',get,{from,reload:true,again:'حل الباقي',empty:'بنك الغلطات فاضي دلوقتي.',bankLeft:()=>fs.reduce((s,f)=>s+(bank[f]||[]).length,0)})}
 /* move progress to another device with a one-hour code */
-const MVK=/^oyka_(done|streak|wrong|name$|mcq_|mcqb_|mcqt_|pg_)/;
+const MVK=/^oyka_(done|streak|wrong|name$|dev$|saved|theme|mcq_|mcqb_|mcqt_|pg_)/;
 function progData(){const o={};try{for(let i=0;i<localStorage.length;i++){const k=localStorage.key(i);if(MVK.test(k))o[k]=localStorage.getItem(k)}}catch(e){}return o}
 const jp=(v,d)=>{try{const x=JSON.parse(v);return x==null?d:x}catch(e){return d}};
 function mergeProg(o){let nd=0,nt=0,nw=0;
  for(const [k,v] of Object.entries(o)){if(!MVK.test(k)||typeof v!=='string')continue;const cur=ls.get(k);
+  /* الجهاز والثيم: اللي جاي في الكود هو اللي يكسب */
+  if(k==='oyka_dev'||k==='oyka_theme'){if(v&&v!==cur)ls.set(k,v);continue}
+  /* المحفوظة: تتجمع زي مجموعة، مش تتحل محل اللي موجود */
+  if(k==='oyka_saved'){const a=new Set(jp(cur,[])),b=jp(v,[]);if(Array.isArray(b))b.forEach(x=>{if(!a.has(x))a.add(x)});ls.set(k,JSON.stringify([...a]));continue}
   if(k==='oyka_done'){const a=new Set(jp(cur,[])),b=jp(v,[]);if(Array.isArray(b))b.forEach(x=>{if(!a.has(x)){a.add(x);nd++}});ls.set(k,JSON.stringify([...a]))}
   else if(k==='oyka_wrong'){const a=jp(cur,{}),b=jp(v,{});for(const f in b){if(!Array.isArray(b[f]))continue;const s=new Set(a[f]||[]);b[f].forEach(j=>{if(!s.has(j)){s.add(j);nw++}});a[f]=[...s].sort((x,y)=>x-y)}ls.set(k,JSON.stringify(a))}
   else if(k==='oyka_streak'){const a=jp(cur,{d:[],b:0}),b=jp(v,{d:[],b:0});ls.set(k,JSON.stringify({d:[...new Set([...(a.d||[]),...(b.d||[])])].sort(),b:Math.max(+a.b||0,+b.b||0)}))}
@@ -1293,7 +1322,7 @@ addEventListener('popstate',()=>{if(!(history.state&&history.state.oykaView))clo
 async function open(url,title){if(cur)close();
  const el=document.createElement('div');el.className='vw';el.setAttribute('role','dialog');el.setAttribute('aria-modal','true');el.setAttribute('aria-label',title);
  const fb=`<p class="vw-msg">الملف ما اتفتحش هنا.</p><p class="vw-msg"><a class="btn" href="${esc(url)}" target="_blank" rel="noopener">افتحه في المتصفح</a></p>`;
- el.innerHTML=`<div class="vw-top"><button type="button" class="vx" aria-label="قفل">×</button><h2>${esc(title)}</h2><span class="vn"></span><button type="button" class="zo" aria-label="صغّر">−</button><button type="button" class="zi" aria-label="كبّر">+</button></div><div class="vw-sc"><p class="vw-msg">بيفتح الملف…</p></div>`;
+ el.innerHTML=`<div class="vw-top"><button type="button" class="vx" aria-label="قفل">×</button><h2>${esc(title)}</h2><span class="vn"></span><button type="button" class="wa" data-wa="${esc(location.origin+url)}" data-t="${esc(title)}" aria-label="شارك على واتساب">↗</button><button type="button" class="zo" aria-label="صغّر">−</button><button type="button" class="zi" aria-label="كبّر">+</button></div><div class="vw-sc"><p class="vw-msg">بيفتح الملف…</p></div>`;
  const slow=setTimeout(()=>{const m=el.querySelector('.vw-sc .vw-msg');if(m&&cur&&cur.el===el&&!el.querySelector('.vw-pg'))m.insertAdjacentHTML('afterend',`<p class="vw-msg"><a class="btn" href="${esc(url)}" target="_blank" rel="noopener">بياخد وقت؟ افتحه في المتصفح</a></p>`)},15000);
  el.addEventListener('contextmenu',e=>e.preventDefault());
  document.body.appendChild(el);document.body.style.overflow='hidden';
@@ -2372,7 +2401,7 @@ function screenChange(){
 /* ---------- swipe in from the left edge to go back one step, like iPhone apps ----------
    In Safari the browser already does this itself (every step is in its history now), so here we only stay out of its way.
    In the app installed on the home screen there is no browser around the page, so we do it: the screen, sheet or file follows the finger. */
-var EDGE=24,edgeSwipe=0,swipedBack=0,instantUntil=0;
+var EDGE=24,edgeSwipe=0,swipedBack=0,instantUntil=0,backAt=0;
 function app(){return navigator.standalone===true}
 function instant(){return now()<instantUntil}
 function fromEdge(e){return e.pointerType==='touch'&&e.clientX<=EDGE&&app()}
@@ -2387,12 +2416,13 @@ function topLayer(){
 }
 var eg=null;
 document.addEventListener('touchstart',function(e){
-  eg=null;if(e.touches.length!==1)return;var t=e.touches[0];if(t.clientX>EDGE)return;
+  eg=null;if(!app())return; /* في تاب عادي سايبين السحبة لسفاري نفسه: مفيش سحبة تانية من الموقع */
+  if(e.touches.length!==1)return;var t=e.touches[0];if(t.clientX>EDGE)return;
   var L=app()?topLayer():null;
   eg={x:t.clientX,y:t.clientY,L:L,lock:0,hist:[],w:innerWidth,pos:0,sp:null,rgb:null};
 },{passive:true,capture:true});
 document.addEventListener('touchmove',function(e){
-  if(!eg)return;var t=e.touches[0];if(!t)return;var dx=t.clientX-eg.x,dy=t.clientY-eg.y;
+  if(!eg||!app())return;var t=e.touches[0];if(!t)return;var dx=t.clientX-eg.x,dy=t.clientY-eg.y;
   if(!eg.L){if(dx>20&&dx>Math.abs(dy))edgeSwipe=now();return}
   if(!eg.lock){
     if(Math.abs(dy)>10&&Math.abs(dy)>Math.abs(dx)){eg=null;return}
@@ -2402,7 +2432,7 @@ document.addEventListener('touchmove',function(e){
   edgeSet(eg,Math.max(0,dx));eg.hist.push({t:now(),p:t.clientX});if(eg.hist.length>8)eg.hist.shift()
 },{passive:false,capture:true});
 function edgeEnd(e){
-  var g=eg;eg=null;if(!g)return;
+  var g=eg;eg=null;if(!g||!app())return;
   if(!g.L){if(now()-edgeSwipe<400||(e&&e.type==='touchcancel'))instantUntil=now()+1500;return}
   if(!g.lock)return;if(e)e.stopPropagation();
   var v=velocity(g.hist),dest=g.pos+project(v,.99);
@@ -2430,7 +2460,7 @@ function edgeSet(g,p){
 function edgeReset(g){var el=g.L.el;el.style.transform='';el.style.transition='';el.style.willChange='';if(g.L.k==='sc')el.style.boxShadow='';if(g.L.k==='sh')g.L.back.style.backgroundColor=''}
 function edgeDone(g){
   instantUntil=now()+800;
-  if(g.L.k==='sc'){swipedBack=now();history.back();
+  if(g.L.k==='sc'){if(!app()){edgeReset(g);return}swipedBack=now();backAt=now();history.back();
     setTimeout(function(){var el=g.L.el;if(el.style.transform){el.style.transform='';el.style.boxShadow='';el.style.willChange='';el.style.transition=''}},900);return}
   if(g.L.x)g.L.x.click()
 }
