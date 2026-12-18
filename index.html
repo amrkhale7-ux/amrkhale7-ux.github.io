@@ -557,7 +557,7 @@ try{if(localStorage.getItem('oyka_theme')==='dark')document.documentElement.clas
 </script>
 <script>
 /* if this copy of the page is older than the published one, fetch the new one once */
-(function(V){try{fetch('/version.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{if(!j||!j.v||j.v===V)return;const k='oyka_rl_'+j.v;if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1');fetch(location.pathname,{cache:'reload'}).then(()=>location.reload(),()=>{})}).catch(()=>{})}catch(e){}})('202612180930');
+(function(V){try{fetch('/version.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{if(!j||!j.v||j.v===V)return;const k='oyka_rl_'+j.v;if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1');fetch(location.pathname,{cache:'reload'}).then(()=>location.reload(),()=>{})}).catch(()=>{})}catch(e){}})('202612181000');
 </script>
 </head>
 <body>
@@ -642,7 +642,8 @@ const SICO={"heart-beats":"M366.688 30.027c-1.01-.01-2.022-.01-3.034.004h.002c-4
 const SMAP=[[/pt.*cardio/i,'heart-beats','#7a1f35','#ec9ab0'],[/cardio/i,'heart-organ','#b3412e','#f0a08f'],[/pt.*intern/i,'lungs','#1b2a4a','#9fb4e0'],[/intern/i,'stethoscope','#1f6f78','#7fd0d8'],[/patho/i,'virus','#5b3a8c','#c2a8ee'],[/kines/i,'run','#5b6b32','#b5c97a'],[/public/i,'world','#2f7a3e','#8fd6a0'],[/first/i,'first-aid-kit','#c0392b','#f2a29b'],[/communic/i,'conversation','#9a6f1c','#e6c06a']];
 const sico=k=>`<svg viewBox="0 0 512 512" aria-hidden="true"><path fill="currentColor" d="${SICO[k]}"/></svg>`;
 function smeta(name,i){const n=String(name||'');return SMAP.find(m=>m[0].test(n))||SMAP[i%SMAP.length]}
-const PARTS=[['lectures','Lectures'],['sections','Sections']];
+const PARTS=[['lectures','Lectures'],['sections','Sections'],['important','Important points']];
+const FIVE=['explain','summary','mcq','written','flashcards'];
 const PL=Object.fromEntries(PARTS);
 const KINDS=[['explain','explain'],['summary','Summary out line'],['mcq','Mcq'],['written','Written'],['flashcards','Flash cards'],['mistakes','بنك الغلطات'],['mixed','امتحان شامل']];
 const KL=Object.fromEntries(KINDS);
@@ -672,7 +673,7 @@ function announce(a,secs){const el=$('ann');a=a||{};let bd=String(a.bold||'').tr
  if(!tx){el.hidden=true;return}
  const key=bd+'|'+tx+'|'+u;let gone=null;try{gone=localStorage.getItem('oyka_ann_x')}catch(e){}
  if(gone===key){el.hidden=true;return}
- if(/^#s\d+[ls]?$/.test(u))u='/'+u;u=safe(u);
+ if(/^#s\d+[lsi]?$/.test(u))u='/'+u;u=safe(u);
  el.innerHTML=`<span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 10v4h3l6 4V6L6 10H3zm13.5 2a4.5 4.5 0 0 0-2.5-4v8a4.5 4.5 0 0 0 2.5-4zM14 3.2v2.1a7 7 0 0 1 0 13.4v2.1a9 9 0 0 0 0-17.6z"/></svg></span><p>${bd?`<b>${esc(bd)}</b> `:''}${esc(tx).replace(/[A-Za-z][A-Za-z0-9 .'&;-]{0,22}[A-Za-z0-9]/g,m=>`<bdi>${m}</bdi>`)}</p>${u?`<a href="${esc(u)}"${/^https:/.test(u)?' target="_blank" rel="noopener"':''}>${esc(bt||'شوفه')}</a>`:''}<button type="button" class="ax" aria-label="اقفل الإعلان">×</button>`;
  el.querySelector('.ax').onclick=()=>{el.hidden=true;try{localStorage.setItem('oyka_ann_x',key)}catch(e){}};
  el.hidden=false}
@@ -706,27 +707,36 @@ function render(){
  for(const sec of document.querySelectorAll('#list section')){
   const mine=!inSec||sec.dataset.si===ft;let m=0;
   const pts=sec.querySelector('.parts');if(pts)pts.hidden=!!w||!!fp;
-  const cr=sec.querySelector('.crumb');if(cr){cr.textContent=fp&&!w?PL[fp]:'';cr.hidden=!fp||!!w}
+  const cr=sec.querySelector('.crumb');if(cr){cr.textContent=fp&&!w?PL[fp]+(fk!=='all'?' › '+KL[fk]:''):'';cr.hidden=!fp||!!w}
+  for(const kc of sec.querySelectorAll('.kcs'))kc.hidden=!!w||fk!=='all';
   const bk=sec.querySelector('.back');if(bk)bk.textContent=fp&&!w?(T.back_part||'رجوع'):(T.all_sections||'كل الأقسام');
   for(const pv of sec.querySelectorAll('.pv')){let pm=0;
    const partOk=w?true:pv.dataset.part===fp;
    for(const kb of pv.querySelectorAll('.kb')){let k=0;
-    const kindOk=fk==='all'||kb.dataset.kind===fk;
+    const kk=kb.dataset.kind,kindOk=w?(fk==='all'||kk===fk||kk==='imp'):kk==='imp'?true:FIVE.includes(kk)?fk===kk:fk==='all';
     for(const c of kb.querySelectorAll('.card,.qrow')){const ok=mine&&partOk&&kindOk&&(!w||c.dataset.k.includes(w));c.hidden=!ok;if(ok)k++}
     kb.hidden=!mine||!partOk||!kindOk||(w?!k:false);pm+=k}
    pv.hidden=!mine||!partOk||(w?!pm:false);m+=pm}
   sec.hidden=w?!m:!(inSec&&mine);n+=m}
- $('kinds').parentElement.hidden=!(inSec&&fp)&&!w;
+ $('kinds').parentElement.hidden=!w;
+ kcount();
  $('empty').hidden=!w||n>0;
  if(window.oykaTools)window.oykaTools();
 }
+/* the number on each kind card follows what is really inside it (question rows and flash-card decks arrive later) */
+function kcount(){const T=S.texts||{},soon=esc(T.soon||'قريب'),fw=esc(T.files_word||'ملف');
+ for(const kc of document.querySelectorAll('#list .kc')){const kb=kc.closest('.pv').querySelector(`.kb[data-kind="${kc.dataset.kind}"]`);if(!kb)continue;
+  const n=kb.querySelectorAll('.card,.qrow').length,sm=kc.querySelector('small');if(+sm.dataset.n===n)continue;sm.dataset.n=n;
+  sm.innerHTML=n?n+' '+(kc.dataset.kind==='flashcards'?(n===1?'تجميعة':n<=10?'تجميعات':'تجميعة'):fw):`<em>${soon}</em>`}}
+new MutationObserver(()=>{clearTimeout(kcount.t);kcount.t=setTimeout(kcount,60)}).observe(document.getElementById('list'),{childList:true,subtree:true});
 function press(el,k){el.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x.dataset.k===k))}
 function chips(el,arr,get,set){el.innerHTML=arr.map(([k,v])=>`<button type="button" data-k="${esc(k)}" aria-pressed="${get()===k}">${esc(v)}</button>`).join('');
  el.onclick=e=>{const b=e.target.closest('button');if(!b)return;set(b.dataset.k);press(el,b.dataset.k);render()}}
 /* every move inside the site is a real step in the browser's history, so the phone's back (and the swipe from the edge) goes back one step */
 window.oykaNav=window.oykaNav||(function(){
  var H=history,P=location.pathname+location.search,pend=null,to=null;
- function lv(h){var m=/^#s(\d+)([ls])?$/.exec(h||'');return m?(m[2]?2:1):0}
+ function lv(h){var m=/^#s(\d+)([lsi])?(?:-([a-z]+))?$/.exec(h||'');return m?(m[3]&&m[2]?3:m[2]?2:1):0}
+ function chain(h){var m=/^#s(\d+)([lsi])?(?:-([a-z]+))?$/.exec(h||''),r=[];if(!m)return r;r.push('#s'+m[1]);if(m[2])r.push('#s'+m[1]+m[2]);if(m[2]&&m[3])r.push(h);return r}
  function hs(){return location.hash==='#'?'':location.hash}
  function st(){return H.state||{}}
  function u(h){return h||P}
@@ -736,13 +746,13 @@ window.oykaNav=window.oykaNav||(function(){
  /* opened straight on a subject (a shared link or the installed app reopening): put the screens before it under it */
  (function(){var s=st();if(s.o)return;var h=hs(),t=lv(h);
   if(!t){H.replaceState({o:1,d:0},'');return}
-  var m=/^#s(\d+)/.exec(h);H.replaceState({o:1,d:0},'',P);H.pushState({o:1,d:1},'','#s'+m[1]);if(t===2)H.pushState({o:1,d:2},'',h)})();
+  H.replaceState({o:1,d:0},'',P);chain(h).forEach(function(x,i){H.pushState({o:1,d:i+1},'',x)})})();
  function nav(h,fire,cb){
   h=h==='#'?'':(h||'');to=h;var s=st(),c=s.o?s.d|0:lv(hs()),t=lv(h),ov=over();
   if(h===hs()&&!ov){if(cb)cb();return}
   var done=function(){if(fire)dispatchEvent(new HashChangeEvent('hashchange'));if(cb)cb()};
   if(t>c)after(ov,function(){var cc=(st().d|0);
-    if(t-cc>1&&/^#s\d+/.test(h))H.pushState({o:1,d:cc+1},'',/^#s\d+/.exec(h)[0]);
+    var ch=chain(h);for(var i=cc+1;i<t;i++)if(ch[i-1])H.pushState({o:1,d:i},'',ch[i-1]);
     H.pushState({o:1,d:t},'',u(h));done()});
   else after(ov+(c-t),function(){if(hs()!==h)H.replaceState({o:1,d:t},'',u(h));done()})
  }
@@ -762,10 +772,10 @@ window.oykaNav=window.oykaNav||(function(){
  nav.depth=function(){var s=st();return (s.d|0)+(s.sh?1:0)+(s.oykaView?1:0)};
  return nav
 })();
-function go(k,top,p){ft=k;fp=k==='all'?'':(p||'');fk='all';press($('types'),ft);press($('kinds'),fk);
- const h=ft==='all'?'':'#s'+(+ft+1)+(fp?fp[0]:'');if(location.hash!==h)window.oykaNav(h);
+function go(k,top,p,kd){ft=k;fp=k==='all'?'':(p||'');fk=fp&&fp!=='important'&&FIVE.includes(kd)?kd:'all';press($('types'),ft);press($('kinds'),fk);
+ const h=ft==='all'?'':'#s'+(+ft+1)+(fp?fp[0]:'')+(fk!=='all'?'-'+fk:'');if(location.hash!==h)window.oykaNav(h);
  render();if(top!==false){const y=$('strip').getBoundingClientRect().top+scrollY;if(scrollY>y)scrollTo(0,y)}}
-function fromHash(){const m=/^#s(\d+)([ls])?$/.exec(location.hash);return m?[String(+m[1]-1),m[2]==='s'?'sections':m[2]==='l'?'lectures':'']:['all','']}
+function fromHash(){const m=/^#s(\d+)([lsi])?(?:-([a-z]+))?$/.exec(location.hash);return m?[String(+m[1]-1),m[2]==='s'?'sections':m[2]==='l'?'lectures':m[2]==='i'?'important':'',m[2]&&FIVE.includes(m[3])?m[3]:'all']:['all','','all']}
 function stats_tag(id){id=String(id||'').trim().toUpperCase();if(!/^G-[A-Z0-9]{4,15}$/.test(id)||window.gtag)return;
  window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments)};gtag('js',new Date());gtag('config',id);
  const s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id='+id;document.head.appendChild(s)}
@@ -792,8 +802,10 @@ function build(){
   const sm=smeta(s.name,i);
   tiles+=`<button type="button" class="tile" data-go="${si}" style="--sc:${sm[2]};--scd:${sm[3]};--scb:${sm[2]}14"><span class="n ic">${sico(sm[1])}</span><span class="tt"><b>${esc(s.name)}</b><small>${fl.length?fl.length+' '+fw:`<em>${soon}</em>`}</small><i class="cdt" data-sec="${esc(s.name)}" hidden></i></span></button>`;
   html+=`<section data-si="${si}" hidden><div class="sh"><span class="n">${num}</span><h2>${esc(s.name)}</h2><span class="crumb" hidden></span><small>${fl.length?fl.length+' '+fw:soon}${s.description?' · '+esc(s.description):''}</small><button type="button" class="back" data-back="1">${esc(T.all_sections||'كل الأقسام')}</button></div><div class="sinfo" data-si="${si}" data-sec="${esc(s.name)}"></div>`+
-   (fl.length?`<div class="parts">${PARTS.map(([p,pl])=>{const c=fl.filter(f=>f._p===p).length;return `<button type="button" class="pt${p==='sections'?' s':''}" data-part="${p}" data-si="${si}"><b>${esc(pl)}</b><small>${c?c+' '+fw:`<em>${soon}</em>`}</small></button>`}).join('')}</div>`:`<div class="es">${sico('sands-of-time')}<h3>الملفات جاية قريب</h3><p>لسه بنجهز ملفات المادة دي. أول ما تنزل هتلاقيها هنا، وهيطلعلك شريط فوق يقولك.</p>${fs?`<a href="#" data-go="${fs[0]}">ذاكر ${esc(fs[1])} لحد ما تنزل ←</a>`:''}</div>`)+
-   PARTS.map(([p])=>{const pf=fl.filter(f=>f._p===p);return `<div class="pv" data-part="${p}" hidden>`+
+   (fl.length?`<div class="parts">${PARTS.map(([p,pl])=>{const c=fl.filter(f=>f._p===p).length;return `<button type="button" class="pt${p==='sections'?' s':p==='important'?' i':''}" data-part="${p}" data-si="${si}"><b>${esc(pl)}</b><small>${c?c+' '+fw:`<em>${soon}</em>`}</small></button>`}).join('')}</div>`:`<div class="es">${sico('sands-of-time')}<h3>الملفات جاية قريب</h3><p>لسه بنجهز ملفات المادة دي. أول ما تنزل هتلاقيها هنا، وهيطلعلك شريط فوق يقولك.</p>${fs?`<a href="#" data-go="${fs[0]}">ذاكر ${esc(fs[1])} لحد ما تنزل ←</a>`:''}</div>`)+
+   PARTS.map(([p])=>{const pf=fl.filter(f=>f._p===p);
+   if(p==='important')return `<div class="pv" data-part="${p}" hidden><div class="kb" data-kind="imp">${pf.length?`<div class="grid">${pf.map(card).join('')}</div>`:`<div class="es">${sico('sands-of-time')}<h3>لسه مفيش ملفات هنا</h3><p>الـ Important points بتاعة المادة دي هتنزل هنا قريب.</p></div>`}</div></div>`;
+   return `<div class="pv" data-part="${p}" hidden><div class="parts kcs">${FIVE.map(k=>{const c=pf.filter(f=>f._k===k).length;return `<button type="button" class="pt kc" data-kind="${k}" data-part="${p}" data-si="${si}"><b>${esc(KL[k])}</b><small data-n="${c}">${c?c+' '+fw:`<em>${soon}</em>`}</small></button>`}).join('')}</div>`+
    KINDS.map(([k,label])=>{const kf=pf.filter(f=>f._k===k);
     return `<div class="kb" data-kind="${k}"><h3 class="kh"><i></i>${esc(label)}<small>${kf.length||''}</small></h3>${kf.length?`<div class="grid">${kf.map(card).join('')}</div>`:`<p class="kz">${soon}</p>`}</div>`}).join('')+`</div>`}).join('')+`</section>`});
  if(!secs.length)html=`<div class="none"><div class="em">${EMB}</div><h2>${esc(T.no_files_title||'قريب جداً')}</h2><p>${esc(T.no_files||'')}</p></div>`;
@@ -804,11 +816,12 @@ function build(){
  $('stats').innerHTML='';
  chips($('types'),[['all',T.all_types||'الكل'],...full],()=>ft,k=>go(k,false));
  chips($('kinds'),[['all',T.all_kinds||'كل الأنواع'],...KINDS],()=>fk,k=>fk=k);
- $('list').onclick=e=>{const p=e.target.closest('.pt[data-part]');if(p){go(p.dataset.si,true,p.dataset.part);return}
-  if(e.target.closest('[data-back]')){if(fp&&!$('q').value.trim())go(ft,true,'');else go('all');return}
+ $('list').onclick=e=>{const kc=e.target.closest('.kc[data-kind]');if(kc){go(kc.dataset.si,true,kc.dataset.part,kc.dataset.kind);return}
+  const p=e.target.closest('.pt[data-part]');if(p){go(p.dataset.si,true,p.dataset.part);return}
+  if(e.target.closest('[data-back]')){const w=$('q').value.trim();if(fp&&fk!=='all'&&!w)go(ft,true,fp);else if(fp&&!w)go(ft,true,'');else go('all');return}
   const b=e.target.closest('[data-go]');if(b){e.preventDefault();go(b.dataset.go)}};
- const [hi,hp]=fromHash();
- full.some(([k])=>k===hi)?go(hi,false,hp):go('all',false);
+ const [hi,hp,hk]=fromHash();
+ full.some(([k])=>k===hi)?go(hi,false,hp,hk):go('all',false);
 
  for(const el of document.querySelectorAll('.sz')){const f=el.dataset.f;if(!f.startsWith('/'))continue;
   fetch(f,{method:'HEAD'}).then(r=>{const b=+r.headers.get('content-length');if(r.ok&&b){el.textContent=(b/1048576).toFixed(1)+' MB';el.hidden=false}}).catch(()=>{})}
@@ -830,7 +843,7 @@ window.oykaDepth=function(file,pct){
  [25,50,75,100].forEach(m=>{const k=file+'|'+m;if(pct>=m&&!DTH[k]){DTH[k]=1;window.oykaTrack('depth',{file:file,pct:m})}});
 };
 $('q').addEventListener('input',()=>{if(L)render()});
-addEventListener('hashchange',()=>{if(!L)return;const [k,p]=fromHash();if((k!==ft||p!==fp)&&(k==='all'||document.querySelector(`section[data-si="${k}"]`)))go(k,true,p)});
+addEventListener('hashchange',()=>{if(!L)return;const [k,p,kd]=fromHash();if((k!==ft||p!==fp||kd!==fk)&&(k==='all'||document.querySelector(`section[data-si="${k}"]`)))go(k,true,p,kd)});
 Promise.all(['settings.json','library.json'].map(u=>fetch(u,{cache:'no-cache'}).then(r=>{if(!r.ok)throw r.status;return r.json()})))
  .then(([s,l])=>{S=s;L=l;build()})
  .catch(()=>{$('list').innerHTML='<p class="empty">الصفحة ما اتحملتش. جرّب تعمل تحديث.</p>'});
@@ -1648,7 +1661,7 @@ const unread=g=>g.ids.some(i=>!NTS.seen.has(i));let NTS=null;
 function ntBadge(){const b=nav.querySelector('[data-tab="bell"] .bdg');if(!b||!NTS)return;const n=NTS.G.filter(unread).length;b.textContent=n>9?'9+':n;b.hidden=!n}
 ntLoad().then(x=>{NTS=x;ntBadge()});
 const goSec=(name,part)=>{const el=[...document.querySelectorAll('.sinfo[data-sec]')].find(e=>e.dataset.sec===name);if(!el)return;
- window.oykaNav('#s'+(+el.dataset.si+1)+(part==='sections'?'s':part==='lectures'?'l':''),true);setTimeout(()=>scrollTo({top:0,behavior:'smooth'}),60)};
+ window.oykaNav('#s'+(+el.dataset.si+1)+(part==='sections'?'s':part==='lectures'?'l':part==='important'?'i':''),true);setTimeout(()=>scrollTo({top:0,behavior:'smooth'}),60)};
 function qn(g){if(!g.fl)return '';const QI=A().QI||{},n=g.fl.length,q=g.fl.filter(f=>QI[f]&&QI[f].mcq).length;return q?(q===n?(n===1?'ومعاه امتحان MCQ':'ومعاهم امتحانات MCQ'):q+' منهم معاهم امتحان MCQ'):''}
 function openNotif(){let tab='f';
  const [d,close]=sheet(`<div class="nm qs" role="dialog" aria-modal="true" aria-label="الإشعارات"><button class="x" type="button" aria-label="قفل">×</button><h2>الإشعارات</h2><div class="ntt"><button type="button" data-nt="f" aria-pressed="true">الملفات اللي نزلت<i></i></button><button type="button" data-nt="n" aria-pressed="false">جديد في الموقع<i></i></button></div><div class="body"><p class="sub">…</p></div></div>`);
@@ -1818,6 +1831,12 @@ body{background:var(--hm-paper)}
 .pt small{font:400 .875rem var(--hm-body)!important;color:var(--hm-ink-2)}
 .pt em{color:var(--hm-gold-ink)}
 .pt:active{transform:scale(.985)}
+ .parts .pt.i{grid-column:1/-1;border-top-color:var(--gold)}
+ .kcs{margin:4px 0 18px!important}.kcs[hidden]{display:none}.kcs .pt b{direction:ltr}
+ .kcs .pt:last-child:nth-child(odd){grid-column:1/-1}
+ .kcs .pt[data-kind="summary"],.kcs .pt[data-kind="flashcards"]{border-top-color:var(--olive)}
+ .kcs .pt[data-kind="mcq"]{border-top-color:var(--gold)}
+ .kb[data-kind="imp"] .es{margin:8px 0}
 
 /* the kind headings and the empty note */
 .kh{font:700 1.0625rem/1.3 var(--hm-display)!important;color:var(--hm-ink)!important;border-bottom:1px solid var(--hm-rule)!important;padding-bottom:8px!important;margin:0 0 12px!important}
@@ -2316,7 +2335,7 @@ function answerIn(box){
 
 /* ---------- moving between screens: forward comes in from the left (Arabic reads right to left), back from the right ---------- */
 function here(){var h=window.oykaNav&&oykaNav.target?oykaNav.target():location.hash;return h==='#'?'':h}
-function depth(){var m=/^#s(\d+)([ls])?$/.exec(here());return m?(m[2]?2:1):0}
+function depth(){var m=/^#s(\d+)([lsi])?(?:-([a-z]+))?$/.exec(here());return m?(m[3]&&m[2]?3:m[2]?2:1):0}
 var lastDepth=depth(),lastHash=here();
 function screenChange(){
   var h=here();if(h===lastHash)return;var d=depth(),fwd=d>=lastDepth;lastHash=h;lastDepth=d;
@@ -2326,8 +2345,8 @@ function screenChange(){
   if(!el||el.hidden)return;
   if(instant()&&!sw)return; /* Safari's own swipe already showed the way back */
   if(calm()){anim(el,[{opacity:0},{opacity:1}],160,'ease-out');return}
-  if(sw){anim(el,[{opacity:.5,transform:'translateX(-30%)'},{opacity:1,transform:'translateX(0)'}],settle(.36),C1);return}
-  anim(el,[{opacity:0,transform:'translateX('+(fwd?-28:28)+'px)'},{opacity:1,transform:'translateX(0)'}],settle(.38),C1)
+  if(sw||!fwd)return; /* going back: the screen is simply there, nothing slides in */
+  anim(el,[{opacity:0,transform:'translateX(-28px)'},{opacity:1,transform:'translateX(0)'}],settle(.38),C1)
 }
 
 /* ---------- swipe in from the left edge to go back one step, like iPhone apps ----------

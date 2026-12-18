@@ -41,6 +41,7 @@ collections:
                     options:
                       - { label: Lectures, value: lectures }
                       - { label: Sections, value: sections }
+                      - { label: Important points, value: important }
                   - name: kind
                     label: النوع
                     widget: select
