@@ -155,12 +155,30 @@
         },
         {
           "part": "lectures",
+          "kind": "summary",
+          "title_en": "Geriatric Care",
+          "title_ar": "",
+          "file": "/files/Geriatric_Care_Outline_oyka.pdf",
+          "pages": 4,
+          "added": "2026-12-19"
+        },
+        {
+          "part": "lectures",
           "kind": "explain",
           "title_en": "Obesity",
           "title_ar": "",
           "file": "/files/Obesity_oyka.pdf",
           "pages": 32,
           "added": "2026-12-16"
+        },
+        {
+          "part": "lectures",
+          "kind": "summary",
+          "title_en": "Obesity",
+          "title_ar": "",
+          "file": "/files/Obesity_Outline_oyka.pdf",
+          "pages": 4,
+          "added": "2026-12-19"
         },
         {
           "part": "lectures",
@@ -173,12 +191,30 @@
         },
         {
           "part": "lectures",
+          "kind": "summary",
+          "title_en": "Hypertension",
+          "title_ar": "",
+          "file": "/files/Hypertension_Outline_oyka.pdf",
+          "pages": 4,
+          "added": "2026-12-19"
+        },
+        {
+          "part": "lectures",
           "kind": "explain",
           "title_en": "Diabetes Mellitus",
           "title_ar": "",
           "file": "/files/Diabetes_Mellitus_oyka.pdf",
           "pages": 34,
           "added": "2026-12-17"
+        },
+        {
+          "part": "lectures",
+          "kind": "summary",
+          "title_en": "Diabetes Mellitus",
+          "title_ar": "",
+          "file": "/files/Diabetes_Mellitus_Outline_oyka.pdf",
+          "pages": 4,
+          "added": "2026-12-19"
         },
         {
           "part": "sections",

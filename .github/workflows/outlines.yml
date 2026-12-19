@@ -1,0 +1,44 @@
+# لما ترفع ملف محاضرة من لوحة التحكم، الجزء التاني (الأوتلاين) بيتقص لوحده
+# ويتحط في Summary out line بنفس اسم المحاضرة. لو الفاصل بتاع PART 2 مش موجود، مفيش حاجة بتتقص.
+name: Outline from each lecture
+
+on:
+  push:
+    branches: [main]
+    paths: ['library.json', 'files/**.pdf']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: outlines
+  cancel-in-progress: false
+
+jobs:
+  cut:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install pypdf==6.17.0
+      - name: Cut outlines for new lectures
+        run: python .github/scripts/make_outlines.py --since 2026-12-19 --today "$(TZ=Africa/Cairo date +%F)"
+      - name: Save
+        id: save
+        run: |
+          if [ -z "$(git status --porcelain library.json files .github/outlines-done.json)" ]; then echo "changed=no" >> "$GITHUB_OUTPUT"; exit 0; fi
+          git config user.name "oyka bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add library.json files .github/outlines-done.json
+          git commit -m "Outline cut from the new lecture"
+          for i in 1 2 3; do git pull --rebase origin main && git push origin HEAD:main && break; sleep 5; done
+          echo "changed=yes" >> "$GITHUB_OUTPUT"
+      - name: Ask GitHub Pages to publish
+        if: steps.save.outputs.changed == 'yes'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X POST "repos/${{ github.repository }}/pages/builds" || true
