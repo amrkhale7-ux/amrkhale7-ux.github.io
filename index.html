@@ -557,7 +557,7 @@ try{if(localStorage.getItem('oyka_theme')==='dark')document.documentElement.clas
 </script>
 <script>
 /* if this copy of the page is older than the published one, fetch the new one once */
-(function(V){try{fetch('/version.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{if(!j||!j.v||j.v===V)return;const k='oyka_rl_'+j.v;if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1');fetch(location.pathname,{cache:'reload'}).then(()=>location.reload(),()=>{})}).catch(()=>{})}catch(e){}})('202612191200');
+(function(V){try{fetch('/version.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{if(!j||!j.v||j.v===V)return;const k='oyka_rl_'+j.v;if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1');fetch(location.pathname,{cache:'reload'}).then(()=>location.reload(),()=>{})}).catch(()=>{})}catch(e){}})('202612191840');
 </script>
 <style>
 /* بنك الغلطات وامتحان شامل: كروت زي الخمسة اللي فوق، وزرار ابدأ ظاهر على الكارت دايماً */
@@ -630,7 +630,7 @@ html.navfwd #home:not([hidden]),html.navfwd #list section[data-si]:not([hidden])
 <div class="strip" id="strip" hidden>
  <div class="wrap">
   <div class="bar">
-   <button type="button" class="thm" id="thm" aria-label="الوضع الليلي" aria-pressed="false"><svg viewBox="0 0 24 24" class="moon"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg><svg viewBox="0 0 24 24" class="sun"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button><label class="search"><svg class="i"><use href="#i-search"/></svg><input id="q" type="search" aria-label="بحث"></label>
+   <button type="button" class="thm ink" id="thm" aria-label="الوضع الليلي" aria-pressed="false"><span class="ink-fill" aria-hidden="true"></span><span class="ink-splash" aria-hidden="true"><i></i><i></i><i></i></span><span class="ink-knob" aria-hidden="true"><svg viewBox="0 0 24 24" class="moon"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg><svg viewBox="0 0 24 24" class="sun"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></span></button><label class="search"><svg class="i"><use href="#i-search"/></svg><input id="q" type="search" aria-label="بحث"></label>
    <div class="chips" id="types" role="group" aria-label="القسم"></div>
   </div>
   <div class="row2"><div class="chips" id="kinds" role="group" aria-label="النوع"></div></div>
@@ -638,7 +638,7 @@ html.navfwd #home:not([hidden]),html.navfwd #list section[data-si]:not([hidden])
 </div>
 <main class="wrap">
  <div class="frame">
-  <div id="list"><p class="empty">بيحمّل…</p></div>
+  <div id="list"><p class="empty"><span class="mo-fl"><span class="w">بيحمّل</span><i aria-hidden="true">.</i><i aria-hidden="true">.</i><i aria-hidden="true">.</i></span></p></div>
   <p class="empty" id="empty" hidden></p>
   <div class="howto" id="howto" hidden></div>
   <div class="p2t" id="tools" hidden></div>
@@ -718,7 +718,7 @@ function card(f){
  <div class="cv">${cover?`<img loading="lazy" src="${esc(cover)}" alt="${esc(f.title_ar||f.title_en)}">`:`<div class="ph">${EMB}<span>${esc(f.title_en||f.title_ar)}</span></div>`}</div>
  <div class="bd"><h3>${esc(f.title_en)}</h3><p>${esc(f.title_ar)}</p>
  <div class="meta">${f.pages?`<i>${esc(f.pages)} ${esc(T.pages_word||'صفحة')}</i>`:''}<i class="sz" data-f="${esc(file)}" hidden></i>${subs.map(s=>`<i>${esc(s)}</i>`).join('')}${isNew(f.added)?`<i class="new">${esc(T.new_word||'جديد')}</i>`:''}<span class="soc"><button type="button" class="cb" data-f="${esc(file)}" aria-label="${esc(T.comments_word||'التعليقات')}"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/></svg><span>0</span></button><button type="button" class="lk" data-f="${esc(file)}" aria-pressed="false" aria-label="لاف"><svg viewBox="0 0 24 24"><path d="M12 20.5s-7.5-4.6-9.3-9.1C1.5 8.3 3.4 5 6.7 5c2 0 3.5 1.1 4.3 2.6h2C13.8 6.1 15.3 5 17.3 5c3.3 0 5.2 3.3 4 6.4-1.8 4.5-9.3 9.1-9.3 9.1z"/></svg><span>0</span></button></span></div>
- <div class="acts"><a class="btn" href="${esc(file)}" data-view="${esc(file)}">${ico('open')}${esc(T.open||'افتح')}</a><a class="btn dl" href="${esc(file)}" download>${ico('down')}${esc(T.download||'تحميل')}</a></div><div class="qz" data-f="${esc(file)}" hidden></div><button type="button" class="dn" data-f="${esc(file)}" aria-pressed="false"><span>علّم إنك خلصته</span></button></div></article>`;
+ <div class="acts"><a class="btn" href="${esc(file)}" data-view="${esc(file)}">${ico('open')}${esc(T.open||'افتح')}</a><a class="btn dl" href="${esc(file)}" download>${ico('down')}${esc(T.download||'تحميل')}</a></div><div class="qz" data-f="${esc(file)}" hidden></div><button type="button" class="dn" data-f="${esc(file)}" aria-pressed="false"><i class="bl" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></i><span>علّم إنك خلصته</span></button></div></article>`;
 }
 /* first page of the PDF as its cover, when no cover image was uploaded */
 const PDFJS='/pdfjs/';
@@ -982,7 +982,7 @@ function paintTools(){const t=document.getElementById('tools');if(!t)return;t.hi
  if(!t.hidden&&!t.innerHTML){t.innerHTML=`<h3>أدوات</h3><button type="button" class="p2c"><span class="ii">${PPI}<span class="ar">←</span>${PDI}</span><span class="tx"><b>حوّل الباور بوينت لـ PDF</b><small>ارفع الملف ونزّله PDF جاهز</small></span><span class="go">افتح</span></button><button type="button" class="p2c mg"><span class="ii"><span class="fdoc pd">PDF</span><span class="ar">+</span><span class="fdoc pd">PDF</span></span><span class="tx"><b>ادمج ملفات PDF</b><small>كذا ملف يبقوا ملف واحد</small></span><span class="go">افتح</span></button>`;t.querySelector('.p2c').onclick=openPdf;t.querySelector('.p2c.mg').onclick=()=>{if(window.oykaMerge)window.oykaMerge()}}}
 window.oykaTools=paintTools;paintTools();
 function openPdf(){
- const [d]=sheet(`<div class="nm p2s" role="dialog" aria-modal="true" aria-label="حوّل الباور بوينت لـ PDF"><button class="x" type="button" aria-label="قفل">×</button><h2>حوّل الباور بوينت لـ PDF</h2><p class="sub">ارفع ملف الباور بوينت ونزّله PDF جاهز للمذاكرة والطباعة.</p><div class="p2xb"><p class="sub">بيحمّل…</p></div><p class="p2xn">الملف بيتحذف على طول بعد التحويل.</p><input type="file" accept=".ppt,.pptx,application/vnd.openxmlformats-officedocument.presentationml.presentation,application/vnd.ms-powerpoint" hidden></div>`);
+ const [d]=sheet(`<div class="nm p2s" role="dialog" aria-modal="true" aria-label="حوّل الباور بوينت لـ PDF"><button class="x" type="button" aria-label="قفل">×</button><h2>حوّل الباور بوينت لـ PDF</h2><p class="sub">ارفع ملف الباور بوينت ونزّله PDF جاهز للمذاكرة والطباعة.</p><div class="p2xb"><p class="sub"><span class="mo-fl"><span class="w">بيحمّل</span><i aria-hidden="true">.</i><i aria-hidden="true">.</i><i aria-hidden="true">.</i></span></p></div><p class="p2xn">الملف بيتحذف على طول بعد التحويل.</p><input type="file" accept=".ppt,.pptx,application/vnd.openxmlformats-officedocument.presentationml.presentation,application/vnd.ms-powerpoint" hidden></div>`);
  const box=d.querySelector('.p2xb'),inp=d.querySelector('input[type=file]');let url=null;
  const drop=()=>{if(url){URL.revokeObjectURL(url);url=null}};
  new MutationObserver((m,o)=>{if(!d.isConnected){drop();o.disconnect()}}).observe(document.body,{childList:true});
@@ -1088,12 +1088,12 @@ function exam(S,name){const e=(S.exams||[]).find(x=>norm(x.section)===norm(name)
 /* done mark, kept on this device */
 const DK='oyka_done';
 let done=new Set();try{done=new Set(JSON.parse(ls.get(DK)||'[]'))}catch(e){}
-function paintDone(){document.querySelectorAll('.dn').forEach(b=>{const on=done.has(b.dataset.f);b.setAttribute('aria-pressed',on);b.querySelector('span').textContent=on?'✓ خلصته':'علّم إنك خلصته';const c=b.closest('.card');if(c)c.classList.toggle('done',on)});
+function paintDone(){document.querySelectorAll('.dn').forEach(b=>{const on=done.has(b.dataset.f);b.setAttribute('aria-pressed',on);b.querySelector('span').textContent=on?'خلصته':'علّم إنك خلصته';const c=b.closest('.card');if(c)c.classList.toggle('done',on)});
  document.querySelectorAll('.sinfo').forEach(box=>{const sec=box.closest('section'),fs=[...new Set([...sec.querySelectorAll('.dn')].map(b=>b.dataset.f))];const pg=box.querySelector('.pg');
   if(!fs.length){if(pg)pg.remove();return}const k=fs.filter(f=>done.has(f)).length,pct=Math.round(k*100/fs.length);
   const html=`<b>${k}/${fs.length}</b><span><strong>${k===fs.length?'خلصت كل ملفات القسم':'خلصت '+k+' من '+fs.length+' ملفات'}</strong><span class="pb"><i style="width:${pct}%"></i></span></span>`;
   if(pg)pg.innerHTML=html;else box.insertAdjacentHTML('beforeend',`<div class="ib pg">${html}</div>`)})}
-document.addEventListener('click',e=>{const b=e.target.closest('.dn');if(!b)return;const f=b.dataset.f;done.has(f)?done.delete(f):done.add(f);ls.set(DK,JSON.stringify([...done]));paintDone()});
+document.addEventListener('click',e=>{const b=e.target.closest('.dn');if(!b)return;b.classList.add('mo-go');clearTimeout(b._mo);b._mo=setTimeout(()=>b.classList.remove('mo-go'),900);const f=b.dataset.f;done.has(f)?done.delete(f):done.add(f);ls.set(DK,JSON.stringify([...done]));paintDone()});
 /* bottom sheet */
 function sheet(html){const d=document.createElement('div');d.className='nm-back';d.innerHTML=html;document.body.appendChild(d);document.body.style.overflow='hidden';
  const close=()=>{d.remove();if(!document.querySelector('.nm-back'))document.body.style.overflow=''};
@@ -1113,7 +1113,7 @@ const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const k=Math.floor(M
 const items=(f,d)=>(d.mcq||[]).map((q,j)=>({...q,f,j}));
 /* one MCQ runner for a file test, the mistakes bank and the mixed exam */
 function runMcq(title,sub,get,opt={}){
- const [d]=sheet(`<div class="nm qs" role="dialog" aria-modal="true" aria-label="${esc(sub)}"><button class="x" type="button" aria-label="قفل">×</button><h2>${esc(title)}</h2><p class="sub">${esc(sub)}</p><div class="body"><p class="sub">بيحمّل…</p></div></div>`);
+ const [d]=sheet(`<div class="nm qs" role="dialog" aria-modal="true" aria-label="${esc(sub)}"><button class="x" type="button" aria-label="قفل">×</button><h2>${esc(title)}</h2><p class="sub">${esc(sub)}</p><div class="body"><p class="sub"><span class="mo-fl"><span class="w">بيحمّل</span><i aria-hidden="true">.</i><i aria-hidden="true">.</i><i aria-hidden="true">.</i></span></p></div></div>`);
  const body=d.querySelector('.body');
  get().then(Q0=>{if(!Q0.length){body.innerHTML=`<p class="sub">${esc(opt.empty||'مفيش أسئلة هنا.')}</p>`;return}
   let Q=Q0,i=0,ans=[],rm=[],t0=Date.now(),pal=false,fl=new Set();const SV=window.oykaSave;const tick=setInterval(()=>{if(!d.isConnected){clearInterval(tick);return}const c=d.querySelector('.stw b');if(c)c.textContent=clock(Date.now()-t0)},1000);
@@ -1134,7 +1134,7 @@ function runMcq(title,sub,get,opt={}){
    body.innerHTML=`<div class="score"><b>${k} <span>/ ${Q.length}</span></b><p>${esc(cheer(k,Q.length))}</p></div><div class="cells"><div><b>${k}</b><small>صح</small></div><div><b>${Q.length-k-skip}</b><small>غلط</small></div><div><b>${skip?skip:tm}</b><small>${skip?'ما اتحلش':'دقيقة'}</small></div></div>${pend.length?`<div class="wkb wka"><span>${pend.length===1?'سؤال واحد جاوبته':pend.length+' أسئلة جاوبتهم'} صح ولسه في بنك الغلطات</span><div><button type="button" class="ok wkr">${pend.length===1?'شيله':'شيلهم'}</button></div></div>`:''}${fl.size?`<div class="flb"><span>علّمت على ${fl.size===1?'سؤال واحد':fl.size===2?'سؤالين':fl.size+' أسئلة'} إنك مش متأكد منه${fl.size>1?'م':''}</span><button type="button" class="ok alt fqr">راجعهم</button></div>`:''}${left!==null?`<p class="sub" style="text-align:center">${left?'فاضل في بنك الغلطات '+left+' سؤال':'بنك الغلطات فاضي، كده أتقنتهم كلهم'}</p>`:''}${tb}<button type="button" class="shr">${PICI}<span>اعمل صورة للنتيجة</span></button><small class="shrn">صورة طولية مقاس الستوري، تشاركها أو تنزلها على موبايلك</small><div class="qrw">${k<Q.length?'<button type="button" class="ok alt rvw">راجع الغلط</button>':''}${left===0?'':`<button type="button" class="ok again">${opt.again||'حل تاني'}</button>`}</div><ul class="rv" hidden></ul>`;
    body.querySelector('.shr').onclick=()=>picSheet({k,n:Q.length,wrong:Q.length-k-skip,secs,cheer:cheer(k,Q.length),title,top:opt.f?'امتحان MCQ'+(opt.sec?' · '+opt.sec:''):sub});
    const wa=body.querySelector('.wka .wkr');if(wa)wa.onclick=()=>{pend.forEach(q=>mark(q.f,q.j,true));Q.forEach((q,j)=>{if(rm[j]==='ask')rm[j]='out'});result()};
-   const ag=body.querySelector('.again');if(ag)ag.onclick=()=>{if(opt.reload){body.innerHTML='<p class="sub">بيحمّل…</p>';get().then(n=>{if(!n.length){body.innerHTML=`<p class="sub">${esc(opt.empty||'مفيش أسئلة هنا.')}</p>`;return}Q=n;i=0;ans=[];rm=[];t0=Date.now();fl=new Set();pal=false;show()})}else{i=0;ans=[];rm=[];t0=Date.now();fl=new Set();pal=false;show()}};
+   const ag=body.querySelector('.again');if(ag)ag.onclick=()=>{if(opt.reload){body.innerHTML='<p class="sub"><span class="mo-fl"><span class="w">بيحمّل</span><i aria-hidden="true">.</i><i aria-hidden="true">.</i><i aria-hidden="true">.</i></span></p>';get().then(n=>{if(!n.length){body.innerHTML=`<p class="sub">${esc(opt.empty||'مفيش أسئلة هنا.')}</p>`;return}Q=n;i=0;ans=[];rm=[];t0=Date.now();fl=new Set();pal=false;show()})}else{i=0;ans=[];rm=[];t0=Date.now();fl=new Set();pal=false;show()}};
    const fr=body.querySelector('.fqr');if(fr)fr.onclick=()=>{const ul=body.querySelector('.rv');ul.innerHTML=[...fl].sort((x,y)=>x-y).map(j=>{const q=Q[j];return `<li><b>${j+1}. ${esc(q.q)}</b>${ans[j]===undefined?'<span class="s">ما اتحلش</span>':`<span class="${ans[j]===q.a?'y':'n'}">${L4[ans[j]]}. ${esc(q.o[ans[j]])}</span>`}${ans[j]===q.a?'':`<br><span class="y">${L4[q.a]}. ${esc(q.o[q.a])}</span>`}</li>`}).join('');ul.hidden=false;fr.remove()};
    const r=body.querySelector('.rvw');if(r)r.onclick=()=>{const ul=body.querySelector('.rv');ul.innerHTML=Q.map((q,j)=>ans[j]===q.a?'':`<li><b>${j+1}. ${esc(q.q)}</b>${ans[j]===undefined?'<span class="s">ما اتحلش</span>':`<span class="n">${L4[ans[j]]}. ${esc(q.o[ans[j]])}</span>`}<br><span class="y">${L4[q.a]}. ${esc(q.o[q.a])}</span></li>`).join('');ul.hidden=false;r.remove()}}
   show()}).catch(()=>{body.innerHTML='<p class="sub">الأسئلة مش بتحمّل دلوقتي، جرّب تاني.</p>'})}
@@ -1250,13 +1250,13 @@ function mergeProg(o){let nd=0,nt=0,nw=0;
   else if(k.startsWith('oyka_mcq_')){if(!cur){ls.set(k,v);nt++}}
   else if(!cur)ls.set(k,v)}
  return [nd,nt,nw]}
-function moveUi(box,mode){box.innerHTML='<p class="mvs">ثانية واحدة…</p>';const A=window.oykaApi;
+function moveUi(box,mode){box.innerHTML='<p class="mvs"><span class="mo-fl"><span class="w">ثانية</span><span class="w">واحدة</span><i aria-hidden="true">.</i><i aria-hidden="true">.</i><i aria-hidden="true">.</i></span></p>';const A=window.oykaApi;
  const fail=m=>{box.innerHTML=`<p class="mvs er">${m}</p><button type="button" class="rv al" data-mv="${mode}">جرّب تاني</button>`};
  (A?A.sync():Promise.resolve(false)).then(ok=>{if(!ok){box.innerHTML='<p class="mvs">نقل التقدم هيشتغل قريب.</p>';return}
   if(mode==='get'){const o=progData();if(!Object.keys(o).length){box.innerHTML='<p class="mvs">لسه مفيش تقدم على الجهاز ده تنقله.</p>';return}
    A.push(JSON.stringify(o)).then(j=>{if(!j||!j.ok||!j.code)return fail(j&&j.error==='slow down'?'خدت أكواد كتير الساعة دي، استنى شوية.':j&&j.error==='too big'?'التقدم ده أكبر من إنه يتنقل بكود.':'الكود مطلعش، جرّب تاني.');
-    box.innerHTML=`<div class="mv"><div class="st"><em>1</em>دخّل الكود ده على الجهاز التاني</div><div class="code">${esc(j.code)}</div><button type="button" class="rv cpy">انسخ الكود</button><small>الكود ده شغال لمدة ساعة ولمرة واحدة. على الجهاز التاني افتح «ملفي» واختار «عندي كود».</small></div>`;
-    box.querySelector('.cpy').onclick=e=>{try{navigator.clipboard.writeText(j.code).then(()=>e.target.textContent='اتنسخ')}catch(x){}}},()=>fail('مفيش نت، جرّب تاني.'))}
+    box.innerHTML=`<div class="mv"><div class="st"><em>1</em>دخّل الكود ده على الجهاز التاني</div><div class="code">${esc(j.code)}</div><button type="button" class="rv cpy"><span class="cpi" aria-hidden="true"><svg class="cl" viewBox="0 0 20 20"><rect x="6.5" y="6.5" width="10" height="10" rx="2.5"/><path d="M13.5 6.5V5a1.5 1.5 0 0 0-1.5-1.5H5A1.5 1.5 0 0 0 3.5 5v7A1.5 1.5 0 0 0 5 13.5h1.5"/></svg><svg class="ck" viewBox="0 0 20 20"><path d="M4.5 10.5l3.5 3.5 7.5-8"/></svg></span><span class="swp"><span>انسخ الكود</span><span aria-hidden="true">اتنسخ</span></span></button><small>الكود ده شغال لمدة ساعة ولمرة واحدة. على الجهاز التاني افتح «ملفي» واختار «عندي كود».</small></div>`;
+    box.querySelector('.cpy').onclick=e=>{const b=e.currentTarget,ok=()=>{b.dataset.done='';b.setAttribute('aria-label','اتنسخ الكود');clearTimeout(b._mo);b._mo=setTimeout(()=>{delete b.dataset.done;b.removeAttribute('aria-label')},1800)};try{navigator.clipboard.writeText(j.code).then(ok,()=>{})}catch(x){}}},()=>fail('مفيش نت، جرّب تاني.'))}
   else{box.innerHTML=`<div class="mv"><div class="st"><em>2</em>اكتب الكود اللي طلعلك على الجهاز التاني</div><input class="inp" maxlength="9" dir="ltr" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="K7M-294" aria-label="الكود"><button type="button" class="rv go2">انقل تقدمي</button><p class="mvs er" hidden></p><small>درجاتك والملفات اللي خلصتها هنا مش هتتمسح، التقدم الجديد بيتضاف عليها.</small></div>`;
    const inp=box.querySelector('.inp'),er=box.querySelector('.er'),go=box.querySelector('.go2');inp.focus();
    const run=()=>{const c=inp.value.toUpperCase().replace(/[^A-Z0-9]/g,'');if(c.length!==6){er.hidden=false;er.textContent='الكود 6 حروف وأرقام زي K7M-294';return}
@@ -1284,7 +1284,7 @@ function paintX(){document.querySelectorAll('.qrow.x[data-x="mistakes"]').forEac
   r.classList.toggle('off',!n);r.querySelector('.go').textContent=n?'حلهم':'فاضي';const sm=r.closest('.kb').querySelector('.kh small');sm.textContent=n||''})}
 document.addEventListener('click',e=>{const r=e.target.closest('.qrow.x,.kc.xc');if(!r)return;e.preventDefault();r.dataset.x==='mixed'?openMixed(+r.dataset.n):openBank(+r.dataset.n)});
 function openCards(f,title){
- const [d]=sheet(`<div class="nm qs" role="dialog" aria-modal="true" aria-label="أسئلة Written"><button class="x" type="button" aria-label="قفل">×</button><h2>${esc(title)}</h2><p class="sub">أسئلة Written</p><div class="body"><p class="sub">بيحمّل…</p></div></div>`);
+ const [d]=sheet(`<div class="nm qs" role="dialog" aria-modal="true" aria-label="أسئلة Written"><button class="x" type="button" aria-label="قفل">×</button><h2>${esc(title)}</h2><p class="sub">أسئلة Written</p><div class="body"><p class="sub"><span class="mo-fl"><span class="w">بيحمّل</span><i aria-hidden="true">.</i><i aria-hidden="true">.</i><i aria-hidden="true">.</i></span></p></div></div>`);
  const body=d.querySelector('.body');
  load(f).then(data=>{const all=(data.written||[]).map((w,j)=>({...w,j}));let Q=all,i=0,flip=false,known=new Set();
   function show(){const q=Q[i];
@@ -1330,14 +1330,40 @@ document.addEventListener('oyka:built',ev=>{const S=ev.detail.S;
 })();
 </script>
 <script>
-/* "تحميل" saves the file straight away: fetch it and hand the browser a download-only copy, so phones don't open a preview first */
+/* "تحميل" saves the file straight away: fetch it and hand the browser a download-only copy, so phones don't open a preview first.
+ * Dec 19 · Download Ring (UI Moments, MIT): while the file comes, the button turns into a ring that fills with the real progress,
+ * then a check. Tap the ring to stop. Without a known size the ring just turns. No motion under prefers-reduced-motion. */
 (function(){
+const RM=matchMedia('(prefers-reduced-motion: reduce)'),L=81.7,jobs=new WeakMap();
+const RING='<svg class="dlr" viewBox="0 0 32 32" aria-hidden="true"><circle class="tr" cx="16" cy="16" r="13"/><circle class="br" cx="16" cy="16" r="13"/></svg><svg class="dlc" viewBox="0 0 20 20" aria-hidden="true"><path d="M4.5 10.5l3.5 3.5 7.5-8"/></svg>';
+const live=document.createElement('span');live.className='mo-sr';live.setAttribute('aria-live','polite');(document.body||document.documentElement).appendChild(live);
+const say=t=>{live.textContent='';setTimeout(()=>{live.textContent=t},30)};
+function setup(a){if(a.dataset.ring)return;a.dataset.ring='1';const l=document.createElement('span');l.className='dll';while(a.firstChild)l.appendChild(a.firstChild);a.appendChild(l);a.insertAdjacentHTML('beforeend',RING)}
+function pct(a,p){const b=a.querySelector('.dlr .br');if(b)b.style.strokeDashoffset=L*(1-Math.max(.04,Math.min(1,p)))}
+function shrink(a){a.classList.remove('dl-back');if(!RM.matches)a.style.width=a.getBoundingClientRect().width+'px';void a.offsetWidth;a.dataset.state='loading'}
+function reset(a){const j=jobs.get(a);jobs.delete(a);if(j)clearTimeout(j.t);
+ a.dataset.state='idle';a.classList.remove('dl-spin');a.removeAttribute('aria-busy');a.removeAttribute('aria-label');pct(a,0);
+ if(RM.matches||!a.style.width){a.style.width='';return}
+ a.classList.add('dl-back');const done=()=>{a.style.width='';a.classList.remove('dl-back')};setTimeout(done,520)}
 document.addEventListener('click',e=>{const a=e.target.closest('a.btn.dl');if(!a||e.defaultPrevented||e.button>0||e.metaKey||e.ctrlKey||e.shiftKey)return;
- e.preventDefault();if(a.dataset.busy)return;a.dataset.busy=1;a.setAttribute('aria-busy','true');
+ e.preventDefault();const st=a.dataset.state;
+ if(st==='loading'){const j=jobs.get(a);if(j&&j.ac)j.ac.abort();return}
+ if(st==='done')return;
+ setup(a);
  const href=a.getAttribute('href'),name=decodeURIComponent(href.split('?')[0].split('/').pop()||'oyka.pdf');
- fetch(href).then(r=>{if(!r.ok)throw 0;return r.blob()}).then(b=>{const u=URL.createObjectURL(new Blob([b],{type:'application/octet-stream'})),t=document.createElement('a');
-  t.href=u;t.download=name;t.style.display='none';document.body.appendChild(t);t.click();t.remove();setTimeout(()=>URL.revokeObjectURL(u),60000)})
- .catch(()=>{location.href=href}).finally(()=>{delete a.dataset.busy;a.removeAttribute('aria-busy')})});
+ const ac=window.AbortController?new AbortController():null,job={ac,t:0};jobs.set(a,job);
+ a.setAttribute('aria-busy','true');a.setAttribute('aria-label','بيتحمّل، دوس تاني عشان توقّفه');pct(a,0);shrink(a);say('التحميل بدأ');
+ fetch(href,ac?{signal:ac.signal}:{}).then(async r=>{if(!r.ok)throw 0;const n=+r.headers.get('content-length')||0;
+  if(!n||!r.body||!r.body.getReader){a.classList.add('dl-spin');pct(a,.28);return r.blob()}
+  const rd=r.body.getReader(),parts=[];let got=0;
+  for(;;){const {done,value}=await rd.read();if(done)break;parts.push(value);got+=value.length;pct(a,got/n)}
+  return new Blob(parts)})
+ .then(b=>{if(jobs.get(a)!==job)return;
+  const u=URL.createObjectURL(new Blob([b],{type:'application/octet-stream'})),t=document.createElement('a');
+  t.href=u;t.download=name;t.style.display='none';document.body.appendChild(t);t.click();t.remove();setTimeout(()=>URL.revokeObjectURL(u),60000);
+  a.classList.remove('dl-spin');pct(a,1);a.dataset.state='done';a.removeAttribute('aria-busy');a.setAttribute('aria-label','اتحمّل');say('الملف اتحمّل');
+  job.t=setTimeout(()=>reset(a),1700)})
+ .catch(()=>{if(jobs.get(a)!==job)return;const stopped=ac&&ac.signal.aborted;reset(a);if(stopped){say('وقّفت التحميل');return}location.href=href})});
 })();
 </script>
 <script>
@@ -1353,7 +1379,7 @@ addEventListener('popstate',()=>{if(!(history.state&&history.state.oykaView))clo
 async function open(url,title){if(cur)close();
  const el=document.createElement('div');el.className='vw';el.setAttribute('role','dialog');el.setAttribute('aria-modal','true');el.setAttribute('aria-label',title);
  const fb=`<p class="vw-msg">الملف ما اتفتحش هنا.</p><p class="vw-msg"><a class="btn" href="${esc(url)}" target="_blank" rel="noopener">افتحه في المتصفح</a></p>`;
- el.innerHTML=`<div class="vw-top"><button type="button" class="vx" aria-label="قفل">×</button><h2>${esc(title)}</h2><span class="vn"></span><button type="button" class="wa" data-wa="${esc(location.origin+url)}" data-t="${esc(title)}" aria-label="شارك على واتساب">↗</button><button type="button" class="zo" aria-label="صغّر">−</button><button type="button" class="zi" aria-label="كبّر">+</button></div><div class="vw-sc"><p class="vw-msg">بيفتح الملف…</p></div>`;
+ el.innerHTML=`<div class="vw-top"><button type="button" class="vx" aria-label="قفل">×</button><h2>${esc(title)}</h2><span class="vn"></span><button type="button" class="wa" data-wa="${esc(location.origin+url)}" data-t="${esc(title)}" aria-label="شارك على واتساب">↗</button><button type="button" class="zo" aria-label="صغّر">−</button><button type="button" class="zi" aria-label="كبّر">+</button></div><div class="vw-sc"><p class="vw-msg"><span class="mo-fl"><span class="w">بيفتح</span><span class="w">الملف</span><i aria-hidden="true">.</i><i aria-hidden="true">.</i><i aria-hidden="true">.</i></span></p></div>`;
  const slow=setTimeout(()=>{const m=el.querySelector('.vw-sc .vw-msg');if(m&&cur&&cur.el===el&&!el.querySelector('.vw-pg'))m.insertAdjacentHTML('afterend',`<p class="vw-msg"><a class="btn" href="${esc(url)}" target="_blank" rel="noopener">بياخد وقت؟ افتحه في المتصفح</a></p>`)},15000);
  el.addEventListener('contextmenu',e=>e.preventDefault());
  document.body.appendChild(el);document.body.style.overflow='hidden';
@@ -2686,7 +2712,7 @@ const tick=()=>{if(reading&&reading.on){reading.ms+=Date.now()-reading.on;readin
 function flushRead(){if(!reading)return;tick();const s=Math.round(reading.ms/1000);reading.ms=0;if(s>=3)send('stay',{file:reading.file,sec:s})}
 
 /* 3 · downloads */
-document.addEventListener('click',e=>{const a=e.target.closest&&e.target.closest('a.btn.dl');if(!a)return;
+document.addEventListener('click',e=>{const a=e.target.closest&&e.target.closest('a.btn.dl');if(!a||(a.dataset.state&&a.dataset.state!=='idle'))return;
  const sec=a.closest('section')&&a.closest('section').querySelector('.sh h2');
  send('download',{file:(a.getAttribute('href')||'').split('?')[0],section:txt(sec)})},true);
 
@@ -2726,6 +2752,131 @@ window.oykaOpenFiles=function(files){
  return true};
 document.addEventListener('click',e=>{const a=e.target.closest&&e.target.closest('#ann a');if(!a||!window.__annFiles||!window.__annFiles.length)return;
  if(window.oykaOpenFiles(window.__annFiles))e.preventDefault()},true);
+})();
+</script>
+<style id="moments">
+/* Dec 19 · six small moments from UI Moments (github.com/guanmo-ai/ui-moments, MIT, © 2026 guanmo-ai), in the site's own colours:
+ * ink switch = dark mode · bloom = «خلصته» · copy = «انسخ الكود» · star burst = «احفظ» · download ring = «تحميل» · floating words = loading lines.
+ * Everything moves only under prefers-reduced-motion: no-preference; the states still change without it. */
+:root{--mo-spring:cubic-bezier(.3,1.45,.5,1);--mo-ease:cubic-bezier(.16,1,.3,1);--mo-bur:#7a1f35;--mo-gold:#b8892b}
+.mo-sr{position:absolute!important;width:1px;height:1px;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0;padding:0}
+
+/* 1 · Ink Switch: the dark-mode button, burgundy ink spreads across the track */
+.strip .thm.ink{--a:20px;--b:44px;--t:24px;position:relative;display:block!important;width:64px!important;height:40px!important;border-radius:20px!important;padding:0!important;border:0!important;background:var(--hm-paper-2)!important;box-shadow:inset 0 0 0 1.5px var(--hm-edge)!important;overflow:hidden;isolation:isolate;view-transition-name:mo-thm}
+[dir=rtl] .strip .thm.ink{--a:44px;--b:20px;--t:-24px}
+.thm.ink .ink-fill{position:absolute;inset:0;z-index:0;background:var(--mo-bur);clip-path:circle(0px at var(--a) 50%)}
+html.dark .thm.ink .ink-fill{clip-path:circle(80px at var(--b) 50%)}
+.thm.ink .ink-splash i{position:absolute;z-index:1;top:50%;left:var(--a);width:5px;height:5px;margin:-2.5px;border-radius:50%;background:var(--mo-bur);opacity:0;pointer-events:none}
+.thm.ink .ink-knob{position:absolute;z-index:2;top:4px;inset-inline-start:4px;width:32px;height:32px;border-radius:50%;background:#fff;color:var(--mo-bur);display:grid;place-items:center;box-shadow:0 1px 2px rgba(0,0,0,.16),0 3px 8px rgba(0,0,0,.10)}
+html.dark .thm.ink .ink-knob{translate:var(--t) 0;background:#fdf6ec}
+.thm.ink .ink-knob svg{width:17px!important;height:17px!important}
+html.dark .thm.ink:hover .ink-knob,.thm.ink:hover .ink-knob{box-shadow:0 1px 2px rgba(0,0,0,.16),0 3px 8px rgba(0,0,0,.10),0 0 0 4px rgba(122,31,53,.10)}
+::view-transition-group(mo-thm),::view-transition-new(mo-thm){animation:none}
+::view-transition-old(mo-thm){display:none}
+
+/* 2 · Bloom: «علّم إنك خلصته» grows a small flower, six petals open in turn, gold heart */
+.dn{gap:8px}
+.dn .bl{position:relative;flex:none;width:22px;height:22px;font-style:normal}
+.dn .bl i{position:absolute;top:50%;left:50%;width:7px;height:10px;margin:-10px 0 0 -3.5px;border-radius:50% 50% 50% 50%/62% 62% 38% 38%;background:currentColor;transform-origin:50% 100%;transform:rotate(var(--r)) scale(.35,.3);opacity:.45}
+.dn .bl i:nth-child(1){--r:0deg;--n:0}.dn .bl i:nth-child(2){--r:60deg;--n:1}.dn .bl i:nth-child(3){--r:120deg;--n:2}
+.dn .bl i:nth-child(4){--r:180deg;--n:3}.dn .bl i:nth-child(5){--r:240deg;--n:4}.dn .bl i:nth-child(6){--r:300deg;--n:5}
+.dn .bl::after{content:"";position:absolute;inset:7px;border-radius:50%;background:currentColor;opacity:.35}
+.dn[aria-pressed=true] .bl i{transform:rotate(var(--r)) scale(1);opacity:1}
+.dn[aria-pressed=true] .bl::after{background:var(--mo-gold);opacity:1;scale:.85}
+
+/* 3 · Copy Button: the copy icon becomes a check and the words roll to «اتنسخ» */
+.pf .rv.cpy{gap:8px}
+.cpy .cpi{display:grid;flex:none;width:18px;height:18px}
+.cpy .cpi svg{grid-area:1/1;width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.cpy .cpi .ck{stroke:#f3d58a;stroke-width:2.2;stroke-dasharray:16;stroke-dashoffset:16}
+.cpy[data-done] .cpi .cl{scale:.4;opacity:0}
+.cpy[data-done] .cpi .ck{stroke-dashoffset:0}
+.cpy .swp{display:grid;overflow:hidden;line-height:1.5}
+.cpy .swp>span{grid-area:1/1}
+.cpy .swp>span:last-child{translate:0 110%;opacity:0}
+.cpy[data-done] .swp>span:first-child{translate:0 -110%;opacity:0}
+.cpy[data-done] .swp>span:last-child{translate:0 0;opacity:1}
+
+/* 4 · Star burst: «احفظ» squashes, rebounds and throws a gold ring and sparks */
+.svb{position:relative;overflow:visible}
+.svb svg{transform-origin:50% 50%}
+.mo-burst{position:absolute;width:0;height:0;pointer-events:none}
+.mo-burst i{position:absolute;left:0;top:0;width:5px;height:5px;margin:-2.5px;border-radius:50%;background:var(--mo-gold);opacity:0}
+.mo-burst i:nth-child(odd){background:var(--mo-bur);width:4px;height:4px;margin:-2px}
+.mo-burst i.rg{width:28px;height:28px;margin:-14px;background:none;border:2px solid var(--mo-gold)}
+html.dark .mo-burst i:nth-child(odd){background:#f3d58a}
+
+/* 5 · Download Ring: «تحميل» becomes a ring that fills with the real progress, then a check */
+a.btn.dl .dll{display:inline-flex;align-items:center;justify-content:center;gap:inherit;white-space:nowrap}
+a.btn.dl[data-ring]{position:relative;overflow:hidden}
+a.btn.dl[aria-busy=true]{opacity:1!important;cursor:pointer!important}
+a.btn.dl[data-state=loading],a.btn.dl[data-state=done]{width:44px!important;padding:0!important;border-radius:22px!important;justify-self:center}
+a.btn.dl.dl-back{justify-self:center}
+a.btn.dl:not([data-state=idle]) .dll{opacity:0}
+a.btn.dl .dlr,a.btn.dl .dlc{position:absolute;inset:0;margin:auto;opacity:0;pointer-events:none}
+a.btn.dl .dlr{width:30px;height:30px;rotate:-90deg}
+a.btn.dl .dlr circle{fill:none;stroke:currentColor;stroke-width:3}
+a.btn.dl .dlr .tr{opacity:.18}
+a.btn.dl .dlr .br{stroke-linecap:round;stroke-dasharray:81.7;stroke-dashoffset:81.7}
+a.btn.dl[data-state=loading] .dlr{opacity:1}
+a.btn.dl .dlc{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:18;stroke-dashoffset:18}
+a.btn.dl[data-state=done]{background:var(--mo-bur)!important;color:#fdf6ec!important;box-shadow:none!important}
+a.btn.dl[data-state=done] .dlc{opacity:1;stroke-dashoffset:0}
+
+/* 6 · Floating words: «بيحمّل…» and friends, each word and dot rises in turn (whole words, so the Arabic letters stay joined) */
+.mo-fl{display:inline-flex;align-items:baseline;gap:.3em}
+.mo-fl .w,.mo-fl i{display:inline-block;font-style:normal}
+.mo-fl i{margin-inline-start:-.24em}
+.mo-fl .w+i{margin-inline-start:-.2em}
+
+@media (prefers-reduced-motion:no-preference){
+  .thm.ink .ink-knob{transition:translate .52s var(--mo-spring)}
+  .dn.mo-go .bl i{transition:transform .55s var(--mo-spring) calc(var(--n)*35ms),opacity .3s}
+  .dn.mo-go .bl::after{transition:scale .45s var(--mo-spring),background-color .3s,opacity .3s}
+  .cpy .cpi svg{transition:scale .35s var(--mo-spring),opacity .2s}
+  .cpy .cpi .ck{transition:stroke-dashoffset .35s var(--mo-ease) .1s}
+  .cpy .swp>span{transition:translate .4s var(--mo-spring),opacity .25s}
+  html:not(#mo-x) a.btn.dl[data-ring]{transition:transform .42s var(--am-spring,var(--mo-ease)),width .45s var(--mo-spring),border-radius .3s,background-color .3s,color .3s!important}
+  a.btn.dl .dll{transition:opacity .2s}
+  a.btn.dl .dlr{transition:opacity .25s .15s}
+  a.btn.dl .dlr .br{transition:stroke-dashoffset .2s linear}
+  a.btn.dl .dlc{transition:opacity .2s,stroke-dashoffset .35s var(--mo-ease) .1s}
+  a.btn.dl.dl-spin .dlr{animation:mo-turn .9s linear infinite}
+  .mo-fl .w,.mo-fl i{animation:mo-rise 1.8s cubic-bezier(.3,.7,.3,1) infinite}
+  .mo-fl>:nth-child(2){animation-delay:.13s}.mo-fl>:nth-child(3){animation-delay:.26s}
+  .mo-fl>:nth-child(4){animation-delay:.39s}.mo-fl>:nth-child(5){animation-delay:.52s}
+}
+@keyframes mo-turn{to{rotate:270deg}}
+@keyframes mo-rise{0%,50%,100%{transform:translateY(0);opacity:.55}20%{transform:translateY(-.22em);opacity:1}32%{transform:translateY(.04em);opacity:.85}}
+</style>
+<script>
+/* Dec 19 · UI Moments (MIT): the ink switch on dark mode and the star burst on «احفظ». Styles in <style id="moments">. */
+(function(){
+const RM=matchMedia('(prefers-reduced-motion: reduce)'),go=()=>!RM.matches&&!!document.body.animate;
+/* ink switch: runs on the click that really flips the theme (the soft cross-fade re-sends it), so it plays once */
+const t=document.getElementById('thm');
+if(t&&t.classList.contains('ink')){const fill=t.querySelector('.ink-fill'),knob=t.querySelector('.ink-knob'),drops=[...t.querySelectorAll('.ink-splash i')];let mv=[];
+ const stop=()=>{mv.forEach(m=>m.cancel());mv=[]};RM.addEventListener&&RM.addEventListener('change',stop);
+ t.addEventListener('click',()=>{stop();if(!go())return;
+  const on=document.documentElement.classList.contains('dark'),cs=getComputedStyle(t),A=cs.getPropertyValue('--a').trim()||'20px',B=cs.getPropertyValue('--b').trim()||'44px',s=cs.direction==='rtl'?-1:1;
+  mv.push(knob.animate([{scale:'1 1'},{scale:'1.3 .84',offset:.32},{scale:'.94 1.06',offset:.68},{scale:'1 1'}],{duration:520,easing:'cubic-bezier(.3,.7,.4,1)'}));
+  if(on){mv.push(fill.animate([{clipPath:`circle(0px at ${A} 50%)`},{clipPath:`circle(14px at ${A} 50%)`,offset:.18},{clipPath:`circle(80px at ${A} 50%)`}],{duration:640,easing:'cubic-bezier(.2,.75,.25,1)'}));
+   drops.forEach((d,i)=>{const g=(-60+i*60)*Math.PI/180,x=s*Math.cos(g)*(22+i*4),y=Math.sin(g)*13;
+    mv.push(d.animate([{opacity:1,transform:'translate(0,0) scale(1)'},{opacity:1,transform:`translate(${x}px,${y}px) scale(.9)`,offset:.55},{opacity:0,transform:`translate(${x*1.25}px,${y*1.25}px) scale(0)`}],{duration:460,delay:40+i*30,easing:'cubic-bezier(.2,.8,.3,1)'}))})}
+  else mv.push(fill.animate([{clipPath:`circle(80px at ${B} 50%)`},{clipPath:`circle(18px at ${B} 50%)`,offset:.7},{clipPath:`circle(0px at ${B} 50%)`}],{duration:460,easing:'cubic-bezier(.5,0,.3,1)'}))})}
+/* star burst: after the save handler has flipped the star */
+document.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest('.svb[data-sk]');if(!b||!go())return;
+ const on=b.getAttribute('aria-pressed')==='true',star=b.querySelector('svg');if(!star)return;
+ star.animate(on?[{transform:'scale(1)'},{transform:'scale(.7)'},{transform:'scale(1.28)'},{transform:'scale(.95)'},{transform:'scale(1)'}]:[{transform:'scale(1)'},{transform:'scale(.82)'},{transform:'scale(1)'}],{duration:on?520:240,easing:'ease-out'});
+ if(!on)return;
+ const br=b.getBoundingClientRect(),sr=star.getBoundingClientRect(),z=document.createElement('span');
+ z.className='mo-burst';z.setAttribute('aria-hidden','true');z.style.left=(sr.left-br.left-b.clientLeft+sr.width/2)+'px';z.style.top=(sr.top-br.top-b.clientTop+sr.height/2)+'px';
+ z.innerHTML='<i class="rg"></i>'+'<i></i>'.repeat(8);b.appendChild(z);
+ const [rg,...sp]=z.children;
+ rg.animate([{transform:'scale(.4)',opacity:.9},{transform:'scale(1.55)',opacity:0}],{duration:520,easing:'cubic-bezier(.2,.7,.3,1)'});
+ sp.forEach((p,i)=>{const g=i/sp.length*Math.PI*2+.2,d=i%2?20:25;
+  p.animate([{transform:'translate(0,0) scale(1)',opacity:1},{transform:`translate(${Math.cos(g)*d}px,${Math.sin(g)*d}px) scale(.2)`,opacity:0}],{duration:560,delay:60,easing:'cubic-bezier(.15,.75,.3,1)'})});
+ setTimeout(()=>z.remove(),700)});
 })();
 </script>
 </body>
