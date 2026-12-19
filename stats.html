@@ -643,6 +643,37 @@ body{background:var(--bg)}
 .row.old{opacity:.72}
 .row.old .tt b{font-weight:600}
 .row.old .num{font-weight:700;color:var(--mute)}
+/* Dec 19 · activity: live feed, one visitor's timeline */
+.row.tap{cursor:pointer;border-radius:8px}
+.row.tap:hover{background:color-mix(in srgb,var(--bur) 5%,transparent)}
+.row.tap .num:after{content:"‹";margin-inline-start:6px;color:var(--mute);font-weight:700}
+.feed{list-style:none;margin:0;padding:0}
+.feed li{display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid var(--cline);font:600 13px/1.55 var(--bf);color:var(--ink)}
+.feed li:last-child{border-bottom:0}
+.feed .ic{flex:none;width:28px;height:28px;border-radius:50%;display:grid;place-items:center;background:color-mix(in srgb,var(--bur) 9%,transparent);color:var(--bur);font:800 12px/1 var(--bf)}
+.feed .ic.dl{background:color-mix(in srgb,var(--olive) 14%,transparent);color:var(--olive)}
+.feed .ic.vw{background:color-mix(in srgb,var(--navy) 10%,transparent);color:var(--navy)}
+.feed .tx{flex:1;min-width:0;overflow-wrap:anywhere}
+.feed .tx b{font-weight:800;color:var(--navy)}
+.feed .tx bdi{font-weight:700;color:var(--burt)}
+.feed time{flex:none;font:600 11.5px var(--bf);color:var(--mute);white-space:nowrap;margin-top:2px}
+.feed .who{cursor:pointer;text-decoration:underline;text-decoration-color:var(--cline);text-underline-offset:3px}
+.day{margin:14px 0 2px;font:800 12.5px var(--bf);color:var(--mute)}
+.day:first-child{margin-top:0}
+.rng{display:flex;gap:6px;margin:0 0 12px;flex-wrap:wrap}
+.rng button{min-height:40px;padding:0 16px;border-radius:999px;border:1px solid var(--cline);background:var(--card);color:var(--ink);font:700 13px var(--bf);cursor:pointer}
+.rng button[aria-pressed="true"]{background:var(--bur);border-color:var(--bur);color:#fdf6ec}
+.rng small{align-self:center;font:600 11.5px var(--bf);color:var(--mute);margin-inline-start:auto}
+.ps-back{position:fixed;inset:0;background:rgba(20,10,14,.45);z-index:50;display:flex;align-items:flex-end;justify-content:center}
+.ps{background:var(--bg);width:100%;max-width:640px;max-height:88vh;overflow:auto;border-radius:18px 18px 0 0;padding:16px 16px 28px;position:relative}
+.ps h2{margin:0 40px 2px 0;font:800 18px/1.4 var(--bf);color:var(--burt)}
+.ps .sm{margin:0 0 12px;font:600 12.5px/1.6 var(--bf);color:var(--mute)}
+.ps .x{position:absolute;top:10px;left:12px;width:40px;height:40px;border-radius:50%;border:1px solid var(--cline);background:var(--card);font:700 22px/1 var(--bf);color:var(--mute);cursor:pointer}
+.ps .kp{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:0 0 12px}
+.ps .kp div{background:var(--card);border:1px solid var(--cline);border-radius:12px;padding:8px 6px;text-align:center}
+.ps .kp b{display:block;font:800 16px/1.2 var(--bf);color:var(--burt)}
+.ps .kp small{font:600 11px var(--bf);color:var(--mute)}
+@media (min-width:700px){.ps-back{align-items:center}.ps{border-radius:18px}}
 </style>
 </head>
 <body>
@@ -717,6 +748,30 @@ const SAMPLE={ok:true,generated:"2026-12-17T13:20:00Z",likes:{available:true},
  written:{attempts:198,students:74,avg:52,finished:87,finishedShare:44},
  oldVisits:{available:true,total:74,list:[{name:'Hamdi Mahmoud',time:'2026-12-15T15:25:36Z'},{name:'amr khaled',time:'2026-12-15T16:00:20Z'},{name:'ميرو',time:'2026-12-15T16:14:52Z'},{name:'Hassan Dahi',time:'2026-12-15T17:02:36Z'},{name:'Mohamed Taha Mohamed Tawfiek',time:'2026-12-15T17:26:33Z'},{name:'Mennatullah',time:'2026-12-15T17:49:34Z'},{name:'بسمله',time:'2026-12-15T18:26:43Z'},{name:'Mariem Ahmed',time:'2026-12-15T21:17:24Z'},{name:'amor',time:'2026-12-16T06:55:04Z'},{name:'Jana Khaled',time:'2026-12-16T16:18:14Z'}]},
  timeline:[{day:'2026-12-04',opens:38},{day:'2026-12-05',opens:44},{day:'2026-12-06',opens:51},{day:'2026-12-07',opens:39},{day:'2026-12-08',opens:62},{day:'2026-12-09',opens:71},{day:'2026-12-10',opens:58},{day:'2026-12-11',opens:66},{day:'2026-12-12',opens:74},{day:'2026-12-13',opens:69},{day:'2026-12-14',opens:88},{day:'2026-12-15',opens:96},{day:'2026-12-16',opens:84},{day:'2026-12-17',opens:92}]};
+SAMPLE.visitsTotal={sec:412800,visits:1630,avg:253};
+SAMPLE.reading=[{file:'/files/Obesity_oyka.pdf',sec:96500,people:58,avg:1664},{file:'/files/Hypertension_oyka.pdf',sec:71200,people:44,avg:1618},{file:'/files/Physiology_of_Respiration_oyka.pdf',sec:52900,people:39,avg:1356},{file:'/files/Heart_Failure_oyka.pdf',sec:31800,people:27,avg:1178}];
+SAMPLE.downloads={total:214,list:[{file:'/files/Obesity_oyka.pdf',section:'Pt internal',n:41},{file:'/files/Hypertension_oyka.pdf',section:'Pt internal',n:33},{file:'/files/Heart_Failure_oyka.pdf',section:'Pt cardio',n:21}]};
+SAMPLE.students.forEach((x,i)=>{x.id='demo'+i;x.secs=[5400,4100,2600,1900,1200,800,500,300,140,60][i]||0;x.read=Math.round(x.secs*.6);x.dls=[9,6,3,4,1,2,0,1,0,0][i]||0});
+SAMPLE.recent=[
+ {at:'2026-12-17T13:19:20Z',k:'view',id:'demo0',dev4:'9c31',name:'منة أحمد',screen:'Pt internal › Lectures › Mcq'},
+ {at:'2026-12-17T13:18:02Z',k:'stay',id:'demo1',dev4:'77aa',name:'محمود سيد',file:'/files/Hypertension_oyka.pdf',sec:1140},
+ {at:'2026-12-17T13:15:40Z',k:'download',id:'demo3',dev4:'5be2',name:'سارة إبراهيم',file:'/files/Obesity_oyka.pdf',section:'Pt internal'},
+ {at:'2026-12-17T13:12:11Z',k:'open',id:'demo0',dev4:'9c31',name:'منة أحمد',file:'/files/Obesity_oyka.pdf',section:'Pt internal'},
+ {at:'2026-12-17T13:05:00Z',k:'quiz',id:'demo4',dev4:'0d18',name:'يوسف علي',file:'/files/Heart_Failure_oyka.pdf',total:30,right:24},
+ {at:'2026-12-17T12:58:43Z',k:'visit',id:'demo2',dev4:'a41f',name:'',sec:960},
+ {at:'2026-12-17T12:50:10Z',k:'view',id:'demo5',dev4:'e3c7',name:'نورهان مصطفى',screen:'شاشة: ادمج ملفات PDF'}];
+const SAMPLE_PERSON=[
+ {at:'2026-12-17T13:19:20Z',k:'view',screen:'Pt internal › Lectures › Mcq'},
+ {at:'2026-12-17T13:18:50Z',k:'stay',file:'/files/Obesity_oyka.pdf',sec:1260},
+ {at:'2026-12-17T13:18:40Z',k:'depth',file:'/files/Obesity_oyka.pdf',pct:75},
+ {at:'2026-12-17T12:57:40Z',k:'download',file:'/files/Obesity_oyka.pdf',section:'Pt internal'},
+ {at:'2026-12-17T12:57:30Z',k:'open',file:'/files/Obesity_oyka.pdf',section:'Pt internal'},
+ {at:'2026-12-17T12:57:01Z',k:'view',screen:'Pt internal › Lectures › explain'},
+ {at:'2026-12-17T12:56:40Z',k:'view',screen:'Pt internal › Lectures'},
+ {at:'2026-12-17T12:56:30Z',k:'view',screen:'الرئيسية'},
+ {at:'2026-12-16T20:40:00Z',k:'visit',sec:1500},
+ {at:'2026-12-16T20:38:10Z',k:'quiz',file:'/files/Hypertension_oyka.pdf',total:30,right:26},
+ {at:'2026-12-16T20:15:00Z',k:'open',file:'/files/Hypertension_oyka.pdf',section:'Pt internal'}];
 const EMPTY={ok:true,oldVisits:{available:true,total:0,list:[]},likes:{available:true},likers:{available:true,total:0,people:0,list:[]},students:[],totals:{opens:0,students:0,files:0,depthAvg:0},top:[],sections:[],funnel:[{pct:25,students:0,share:0},{pct:50,students:0,share:0},{pct:75,students:0,share:0},{pct:100,students:0,share:0}],
  quiz:{attempts:0,students:0,avg:0,finished:0,finishedShare:0},written:{attempts:0,students:0,avg:0,finished:0,finishedShare:0},
  timeline:Array.from({length:14},(_,i)=>({day:'',opens:0}))};
@@ -726,6 +781,44 @@ function shortTime(t){
  const p=n=>String(n).padStart(2,'0');
  return p(d.getDate())+'/'+p(d.getMonth()+1)+' · '+p(d.getHours())+':'+p(d.getMinutes());
 }
+function dur(s){s=Math.round(+s||0);if(s<60)return num(s)+' ثانية';const m=Math.round(s/60);if(m<60)return num(m)+' دقيقة';const h=Math.floor(m/60),r=m%60;return num(h)+' ساعة'+(r?' و'+num(r)+' دقيقة':'')}
+function ago(t){const d=new Date(t),s=(Date.now()-d)/1000;if(!(s>=0))return shortTime(t);if(s<60)return 'دلوقتي';if(s<3600)return 'من '+num(Math.round(s/60))+' د';if(s<86400)return 'من '+num(Math.round(s/3600))+' س';return shortTime(t)}
+const KIC={open:['ف',''],stay:['⏱',''],depth:['%',''],download:['↓','dl'],view:['›','vw'],visit:['◷','vw'],quiz:['✓',''],written:['✎','']};
+function what(e){const f='<bdi>'+esc(name(e.file))+'</bdi>';
+ switch(e.k){case'open':return 'فتح '+f+(e.section?' <small>('+esc(e.section)+')</small>':'');
+  case'stay':return 'قعد '+dur(e.sec)+' في '+f;
+  case'depth':return 'وصل لـ '+num(e.pct)+'% من '+f;
+  case'download':return 'نزّل '+f;
+  case'view':return 'راح لـ '+esc(e.screen||'');
+  case'visit':return 'قعد على الموقع '+dur(e.sec);
+  case'quiz':return 'حل MCQ في '+f+' ('+num(e.right)+' من '+num(e.total)+')';
+  case'written':return 'خلص كروت Written في '+f+' ('+num(e.right)+' من '+num(e.total)+')';}
+ return esc(e.k)}
+function feedLi(e,withName){const k=KIC[e.k]||['•',''];const who=withName?'<b class="who" data-id="'+esc(e.id||'')+'" data-nm="'+esc(e.name||'')+'">'+(e.name?esc(e.name):'بدون اسم ('+esc(e.dev4||'')+')')+'</b> ':'';
+ return '<li><span class="ic '+k[1]+'">'+k[0]+'</span><span class="tx">'+who+what(e)+'</span><time>'+(withName?ago(e.at):(new Date(e.at).toTimeString().slice(0,5)))+'</time></li>'}
+let TOKEN='',RANGE='all';
+function sinceOf(r,base){const d=base?new Date(base):new Date();if(r==='today'){d.setHours(0,0,0,0);return d}if(r==='week'){d.setHours(0,0,0,0);d.setDate(d.getDate()-6);return d}return null}
+function addRange(){const v=$('view');if(!v||v.querySelector('.rng'))return;const b=document.createElement('div');b.className='rng';b.setAttribute('role','group');b.setAttribute('aria-label','الفترة');
+ b.innerHTML=[['today','النهارده'],['week','آخر 7 أيام'],['all','من الأول']].map(([k,t])=>'<button type="button" data-r="'+k+'" aria-pressed="'+(RANGE===k)+'">'+t+'</button>').join('');
+ v.prepend(b);b.onclick=e=>{const x=e.target.closest('[data-r]');if(!x||x.dataset.r===RANGE)return;RANGE=x.dataset.r;
+  if(demo==='data'){const s=sinceOf(RANGE,SAMPLE.generated),f=a=>!s||new Date(a)>=s;const D=Object.assign({},SAMPLE,{recent:SAMPLE.recent.filter(e=>f(e.at)),students:SAMPLE.students.filter(x=>f(x.last))});render(D);addRange();return}
+  load(TOKEN)}}
+function openPerson(id,nm,row){
+ const back=document.createElement('div');back.className='ps-back';
+ back.innerHTML='<div class="ps" role="dialog" aria-modal="true" aria-label="نشاط '+esc(nm||'زائر')+'"><button class="x" type="button" aria-label="قفل">×</button><h2>'+(nm?esc(nm):'بدون اسم')+'</h2><p class="sm">كل حاجة عملها على الموقع، الأحدث فوق.</p><div class="pb"><p class="sm">بجيب النشاط…</p></div></div>';
+ document.body.appendChild(back);document.body.style.overflow='hidden';
+ const close=()=>{back.remove();document.body.style.overflow=''};back.addEventListener('click',e=>{if(e.target===back||e.target.closest('.x'))close()});
+ const box=back.querySelector('.pb');
+ const paint=evs=>{const st=row||{};
+  let h='<div class="kp"><div><b>'+dur(st.secs||0)+'</b><small>على الموقع</small></div><div><b>'+num(st.opens||0)+'</b><small>ملف فتحه</small></div><div><b>'+dur(st.read||0)+'</b><small>قراية</small></div><div><b>'+num(st.dls||0)+'</b><small>تحميل</small></div></div>';
+  if(!evs.length){box.innerHTML=h+'<p class="sm">لسه مفيش نشاط متسجل للجهاز ده.</p>';return}
+  let day='',lis='';evs.forEach(e=>{const d=new Date(e.at).toLocaleDateString('ar-EG',{weekday:'long',day:'numeric',month:'long'});if(d!==day){if(lis)h+='<ul class="feed">'+lis+'</ul>';lis='';h+='<p class="day">'+esc(d)+'</p>';day=d}lis+=feedLi(e,false)});
+  box.innerHTML=h+'<ul class="feed">'+lis+'</ul>'};
+ if(demo==='data'){paint(SAMPLE_PERSON);return}
+ call({t:'person',token:TOKEN,who:id,device:dev()}).then(j=>{if(!back.isConnected)return;
+  if(j&&j.ok)paint(j.events||[]);
+  else box.innerHTML='<p class="sm">'+(j&&j.error==='unknown action'?'محتاج تحدّث سكربت الإحصائيات للنسخة 1.5.0 عشان النشاط يظهر.':j&&j.error==='login'?'الجلسة خلصت، اطلع وادخل تاني.':'مش عارف أجيب النشاط دلوقتي.')+'</p>'})
+ .catch(()=>{if(back.isConnected)box.innerHTML='<p class="sm">مفيش نت، جرّب تاني.</p>'})}
 function name(f){const s=String(f||'').split('/').pop().replace(/_oyka\.pdf$/,'').replace(/_/g,' ');return s||'ملف'}
 function bar(p,cls){return '<span class="sbar'+(cls||'')+'"><i style="width:'+Math.max(0,Math.min(100,Math.round(p)))+'%"></i></span>'}
 
@@ -734,7 +827,7 @@ function render(d){
  if(!t.opens){
   $('view').innerHTML='<div class="empty"><svg viewBox="0 0 24 24"><path d="M4 19V5m0 14h16M8 15V9m4 6V6m4 9v-4"/></svg>'+
    '<h2>لسه مفيش أرقام</h2><p>الحدث بيتسجل أول ما حد يفتح ملف من الموقع بعد ما تحط رابط السكربت في <bdi>settings.json</bdi>. افتح ملف واحد من الموقع وارجع للصفحة دي بعد شوية.</p></div>'+
-   '<p class="note" style="margin-top:12px"><b>اللي بيتسجل:</b> فتح الملفات، مراحل القراية (٢٥٪ / ٥٠٪ / ٧٥٪ / ١٠٠٪)، وخلاص امتحانات MCQ والكروت المكتوبة. مفيش أي بيانات شخصية غير الاسم اللي الطالب كتبه بنفسه.</p>';
+   '<p class="note" style="margin-top:12px"><b>اللي بيتسجل:</b> فتح الملفات والوقت جوّاها، مراحل القراية (٢٥٪ / ٥٠٪ / ٧٥٪ / ١٠٠٪)، التحميل، الشاشات اللي الزائر بيدخلها، مدة الزيارة، وخلاص امتحانات MCQ والكروت المكتوبة. مفيش أي بيانات شخصية غير الاسم اللي الطالب كتبه بنفسه.</p>';
   return;
  }
  const mx=Math.max(1,...(d.top||[]).map(x=>x.opens));
@@ -748,7 +841,8 @@ function render(d){
  const strows=st.map(x=>{
   const nm=x.name?esc(x.name):'بدون اسم <small style="opacity:.7">(جهاز '+esc(x.dev4||'')+')</small>';
   const reg=x.first?('اتسجل: '+shortTime(x.first)):'';
-  return '<div class="row"><span class="tt"><b>'+nm+'</b><small>'+esc(reg)+' · '+times(+x.opens||0)+'</small></span>'+bar((+x.opens||0)/stmx*100)+'<b class="num">'+num(x.opens)+'</b></div>';
+  const more=x.id!==undefined?[x.last?'آخر مرة '+ago(x.last):'',x.secs?'قعد '+dur(x.secs):'',x.dls?'نزّل '+num(x.dls):''].filter(Boolean).join(' · '):'';
+  return '<div class="row'+(x.id?' tap" role="button" tabindex="0" data-id="'+esc(x.id)+'" data-i="'+st.indexOf(x):'')+'"><span class="tt"><b>'+nm+'</b><small>'+esc(more||(reg+' · '+times(+x.opens||0)))+'</small></span>'+bar((+x.opens||0)/stmx*100)+'<b class="num">'+num(x.opens)+'</b></div>';
  }).join('');
  /* 1b · the visits from the Google Form, before the new script started: name + time only, no opens */
  const ov=d.oldVisits||{};
@@ -760,13 +854,24 @@ function render(d){
  const studentsPanel='<section class="pnl"><h2>الطلبة اللي سجلو<small>'+num(st.length)+' طالب</small></h2>'+
   (st.length?strows:'<p class="note" style="margin:0">مفيش طلبة متسجلين لسه.</p>')+
   oldBlock+
-  '<p class="note" style="margin:12px 0 0">اتسجل = أول مرة اتفتح فيها ملف من الجهاز ده. الاسم هو اللي الطالب كتبه بنفسه، واللي مكتبش اسم بيظهر "بدون اسم" مع آخر ٤ حروف من الجهاز.</p></section>';
+  (st.some(x=>x.id)?'<p class="note" style="margin:12px 0 0">دوس على أي اسم تشوف كل اللي عمله: الشاشات اللي دخلها، الملفات وقعد فيها قد إيه، والتحميل.</p>':'')+'<p class="note" style="margin:12px 0 0">اتسجل = أول مرة اتفتح فيها ملف من الجهاز ده. الاسم هو اللي الطالب كتبه بنفسه، واللي مكتبش اسم بيظهر "بدون اسم" مع آخر ٤ حروف من الجهاز.</p></section>';
 
  /* 2 · two plain numbers */
  const numbersPanel='<div class="two">'+
   '<section class="pnl"><h2>عدد الملفات اللي اتفتحت</h2><div class="done" style="grid-template-columns:1fr"><div><b>'+num(t.files)+'</b><small>ملف مختلف اتفتح</small></div></div></section>'+
   '<section class="pnl"><h2>عدد الطلبة المختلفين</h2><div class="done" style="grid-template-columns:1fr"><div><b>'+num(t.students)+'</b><small>طالب بجهاز مختلف</small></div></div></section>'+
   '</div>';
+
+ /* 0 · the latest activity from everyone */
+ const rc=Array.isArray(d.recent)?d.recent:null;
+ const feedPanel=rc?('<section class="pnl"><h2>آخر نشاط<small>دوس على الاسم تشوف كل اللي عمله</small></h2>'+(rc.length?'<ul class="feed">'+rc.slice(0,40).map(e=>feedLi(e,true)).join('')+'</ul>':'<p class="note" style="margin:0">مفيش نشاط لسه.</p>')+'</section>')
+  :'<section class="pnl"><h2>آخر نشاط</h2><p class="note" style="margin:0">حدّث سكربت الإحصائيات للنسخة 1.5.0 عشان يظهر هنا مين فتح إيه وقعد قد إيه ونزّل إيه.</p></section>';
+ const vt=d.visitsTotal||null;
+ const visitPanel=vt?('<section class="pnl"><h2>الزيارات</h2><div class="done"><div><b>'+num(vt.visits)+'</b><small>زيارة</small></div><div><b>'+dur(vt.avg)+'</b><small>متوسط الزيارة</small></div><div><b>'+dur(vt.sec)+'</b><small>الوقت كله</small></div></div></section>'):'';
+ const rd=Array.isArray(d.reading)?d.reading:null,rmx=Math.max(1,...(rd||[]).map(x=>x.sec));
+ const readPanel=rd?('<section class="pnl"><h2>الملفات اللي بيقعدوا فيها أكتر<small>الوقت كله · متوسط الطالب</small></h2>'+(rd.length?rd.map(x=>'<div class="row"><span class="tt"><b>'+esc(name(x.file))+'</b><small>'+num(x.people)+' طالب · متوسط '+dur(x.avg)+'</small></span>'+bar(x.sec/rmx*100,' ol')+'<b class="num">'+dur(x.sec).replace(' دقيقة','د').replace(' ثانية','ث')+'</b></div>').join(''):'<p class="note" style="margin:0">مفيش قراية متسجلة لسه.</p>')+'</section>'):'';
+ const dw=d.downloads&&Array.isArray(d.downloads.list)?d.downloads:null,dmx=Math.max(1,...(dw?dw.list:[]).map(x=>x.n));
+ const dlPanel=dw?('<section class="pnl"><h2>أكتر الملفات اللي اتحملت<small>'+num(dw.total)+' تحميل</small></h2>'+(dw.list.length?dw.list.map(x=>'<div class="row"><span class="tt"><b>'+esc(name(x.file))+'</b><small>'+esc(x.section||'')+'</small></span>'+bar(x.n/dmx*100)+'<b class="num">'+num(x.n)+'</b></div>').join(''):'<p class="note" style="margin:0">محدش نزّل ملف لسه.</p>')+'</section>'):'';
 
  /* 3 · the files that get opened most */
  const topPanel='<section class="pnl"><h2>أكتر الملفات اللي بتتفتح<small>عدد الفتحات</small></h2>'+(rows||'<p class="note" style="margin:0">مفيش فتحات لسه.</p>')+'</section>';
@@ -797,8 +902,12 @@ function render(d){
   '</section>';
 
  $('view').innerHTML=
-  studentsPanel+numbersPanel+topPanel+examPanel+likersPanel+
+  feedPanel+studentsPanel+numbersPanel+visitPanel+topPanel+readPanel+dlPanel+examPanel+likersPanel+
   '<div class="foot"><span>آخر تحديث: '+esc(String(d.generated||'').replace('T',' ').slice(0,16))+'</span><button type="button" id="out">اطلع من اللوحة</button></div>';
+ const stList=st;
+ $('view').onclick=e=>{const w=e.target.closest('.who');if(w&&w.dataset.id){const r=stList.find(x=>x.id===w.dataset.id);openPerson(w.dataset.id,w.dataset.nm,r);return}
+   const r=e.target.closest('.row.tap');if(r){const x=stList[+r.dataset.i];openPerson(r.dataset.id,x&&x.name,x)}};
+  $('view').onkeydown=e=>{if((e.key==='Enter'||e.key===' ')&&e.target.closest('.row.tap')){e.preventDefault();e.target.click()}};
  const out=$('out');if(out)out.onclick=()=>{try{localStorage.removeItem(LS)}catch(e){}location.search='';location.reload()};
 }
 
@@ -807,7 +916,7 @@ function load(token){
  const ctl=(typeof AbortController!=='undefined')?new AbortController():null;
  const to=ctl?setTimeout(()=>{try{ctl.abort()}catch(e){}},15000):null;
  const stop=()=>{if(to)clearTimeout(to);$('boot').hidden=true};
- return call({t:'stats',token:token,device:dev()},ctl?ctl.signal:undefined).then(j=>{
+ const sn=sinceOf(RANGE);return call({t:'stats',token:token,device:dev(),since:sn?sn.toISOString():''},ctl?ctl.signal:undefined).then(j=>{
   stop();
   if(!j||!j.ok){
    const e=(j&&j.error)||'';
@@ -815,7 +924,7 @@ function load(token){
    else gate('السكربت رد بحاجة مش متوقعة، جرّب تحديث الصفحة.');
    return;
   }
-  $('gate').hidden=true;$('view').hidden=false;render(j);
+  TOKEN=token;$('gate').hidden=true;$('view').hidden=false;render(j);addRange();
  }).catch(()=>{
   stop();
   /* the link and the token stay: a bad connection is not a wrong password */
@@ -854,7 +963,7 @@ $('go').onclick=()=>{
 };
 $('pass').addEventListener('keydown',e=>{if(e.key==='Enter')$('go').click()});
 
-if(demo==='data'){trial('الأرقام تحت متأليفة للعرض بس.');$('boot').hidden=true;$('gate').hidden=true;$('view').hidden=false;render(SAMPLE)}
+if(demo==='data'){trial('الأرقام تحت متأليفة للعرض بس.');$('boot').hidden=true;$('gate').hidden=true;$('view').hidden=false;render(SAMPLE);addRange()}
 else if(demo==='empty'){trial('الحالة دي هي اللي هتشوفها قبل أول حدث.');$('boot').hidden=true;$('gate').hidden=true;$('view').hidden=false;render(EMPTY)}
 else{
  const start=()=>{let t='';try{t=localStorage.getItem(LS)||''}catch(e){}

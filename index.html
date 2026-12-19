@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="ar" dir="rtl">
+<html lang="ar" dir="rtl" class="kdim">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -557,7 +557,7 @@ try{if(localStorage.getItem('oyka_theme')==='dark')document.documentElement.clas
 </script>
 <script>
 /* if this copy of the page is older than the published one, fetch the new one once */
-(function(V){try{fetch('/version.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{if(!j||!j.v||j.v===V)return;const k='oyka_rl_'+j.v;if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1');fetch(location.pathname,{cache:'reload'}).then(()=>location.reload(),()=>{})}).catch(()=>{})}catch(e){}})('202612191000');
+(function(V){try{fetch('/version.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{if(!j||!j.v||j.v===V)return;const k='oyka_rl_'+j.v;if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1');fetch(location.pathname,{cache:'reload'}).then(()=>location.reload(),()=>{})}).catch(()=>{})}catch(e){}})('202612191100');
 </script>
 <style>
 /* بنك الغلطات وامتحان شامل: كروت زي الخمسة اللي فوق، وزرار ابدأ ظاهر على الكارت دايماً */
@@ -649,6 +649,7 @@ html.navfwd #home:not([hidden]),html.navfwd #list section[data-si]:not([hidden])
  <span class="tagf" id="tagf"></span>
  <p id="footer"></p>
  <button type="button" class="instl" id="instl" hidden></button>
+ <div class="ownst"><a href="/stats.html" aria-label="إحصائيات" title="إحصائيات"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></a></div>
  <a class="devby" href="https://wa.me/201026637019" target="_blank" rel="noopener" aria-label="من تطوير Amr Khaled Atef، كلمه على واتساب">من تطوير <bdi>Amr Khaled Atef</bdi><span class="wa"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.47-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.6-.92-2.2-.24-.58-.49-.5-.67-.5h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35M12.05 21.5h-.01a9.4 9.4 0 0 1-4.8-1.32l-.34-.2-3.56.93.95-3.47-.22-.36a9.4 9.4 0 0 1-1.44-5.01c0-5.2 4.23-9.43 9.43-9.43a9.4 9.4 0 0 1 6.67 2.76 9.4 9.4 0 0 1 2.76 6.67c0 5.2-4.24 9.43-9.44 9.43m8.03-17.46A11.3 11.3 0 0 0 12.05.72C5.79.72.7 5.81.7 12.07c0 2 .52 3.95 1.52 5.67L.6 23.62l6.02-1.58a11.3 11.3 0 0 0 5.43 1.38h.01c6.26 0 11.35-5.09 11.35-11.35 0-3.03-1.18-5.88-3.33-8.03"/></svg></span></a>
  <small>Artwork: game-icons.net (CC BY 3.0)</small>
 </footer>
@@ -667,7 +668,7 @@ const AX={'Unbounded':'wght@500;700;800','Montserrat':'wght@500;700;800','Poppin
  'Cairo':'wght@400;600;700;800','Tajawal':'wght@400;500;700;800','Almarai':'wght@400;700;800','IBM Plex Sans Arabic':'wght@400;600;700','Noto Kufi Arabic':'wght@400;600;700;800','Readex Pro':'wght@400;600;700','El Messiri':'wght@400;600;700','Amiri':'wght@400;700','Changa':'wght@400;600;700;800'};
 let S,L,ft='all',fp='',fk='all';
 const SICO={"heart-beats":"M366.688 30.027c-1.01-.01-2.022-.01-3.034.004h.002c-41.495.563-83.634 22.155-110.844 69.282-41.912-117.77-236.49-76.29-232 64.5.64 20.068 5.132 38.987 12.454 56.917h76.45l21.22-74.126 26.375 90.134 18.46-64.312 17.238 48.303H328.1l21.222-74.126 26.375 90.13 18.46-64.308 17.238 48.303h72.517c7.097-18.183 10.927-37.136 10.307-56.917-2.61-83.04-63.874-133.082-127.533-133.786zM131.125 211.34l-7.842 27.39h-81.58c54.51 103.006 197.737 172.59 216.172 241.395 16.782-62.62 165.07-139.482 217.855-241.396h-77.023l-2.69-7.542-20.154 70.208-26.353-90.054-7.84 27.387H180.32l-2.69-7.54-20.15 70.206-26.355-90.056z","heart-organ":"M289.188 22.72c-6.5.162-12.792 2.26-17.594 7.124-.483.488-.916.983-1.344 1.5l-.188-.188c-17.848 22.67-35.71 51.21-45.718 83.094-11.197 35.67-12.8 74.75 5.687 114.78l-16.968 7.845c-14.305-30.974-17.807-61.916-14.53-90.97-8.475 4.99-16.412 11.178-23.688 18.314-22.368-29.2-49.978-56.593-76.5-76-1.404-1.4-2.996-2.655-4.813-3.69-3.378-1.922-6.98-2.86-10.624-3.03-.38-.018-.745-.032-1.125-.03-.38 0-.774.016-1.155.03-5.33.203-10.67 1.93-15.438 4.563-8.72 4.816-16.545 12.77-22.5 22.937-5.954 10.168-9.036 20.86-8.906 30.78.132 9.922 3.896 20.06 12.907 25.19.368.208.753.375 1.126.56l-.126.25c27.298 16.83 63.364 39.376 86.626 67.626-6.582 22.99-7.837 46.735-2.625 67.406 15.303 60.707 62.425 115.8 113.03 150.657 25.304 17.427 51.403 29.785 74.22 35.5 22.816 5.713 41.874 4.546 53.906-2.658 27.152-16.25 45.328-45.636 56.312-80.53-6.824 4.01-14.074 7.32-21.625 9.874-35.777 12.102-78.105 8.732-113.624-10.062-35.52-18.794-64.105-53.724-70.53-103.22l18.53-2.405c5.673 43.69 29.907 72.772 60.75 89.092 30.844 16.32 68.41 19.18 98.875 8.875 30.465-10.304 53.67-32.64 59.033-68.906 4.434-29.985-3.865-70.527-33.844-121.374-19.14 2.18-38.67 6.368-56.626 11.563l-5.188-17.94c12.73-3.682 26.192-6.87 39.875-9.28 2.63.22 5.328.024 8.033-.72 1.02-.28 1.996-.63 2.937-1.03.032-.005.062-.027.094-.03-.005-.008.004-.025 0-.032 8.222-3.55 13.437-11.472 15.906-20.032 2.76-9.57 2.698-20.724-.28-32.125-2.98-11.4-8.362-21.14-15.47-28.06-5.33-5.193-12.214-9.005-19.53-9.44-2.236-.13-4.497.065-6.783.626l-.093-.406c-16.036 5.84-33.733 13.757-51 24.125-8.947 11.378-15.964 22.483-20.5 33.375-7.047 16.92-8.512 33.12-2.438 51.438l-17.72 5.906c-7.46-22.5-5.505-44.333 2.908-64.53 7.425-17.828 19.73-34.594 34.656-51.376l-.156-.157c.622-.507 1.232-1.036 1.812-1.624 7.286-7.377 8.24-18.11 5.844-27.78-2.395-9.67-8.032-19.274-16.313-27.657l-.062-.032c-8.27-8.358-17.777-14.095-27.375-16.532-2.404-.61-4.868-.992-7.344-1.125-.464-.024-.942-.055-1.406-.06-.435-.007-.88-.012-1.313 0zm.656 18.624c.36 0 .755 0 1.156.03 1.07.084 2.28.308 3.656.657 5.51 1.4 12.564 5.332 18.72 11.564 6.154 6.23 10.07 13.385 11.468 19.03 1.398 5.647.36 8.778-1 10.157-1.362 1.38-4.27 2.37-9.78.97-5.512-1.4-12.565-5.362-18.72-11.594-6.155-6.23-10.07-13.385-11.47-19.03-1.398-5.647-.36-8.747 1-10.126.895-.905 2.445-1.648 4.97-1.656zm-208.156 58.78c1.09.03 1.962.298 2.593.657 1.685.96 3.395 3.504 3.47 9.19.075 5.684-1.918 13.503-6.344 21.06-4.426 7.56-10.314 13.22-15.406 16.032-5.092 2.813-8.378 2.615-10.063 1.657-1.684-.96-3.393-3.504-3.468-9.19-.076-5.684 1.916-13.535 6.343-21.093 4.426-7.557 10.314-13.187 15.406-16 2.545-1.406 4.643-2.064 6.31-2.25.418-.046.794-.072 1.157-.062zm109.937 1.282c-13 .075-26.444 5.487-34 14.125 6.848 7.143 13.47 14.445 19.78 21.876 7.846-5.784 16.262-10.73 25.19-14.594 1.14-4.79 2.448-9.514 3.905-14.156.432-1.375.887-2.73 1.344-4.094-4.97-2.18-10.548-3.188-16.22-3.156zm203.125 15.78c.272-.02.57-.02.875 0 1.826.14 4.258 1.214 7.313 4.19 4.072 3.966 8.222 10.9 10.437 19.374 2.215 8.474 2.018 16.63.406 22.22-1.61 5.588-4.068 7.798-5.936 8.31-1.87.514-4.865-.095-8.938-4.06-4.072-3.968-8.223-10.902-10.437-19.376-2.216-8.474-2.02-16.63-.408-22.22 1.612-5.588 4.07-7.798 5.938-8.31.234-.066.478-.106.75-.126z","lungs":"M255.875 29.406A9 9 0 0 0 247 38.53v118.314l-15.188 18.97C232.602 181.416 233 186.87 233 192v11.156l23-28.75 23 28.75V192c0-5.13.398-10.583 1.188-16.188L265 156.845V38.53a9 9 0 0 0-9.125-9.124zM176 121c-4.204 0-14.86 3.97-26.688 12.063-11.828 8.094-25.28 19.814-38.125 33.468-25.688 27.31-48.756 62.726-54.343 91.19-7.464 38.02-11.432 81.626-11.532 119.342-.1 37.717 4.43 70.268 10.75 82.907.458.913 2.002 2.488 6.47 3.717 4.466 1.23 11.21 1.775 19.187 1.313 15.95-.925 36.805-5.69 57.06-13.406 20.257-7.717 40-18.395 54.126-30.438C207.033 409.113 215 396.25 215 384V192c0-13.92-4.043-33.063-11.375-47.625C196.293 129.813 186.832 121 176 121zm160 0c-10.832 0-20.293 8.813-27.625 23.375C301.043 158.937 297 178.08 297 192v192c0 12.25 7.967 25.113 22.094 37.156 14.127 12.043 33.87 22.72 54.125 30.438 20.255 7.716 41.11 12.48 57.06 13.406 7.977.462 14.722-.084 19.19-1.313 4.466-1.228 6.01-2.804 6.467-3.718 6.32-12.64 10.85-45.19 10.75-82.908-.1-37.716-4.067-81.32-11.53-119.343-5.588-28.464-28.656-63.88-54.344-91.19-12.845-13.653-26.297-25.374-38.125-33.468C350.858 124.97 340.204 121 336 121z","stethoscope":"M110.037 23.27c-1.32.075-2.665.417-4.014 1.073L79 41.943l10.5 21.58 30.525-10.405c13.04-6.344 2.762-30.57-9.988-29.847zm110.926 0c-12.75-.723-23.027 23.504-9.988 29.848L241.5 63.523l10.5-21.58-27.023-17.6c-1.35-.656-2.695-.998-4.014-1.072zM65.475 51.473L28.5 69.96v5.563c0 42.4 16.395 98.962 41.02 146.164 12.315 23.6 26.693 44.793 42.67 60.504 13.498 13.274 28.41 22.913 44.398 25.585 1.247 64.995 17.26 110.633 42.027 140.044 25.804 30.642 61.022 42.836 95.446 40.685 53.712-3.357 106.658-40.218 127.342-92.984a79.726 79.726 0 0 1-18.777-2.27c-19.496 43.688-64.946 74.494-109.686 77.29-29.577 1.85-58.36-7.957-80.555-34.314-21.268-25.256-36.55-66.5-37.793-128.483 15.92-2.713 30.77-12.33 44.22-25.552 15.975-15.71 30.353-36.903 42.667-60.503 24.625-47.202 41.02-103.764 41.02-146.164V69.96l-36.975-18.488-8.05 16.1 26.763 13.384c-1.344 37.38-16.41 89.65-38.717 132.403-11.685 22.398-25.307 42.205-39.33 55.995-14.024 13.79-28.065 21.168-40.69 21.168-12.625 0-26.666-7.378-40.69-21.168-14.023-13.79-27.645-33.597-39.33-55.997-22.308-42.753-37.374-95.02-38.718-132.402l26.763-13.383-8.05-16.1zM421.5 253.522c-34.348 0-62 27.652-62 62 0 34.35 27.652 62 62 62s62-27.65 62-62c0-34.348-27.652-62-62-62zm0 30c17.567 0 32 14.434 32 32 0 17.567-14.433 32-32 32s-32-14.433-32-32c0-17.566 14.433-32 32-32zm0 18c-7.84 0-14 6.162-14 14 0 7.84 6.16 14 14 14s14-6.16 14-14c0-7.838-6.16-14-14-14z","virus":"M122.156 19.47l-5.22 1.405L47.5 39.47l-5.22 1.405-1.374 5.22L22.28 115.53l-1.405 5.22 3.813 3.813 95.468 95.468 3.813 3.814 5.218-1.375 50.093-13.44c.49 8.758 4.812 17.78 12.814 25.782L341.25 383.97l-87.063-8.25-21.625-2.064 13.375 17.094 25.782 33-35.22 14.938-6.875 2.937 1.344 7.344 8.03 44.75h18.97L250.655 453l32.97-13.97 42.718 54.69h23.687l-48.592-62.25 63.937-27.095c12.634 5.195 26.962 1.96 36.156-6.313 6.05-5.442 10.338-13.19 10.72-22.03.342-7.924-2.687-16.32-8.938-23.594l31.375-84.844 60.97 5.25v-18.75l-66.47-5.72-7.093-.624-2.47 6.688-24.374 65.875-13.813-95.5 114.22-25v-19.157l-126.688 27.75-8.5 1.844 1.25 8.625 15.53 107.344-138.28-138.283c-7.515-7.513-16.656-11.092-25.5-11.406-1.065-.036-2.137-.023-3.19.032l13.564-48.78 1.406-5.22-3.813-3.812-95.468-95.47-3.814-3.81zm-5.562 20.874l87.812 87.812-15.28 57.094c-.834.765-1.626 1.58-2.376 2.438L129.562 203 41.75 115.187l15.78-59.062 59.064-15.78zm96 154.562c4.167.076 8.752 1.847 13.156 6.25l2.188 2.22L207.5 223.81l-2.188-2.218c-5.85-5.85-7.38-10.615-7.406-14.125-.01-1.27.17-2.456.53-3.564l.19-.062-.032-.344c.67-1.787 1.814-3.368 3.406-4.75 2.682-2.33 6.427-3.92 10.594-3.844zm28.562 21.656l16.22 16.22-20.47 20.437L220.72 237l20.436-20.438zM270.594 246l16.187 16.188-20.436 20.437-16.22-16.188L270.595 246zM300 275.406l16.53 16.53-20.436 20.44-16.563-16.532L300 275.406zm29.75 29.75l16.188 16.22-20.438 20.437-16.188-16.22 20.438-20.437zm29.438 29.406l14.093 14.125-20.436 20.47-14.125-14.126 20.467-20.467zm27.312 27.344l1.28 1.28c4.884 4.885 5.923 8.774 5.783 12.033-.14 3.258-1.72 6.407-4.532 8.936-5.62 5.06-14.173 7.013-21.686-.5l-1.28-1.28 20.436-20.47zm-112.47 34.47l50.94 4.812-35.44 15.03-15.5-19.843z","run":"M372.97 24.938c-8.67.168-17.816 3.644-26.69 10.28-12.618 9.44-24.074 25.203-30.5 44.844-6.424 19.642-6.48 39.12-1.874 54.157 4.608 15.036 13.375 25.225 24.97 29 11.593 3.772 24.724.72 37.343-8.72 12.618-9.44 24.074-25.234 30.5-44.875 6.424-19.642 6.512-39.12 1.905-54.156-4.607-15.038-13.404-25.196-25-28.97-2.9-.944-5.88-1.465-8.938-1.563-.573-.018-1.14-.01-1.718 0zm-155.69 69.78c-21.696.024-43.394 2.203-65.093 7.094-24.91 29.824-43.848 60.255-52.875 98.47l37.376 17.812c8.273-30.735 21.485-53.817 43.375-77 22.706-7.844 45.418-6.237 68.125 1.5-74.24 65.137-51.17 120.676-80.344 226.47-42.653 17.867-85.098 20.53-123.25-.002L23 415.625c59.418 27.09 125.736 29.818 190.844 0 20.368-43.443 27.214-88.603 25-132.906C295.31 354.663 323.11 398.2 338.78 498.56h57.94c-3.12-14.706-6.21-28.394-9.345-41.218-22.522-92.133-47.263-139.63-100.22-198.406 9.695-36.13 22.143-59.665 52.44-74.282 11.167 19.767 29.982 36.682 51.092 48.906l97.375 1.563.47-41.03L402 191.968c-8.05-5.556-14.925-11.73-20.75-18.314-14.886 9.08-32.024 12.563-48.156 7.313-18.422-5.997-31.143-21.962-37.063-41.282-3.482-11.37-4.742-24.05-3.686-37.25-25.017-4.884-50.047-7.746-75.063-7.72z","world":"M253.47 17.406C123.76 17.406 18.437 122.76 18.437 252.47c0 129.707 105.324 235.06 235.03 235.06 129.707 0 235.063-105.353 235.063-235.06 0-129.71-105.355-235.064-235.06-235.064zM367.874 68.75c61.246 38.19 101.97 106.14 101.97 183.72 0 17.143-1.993 33.823-5.75 49.81l-34.25-18.06 22 54.874c-9.454 21.647-22.362 41.432-38 58.687l-43.158-30.936-64.625 47.72-61.656 6.967-13.906-41.78-49.72 26.844-68.093-18.938 9.157 36.594c-28.41-21.793-51.23-50.466-66-83.563L81.25 304.47l32.25 17.124 59.22-9.875 2.843-40.908-37.344-1.718 4.905-17.844 30.78-25.313-25.093-15.625 67.22-38.593-45.345-29.657-66.625 40.187-49.437-15.28c13.812-32.14 35.21-60.22 61.906-82.064l-3.75 44.375 43.376-34.124 72 22.22-22.5-27.407L233 75.562l26.813 28.468 71 9.845-3.5-34.47 41.468 12.657-.905-23.312zm1.156 120.03L278 199.47l28.906 43.218 3.156 64.468L339.25 321l11.438-28.375 62.656 48.656L395.78 294l6.408-48.344-43.75-22.72 10.593-34.155zM221 192.438l-31.594 21.188 36.47 14.78 16.686-14.78L221 192.437zm22.188 144.688l18.687 52.594 19.78-42.564-38.467-10.03z","first-aid-kit":"M256 73c-62.875 0-91.913 11.948-105.273 26.979-11.632 13.086-13.324 30.848-13.59 51.021h30.437c1.634-13.963 7.309-26.44 19.438-34.518C201.703 106.7 223.253 103 256 103c32.753 0 54.311 3.739 68.996 13.54 12.115 8.084 17.788 20.546 19.426 34.46h30.441c-.266-20.173-1.958-37.935-13.59-51.021C347.913 84.948 318.875 73 256 73zm-135 94v16h62v-16h-62zm208 0v16h62v-16h-62zM81.47 201c-13.866 0-28.232 6.837-38.97 17.412C31.762 228.988 25 243 25 256v192c0 14.5 3.485 23.754 9.37 29.633C40.253 483.51 49.53 487 64.063 487h384.387c14.253 0 23.382-3.463 29.219-9.342C483.507 471.78 487 462.5 487 448V256c0-13-6.777-27.05-17.363-37.637C459.05 207.777 445 201 432 201H81.47zM224 256h64v64h64v64h-64v64h-64v-64h-64v-64h64v-64z","conversation":"M211.313 21.094c-51.776 0-98.754 12.252-133.5 32.718C43.066 74.28 19.874 103.78 19.874 137.69c0 33.54 22.692 62.81 56.813 83.25L48.156 327.094l96.97-79.844c20.65 4.58 42.924 7.063 66.186 7.063 51.776 0 98.786-12.252 133.532-32.72 34.746-20.466 57.937-49.997 57.937-83.905s-23.19-63.41-57.936-83.875c-34.746-20.467-81.756-32.72-133.53-32.72zm0 18.687c48.8 0 92.866 11.77 124.03 30.126 31.165 18.357 48.75 42.447 48.75 67.78 0 25.338-17.585 49.457-48.75 67.814-31.164 18.357-75.23 30.125-124.03 30.125S118.445 223.857 87.28 205.5c-31.163-18.357-48.718-42.476-48.718-67.813 0-25.336 17.555-49.424 48.72-67.78C118.445 51.55 162.51 39.78 211.31 39.78zM96.53 89.938v18.688h93.126V89.937H96.53zm111.814 0v18.688h28.094V89.937h-28.094zm46.78 0v18.688h71.97V89.937h-71.97zM96.532 129.844v18.72h29.657v-18.72H96.53zm48.345 0v18.72h65.938v-18.72h-65.938zm84.656 0v18.72h38.095v-18.72H229.53zm56.782 0v18.72h40.782v-18.72h-40.78zM96.532 166.78v18.69h70.874v-18.69H96.53zm89.562 0v18.69h57.03v-18.69h-57.03zm75.72 0l-.002 18.69h65.282v-18.69h-65.28zm92.342 90.25c-74.88 0-135.594 41.762-135.594 93.283 0 51.52 60.716 93.28 135.594 93.28 18.23 0 35.623-2.48 51.5-6.968l68.53 51.156-24.873-71.03c24.947-16.918 40.437-40.432 40.437-66.438 0-51.518-60.714-93.28-135.594-93.28zm-70.344 42.345h32.907v18.688H283.81v-18.688zm51.594 0h90.344v18.688h-90.344v-18.688zm-78.97 41.75h78.314v18.688h-78.313v-18.688zm97.002 0h20.968v18.688h-20.97l.002-18.688zm39.656 0h51v18.688h-51v-18.688zm-109.28 39h79.06v18.688h-79.062v-18.688zm97.748 0h44.188v18.688h-44.188v-18.688z","sands-of-time":"M115.063 21.97v9.343c0 101.953 38.158 189.648 96.343 222.093v6.094c-58.186 32.445-96.344 120.14-96.344 222.094v9.344H401.81v-9.344c0-102.552-38.804-190.274-97.53-222.188V253.5c58.722-31.917 97.53-119.64 97.53-222.188V21.97H115.06zM134 40.655h248.875c-2.477 96.445-42.742 175.523-91.938 198.906l-5.343 2.532V270.844l5.344 2.53c49.193 23.383 89.456 102.438 91.937 198.876H134c2.456-95.898 42.125-175.078 90.875-198.938l5.25-2.562v-28.594l-5.25-2.562c-48.748-23.86-88.42-103.04-90.875-198.938zm213.656 86.125c-57.607 27.81-124.526 27.84-177.562 4.095C184.748 181.78 213.91 218.012 248.22 224c-1.54 2.047-2.47 4.585-2.47 7.344 0 6.76 5.488 12.25 12.25 12.25s12.25-5.49 12.25-12.25c0-2.72-.907-5.218-2.406-7.25 35.426-5.88 65.488-44.07 79.812-97.313zM258 258.626c-6.762 0-12.25 5.488-12.25 12.25s5.488 12.25 12.25 12.25 12.25-5.488 12.25-12.25-5.488-12.25-12.25-12.25zm0 39.28c-6.762 0-12.25 5.49-12.25 12.25 0 6.763 5.488 12.25 12.25 12.25s12.25-5.487 12.25-12.25c0-6.76-5.488-12.25-12.25-12.25zm0 39.533c-6.762 0-12.25 5.488-12.25 12.25 0 6.76 5.488 12.25 12.25 12.25s12.25-5.49 12.25-12.25c0-6.762-5.488-12.25-12.25-12.25zm.125 39.906c-23.21.28-46.19 25.77-75.813 75.656h153c-30.523-51.003-53.977-75.936-77.187-75.656z"};
-const SMAP=[[/pt.*cardio/i,'heart-beats','#7a1f35','#ec9ab0'],[/cardio/i,'heart-organ','#b3412e','#f0a08f'],[/pt.*intern/i,'lungs','#1b2a4a','#9fb4e0'],[/intern/i,'stethoscope','#1f6f78','#7fd0d8'],[/patho/i,'virus','#5b3a8c','#c2a8ee'],[/kines/i,'run','#5b6b32','#b5c97a'],[/public/i,'world','#2f7a3e','#8fd6a0'],[/first/i,'first-aid-kit','#c0392b','#f2a29b'],[/communic/i,'conversation','#9a6f1c','#e6c06a']];
+const SMAP=[[/pt.*cardio/i,'heart-beats','#7a1f35','#7a1f35'],[/cardio/i,'heart-organ','#7a1f35','#7a1f35'],[/pt.*intern/i,'lungs','#7a1f35','#7a1f35'],[/intern/i,'stethoscope','#7a1f35','#7a1f35'],[/patho/i,'virus','#7a1f35','#7a1f35'],[/kines/i,'run','#7a1f35','#7a1f35'],[/public/i,'world','#7a1f35','#7a1f35'],[/first/i,'first-aid-kit','#7a1f35','#7a1f35'],[/communic/i,'conversation','#7a1f35','#7a1f35']];
 const sico=k=>`<svg viewBox="0 0 512 512" aria-hidden="true"><path fill="currentColor" d="${SICO[k]}"/></svg>`;
 function smeta(name,i){const n=String(name||'');return SMAP.find(m=>m[0].test(n))||SMAP[i%SMAP.length]}
 const PARTS=[['lectures','Lectures'],['sections','Sections'],['important','Important points']];
@@ -692,7 +693,7 @@ function design(d={}){
 function announce(a,secs){const el=$('ann');a=a||{};let bd=String(a.bold||'').trim(),tx=String(a.text||'').trim(),u=String(a.link||'').trim(),bt=String(a.link_text||'').trim();
  if(!(a.show===true&&tx)){/* nothing written by hand: tell about the newest files instead */
   bd='';tx='';u='';bt='';
-  if(a.auto!==false){const days=Number(a.days)>0?Number(a.days):7,now=Date.now(),hit=[];
+  window.__annFiles=null;if(a.auto!==false){const days=Number(a.days)>0?Number(a.days):7,now=Date.now(),hit=[];
    (secs||[]).forEach((s,i)=>(s.files||[]).forEach(f=>{if(!f||!safe(f.file))return;const m=/^(\d{4})-(\d{2})-(\d{2})/.exec(String(f.added||''));if(!m)return;
     const t0=Date.UTC(+m[1],+m[2]-1,+m[3]);if(now-t0>days*864e5||t0-now>864e5)return;hit.push({f,i,s:s.name,day:m[0],p:PL[f.part]?f.part:'lectures'})}));
    if(hit.length){const top=hit.reduce((x,y)=>y.day>x.day?y:x).day,g=hit.filter(h=>h.day===top),h0=g[0];
@@ -700,7 +701,7 @@ function announce(a,secs){const el=$('ann');a=a||{};let bd=String(a.bold||'').tr
     const place=where.length===1?(parts.length===1?({lectures:'محاضرات ',sections:'سكاشن '}[h0.p]||''):'')+where[0]:where.slice(0,-1).join('، ')+' و'+where[where.length-1];
     const n=g.length;bd='جديد:';
     tx=n===1?'نزل '+(h0.f.title_en||h0.f.title_ar||'ملف جديد')+' في '+place:'نزل '+(n===2?'ملفين جداد':n<=10?n+' ملفات جديدة':n+' ملف جديد')+' في '+place;
-    u='/#s'+(h0.i+1)+h0.p[0];bt='شوفهم';if(n===1)bt='شوفه'}}}
+    u='/#s'+(h0.i+1)+h0.p[0];bt='شوفهم';if(n===1)bt='شوفه';window.__annFiles=g.map(h=>h.f.file)}}}
  if(!tx){el.hidden=true;return}
  const key=bd+'|'+tx+'|'+u;let gone=null;try{gone=localStorage.getItem('oyka_ann_x')}catch(e){}
  if(gone===key){el.hidden=true;return}
@@ -967,7 +968,7 @@ let PING=null;const ping=()=>PING||call({action:'ping',t:Date.now()}).then(j=>{i
 const pdfReady=()=>PDFOK?Promise.resolve(true):ping().then(j=>PDFOK=!!(j&&j.pdf));
 window.oykaApi={sync:()=>ping().then(j=>!!(j&&j.sync)),get:call,push:data=>fetch(API,{method:'POST',body:JSON.stringify({action:'push',data,device:dev})}).then(r=>r.json())};
 function paintTools(){const t=document.getElementById('tools');if(!t)return;t.hidden=!document.getElementById('home')||/^#s\d/.test(location.hash);
- if(!t.hidden&&!t.innerHTML){t.innerHTML=`<h3>أدوات</h3><button type="button" class="p2c"><span class="ii">${PPI}<span class="ar">←</span>${PDI}</span><span class="tx"><b>حوّل الباور بوينت لـ PDF</b><small>ارفع الملف ونزّله PDF جاهز</small></span><span class="go">افتح</span></button>`;t.querySelector('.p2c').onclick=openPdf}}
+ if(!t.hidden&&!t.innerHTML){t.innerHTML=`<h3>أدوات</h3><button type="button" class="p2c"><span class="ii">${PPI}<span class="ar">←</span>${PDI}</span><span class="tx"><b>حوّل الباور بوينت لـ PDF</b><small>ارفع الملف ونزّله PDF جاهز</small></span><span class="go">افتح</span></button><button type="button" class="p2c mg"><span class="ii"><span class="fdoc pd">PDF</span><span class="ar">+</span><span class="fdoc pd">PDF</span></span><span class="tx"><b>ادمج ملفات PDF</b><small>كذا ملف يبقوا ملف واحد</small></span><span class="go">افتح</span></button>`;t.querySelector('.p2c').onclick=openPdf;t.querySelector('.p2c.mg').onclick=()=>{if(window.oykaMerge)window.oykaMerge()}}}
 window.oykaTools=paintTools;paintTools();
 function openPdf(){
  const [d]=sheet(`<div class="nm p2s" role="dialog" aria-modal="true" aria-label="حوّل الباور بوينت لـ PDF"><button class="x" type="button" aria-label="قفل">×</button><h2>حوّل الباور بوينت لـ PDF</h2><p class="sub">ارفع ملف الباور بوينت ونزّله PDF جاهز للمذاكرة والطباعة.</p><div class="p2xb"><p class="sub">بيحمّل…</p></div><p class="p2xn">الملف بيتحذف على طول بعد التحويل.</p><input type="file" accept=".ppt,.pptx,application/vnd.openxmlformats-officedocument.presentationml.presentation,application/vnd.ms-powerpoint" hidden></div>`);
@@ -1184,7 +1185,7 @@ function openProfile(){const nm=me(),secs=window.oykaSecs||[],T={};
  document.querySelectorAll('.card').forEach(c=>{const b=c.querySelector('.dn'),h=c.querySelector('h3');if(b&&!T[b.dataset.f])T[b.dataset.f]=h?h.textContent.trim():b.dataset.f});
  let all=0,dn=0,rows='',soon=0;
  secs.forEach((s,i)=>{const fs=[...new Set([...document.querySelectorAll(`section[data-si="${i}"] .dn`)].map(b=>b.dataset.f))];if(!fs.length){soon++;return}
-  const k=fs.filter(f=>done.has(f)).length;all+=fs.length;dn+=k;const m=window.oykaMeta?window.oykaMeta(s.name,i):[0,'heart-beats','#7a1f35','#ec9ab0'];
+  const k=fs.filter(f=>done.has(f)).length;all+=fs.length;dn+=k;const m=window.oykaMeta?window.oykaMeta(s.name,i):[0,'heart-beats','#7a1f35','#7a1f35'];
   rows+=`<div class="sb" style="--sc:${m[2]};--scd:${m[3]};--scb:${m[2]}14"><span class="ic">${window.oykaIco?window.oykaIco(m[1]):''}</span><span class="t"><b>${esc(s.name)}<span>${k} من ${fs.length} ${fs.length>10||fs.length<3?'ملف':'ملفات'}</span></b><span class="pbr"><i style="width:${Math.round(k*100/fs.length)}%"></i></span></span></div>`});
  const sc=Object.keys(QI).filter(f=>QI[f].mcq).map(f=>{const l=frac(ls.get(bestKey(f))),b=frac(ls.get(BBK(f)))||l;return l?{f,l,b}:null}).filter(Boolean).sort((x,y)=>y.b[0]/y.b[1]-x.b[0]/x.b[1]);
  const tests=Object.keys(QI).filter(f=>QI[f].mcq).length,top=sc[0],[sn,sb]=window.oykaStk?window.oykaStk():[0,0];
@@ -1747,7 +1748,7 @@ function openNotif(){let tab='f';
   d.querySelector('.ntt').onclick=e=>{const bt=e.target.closest('[data-nt]');if(!bt||bt.dataset.nt===tab)return;tab=bt.dataset.nt;draw()};
   body.onclick=e=>{const r=e.target.closest('.ntr');if(!r)return;const g=x.G[+r.dataset.i];
    if(g.t==='n'){if(/^[/#]/.test(g.u)){close();open=null;paint();location.href=g.u}return}
-   close();open=null;goSec(g.sec,g.part);paint()}})}
+   close();open=null;if(!(g.fl&&window.oykaOpenFiles&&window.oykaOpenFiles(g.fl)))goSec(g.sec,g.part);paint()}})}
 const strip=h=>{const t=document.createElement('div');t.innerHTML=h;return t.textContent};
 function openSaved(){let flt='all';
  const [d,close]=sheet(`<div class="nm qs" role="dialog" aria-modal="true" aria-label="الأسئلة المحفوظة"><button class="x" type="button" aria-label="قفل">×</button><h2>الأسئلة المحفوظة</h2><p class="sub"></p><div class="body"></div></div>`);
@@ -2502,6 +2503,218 @@ document.addEventListener('click',function(e){
 },true);
 
 window.oykaMotion={spring:spring,project:project};
+})();
+</script>
+<style id="dec19">
+/* Dec 19 · every subject in the brand colours: burgundy icon, gold ring */
+.tile .n.ic,.pf .sb .ic{box-shadow:0 0 0 2px #b8892b!important}
+html.dark .tile .n.ic,html.dark .pf .sb .ic{background:#7a1f35!important;color:#fdf6ec!important}
+html.dark .pf .sb .t b{color:var(--hm-ink)!important}
+html.dark #home .tile{border-inline-start-color:#7a1f35!important}
+/* Dec 19 · dark mode keeps the real burgundy, never pink: burgundy for fills, warm white for words that used to be pink */
+html.dark{--bur:#7a1f35!important;--bur2:#9b2f4a!important;--burt:#f5ecdd;--hm-accent:#7a1f35;--hm-accent-ink:#fdf6ec;--hm-focus:#9b2f4a}
+html.dark .intro .hi .hn,html.dark .intro .hi .hn a.pfb,html.dark .bnav button[aria-current="page"],html.dark .ib>b,html.dark .es h3,html.dark .lk,html.dark .btn.dl,html.dark .tsg h3,html.dark .pf .g b,html.dark .pf .rv.al,html.dark #list .back,html.dark .op>i,html.dark .pgt b,html.dark .cbt.al{color:#fdf6ec!important}
+html.dark .intro .hi .hn a.pfb,html.dark #list .back,html.dark .pf .rv.al,html.dark .cbt.al,html.dark .ntr.nu,html.dark .stk .wk i.now::before{border-color:#9b2f4a!important}
+html.dark .btn.dl{box-shadow:inset 0 0 0 1.5px #9b2f4a!important}
+html.dark .op>i{box-shadow:0 0 0 1.5px #9b2f4a!important}
+html.dark .hang.l span,html.dark .motif .fal{background:#7a1f35!important;color:#fdf6ec!important}
+/* Dec 19 · merge PDFs */
+.m2s .p2xb{text-align:start}
+.m2l{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
+.m2l li{display:flex;align-items:center;gap:10px;background:var(--hm-paper);border:1px solid var(--hm-rule);border-radius:12px;padding:8px 10px}
+.m2n{flex:none;width:20px;text-align:center;font:700 .8125rem var(--hm-body);color:var(--hm-ink-2)}
+.m2l .fdoc{flex:none;width:28px!important;height:34px!important;font-size:9px!important;padding-bottom:5px}
+.m2t{flex:1;min-width:0}
+.m2t b{display:block;font:700 .875rem/1.35 var(--hm-body);color:var(--hm-ink);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;unicode-bidi:plaintext}
+.m2t span{font:400 .75rem/1.4 var(--hm-body);color:var(--hm-ink-2)}
+.m2b{flex:none;display:flex;gap:4px}
+.m2b button{width:40px;height:40px;border-radius:50%;border:1px solid var(--hm-rule);background:var(--hm-paper-2);color:var(--hm-ink);font:700 17px/1 var(--hm-body);cursor:pointer;padding:0}
+.m2b button:disabled{opacity:.3;cursor:default}
+.m2b .rm{color:var(--noc)}
+.m2c{margin:12px 0 0;text-align:center;font:600 .8125rem var(--hm-body);color:var(--hm-ink-2)}
+.cbt:disabled{opacity:.55;cursor:default}
+#tools .p2c+.p2c{margin-top:10px}
+.m2p{display:inline-block;margin-top:4px;min-height:32px;padding:0 12px;border-radius:999px;border:1px solid var(--hm-rule);background:var(--hm-paper-2);color:var(--hm-ink);font:700 .75rem var(--hm-body);cursor:pointer}
+.m2h{margin:0 0 10px;font:600 .8125rem/1.6 var(--hm-body);color:var(--hm-ink-2);text-align:center}.m2h b{display:block;color:var(--hm-ink);font-size:.875rem;unicode-bidi:plaintext;overflow-wrap:anywhere}
+.m2g{display:grid;grid-template-columns:repeat(auto-fill,minmax(84px,1fr));gap:10px;max-height:52vh;overflow:auto;padding:2px}
+.m2pg{position:relative;aspect-ratio:3/4;border-radius:10px;border:1.5px solid var(--hm-rule);background:#fff;padding:0;overflow:hidden;cursor:pointer}
+.m2pg canvas{width:100%;height:100%;object-fit:contain;display:block;opacity:0;transition:opacity .2s}.m2pg canvas.ok{opacity:1}
+.m2pg i{position:absolute;bottom:4px;inset-inline-start:4px;min-width:22px;height:22px;border-radius:99px;background:rgba(20,10,14,.72);color:#fff;font:700 11px/22px var(--hm-body);font-style:normal;padding:0 6px}
+.m2pg.off{border-color:#b3261e}.m2pg.off canvas{opacity:.25!important}
+.m2pg.off::after{content:"×";position:absolute;inset:0;display:grid;place-items:center;font:700 44px/1 var(--hm-body);color:#b3261e}
+/* Dec 19 · a faint stats icon above the footer credit, for the site owner */
+.ownst{display:flex;justify-content:center;margin:10px 0 2px}
+.ownst a{display:grid;place-items:center;width:32px;height:32px;border-radius:50%;color:currentColor;opacity:.16;transition:opacity .2s}
+.ownst a:hover,.ownst a:focus-visible{opacity:.6}
+.ownst svg{width:16px;height:16px}
+/* Dec 19 · inside a subject: every card's top strip in one burgundy, «ابدأ» in burgundy */
+#list .pt{border-top-color:#7a1f35!important;transition:border-top-color .15s ease,transform var(--hm-dur) var(--hm-ease)}
+html.kdim #list .pt{border-top-color:var(--hm-rule)!important}
+html.kdim #list .pt:hover,html.kdim #list .pt:active,html.kdim #list .pt:focus-visible{border-top-color:#7a1f35!important}
+#list .pt.xc .go{background:#7a1f35!important;color:#fdf6ec!important}
+/* Dec 19 · a new-file notice marks the files it opened */
+#list .card.nwf{box-shadow:0 0 0 2px #b8892b!important;transition:box-shadow .3s}
+/* Dec 19 · the site title sits in the middle, with a short gold line under it */
+.intro h1{text-align:center;margin-inline:auto!important;max-width:16ch}
+.intro h1::after{content:"";display:block;width:56px;height:3px;border-radius:3px;background:#b8892b;margin:12px auto 2px}
+</style>
+<script>
+/* Merge PDFs: everything happens on the visitor's own device with pdf-lib, nothing is uploaded */
+(function(){
+const MAX=150*1024*1024;
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const mb=n=>(n/1048576).toFixed(1);
+const PDI='<span class="fdoc pd">PDF</span>';
+const UPI='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 16V4M7 9l5-5 5 5M5 20h14"/></svg>';
+const DNI='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 4v12M7 11l5 5 5-5M5 20h14"/></svg>';
+const CKI='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M7.5 12.5l3 3 6-6"/></svg>';
+const EXI='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 7v6M12 16.5v.5"/></svg>';
+let LIB=null,PJ=null;const PJS='/pdfjs/legacy/';
+const pdfjs=()=>PJ||(PJ=import(PJS+'pdf.min.mjs').then(m=>{m.GlobalWorkerOptions.workerSrc=PJS+'pdf.worker.min.mjs';return m}).catch(e=>{PJ=null;throw e}));
+const lib=()=>LIB||(LIB=new Promise((ok,no)=>{if(window.PDFLib)return ok(window.PDFLib);const s=document.createElement('script');s.src='pdflib/pdf-lib.min.js?v=1.17.1';s.async=true;
+ s.onload=()=>window.PDFLib?ok(window.PDFLib):no(new Error('pdf-lib'));s.onerror=()=>{LIB=null;no(new Error('load'))};document.head.appendChild(s)}));
+function sheet(html){const d=document.createElement('div');d.className='nm-back';d.innerHTML=html;document.body.appendChild(d);document.body.style.overflow='hidden';
+ const close=()=>{d.remove();if(!document.querySelector('.nm-back'))document.body.style.overflow=''};
+ d.addEventListener('click',e=>{if(e.target===d||e.target.closest('.x'))close()});return d}
+window.oykaMerge=function(){
+ lib().catch(()=>{});
+ const d=sheet(`<div class="nm p2s m2s" role="dialog" aria-modal="true" aria-label="ادمج ملفات PDF"><button class="x" type="button" aria-label="قفل">×</button><h2>ادمج ملفات PDF</h2><p class="sub">اختار الملفات، رتّبها زي ما تحب، وهتنزل ملف واحد.</p><div class="p2xb"></div><input type="file" accept="application/pdf,.pdf" multiple hidden></div>`);
+ const box=d.querySelector('.p2xb'),inp=d.querySelector('input[type=file]');let list=[],url=null,busy=false;
+ const drop=()=>{if(url){URL.revokeObjectURL(url);url=null}};
+ new MutationObserver((m,o)=>{if(!d.isConnected){drop();o.disconnect()}}).observe(document.body,{childList:true});
+ const total=()=>list.reduce((a,f)=>a+f.size,0);
+ function err(msg){return `<div class="p2er">${EXI}<div>${msg}</div></div>`}
+ function empty(msg){drop();box.innerHTML=(msg?err(msg):'')+`<div class="p2xd"><div class="p2xi">${PDI}<span class="ar">+</span>${PDI}</div><p>اختار ملفين PDF أو أكتر</p><button type="button" class="cbt pk">${UPI}اختار الملفات</button><small>الدمج بيتم على موبايلك، ومفيش حاجة بتترفع.</small></div>`;
+  box.querySelector('.pk').onclick=()=>inp.click()}
+ function show(msg){drop();if(!list.length)return empty(msg);
+  box.innerHTML=(msg?err(msg):'')+`<ol class="m2l">${list.map((f,i)=>`<li><span class="m2n">${i+1}</span>${PDI}<div class="m2t"><b>${esc(f.name)}</b><span>${mb(f.size)} ميجا${f.n?' · '+(f.n-(f.skip?f.skip.size:0))+' من '+f.n+' صفحة':''}</span><button type="button" class="m2p" data-pg="${i}">${f.skip&&f.skip.size?'شلت '+f.skip.size+' · عدّل':'شيل صفحات'}</button></div><div class="m2b"><button type="button" data-up="${i}" aria-label="طلّعه فوق"${i?'':' disabled'}>↑</button><button type="button" data-dn="${i}" aria-label="نزّله تحت"${i<list.length-1?'':' disabled'}>↓</button><button type="button" data-rm="${i}" aria-label="شيله" class="rm">×</button></div></li>`).join('')}</ol>`+
+   `<p class="m2c">${list.length} ${list.length===1?'ملف':list.length===2?'ملفين':list.length<=10?'ملفات':'ملف'} · ${mb(total())} ميجا</p>`+
+   `<div class="bts"><button type="button" class="cbt go2"${list.length<2?' disabled':''}>${list.length<2?'اختار ملف كمان عشان تدمج':'ادمجهم في ملف واحد'}</button><button type="button" class="cbt al add">${UPI}زوّد ملفات</button></div>`;
+  box.querySelector('.add').onclick=()=>inp.click();
+  const g=box.querySelector('.go2');if(list.length>=2)g.onclick=run;
+  box.querySelector('.m2l').onclick=e=>{const b=e.target.closest('button');if(!b||busy)return;if(b.dataset.pg!==undefined)return pages(list[+b.dataset.pg]);const up=b.dataset.up,dn=b.dataset.dn,rm=b.dataset.rm;
+   if(up!==undefined){const i=+up;[list[i-1],list[i]]=[list[i],list[i-1]]}
+   else if(dn!==undefined){const i=+dn;[list[i+1],list[i]]=[list[i],list[i+1]]}
+   else if(rm!==undefined)list.splice(+rm,1);
+   show()}}
+ inp.onchange=()=>{const fs=[...(inp.files||[])];inp.value='';if(!fs.length)return;
+  const bad=fs.filter(f=>!/\.pdf$/i.test(f.name)&&f.type!=='application/pdf');
+  const good=fs.filter(f=>!bad.includes(f));
+  if(total()+good.reduce((a,f)=>a+f.size,0)>MAX)return show(`<b>الملفات أكبر من 150 ميجا مع بعض</b>اختار ملفات أقل أو أصغر.`);
+  list=list.concat(good);
+  show(bad.length?`<b>${bad.length===1?'ملف مش PDF':'فيه ملفات مش PDF'}</b>${esc(bad.map(f=>f.name).join('، '))} ${bad.length===1?'اتشال':'اتشالوا'} من القايمة.`:'')};
+ /* pick pages to leave out of one file: tap a page to drop it, tap again to keep it */
+ async function pages(f){if(busy)return;box.innerHTML=`<p class="m2h">بيجهّز صفحات الملف…</p>`;
+  let n=f.n,pdf=null;
+  try{const buf=await f.arrayBuffer();
+   try{const m=await pdfjs();pdf=await m.getDocument({data:buf.slice(0)}).promise;n=pdf.numPages}catch(e){pdf=null}
+   if(!n){const L=await lib();n=(await L.PDFDocument.load(buf,{ignoreEncryption:true})).getPageCount()}}
+  catch(e){return show(`<b>${esc(f.name)} مش راضي يتفتح</b>ممكن يكون بايظ أو عليه باسورد.`)}
+  if(!d.isConnected)return;f.n=n;const skip=new Set(f.skip||[]);
+  box.innerHTML=`<p class="m2h"><b>${esc(f.name)}</b>دوس على الصفحة اللي عاوز تشيلها، ودوس تاني ترجّعها.</p><div class="m2g">${Array.from({length:n},(_,k)=>`<button type="button" class="m2pg${skip.has(k)?' off':''}" data-k="${k}" aria-pressed="${skip.has(k)}" aria-label="صفحة ${k+1}"><canvas></canvas><i>${k+1}</i></button>`).join('')}</div><p class="m2c" id="m2s"></p><div class="bts"><button type="button" class="cbt m2ok">تمام</button></div>`;
+  const cnt=()=>{const el=box.querySelector('#m2s');if(el)el.textContent=skip.size?`هتشيل ${skip.size} من ${n} صفحة`:'كل الصفحات هتفضل'};cnt();
+  box.querySelector('.m2g').onclick=e=>{const b=e.target.closest('.m2pg');if(!b)return;const k=+b.dataset.k;if(skip.has(k))skip.delete(k);else if(skip.size<n-1)skip.add(k);
+   b.classList.toggle('off',skip.has(k));b.setAttribute('aria-pressed',skip.has(k));cnt()};
+  box.querySelector('.m2ok').onclick=()=>{f.skip=skip;if(pdf)pdf.destroy();show()};
+  if(pdf){const cs=[...box.querySelectorAll('.m2pg canvas')];
+   const io=new IntersectionObserver(async es=>{for(const en of es){if(!en.isIntersecting)continue;io.unobserve(en.target);const k=+en.target.parentElement.dataset.k;
+    try{const pg=await pdf.getPage(k+1),vp0=pg.getViewport({scale:1}),sc=Math.min(2,(120/vp0.width)*(window.devicePixelRatio||1)),vp=pg.getViewport({scale:sc}),c=en.target;
+     c.width=vp.width;c.height=vp.height;await pg.render({canvasContext:c.getContext('2d'),viewport:vp}).promise;c.classList.add('ok')}catch(e){}}},{root:null,rootMargin:'200px'});
+   cs.forEach(c=>io.observe(c))}}
+ function bar(pct,txt){box.innerHTML=`<div class="cfr">${PDI}<div><b>${list.length} ملفات</b><span>${mb(total())} ميجا</span></div></div><div class="p2pg"><i style="width:${pct}%"></i></div><div class="pgt"><span>${txt}</span><b>${pct}%</b></div><p class="p2xn">خليك في الصفحة لحد ما يخلص.</p>`}
+ async function run(){if(busy||list.length<2)return;busy=true;bar(2,'بيجهّز…');
+  try{const L=await lib();const out=await L.PDFDocument.create();
+   for(let i=0;i<list.length;i++){if(!d.isConnected)return;const f=list[i];bar(Math.round(5+i*85/list.length),`بيضيف ملف ${i+1} من ${list.length}…`);
+    let src;try{src=await L.PDFDocument.load(await f.arrayBuffer(),{ignoreEncryption:true})}catch(e){busy=false;return show(`<b>${esc(f.name)} مش راضي يتفتح</b>ممكن يكون بايظ أو عليه باسورد. شيله وجرّب تاني.`)}
+    const keep=src.getPageIndices().filter(k=>!(f.skip&&f.skip.has(k)));const cp=await out.copyPages(src,keep);cp.forEach(p=>out.addPage(p));await new Promise(r=>setTimeout(r))}
+   bar(95,'بيحفظ الملف…');
+   const bytes=await out.save(),n=out.getPageCount();if(!d.isConnected)return;
+   const name=(list[0].name.replace(/\.pdf$/i,'')||'oyka')+' + '+(list.length-1)+'.pdf';
+   drop();url=URL.createObjectURL(new Blob([bytes],{type:'application/pdf'}));busy=false;
+   box.innerHTML=`<div class="p2ok">${CKI}الملف جاهز</div><div class="cfr">${PDI}<div><b>${esc(name)}</b><span>${n} صفحة · ${mb(bytes.length)} ميجا</span></div></div><div class="bts"><a class="cbt" href="${url}" download="${esc(name)}">${DNI}نزّل الـ PDF</a><button type="button" class="cbt al ag">ادمج ملفات تانية</button></div>`;
+   box.querySelector('.ag').onclick=()=>{list=[];empty()}}
+  catch(e){busy=false;show(e&&e.message==='load'?'<b>الأداة ما اتحملتش</b>اتأكد من النت وجرّب تاني.':'<b>الدمج وقف</b>جرّب تاني، ولو فضل كده جرّب ملفات أقل.')}}
+ empty()};
+})();
+</script>
+<script>
+/* owner analytics, part 2: the screens a visitor moves through, how long a file stays open, downloads, and how long each visit lasts.
+   Everything goes through oykaTrack (one small POST, never awaited). Nothing is shown to the visitor. */
+(function(){
+const send=(t,d)=>{try{if(window.oykaTrack)window.oykaTrack(t,Object.assign({sid:SID},d||{}))}catch(e){}};
+const SID=Array.from(crypto.getRandomValues(new Uint8Array(6)),b=>b.toString(16).padStart(2,'0')).join('');
+const PART={l:'Lectures',s:'Sections',i:'Important points'};
+const KIND={explain:'explain',summary:'Summary out line',mcq:'Mcq',written:'Written',flashcards:'Flash cards'};
+const vis=()=>document.visibilityState==='visible';
+const txt=el=>el?String(el.textContent||'').replace(/\s+/g,' ').trim():'';
+const fname=f=>String(f||'').split('?')[0].split('/').pop().replace(/_oyka\.pdf$/i,'').replace(/\.pdf$/i,'').replace(/_/g,' ');
+
+/* 1 · screens */
+let lastScr='',nViews=0,tv=0;
+function screen(){
+ const sh=[...document.querySelectorAll('.nm-back')].pop();
+ if(sh){const dl=sh.querySelector('[role="dialog"]'),h=sh.querySelector('h2');return 'شاشة: '+((dl&&dl.getAttribute('aria-label'))||txt(h)||'نافذة')}
+ if(document.querySelector('.vw'))return '';
+ const q=document.getElementById('q');if(q&&q.value.trim())return 'بحث: '+q.value.trim().slice(0,40);
+ const m=/^#s(\d+)([lsi])?(?:-([a-z]+))?$/.exec(location.hash);
+ if(!m)return 'الرئيسية';
+ const secs=window.oykaSecs||[],s=secs[+m[1]-1];
+ return [s?s.name:'مادة '+m[1],m[2]&&PART[m[2]],m[3]&&KIND[m[3]]].filter(Boolean).join(' › ');
+}
+function look(){clearTimeout(tv);tv=setTimeout(()=>{const s=screen();if(!s||s===lastScr||!vis())return;lastScr=s;if(++nViews>150)return;send('view',{screen:s})},700)}
+addEventListener('hashchange',look);addEventListener('popstate',look);
+/* in-site moves use pushState, which fires no event: wrap it */
+['pushState','replaceState'].forEach(k=>{const o=history[k];if(typeof o!=='function')return;history[k]=function(){const r=o.apply(this,arguments);look();return r}});
+document.addEventListener('oyka:built',look);
+let qt=0;document.addEventListener('input',e=>{if(e.target&&e.target.id==='q'){clearTimeout(qt);qt=setTimeout(look,1200)}});
+
+/* 2 · how long a file stays open, counted only while the page is on screen */
+let reading=null,pend=null;
+document.addEventListener('click',e=>{const a=e.target.closest&&e.target.closest('a[data-view]');if(a)pend=a.dataset.view},true);
+const tick=()=>{if(reading&&reading.on){reading.ms+=Date.now()-reading.on;reading.on=vis()?Date.now():0}};
+function flushRead(){if(!reading)return;tick();const s=Math.round(reading.ms/1000);reading.ms=0;if(s>=3)send('stay',{file:reading.file,sec:s})}
+
+/* 3 · downloads */
+document.addEventListener('click',e=>{const a=e.target.closest&&e.target.closest('a.btn.dl');if(!a)return;
+ const sec=a.closest('section')&&a.closest('section').querySelector('.sh h2');
+ send('download',{file:(a.getAttribute('href')||'').split('?')[0],section:txt(sec)})},true);
+
+/* 4 · the visit itself: seconds on screen, sent whenever the page goes to the background */
+let vOn=vis()?Date.now():0,vMs=0;
+function flushVisit(){if(vOn){vMs+=Date.now()-vOn;vOn=0}const s=Math.round(vMs/1000);vMs=0;if(s>=2)send('visit',{sec:s})}
+
+new MutationObserver(()=>{
+ const v=document.querySelector('.vw');
+ if(v&&(!reading||reading.el!==v)){if(reading)flushRead();reading={el:v,file:pend||'',ms:0,on:vis()?Date.now():0};pend=null;if(!reading.file)reading=null}
+ else if(!v&&reading){flushRead();reading=null;look()}
+ look();
+}).observe(document.body,{childList:true});
+
+document.addEventListener('visibilitychange',()=>{
+ if(vis()){vOn=Date.now();if(reading)reading.on=Date.now();look()}
+ else{flushRead();flushVisit()}});
+addEventListener('pagehide',()=>{flushRead();flushVisit()});
+look();
+})();
+</script>
+<script>
+/* «شوفه / شوفهم» on a new-file notice opens the file itself: one file opens straight away, several open their list with the new ones marked */
+(function(){
+const find=f=>{try{return document.querySelector('#list a[data-view="'+CSS.escape(f)+'"]')}catch(e){return null}};
+window.oykaOpenFiles=function(files){
+ const fs=(files||[]).filter(Boolean),a0=fs.map(find).find(Boolean);if(!a0)return false;
+ const sec=a0.closest('section[data-si]'),pv=a0.closest('.pv[data-part]'),kb=a0.closest('.kb[data-kind]');if(!sec||!pv)return false;
+ const si=sec.dataset.si,part=pv.dataset.part,kind=kb&&kb.dataset.kind;
+ const btn=kind&&kind!=='imp'?document.querySelector('.kc[data-si="'+si+'"][data-part="'+part+'"][data-kind="'+kind+'"]'):document.querySelector('.pt[data-part="'+part+'"][data-si="'+si+'"]');
+ if(btn)btn.click();
+ setTimeout(()=>{
+  if(fs.length===1){const a=find(fs[0]);if(a)a.click();return}
+  const cards=fs.map(find).filter(Boolean).map(a=>a.closest('.card')).filter(Boolean);
+  if(cards[0])cards[0].scrollIntoView({block:'center',behavior:'smooth'});
+  cards.forEach(c=>{c.classList.add('nwf');setTimeout(()=>c.classList.remove('nwf'),2600)})},420);
+ return true};
+document.addEventListener('click',e=>{const a=e.target.closest&&e.target.closest('#ann a');if(!a||!window.__annFiles||!window.__annFiles.length)return;
+ if(window.oykaOpenFiles(window.__annFiles))e.preventDefault()},true);
 })();
 </script>
 </body>
