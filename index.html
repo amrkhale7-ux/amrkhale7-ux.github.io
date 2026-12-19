@@ -557,7 +557,7 @@ try{if(localStorage.getItem('oyka_theme')==='dark')document.documentElement.clas
 </script>
 <script>
 /* if this copy of the page is older than the published one, fetch the new one once */
-(function(V){try{fetch('/version.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{if(!j||!j.v||j.v===V)return;const k='oyka_rl_'+j.v;if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1');fetch(location.pathname,{cache:'reload'}).then(()=>location.reload(),()=>{})}).catch(()=>{})}catch(e){}})('202612181000');
+(function(V){try{fetch('/version.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{if(!j||!j.v||j.v===V)return;const k='oyka_rl_'+j.v;if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1');fetch(location.pathname,{cache:'reload'}).then(()=>location.reload(),()=>{})}).catch(()=>{})}catch(e){}})('202612191000');
 </script>
 <style>
 /* بنك الغلطات وامتحان شامل: كروت زي الخمسة اللي فوق، وزرار ابدأ ظاهر على الكارت دايماً */
@@ -779,30 +779,46 @@ window.oykaNav=window.oykaNav||(function(){
  function hs(){return location.hash==='#'?'':location.hash}
  function st(){return H.state||{}}
  function u(h){return h||P}
+ function D(s){s=s||{};return (s.d|0)+(s.sh?1:0)+(s.oykaView?1:0)}
  function live(){return [].some.call(document.querySelectorAll('.nm-back'),function(b){return !!b.querySelector('.x')})}
  function over(){var s=st();return (s.oykaView&&!document.querySelector('.vw')?1:0)+(s.sh&&!live()?1:0)}
  function after(n,fn){if(n<=0){fn();return}pend=fn;H.go(-n)}
- /* opened straight on a subject (a shared link or the installed app reopening): put the screens before it under it */
- (function(){var s=st();if(s.o)return;var h=hs(),t=lv(h);
-  if(!t){H.replaceState({o:1,d:0},'');return}
-  H.replaceState({o:1,d:0},'',P);chain(h).forEach(function(x,i){H.pushState({o:1,d:i+1},'',x)})})();
+ /* every step's depth, so a back that skips steps can be caught (Safari skips steps it thinks were never really visited) */
+ var lastD=0,ps=H.pushState,rs=H.replaceState;
+ H.pushState=function(s){var r=ps.apply(H,arguments);lastD=D(s);return r};
+ H.replaceState=function(s){var r=rs.apply(H,arguments);lastD=D(s);return r};
+ /* opened straight on a screen (a shared link, or the installed app reopening): that screen is the first step here, b marks it.
+    No steps are made up under it, because Safari's own back skips steps nobody visited and would jump two or three at once */
+ (function(){var s=st();if(s.o){lastD=D(s);return}var h=hs(),t=lv(h);
+  H.replaceState({o:1,d:t,b:t},'',t?h:P)})();
+ function base(){return st().b|0}
  function nav(h,fire,cb){
-  h=h==='#'?'':(h||'');to=h;var s=st(),c=s.o?s.d|0:lv(hs()),t=lv(h),ov=over();
+  h=h==='#'?'':(h||'');to=h;var s=st(),c=s.o?s.d|0:lv(hs()),t=lv(h),ov=over(),B=base();
   if(h===hs()&&!ov){if(cb)cb();return}
   var done=function(){if(fire)dispatchEvent(new HashChangeEvent('hashchange'));if(cb)cb()};
-  if(t>c)after(ov,function(){var cc=(st().d|0);
-    var ch=chain(h);for(var i=cc+1;i<t;i++)if(ch[i-1])H.pushState({o:1,d:i},'',ch[i-1]);
-    H.pushState({o:1,d:t},'',u(h));done()});
-  else after(ov+(c-t),function(){if(hs()!==h)H.replaceState({o:1,d:t},'',u(h));done()})
+  if(t>c){var ch=chain(h),lvl=function(i){return i===t?h:ch[i-1]};
+   /* a closed sheet left its step behind: reuse that step for the next screen, so nothing is added outside the tap */
+   if(ov===1){H.replaceState({o:1,d:c+1,b:B},'',u(lvl(c+1)));for(var i=c+2;i<=t;i++)H.pushState({o:1,d:i,b:B},'',u(lvl(i)));done();return}
+   after(ov,function(){var cc=(st().d|0);for(var i=cc+1;i<t;i++)if(ch[i-1])H.pushState({o:1,d:i,b:B},'',ch[i-1]);
+    H.pushState({o:1,d:t,b:B},'',u(h));done()});return}
+  /* going back past the first step here: stay on it and just change the screen */
+  if(t<B){after(ov+(c-B),function(){H.replaceState({o:1,d:t,b:t},'',u(h));done()});return}
+  after(ov+(c-t),function(){if(hs()!==h)H.replaceState({o:1,d:t,b:B},'',u(h));done()})
  }
- addEventListener('popstate',function(){
-  if(pend){var f=pend;pend=null;f();return}
+ function onPop(){
   /* الرجوع: بنعلّمه ومفيش فيد ولا تأخير — الشاشة اللي فاتت بترسم في نفس الفريم */
   window.__oykaBack=Date.now();
   to=hs();
   /* back while a sheet is open closes it, the same as its × */
   if(live()&&!st().sh){var bs=[].filter.call(document.querySelectorAll('.nm-back'),function(b){return !!b.querySelector('.x')});bs[bs.length-1].querySelector('.x').click();
    if(live())H.pushState(Object.assign({},st(),{sh:1}),'')}
+ }
+ addEventListener('popstate',function(){
+  if(pend){var f=pend;pend=null;lastD=D(st());f();return}
+  var nd=D(st()),was=lastD;lastD=nd;
+  /* one back must be one step: if the browser jumped over more, walk forward to the step right before */
+  if(st().o&&was-nd>1){window.__oykaBack=Date.now();pend=onPop;H.go(was-1-nd);return}
+  onPop()
  });
  /* a sheet that opens is a step too; closing it by its × or the backdrop takes that step back */
  new MutationObserver(function(){if(pend)return;var s=st();
@@ -810,7 +826,11 @@ window.oykaNav=window.oykaNav||(function(){
   else if(s.sh&&!s.oykaView){pend=function(){};H.back()}
  }).observe(document.body,{childList:true});
  nav.target=function(){return to==null?hs():to};
- nav.depth=function(){var s=st();return (s.d|0)+(s.sh?1:0)+(s.oykaView?1:0)};
+ nav.depth=function(){return D(st())};
+ /* one step back from the screen, for the edge swipe: the browser's back when there is a step under this one, otherwise the screen above it in place */
+ nav.back=function(){window.__oykaBack=Date.now();var s=st();
+  if(s.o&&(s.d|0)>(s.b|0)){H.back();return}
+  var ch=chain(hs());nav(ch.length>1?ch[ch.length-2]:'',true)};
  return nav
 })();
 function go(k,top,p,kd){const back=Date.now()-(window.__oykaBack||0)<300;document.documentElement.classList.toggle('navfwd',!back);ft=k;fp=k==='all'?'':(p||'');fk=fp&&fp!=='important'&&FIVE.includes(kd)?kd:'all';press($('types'),ft);press($('kinds'),fk);
@@ -862,7 +882,7 @@ function build(){
  chips($('kinds'),[['all',T.all_kinds||'كل الأنواع'],...KINDS],()=>fk,k=>fk=k);
  $('list').onclick=e=>{const kc=e.target.closest('.kc[data-kind]');if(kc){go(kc.dataset.si,true,kc.dataset.part,kc.dataset.kind);return}
   const p=e.target.closest('.pt[data-part]');if(p){go(p.dataset.si,true,p.dataset.part);return}
-  if(e.target.closest('[data-back]')){const w=$('q').value.trim();if(fp&&fk!=='all'&&!w)go(ft,true,fp);else if(fp&&!w)go(ft,true,'');else go('all');return}
+  if(e.target.closest('[data-back]')){window.__oykaBack=Date.now();const w=$('q').value.trim();if(fp&&fk!=='all'&&!w)go(ft,true,fp);else if(fp&&!w)go(ft,true,'');else go('all');return}
   const b=e.target.closest('[data-go]');if(b){e.preventDefault();go(b.dataset.go)}};
  const [hi,hp,hk]=fromHash();
  full.some(([k])=>k===hi)?go(hi,false,hp,hk):go('all',false);
@@ -2425,7 +2445,7 @@ function edgeSet(g,p){
 function edgeReset(g){var el=g.L.el;el.style.transform='';el.style.transition='';el.style.willChange='';if(g.L.k==='sc')el.style.boxShadow='';if(g.L.k==='sh')g.L.back.style.backgroundColor=''}
 function edgeDone(g){
   instantUntil=now()+800;
-  if(g.L.k==='sc'){if(!app()){edgeReset(g);return}swipedBack=now();window.__oykaBack=Date.now();history.back();
+  if(g.L.k==='sc'){if(!app()){edgeReset(g);return}swipedBack=now();window.__oykaBack=Date.now();if(window.oykaNav&&oykaNav.back)oykaNav.back();else history.back();
     setTimeout(function(){var el=g.L.el;if(el.style.transform){el.style.transform='';el.style.boxShadow='';el.style.willChange='';el.style.transition=''}},900);return}
   if(g.L.x)g.L.x.click()
 }
