@@ -557,7 +557,7 @@ try{if(localStorage.getItem('oyka_theme')==='dark')document.documentElement.clas
 </script>
 <script>
 /* if this copy of the page is older than the published one, fetch the new one once */
-(function(V){try{fetch('/version.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{if(!j||!j.v||j.v===V)return;const k='oyka_rl_'+j.v;if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1');fetch(location.pathname,{cache:'reload'}).then(()=>location.reload(),()=>{})}).catch(()=>{})}catch(e){}})('202612191100');
+(function(V){try{fetch('/version.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{if(!j||!j.v||j.v===V)return;const k='oyka_rl_'+j.v;if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1');fetch(location.pathname,{cache:'reload'}).then(()=>location.reload(),()=>{})}).catch(()=>{})}catch(e){}})('202612191200');
 </script>
 <style>
 /* بنك الغلطات وامتحان شامل: كروت زي الخمسة اللي فوق، وزرار ابدأ ظاهر على الكارت دايماً */
@@ -834,11 +834,22 @@ window.oykaNav=window.oykaNav||(function(){
   var ch=chain(hs());nav(ch.length>1?ch[ch.length-2]:'',true)};
  return nav
 })();
+/* الرجوع بيرجّعك لنفس المكان اللي كنت واقف فيه في الشاشة: قبل أي خطوة جديدة بنحفظ مكان الشاشة اللي سايبها */
+window.__oykaScr=window.__oykaScr||{};
+(function(){var H=history;try{H.scrollRestoration='manual'}catch(e){}
+ function hs(){return location.hash==='#'?'':location.hash}var seen=hs(),live={};
+ /* لما ملف أو قايمة بتتفتح الصفحة اللي ورا ممكن تتحرك لوحدها، فبناخد آخر مكان قبل ما تتفتح */
+ function ov(){return !!document.querySelector('.vw,.nm-back')}
+ addEventListener('scroll',function(){if(!ov())live[hs()]=scrollY},{passive:true});
+ ['pushState','replaceState'].forEach(function(k){var o=H[k];H[k]=function(){try{if(Date.now()-(window.__oykaBack||0)>300){var h=hs();window.__oykaScr[h]=ov()&&live[h]!=null?live[h]:scrollY}}catch(e){}var r=o.apply(H,arguments);seen=hs();return r}});
+ addEventListener('hashchange',function(){seen=hs()});
+ /* رجوع من غير ما الشاشة تتغير (قفلت ملف أو قايمة): رجّع نفس المكان */
+ addEventListener('popstate',function(){var h=hs();if(h===seen){var v=window.__oykaScr[h];if(v!=null)setTimeout(function(){scrollTo(0,v)},0)}seen=h})})();
 function go(k,top,p,kd){const back=Date.now()-(window.__oykaBack||0)<300;document.documentElement.classList.toggle('navfwd',!back);ft=k;fp=k==='all'?'':(p||'');fk=fp&&fp!=='important'&&FIVE.includes(kd)?kd:'all';press($('types'),ft);press($('kinds'),fk);
  const h=ft==='all'?'':'#s'+(+ft+1)+(fp?fp[0]:'')+(fk!=='all'?'-'+fk:'');if(location.hash!==h)window.oykaNav(h);
  /* الشريط مش بيتحرك لما شاشة تتفتح، فبنقرا مكانه قبل ما نغيّر الـ DOM: قراية واحدة على layout نضيف بدل ما نجبر المتصفح يعمل layout كامل بعد التغيير */
  const y=top!==false?$('strip').getBoundingClientRect().top+scrollY:0;
- render();if(top!==false&&scrollY>y)scrollTo(0,y)}
+ render();const sv=back?window.__oykaScr[h]:null;if(sv!=null)scrollTo(0,sv);else if(top!==false&&scrollY>y)scrollTo(0,y)}
 function fromHash(){const m=/^#s(\d+)([lsi])?(?:-([a-z]+))?$/.exec(location.hash);return m?[String(+m[1]-1),m[2]==='s'?'sections':m[2]==='l'?'lectures':m[2]==='i'?'important':'',m[2]&&FIVE.includes(m[3])?m[3]:'all']:['all','','all']}
 function stats_tag(id){id=String(id||'').trim().toUpperCase();if(!/^G-[A-Z0-9]{4,15}$/.test(id)||window.gtag)return;
  window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments)};gtag('js',new Date());gtag('config',id);
