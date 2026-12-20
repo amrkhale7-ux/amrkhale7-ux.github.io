@@ -88,20 +88,22 @@ if(!boot()){let n=0;const iv=setInterval(()=>{if(boot()||++n>40)clearInterval(iv
 /* the same glass drop on the subject chips under the search box: tap a chip and the drop pours over to it */
 function chipsBoot(row){
   if(!row||row.__lq)return;row.__lq=1;row.classList.add('lq-chips');
-  let drop=null,raf=0,last=0,ready=false;const E={a:0,b:0,va:0,vb:0,ta:0,tb:0,lead:1,y:0,h:0};
+  let drop=null,raf=0,last=0,ready=false;const E={a:0,b:0,va:0,vb:0,ta:0,tb:0,lead:1,y:0,h:0,cy:0,vy:0};
   const ensure=()=>{if(!drop||!drop.isConnected){drop=document.createElement('span');drop.className='lq-drop lq-chip';drop.setAttribute('aria-hidden','true');drop.innerHTML='<i class="lq-shine"></i>';row.appendChild(drop);ready=false}};
   const on=()=>row.querySelector('button[aria-pressed="true"]');
   function paint(){const still=reduce.matches,len=Math.max(4,E.b-E.a),sp=Math.min(1,(Math.abs(E.va)+Math.abs(E.vb))/3200);
-    drop.style.width=len+'px';drop.style.height=E.h+'px';drop.style.transform='translate('+E.a+'px,'+E.y+'px)';
+    drop.style.width=len+'px';drop.style.height=E.h+'px';drop.style.transform='translate('+E.a+'px,'+E.cy+'px)';
     row.style.setProperty('--lq-s',(still?0:sp).toFixed(3));row.style.setProperty('--lq-d',E.lead)}
   function aim(b){const x=b.offsetLeft-2,w=b.offsetWidth+4;E.lead=x+w/2>(E.a+E.b)/2?1:-1;E.ta=x;E.tb=x+w;E.y=b.offsetTop-2;E.h=b.offsetHeight+4}
   function step(now){raf=0;const dt=last?Math.min(.034,(now-last)/1000):.016;last=now;
-    if(reduce.matches){E.a=E.ta;E.b=E.tb;E.va=E.vb=0;paint();last=0;return}
+    if(reduce.matches){E.a=E.ta;E.b=E.tb;E.cy=E.y;E.va=E.vb=0;paint();last=0;return}
     const ka=E.lead<0?520:170,kb=E.lead>0?520:170,ca=2*Math.sqrt(ka)*(E.lead<0?.75:.62),cb=2*Math.sqrt(kb)*(E.lead>0?.75:.62);
-    E.va+=(ka*(E.ta-E.a)-ca*E.va)*dt;E.vb+=(kb*(E.tb-E.b)-cb*E.vb)*dt;E.a+=E.va*dt;E.b+=E.vb*dt;paint();
-    if(Math.abs(E.ta-E.a)>.3||Math.abs(E.tb-E.b)>.3||Math.abs(E.va)>3||Math.abs(E.vb)>3)raf=requestAnimationFrame(step);else{E.a=E.ta;E.b=E.tb;E.va=E.vb=0;paint();last=0}}
+    E.va+=(ka*(E.ta-E.a)-ca*E.va)*dt;E.vb+=(kb*(E.tb-E.b)-cb*E.vb)*dt;E.a+=E.va*dt;E.b+=E.vb*dt;
+    /* chips wrap onto a second row on tablets and laptops: the drop glides between rows too */
+    E.vy+=(300*(E.y-E.cy)-2*Math.sqrt(300)*.8*E.vy)*dt;E.cy+=E.vy*dt;paint();
+    if(Math.abs(E.ta-E.a)>.3||Math.abs(E.tb-E.b)>.3||Math.abs(E.va)>3||Math.abs(E.vb)>3||Math.abs(E.y-E.cy)>.3)raf=requestAnimationFrame(step);else{E.a=E.ta;E.b=E.tb;E.cy=E.y;E.va=E.vb=E.vy=0;paint();last=0}}
   function go(jump){ensure();const b=on();if(!b||!b.offsetWidth){drop.style.opacity=0;return}drop.style.opacity='';aim(b);
-    if(jump||!ready){E.a=E.ta;E.b=E.tb;E.va=E.vb=0;paint();ready=true;row.classList.add('lq-ready');return}if(!raf){last=0;raf=requestAnimationFrame(step)}}
+    if(jump||!ready){E.a=E.ta;E.b=E.tb;E.cy=E.y;E.va=E.vb=E.vy=0;paint();ready=true;row.classList.add('lq-ready');return}if(!raf){last=0;raf=requestAnimationFrame(step)}}
   new MutationObserver(ms=>{if(ms.some(m=>m.type==='childList'&&[].some.call(m.addedNodes,n=>n!==drop)))go(true);else go(false)}).observe(row,{attributes:true,subtree:true,attributeFilter:['aria-pressed'],childList:true});
   row.addEventListener('pointerdown',e=>{const b=e.target.closest&&e.target.closest('button');if(!b||b.classList.contains('lq-drop'))return;ensure();aim(b);if(!raf){last=0;raf=requestAnimationFrame(step)}},{passive:true});
   /* a tap that changed nothing (or a scroll) pours back to the chip that is on */

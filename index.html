@@ -2978,6 +2978,22 @@ html.bn-room .nm-back,html.bn-room .vw{bottom:var(--bn-b,0px);right:var(--bn-r,0
 @keyframes fs-spin{from{transform:rotate(-120deg) scale(.65);opacity:0}}
 
 
+/* the burgundy notice bar at the top is gone; new files still show under the bell in the bottom bar */
+#ann{display:none!important}
+
+/* Pull to Refresh (UI Moments): the ring at the top while you pull, and while the page reloads */
+html{overscroll-behavior-y:contain}
+.pr{position:fixed;top:calc(env(safe-area-inset-top,0px) + 6px);left:50%;width:34px;height:34px;margin-left:-17px;z-index:80;pointer-events:none;border-radius:50%;
+  display:grid;place-items:center;opacity:var(--o,0);scale:calc(.6 + var(--p,0)*.4);
+  background:rgba(255,255,255,.72);-webkit-backdrop-filter:blur(10px) saturate(180%);backdrop-filter:blur(10px) saturate(180%);
+  box-shadow:inset 0 1px 0 #fff,inset 0 0 0 1px rgba(122,31,53,.18),0 4px 14px -6px rgba(122,31,53,.55)}
+.pr svg{width:22px;height:22px;rotate:calc(var(--p,0)*270deg)}
+.pr circle{fill:none;stroke:var(--hm-accent,#7a1f35);stroke-width:2.4;stroke-linecap:round;stroke-dasharray:50;stroke-dashoffset:calc(50 - var(--p,0)*38)}
+.pr[data-state=loading] svg{animation:pr-spin .7s linear infinite}
+@keyframes pr-spin{to{rotate:1turn}}
+html.dark .pr{background:rgba(44,44,46,.78);box-shadow:inset 0 1px 0 rgba(255,255,255,.18),0 4px 14px -6px rgba(0,0,0,.8)}
+.pr-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+@media (prefers-reduced-motion:reduce){.pr[data-state=loading] svg{animation-duration:1.6s}}
 </style>
 <script defer src="vendor/gsap.min.js?v=3.15.1"></script>
 <script defer src="vendor/lenis.min.js?v=1.3.32"></script>
@@ -2985,5 +3001,6 @@ html.bn-room .nm-back,html.bn-room .vw{bottom:var(--bn-b,0px);right:var(--bn-r,0
 <script defer src="fx/liquid-nav.js?v=202612200810"></script>
 <script defer src="fx/flow.js?v=202612200810"></script>
 <script defer src="fx/micro.js?v=202612200810"></script>
+<script defer src="fx/pull.js?v=202612200810"></script>
 </body>
 </html>
