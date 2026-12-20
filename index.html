@@ -557,7 +557,7 @@ try{if(localStorage.getItem('oyka_theme')==='dark')document.documentElement.clas
 </script>
 <script>
 /* if this copy of the page is older than the published one, fetch the new one once */
-(function(V){try{fetch('/version.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{if(!j||!j.v||j.v===V)return;const k='oyka_rl_'+j.v;if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1');fetch(location.pathname,{cache:'reload'}).then(()=>location.reload(),()=>{})}).catch(()=>{})}catch(e){}})('202612191840');
+(function(V){try{fetch('/version.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{if(!j||!j.v||j.v===V)return;const k='oyka_rl_'+j.v;if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1');fetch(location.pathname,{cache:'reload'}).then(()=>location.reload(),()=>{})}).catch(()=>{})}catch(e){}})('202612200810');
 </script>
 <style>
 /* بنك الغلطات وامتحان شامل: كروت زي الخمسة اللي فوق، وزرار ابدأ ظاهر على الكارت دايماً */
@@ -2879,5 +2879,111 @@ document.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest
  setTimeout(()=>z.remove(),700)});
 })();
 </script>
+<style id="flow">
+/* Dec 20 · Line Spiral background (every screen), Liquid Drag bottom bar, GSAP entrance, Lenis wheel scrolling, Pulse Heart, Fold Send, glass chips */
+/* Lenis' own small stylesheet */
+html.lenis,html.lenis body{height:auto}
+.lenis:not(.lenis-autoToggle).lenis-stopped{overflow:clip}
+.lenis [data-lenis-prevent]{overscroll-behavior:contain}
+.lenis.lenis-smooth iframe{pointer-events:none}
+
+/* the spiral sits under everything, and the page lets it show through only on the home screen */
+#lsp{position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:0;transition:opacity .5s ease}
+#lsp.on{opacity:1}
+#lsp canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+html.lsp-on{background:var(--hm-paper,#f6f3ec)}
+html.lsp-on body,html.lsp-on body.hasbnav{background:transparent}
+/* cards on every screen turn very slightly see-through so the lines pass softly behind them; text stays on a near-solid card */
+html.lsp-on #home .tile,html.lsp-on #list .pt,html.lsp-on #list .card{background:rgba(255,255,255,.88);background:color-mix(in srgb,var(--hm-paper-2,#fff) 88%,transparent)}
+html.lsp-on.dark #home .tile,html.lsp-on.dark #list .pt,html.lsp-on.dark #list .card{background:rgba(28,28,30,.84);background:color-mix(in srgb,var(--hm-paper-2,#1c1c1e) 84%,transparent)}
+
+/* Liquid Drag: the tab marker is a drop of glass that flows between tabs and can be dragged along the bar */
+.bnav.lq-on{touch-action:none;isolation:isolate}
+.bnav.lq-on .am-ind{display:none!important}
+.bnav.lq-on button[aria-current="page"]::before{display:none!important}
+.bnav.lq-on button[aria-current="page"],.bnav.lq-on button[aria-current="page"]:hover{background:none!important}
+.bnav .lq-drop,.chips .lq-drop{position:absolute;top:0;left:0;z-index:2;pointer-events:none;border-radius:999px;will-change:transform,width,height;opacity:0;
+  -webkit-backdrop-filter:saturate(180%) brightness(1.04);backdrop-filter:saturate(180%) brightness(1.04);
+  background:linear-gradient(180deg,rgba(255,255,255,.42),rgba(255,255,255,0) 58%),rgba(122,31,53,.10);
+  background:linear-gradient(180deg,rgba(255,255,255,.42),rgba(255,255,255,0) 58%),color-mix(in srgb,var(--bur,#7a1f35) 10%,transparent);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.95),inset 0 -1.5px 3px rgba(122,31,53,.16),
+    inset calc(.5px + var(--lq-s,0)*3.5px) 0 0 rgba(225,40,85,calc(.10 + var(--lq-s,0)*.45)),
+    inset calc(-.5px - var(--lq-s,0)*3.5px) 0 0 rgba(40,120,255,calc(.08 + var(--lq-s,0)*.4)),
+    0 6px 16px -8px rgba(122,31,53,.5)}
+.bnav.lq-ready .lq-drop{opacity:1;transition:opacity .25s}
+.bnav .lq-shine,.chips .lq-shine{position:absolute;inset:2px;border-radius:inherit;pointer-events:none;
+  background:radial-gradient(55% 75% at calc(50% - var(--lq-d,1)*(12% + var(--lq-s,0)*22%)) 18%,rgba(255,255,255,.7),rgba(255,255,255,0) 70%);
+  opacity:calc(.25 + var(--lq-s,0)*.6)}
+.dark .bnav .lq-drop{
+  background:linear-gradient(180deg,rgba(255,255,255,.14),rgba(255,255,255,0) 60%),rgba(240,163,181,.10);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.28),inset 0 -1px 2px rgba(0,0,0,.4),
+    inset calc(.5px + var(--lq-s,0)*3.5px) 0 0 rgba(255,70,110,calc(.12 + var(--lq-s,0)*.45)),
+    inset calc(-.5px - var(--lq-s,0)*3.5px) 0 0 rgba(80,150,255,calc(.10 + var(--lq-s,0)*.45)),
+    0 6px 18px -8px rgba(0,0,0,.8)}
+.dark .bnav .lq-shine{background:radial-gradient(55% 75% at calc(50% - var(--lq-d,1)*(12% + var(--lq-s,0)*22%)) 18%,rgba(255,255,255,.35),rgba(255,255,255,0) 70%)}
+/* the icon under the drop swells a little, like under a lens */
+.bnav.lq-on button svg{scale:calc(1 + var(--lq-p,0)*(.04 + var(--lq-s,0)*.16))}
+/* while dragging, the tab under the drop lights up and the old one goes quiet */
+.bnav.lq-drag{cursor:grabbing}
+.bnav.lq-drag button[aria-current="page"]:not(.lq-hot){color:var(--hm-ink-2,var(--mute))!important;font-weight:600}
+.bnav.lq-drag button.lq-hot{color:var(--hm-accent,var(--bur))!important}
+html.dark .bnav.lq-drag button.lq-hot{color:#fdf6ec!important}
+@media (prefers-reduced-motion:reduce){.bnav.lq-on button svg{scale:none}}
+/* the subject chips under the search box get the same glass drop as the bottom bar */
+.chips.lq-chips{position:relative;isolation:isolate}
+.chips.lq-chips.lq-ready button[aria-pressed=true]{background:var(--hm-paper-2,#fff);border-color:var(--hm-rule,#ddd5c6);color:var(--hm-accent,#7a1f35);font-weight:700!important}
+html.dark .chips.lq-chips.lq-ready button[aria-pressed=true]{color:#fdf6ec}
+.chips .lq-drop.lq-chip{
+  background:linear-gradient(180deg,rgba(255,255,255,.4),rgba(255,255,255,0) 60%),rgba(122,31,53,.16);
+  background:linear-gradient(180deg,rgba(255,255,255,.4),rgba(255,255,255,0) 60%),color-mix(in srgb,var(--bur,#7a1f35) 16%,transparent);
+  box-shadow:inset 0 0 0 1.5px rgba(122,31,53,.5),inset 0 1px 0 rgba(255,255,255,.95),
+    inset calc(.5px + var(--lq-s,0)*3.5px) 0 0 rgba(225,40,85,calc(.08 + var(--lq-s,0)*.45)),
+    inset calc(-.5px - var(--lq-s,0)*3.5px) 0 0 rgba(40,120,255,calc(.06 + var(--lq-s,0)*.4)),
+    0 6px 14px -8px rgba(122,31,53,.5)}
+.chips.lq-ready .lq-drop{opacity:1;transition:opacity .25s}
+html.dark .chips .lq-drop.lq-chip{background:linear-gradient(180deg,rgba(255,255,255,.14),rgba(255,255,255,0) 60%),rgba(240,163,181,.16);
+  box-shadow:inset 0 0 0 1.5px rgba(240,163,181,.55),inset 0 1px 0 rgba(255,255,255,.25),0 6px 16px -8px rgba(0,0,0,.8)}
+
+/* the bar stays on top of every sheet and the file reader; they open right above it */
+.bnav.lq-on{z-index:70}
+html.bn-room .nm-back,html.bn-room .vw{bottom:var(--bn-b,0px);right:var(--bn-r,0px)}
+
+/* «علّم إنك خلصته» keeps the same width when it turns to «خلصته», so the flower opens where the dot was */
+.dn>span{display:inline-grid;justify-items:start;text-align:start}
+.dn>span::after{content:"علّم إنك خلصته";height:0;overflow:hidden;visibility:hidden}
+
+/* Pulse Heart: the love button beats */
+.lk svg{transform-origin:50% 50%}
+.lk span{display:inline-block;font-variant-numeric:tabular-nums}
+
+/* Fold Send: «ابعت» folds into a paper plane */
+.nm .ok.fs{position:relative;isolation:isolate;background:transparent!important;border-color:transparent!important;overflow:visible;display:inline-flex;align-items:center;justify-content:center}
+.fs .fs-surface{position:absolute;top:0;bottom:0;left:50%;width:100%;transform:translateX(-50%);border-radius:inherit;background:var(--hm-band,#7a1f35);z-index:-1;
+  transition:width .32s cubic-bezier(.22,1,.36,1),border-radius .32s cubic-bezier(.22,1,.36,1)}
+.fs[data-state=fold] .fs-surface,.fs[data-state=wait] .fs-surface,.fs[data-state=fly] .fs-surface{width:calc(1em + 46px);border-radius:999px}
+.fs .fs-row{display:flex;align-items:center;justify-content:center;gap:9px;pointer-events:none;color:var(--hm-band-ink,#fdf6ec)}
+.fs .fs-tile{position:relative;display:grid;place-items:center;width:22px;height:22px;flex:none;perspective:160px}
+.fs .fs-plane{position:absolute;inset:0;display:block;transform-style:preserve-3d}
+.fs .fs-paper{display:block;width:100%;height:100%;overflow:visible}
+.fs .fs-label{display:block;overflow:hidden;max-width:12em;transition:max-width .32s cubic-bezier(.22,1,.36,1),opacity .2s}
+.fs .fs-text{display:block;white-space:nowrap}
+.fs[data-state=fold] .fs-label,.fs[data-state=wait] .fs-label,.fs[data-state=fly] .fs-label{max-width:0;opacity:0}
+.fs[data-state=wait] .fs-plane{animation:fs-bob 1.15s ease-in-out infinite}
+.fs[data-state=done] .fs-st{color:#f3d58a}.fs[data-state=done] .fs-st path{stroke-dasharray:1;stroke-dashoffset:1;animation:fs-draw .32s cubic-bezier(.22,1,.36,1) forwards}
+.fs[data-state=error] .fs-st{color:#f29b91;animation:fs-spin .32s cubic-bezier(.22,1,.36,1)}
+.fs .fs-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.fs-ghost{position:absolute;width:22px;height:22px;color:var(--hm-band,#7a1f35);pointer-events:none;z-index:3}
+@keyframes fs-bob{50%{transform:translateY(-2px) rotate(-4deg)}}
+@keyframes fs-draw{to{stroke-dashoffset:0}}
+@keyframes fs-spin{from{transform:rotate(-120deg) scale(.65);opacity:0}}
+
+
+</style>
+<script defer src="vendor/gsap.min.js?v=3.15.1"></script>
+<script defer src="vendor/lenis.min.js?v=1.3.32"></script>
+<script defer src="fx/line-spiral.js?v=202612200810"></script>
+<script defer src="fx/liquid-nav.js?v=202612200810"></script>
+<script defer src="fx/flow.js?v=202612200810"></script>
+<script defer src="fx/micro.js?v=202612200810"></script>
 </body>
 </html>
