@@ -1,7 +1,7 @@
 /* Line Spiral background, ported from React to plain JavaScript for the oyka site.
  * Original: React Bits by David Haz, https://reactbits.dev/backgrounds/line-spiral
  * Copyright (c) 2026 David Haz. MIT + Commons Clause (used here as part of a website, as the licence allows).
- * oyka changes: brand colours, behind every screen (paused under the file reader), lower resolution and 30 fps on phones, still frame when the phone asks for less motion. */
+ * oyka changes: brand colours, behind every screen in the dark theme only (paused under the file reader), lower resolution and 30 fps on phones, still frame when the phone asks for less motion. */
 (function(){'use strict';
 const MAX_COLORS=8;
 const MAX_PULSES=3;
@@ -378,7 +378,7 @@ function start(){
   let raf=0,last=0,lastDraw=0,lost=false,shown=false;
   const MIN_GAP=phone?1000/30-2:0; /* phones: 30 frames a second is plenty for a background */
   /* on every screen; only a file open in the reader (it covers the whole page) stops the drawing to save battery */
-  const home=()=>!document.querySelector('.vw');
+  const home=()=>document.documentElement.classList.contains('dark')&&!document.querySelector('.vw'); /* dark theme only: the light theme keeps its plain paper background */
   function frame(now){raf=0;if(lost||document.hidden||!shown)return;
     if(MIN_GAP&&now-lastDraw<MIN_GAP){raf=requestAnimationFrame(frame);return}
     const dt=last?Math.min(.05,(now-last)/1000):0;last=now;lastDraw=now;
@@ -418,7 +418,7 @@ function start(){
   document.addEventListener('visibilitychange',()=>{last=0;wake()});
   canvas.addEventListener('webglcontextlost',e=>{e.preventDefault();lost=true;cancelAnimationFrame(raf);raf=0;box.remove();document.documentElement.classList.remove('lsp-on')});
   let rt=0;addEventListener('resize',()=>{clearTimeout(rt);rt=setTimeout(()=>{if(shown)resize()},120)});
-  new MutationObserver(()=>{theme();if(shown){if(!raf)render();wake()}}).observe(document.documentElement,{attributes:true,attributeFilter:['class']});
+  new MutationObserver(()=>{theme();sync();if(shown){if(!raf)render();wake()}}).observe(document.documentElement,{attributes:true,attributeFilter:['class']});
   new MutationObserver(sync).observe(document.body,{childList:true});
   reduce.addEventListener&&reduce.addEventListener('change',()=>{last=0;if(shown){render();wake()}});
   sync();
