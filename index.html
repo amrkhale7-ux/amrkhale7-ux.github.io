@@ -557,7 +557,7 @@ try{if(localStorage.getItem('oyka_theme')==='dark')document.documentElement.clas
 </script>
 <script>
 /* if this copy of the page is older than the published one, fetch the new one once */
-(function(V){try{fetch('/version.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{if(!j||!j.v||j.v===V)return;const k='oyka_rl_'+j.v;if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1');fetch(location.pathname,{cache:'reload'}).then(()=>location.reload(),()=>{})}).catch(()=>{})}catch(e){}})('202612200820');
+(function(V){try{fetch('/version.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{if(!j||!j.v||j.v===V)return;const k='oyka_rl_'+j.v;if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1');fetch(location.pathname,{cache:'reload'}).then(()=>location.reload(),()=>{})}).catch(()=>{})}catch(e){}})('202612200825');
 </script>
 <style>
 /* بنك الغلطات وامتحان شامل: كروت زي الخمسة اللي فوق، وزرار ابدأ ظاهر على الكارت دايماً */
@@ -2887,15 +2887,19 @@ html.lenis,html.lenis body{height:auto}
 .lenis [data-lenis-prevent]{overscroll-behavior:contain}
 .lenis.lenis-smooth iframe{pointer-events:none}
 
-/* the spiral sits under everything, and the page lets it show through only on the home screen */
+/* the spiral sits under everything, and the page lets it show through on every screen */
 #lsp{position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:0;transition:opacity .5s ease}
 #lsp.on{opacity:1}
 #lsp canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
 html.lsp-on{background:var(--hm-paper,#f6f3ec)}
 html.lsp-on body,html.lsp-on body.hasbnav{background:transparent}
-/* cards on every screen turn very slightly see-through so the lines pass softly behind them; text stays on a near-solid card */
-html.lsp-on #home .tile,html.lsp-on #list .pt,html.lsp-on #list .card{background:rgba(255,255,255,.88);background:color-mix(in srgb,var(--hm-paper-2,#fff) 88%,transparent)}
-html.lsp-on.dark #home .tile,html.lsp-on.dark #list .pt,html.lsp-on.dark #list .card{background:rgba(28,28,30,.84);background:color-mix(in srgb,var(--hm-paper-2,#1c1c1e) 84%,transparent)}
+/* glass cards: every card block (subjects, parts, files, flash-card sets, question rows, info boxes, tools) is see-through so the spiral shows behind it */
+html.lsp-on :is(#home .tile,#list .pt,#list .card,#list .qrow,#list .ib:not(.cd),#list .es,#list .kz,#tools .p2c,#howto){
+  background:rgba(255,255,255,.74)!important;background:color-mix(in srgb,var(--hm-paper-2,#fff) 74%,transparent)!important}
+html.lsp-on.dark :is(#home .tile,#list .pt,#list .card,#list .qrow,#list .ib:not(.cd),#list .es,#list .kz,#tools .p2c,#howto){
+  background:rgba(28,28,30,.6)!important;background:color-mix(in srgb,var(--hm-paper-2,#1c1c1e) 60%,transparent)!important}
+/* tablets and laptops: a soft blur behind the glass keeps the words easy to read */
+@media (min-width:761px){html.lsp-on :is(#home .tile,#list .pt,#list .card,#list .qrow,#list .ib:not(.cd),#list .es,#list .kz,#tools .p2c,#howto){-webkit-backdrop-filter:blur(8px) saturate(140%);backdrop-filter:blur(8px) saturate(140%)}}
 
 /* Liquid Drag: the tab marker is a drop of glass that flows between tabs and can be dragged along the bar */
 .bnav.lq-on{touch-action:none;isolation:isolate}
@@ -2997,10 +3001,10 @@ html.dark .pr{background:rgba(44,44,46,.78);box-shadow:inset 0 1px 0 rgba(255,25
 </style>
 <script defer src="vendor/gsap.min.js?v=3.15.1"></script>
 <script defer src="vendor/lenis.min.js?v=1.3.32"></script>
-<script defer src="fx/line-spiral.js?v=202612200820"></script>
-<script defer src="fx/liquid-nav.js?v=202612200820"></script>
-<script defer src="fx/flow.js?v=202612200820"></script>
-<script defer src="fx/micro.js?v=202612200820"></script>
-<script defer src="fx/pull.js?v=202612200820"></script>
+<script defer src="fx/line-spiral.js?v=202612200825"></script>
+<script defer src="fx/liquid-nav.js?v=202612200825"></script>
+<script defer src="fx/flow.js?v=202612200825"></script>
+<script defer src="fx/micro.js?v=202612200825"></script>
+<script defer src="fx/pull.js?v=202612200825"></script>
 </body>
 </html>
