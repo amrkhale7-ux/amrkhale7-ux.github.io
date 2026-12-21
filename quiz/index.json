@@ -1,39 +1,4 @@
 {
- "/files/Breathing_Exercises_oyka.pdf": {
-  "q": "/quiz/Breathing_Exercises_oyka.json",
-  "mcq": 30,
-  "written": 20
- },
- "/files/Cardiac_Examination_oyka.pdf": {
-  "q": "/quiz/Cardiac_Examination_oyka.json",
-  "mcq": 30,
-  "written": 20
- },
- "/files/Cardiac_Rehabilitation_oyka.pdf": {
-  "q": "/quiz/Cardiac_Rehabilitation_oyka.json",
-  "mcq": 30,
-  "written": 20
- },
- "/files/Clinical_Chest_Examination_oyka.pdf": {
-  "q": "/quiz/Clinical_Chest_Examination_oyka.json",
-  "mcq": 30,
-  "written": 20
- },
- "/files/Physiotherapy_in_ICU_oyka.pdf": {
-  "q": "/quiz/Physiotherapy_in_ICU_oyka.json",
-  "mcq": 30,
-  "written": 20
- },
- "/files/Postural_Drainage_oyka.pdf": {
-  "q": "/quiz/Postural_Drainage_oyka.json",
-  "mcq": 30,
-  "written": 20
- },
- "/files/Spirometry_oyka.pdf": {
-  "q": "/quiz/Spirometry_oyka.json",
-  "mcq": 30,
-  "written": 20
- },
  "/files/Respiratory_System_oyka.pdf": {
   "q": "/quiz/Respiratory_System_oyka.json",
   "mcq": 30,
@@ -73,61 +38,6 @@
   "q": "/quiz/Hypertension_oyka.json",
   "mcq": 30,
   "written": 20
- },
- "/files/Arterial_Examination_oyka.pdf": {
-  "q": "/quiz/Arterial_Examination_oyka.json",
-  "mcq": 30,
-  "written": 20
- },
- "/files/Venous_Examination_oyka.pdf": {
-  "q": "/quiz/Venous_Examination_oyka.json",
-  "mcq": 30,
-  "written": 20
- },
- "/files/Vital_Signs_oyka.pdf": {
-  "q": "/quiz/Vital_Signs_oyka.json",
-  "mcq": 30,
-  "written": 20
- },
- "/files/Obesity_Section_oyka.pdf": {
-  "q": "/quiz/Obesity_Section_oyka.json",
-  "mcq": 30,
-  "written": 20
- },
- "/files/Exercise_Prescription_oyka.pdf": {
-  "q": "/quiz/Exercise_Prescription_oyka.json",
-  "mcq": 30,
-  "written": 20
- },
- "/files/Balance_and_Falls_in_Elderly_oyka.pdf": {
-  "q": "/quiz/Balance_and_Falls_in_Elderly_oyka.json",
-  "mcq": 30,
-  "written": 20
- },
- "/files/Balance_Assessment_oyka.pdf": {
-  "q": "/quiz/Balance_Assessment_oyka.json",
-  "mcq": 30,
-  "written": 20
- },
- "/files/PT_Management_of_Balance_Disorder_oyka.pdf": {
-  "q": "/quiz/PT_Management_of_Balance_Disorder_oyka.json",
-  "mcq": 30,
-  "written": 20
- },
- "/files/Cardiopulmonary_Physical_Examination_oyka.pdf": {
-  "q": "/quiz/Cardiopulmonary_Physical_Examination_oyka.json",
-  "mcq": 30,
-  "written": 20
- },
- "/files/Doctor_Important_Questions_Internal_oyka.pdf": {
-  "q": "/quiz/Doctor_Important_Questions_Internal_oyka.json",
-  "mcq": 0,
-  "written": 20
- },
- "/files/Cardiopulmonary_Questions_Model_Answers_oyka.pdf": {
-  "q": "/quiz/Cardiopulmonary_Questions_Model_Answers_oyka.json",
-  "mcq": 0,
-  "written": 37
  },
  "/files/Chest_Physiotherapy_oyka.pdf": {
   "q": "/quiz/Chest_Physiotherapy_oyka.json",
