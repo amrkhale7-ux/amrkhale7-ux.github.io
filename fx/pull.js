@@ -11,7 +11,8 @@ const ring=document.createElement('div');ring.className='pr';ring.setAttribute('
 ring.innerHTML='<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/></svg>';
 const live=document.createElement('span');live.className='pr-sr';live.setAttribute('aria-live','polite');
 document.body.append(ring,live);
-const moving=()=>[document.querySelector('header.cover'),document.querySelector('.intro'),document.getElementById('strip'),document.querySelector('body > main')].filter(Boolean);
+/* Dec 21: the header stays where it is; only what is under it slides down */
+const moving=()=>[document.querySelector('.intro'),document.getElementById('strip'),document.querySelector('body > main')].filter(Boolean);
 
 let y=0,v=0,raf=0,goal=0,state='',last=0;
 function set(n){y=n;const p=clamp(n/56,0,1),o=clamp(n/30,0,1);
