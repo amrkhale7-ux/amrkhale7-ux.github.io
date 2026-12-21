@@ -74,11 +74,6 @@
   "mcq": 30,
   "written": 20
  },
- "/files/Diabetes_Mellitus_oyka.pdf": {
-  "q": "/quiz/Diabetes_Mellitus_oyka.json",
-  "mcq": 30,
-  "written": 20
- },
  "/files/Arterial_Examination_oyka.pdf": {
   "q": "/quiz/Arterial_Examination_oyka.json",
   "mcq": 30,
@@ -133,5 +128,95 @@
   "q": "/quiz/Cardiopulmonary_Questions_Model_Answers_oyka.json",
   "mcq": 0,
   "written": 37
+ },
+ "/files/Chest_Physiotherapy_oyka.pdf": {
+  "q": "/quiz/Chest_Physiotherapy_oyka.json",
+  "mcq": 30,
+  "written": 20
+ },
+ "/files/Pulmonary_Rehabilitation_In_COPD_oyka.pdf": {
+  "q": "/quiz/Pulmonary_Rehabilitation_In_COPD_oyka.json",
+  "mcq": 30,
+  "written": 20
+ },
+ "/files/Physiotherapy_Management_of_Balance_Disorder_in_Old_Age_oyka.pdf": {
+  "q": "/quiz/Physiotherapy_Management_of_Balance_Disorder_in_Old_Age_oyka.json",
+  "mcq": 30,
+  "written": 20
+ },
+ "/files/Peripheral_Vascular_Examination_oyka.pdf": {
+  "q": "/quiz/Peripheral_Vascular_Examination_oyka.json",
+  "mcq": 30,
+  "written": 20
+ },
+ "/files/Diabetes_Mellitus_Part_1_oyka.pdf": {
+  "q": "/quiz/Diabetes_Mellitus_Part_1_oyka.json",
+  "mcq": 30,
+  "written": 20
+ },
+ "/files/Diabetes_Mellitus_Part_2_oyka.pdf": {
+  "q": "/quiz/Diabetes_Mellitus_Part_2_oyka.json",
+  "mcq": 30,
+  "written": 20
+ },
+ "/files/Constipation_oyka.pdf": {
+  "q": "/quiz/Constipation_oyka.json",
+  "mcq": 30,
+  "written": 20
+ },
+ "/files/HF_Dr_Mahmoud_Abozaid_oyka.pdf": {
+  "q": "/quiz/HF_Dr_Mahmoud_Abozaid_oyka.json",
+  "mcq": 30,
+  "written": 20
+ },
+ "/files/Bronchial_Asthma_oyka.pdf": {
+  "q": "/quiz/Bronchial_Asthma_oyka.json",
+  "mcq": 30,
+  "written": 20
+ },
+ "/files/COPD_oyka.pdf": {
+  "q": "/quiz/COPD_oyka.json",
+  "mcq": 30,
+  "written": 20
+ },
+ "/files/Diabetic_Foot_oyka.pdf": {
+  "q": "/quiz/Diabetic_Foot_oyka.json",
+  "mcq": 30,
+  "written": 20
+ },
+ "/files/Cardiovascular_System_oyka.pdf": {
+  "q": "/quiz/Cardiovascular_System_oyka.json",
+  "mcq": 30,
+  "written": 20
+ },
+ "/files/Muscle_Disorders_oyka.pdf": {
+  "q": "/quiz/Muscle_Disorders_oyka.json",
+  "mcq": 30,
+  "written": 20
+ },
+ "/files/Endocrine_Pathology_oyka.pdf": {
+  "q": "/quiz/Endocrine_Pathology_oyka.json",
+  "mcq": 30,
+  "written": 20
+ },
+ "/files/Hepatobiliary_Pathology_oyka.pdf": {
+  "q": "/quiz/Hepatobiliary_Pathology_oyka.json",
+  "mcq": 30,
+  "written": 20
+ },
+ "/files/Diseases_of_the_Nervous_System_oyka.pdf": {
+  "q": "/quiz/Diseases_of_the_Nervous_System_oyka.json",
+  "mcq": 30,
+  "written": 20
+ },
+ "/files/Obstructive_and_Restrictive_Lung_Diseases_oyka.pdf": {
+  "q": "/quiz/Obstructive_and_Restrictive_Lung_Diseases_oyka.json",
+  "mcq": 30,
+  "written": 20
+ },
+ "/files/Lung_Infections_oyka.pdf": {
+  "q": "/quiz/Lung_Infections_oyka.json",
+  "mcq": 30,
+  "written": 20
  }
 }

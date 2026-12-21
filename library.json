@@ -26,11 +26,56 @@
         {
           "part": "lectures",
           "kind": "explain",
+          "title_en": "Chest Physiotherapy",
+          "title_ar": "",
+          "file": "/files/Chest_Physiotherapy_oyka.pdf",
+          "pages": 39,
+          "added": "2026-12-22"
+        },
+        {
+          "part": "lectures",
+          "kind": "summary",
+          "title_en": "Chest Physiotherapy",
+          "title_ar": "",
+          "file": "/files/Chest_Physiotherapy_Outline_oyka.pdf",
+          "pages": 7,
+          "added": "2026-12-22"
+        },
+        {
+          "part": "lectures",
+          "kind": "explain",
+          "title_en": "Pulmonary Rehabilitation in COPD",
+          "title_ar": "",
+          "file": "/files/Pulmonary_Rehabilitation_In_COPD_oyka.pdf",
+          "pages": 45,
+          "added": "2026-12-22"
+        },
+        {
+          "part": "lectures",
+          "kind": "summary",
+          "title_en": "Pulmonary Rehabilitation in COPD",
+          "title_ar": "",
+          "file": "/files/Pulmonary_Rehabilitation_In_COPD_Outline_oyka.pdf",
+          "pages": 7,
+          "added": "2026-12-22"
+        },
+        {
+          "part": "lectures",
+          "kind": "explain",
           "title_en": "Respiratory Failure",
           "title_ar": "",
           "file": "/files/Respiratory_Failure_oyka.pdf",
-          "pages": 29,
-          "added": "2026-12-16"
+          "pages": 51,
+          "added": "2026-12-22"
+        },
+        {
+          "part": "lectures",
+          "kind": "summary",
+          "title_en": "Respiratory Failure",
+          "title_ar": "",
+          "file": "/files/Respiratory_Failure_Outline_oyka.pdf",
+          "pages": 12,
+          "added": "2026-12-22"
         },
         {
           "part": "lectures",
@@ -38,8 +83,17 @@
           "title_en": "Anatomy and Physiology of the Heart",
           "title_ar": "",
           "file": "/files/Anatomy_and_Physiology_of_the_Heart_oyka.pdf",
-          "pages": 31,
-          "added": "2026-12-16"
+          "pages": 47,
+          "added": "2026-12-22"
+        },
+        {
+          "part": "lectures",
+          "kind": "summary",
+          "title_en": "Anatomy and Physiology of the Heart",
+          "title_ar": "",
+          "file": "/files/Anatomy_and_Physiology_of_the_Heart_Outline_oyka.pdf",
+          "pages": 10,
+          "added": "2026-12-22"
         },
         {
           "part": "lectures",
@@ -47,8 +101,17 @@
           "title_en": "Heart Failure",
           "title_ar": "",
           "file": "/files/Heart_Failure_oyka.pdf",
-          "pages": 30,
-          "added": "2026-12-16"
+          "pages": 49,
+          "added": "2026-12-22"
+        },
+        {
+          "part": "lectures",
+          "kind": "summary",
+          "title_en": "Heart Failure",
+          "title_ar": "",
+          "file": "/files/Heart_Failure_Outline_oyka.pdf",
+          "pages": 11,
+          "added": "2026-12-22"
         },
         {
           "part": "sections",
@@ -137,7 +200,62 @@
       "name": "cardio medicine",
       "description": "",
       "show": true,
-      "files": []
+      "files": [
+        {
+          "part": "lectures",
+          "kind": "explain",
+          "title_en": "Heart Failure",
+          "title_ar": "",
+          "file": "/files/HF_Dr_Mahmoud_Abozaid_oyka.pdf",
+          "pages": 27,
+          "added": "2026-12-22"
+        },
+        {
+          "part": "lectures",
+          "kind": "summary",
+          "title_en": "Heart Failure",
+          "title_ar": "",
+          "file": "/files/HF_Dr_Mahmoud_Abozaid_Outline_oyka.pdf",
+          "pages": 4,
+          "added": "2026-12-22"
+        },
+        {
+          "part": "lectures",
+          "kind": "explain",
+          "title_en": "Bronchial Asthma",
+          "title_ar": "",
+          "file": "/files/Bronchial_Asthma_oyka.pdf",
+          "pages": 45,
+          "added": "2026-12-22"
+        },
+        {
+          "part": "lectures",
+          "kind": "summary",
+          "title_en": "Bronchial Asthma",
+          "title_ar": "",
+          "file": "/files/Bronchial_Asthma_Outline_oyka.pdf",
+          "pages": 9,
+          "added": "2026-12-22"
+        },
+        {
+          "part": "lectures",
+          "kind": "explain",
+          "title_en": "COPD",
+          "title_ar": "",
+          "file": "/files/COPD_oyka.pdf",
+          "pages": 54,
+          "added": "2026-12-22"
+        },
+        {
+          "part": "lectures",
+          "kind": "summary",
+          "title_en": "COPD",
+          "title_ar": "",
+          "file": "/files/COPD_Outline_oyka.pdf",
+          "pages": 8,
+          "added": "2026-12-22"
+        }
+      ]
     },
     {
       "name": "Pt internal",
@@ -165,11 +283,29 @@
         {
           "part": "lectures",
           "kind": "explain",
+          "title_en": "Physiotherapy Management of Balance Disorder in Old Age",
+          "title_ar": "",
+          "file": "/files/Physiotherapy_Management_of_Balance_Disorder_in_Old_Age_oyka.pdf",
+          "pages": 45,
+          "added": "2026-12-22"
+        },
+        {
+          "part": "lectures",
+          "kind": "summary",
+          "title_en": "Physiotherapy Management of Balance Disorder in Old Age",
+          "title_ar": "",
+          "file": "/files/Physiotherapy_Management_of_Balance_Disorder_in_Old_Age_Outline_oyka.pdf",
+          "pages": 6,
+          "added": "2026-12-22"
+        },
+        {
+          "part": "lectures",
+          "kind": "explain",
           "title_en": "Obesity",
           "title_ar": "",
           "file": "/files/Obesity_oyka.pdf",
-          "pages": 32,
-          "added": "2026-12-16"
+          "pages": 36,
+          "added": "2026-12-22"
         },
         {
           "part": "lectures",
@@ -177,8 +313,8 @@
           "title_en": "Obesity",
           "title_ar": "",
           "file": "/files/Obesity_Outline_oyka.pdf",
-          "pages": 4,
-          "added": "2026-12-19"
+          "pages": 5,
+          "added": "2026-12-22"
         },
         {
           "part": "lectures",
@@ -186,8 +322,8 @@
           "title_en": "Hypertension",
           "title_ar": "",
           "file": "/files/Hypertension_oyka.pdf",
-          "pages": 30,
-          "added": "2026-12-17"
+          "pages": 38,
+          "added": "2026-12-22"
         },
         {
           "part": "lectures",
@@ -195,26 +331,80 @@
           "title_en": "Hypertension",
           "title_ar": "",
           "file": "/files/Hypertension_Outline_oyka.pdf",
-          "pages": 4,
-          "added": "2026-12-19"
+          "pages": 6,
+          "added": "2026-12-22"
         },
         {
           "part": "lectures",
           "kind": "explain",
-          "title_en": "Diabetes Mellitus",
+          "title_en": "Peripheral Vascular Examination",
           "title_ar": "",
-          "file": "/files/Diabetes_Mellitus_oyka.pdf",
-          "pages": 34,
-          "added": "2026-12-17"
+          "file": "/files/Peripheral_Vascular_Examination_oyka.pdf",
+          "pages": 61,
+          "added": "2026-12-22"
         },
         {
           "part": "lectures",
           "kind": "summary",
-          "title_en": "Diabetes Mellitus",
+          "title_en": "Peripheral Vascular Examination",
           "title_ar": "",
-          "file": "/files/Diabetes_Mellitus_Outline_oyka.pdf",
-          "pages": 4,
-          "added": "2026-12-19"
+          "file": "/files/Peripheral_Vascular_Examination_Outline_oyka.pdf",
+          "pages": 9,
+          "added": "2026-12-22"
+        },
+        {
+          "part": "lectures",
+          "kind": "explain",
+          "title_en": "Diabetes Mellitus Part 1",
+          "title_ar": "",
+          "file": "/files/Diabetes_Mellitus_Part_1_oyka.pdf",
+          "pages": 33,
+          "added": "2026-12-22"
+        },
+        {
+          "part": "lectures",
+          "kind": "summary",
+          "title_en": "Diabetes Mellitus Part 1",
+          "title_ar": "",
+          "file": "/files/Diabetes_Mellitus_Part_1_Outline_oyka.pdf",
+          "pages": 5,
+          "added": "2026-12-22"
+        },
+        {
+          "part": "lectures",
+          "kind": "explain",
+          "title_en": "Diabetes Mellitus Part 2",
+          "title_ar": "",
+          "file": "/files/Diabetes_Mellitus_Part_2_oyka.pdf",
+          "pages": 29,
+          "added": "2026-12-22"
+        },
+        {
+          "part": "lectures",
+          "kind": "summary",
+          "title_en": "Diabetes Mellitus Part 2",
+          "title_ar": "",
+          "file": "/files/Diabetes_Mellitus_Part_2_Outline_oyka.pdf",
+          "pages": 5,
+          "added": "2026-12-22"
+        },
+        {
+          "part": "lectures",
+          "kind": "explain",
+          "title_en": "Constipation",
+          "title_ar": "",
+          "file": "/files/Constipation_oyka.pdf",
+          "pages": 43,
+          "added": "2026-12-22"
+        },
+        {
+          "part": "lectures",
+          "kind": "summary",
+          "title_en": "Constipation",
+          "title_ar": "",
+          "file": "/files/Constipation_Outline_oyka.pdf",
+          "pages": 6,
+          "added": "2026-12-22"
         },
         {
           "part": "sections",
@@ -312,13 +502,159 @@
       "name": "Internal medicine",
       "description": "",
       "show": true,
-      "files": []
+      "files": [
+        {
+          "part": "lectures",
+          "kind": "explain",
+          "title_en": "Diabetic Foot",
+          "title_ar": "",
+          "file": "/files/Diabetic_Foot_oyka.pdf",
+          "pages": 36,
+          "added": "2026-12-22"
+        },
+        {
+          "part": "lectures",
+          "kind": "summary",
+          "title_en": "Diabetic Foot",
+          "title_ar": "",
+          "file": "/files/Diabetic_Foot_Outline_oyka.pdf",
+          "pages": 5,
+          "added": "2026-12-22"
+        }
+      ]
     },
     {
       "name": "Pathology 2",
       "description": "",
       "show": true,
-      "files": []
+      "files": [
+        {
+          "part": "lectures",
+          "kind": "explain",
+          "title_en": "Cardiovascular System",
+          "title_ar": "",
+          "file": "/files/Cardiovascular_System_oyka.pdf",
+          "pages": 39,
+          "added": "2026-12-22"
+        },
+        {
+          "part": "lectures",
+          "kind": "summary",
+          "title_en": "Cardiovascular System",
+          "title_ar": "",
+          "file": "/files/Cardiovascular_System_Outline_oyka.pdf",
+          "pages": 6,
+          "added": "2026-12-22"
+        },
+        {
+          "part": "lectures",
+          "kind": "explain",
+          "title_en": "Muscle Disorders",
+          "title_ar": "",
+          "file": "/files/Muscle_Disorders_oyka.pdf",
+          "pages": 33,
+          "added": "2026-12-22"
+        },
+        {
+          "part": "lectures",
+          "kind": "summary",
+          "title_en": "Muscle Disorders",
+          "title_ar": "",
+          "file": "/files/Muscle_Disorders_Outline_oyka.pdf",
+          "pages": 5,
+          "added": "2026-12-22"
+        },
+        {
+          "part": "lectures",
+          "kind": "explain",
+          "title_en": "Endocrine Pathology",
+          "title_ar": "",
+          "file": "/files/Endocrine_Pathology_oyka.pdf",
+          "pages": 33,
+          "added": "2026-12-22"
+        },
+        {
+          "part": "lectures",
+          "kind": "summary",
+          "title_en": "Endocrine Pathology",
+          "title_ar": "",
+          "file": "/files/Endocrine_Pathology_Outline_oyka.pdf",
+          "pages": 5,
+          "added": "2026-12-22"
+        },
+        {
+          "part": "lectures",
+          "kind": "explain",
+          "title_en": "Hepatobiliary Pathology",
+          "title_ar": "",
+          "file": "/files/Hepatobiliary_Pathology_oyka.pdf",
+          "pages": 32,
+          "added": "2026-12-22"
+        },
+        {
+          "part": "lectures",
+          "kind": "summary",
+          "title_en": "Hepatobiliary Pathology",
+          "title_ar": "",
+          "file": "/files/Hepatobiliary_Pathology_Outline_oyka.pdf",
+          "pages": 5,
+          "added": "2026-12-22"
+        },
+        {
+          "part": "lectures",
+          "kind": "explain",
+          "title_en": "Diseases of the Nervous System",
+          "title_ar": "",
+          "file": "/files/Diseases_of_the_Nervous_System_oyka.pdf",
+          "pages": 33,
+          "added": "2026-12-22"
+        },
+        {
+          "part": "lectures",
+          "kind": "summary",
+          "title_en": "Diseases of the Nervous System",
+          "title_ar": "",
+          "file": "/files/Diseases_of_the_Nervous_System_Outline_oyka.pdf",
+          "pages": 5,
+          "added": "2026-12-22"
+        },
+        {
+          "part": "lectures",
+          "kind": "explain",
+          "title_en": "Obstructive and Restrictive Lung Diseases",
+          "title_ar": "",
+          "file": "/files/Obstructive_and_Restrictive_Lung_Diseases_oyka.pdf",
+          "pages": 35,
+          "added": "2026-12-22"
+        },
+        {
+          "part": "lectures",
+          "kind": "summary",
+          "title_en": "Obstructive and Restrictive Lung Diseases",
+          "title_ar": "",
+          "file": "/files/Obstructive_and_Restrictive_Lung_Diseases_Outline_oyka.pdf",
+          "pages": 6,
+          "added": "2026-12-22"
+        },
+        {
+          "part": "lectures",
+          "kind": "explain",
+          "title_en": "Lung Infections",
+          "title_ar": "",
+          "file": "/files/Lung_Infections_oyka.pdf",
+          "pages": 33,
+          "added": "2026-12-22"
+        },
+        {
+          "part": "lectures",
+          "kind": "summary",
+          "title_en": "Lung Infections",
+          "title_ar": "",
+          "file": "/files/Lung_Infections_Outline_oyka.pdf",
+          "pages": 4,
+          "added": "2026-12-22"
+        }
+      ]
     },
     {
       "name": "Kinesiology",
