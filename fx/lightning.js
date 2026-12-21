@@ -670,7 +670,9 @@ const Lightning = ({
 
 
 const root=document.documentElement;
-const wanted=()=>root.classList.contains('dark')&&!document.querySelector('.vw');
+/* stats.html asks for it on every visit (data-lf="always"); the main site shows it only in the dark theme and hides it under the file reader */
+const always=root.getAttribute('data-lf')==='always';
+const wanted=()=>always||(root.classList.contains('dark')&&!document.querySelector('.vw'));
 function start(){
   if(document.getElementById('lsp'))return;
   const probe=document.createElement('canvas').getContext('webgl2');if(!probe)return; /* no WebGL2: the page keeps its plain background */
@@ -678,7 +680,7 @@ function start(){
   document.body.insertBefore(box,document.body.firstChild);root.classList.add('lsp-on');
   let shown=false,mounted=false;
   function sync(){const on=wanted();if(on===shown)return;shown=on;
-    if(on){box.style.display='';if(!mounted){mounted=true;__mount(Lightning,{color:'#4d6bff',speed:.18,opacity:.55},box)}requestAnimationFrame(()=>box.classList.add('on'))}
+    if(on){box.style.display='';if(!mounted){mounted=true;__mount(Lightning,{color:'#4d6bff',speed:.12,opacity:.55},box)}requestAnimationFrame(()=>box.classList.add('on'))}
     else{box.classList.remove('on');box.style.display='none'}} /* hidden: the original sees it leave the screen and stops drawing */
   new MutationObserver(sync).observe(root,{attributes:true,attributeFilter:['class']});
   new MutationObserver(sync).observe(document.body,{childList:true});
@@ -690,5 +692,5 @@ function start(){
   addEventListener('pageshow',e=>{if(e.persisted)kick()});
   document.addEventListener('visibilitychange',()=>{if(!document.hidden)setTimeout(kick,60)});
 }
-if(document.getElementById('home'))start();else document.addEventListener('oyka:built',()=>setTimeout(start,0),{once:true});
+if(always||document.getElementById('home'))start();else document.addEventListener('oyka:built',()=>setTimeout(start,0),{once:true});
 })();

@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="ar" dir="rtl">
+<html lang="ar" dir="rtl" class="dark" data-lf="always">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -675,6 +675,63 @@ body{background:var(--bg)}
 .ps .kp small{font:600 11px var(--bf);color:var(--mute)}
 @media (min-width:700px){.ps-back{align-items:center}.ps{border-radius:18px}}
 </style>
+<style id="dark-glass">
+/* Dec 21 · the stats board in the oyka dark theme: the Lightning background (fx/lightning.js), as on the site's dark theme, behind glass panels,
+ * the same frosted recipe as the site (React Bits Glass Surface), burgundy header kept */
+html.dark{--gold:#e2c06e!important;--w:rgba(255,255,255,.06);--cline:rgba(255,255,255,.13)!important;--mute:#a8a8ae!important;
+  --gs-hi:hsl(0 0% 100%/.3);--gs-lo:hsl(0 0% 100%/.08);--gs-line:rgba(255,255,255,.28);--gs-line:color-mix(in oklch,white,transparent 72%);--gs-glow:rgba(255,255,255,.1);--gs-glow:color-mix(in oklch,white,transparent 90%);
+  --gs-sh-a:hsl(0 0% 100%/.14);--gs-sh-b:hsl(0 0% 100%/.05);--gs-rim-a:hsl(0 0% 100%/.34);--gs-rim-b:hsl(0 0% 100%/.03);--gs-rim-c:hsl(0 0% 100%/.02);--gs-rim-d:hsl(0 0% 100%/.18);
+  background:#000}
+html.dark body{background:transparent!important}
+#lsp{position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:0;transition:opacity .5s ease}
+#lsp.on{opacity:1}
+#lsp canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+
+/* glass panels */
+html.dark :where(.pnl,.kpi,.gate,.empty,.ps){--glass-frost:.55}
+html.dark :where(.done div,.note,.ps .kp div,.rng button:not([aria-pressed=true]),.foot button,.ps .x,.gate input){--glass-frost:.3}
+html.dark :where(.pnl,.kpi,.gate,.empty,.ps,.done div,.note,.ps .kp div,.rng button:not([aria-pressed=true]),.foot button,.ps .x,.gate input){
+  background:linear-gradient(135deg,var(--gs-sh-a) 0%,transparent 42%,transparent 64%,var(--gs-sh-b) 100%),hsl(0 0% 100%/calc(.04 + var(--glass-frost,0)*.3))!important;
+  -webkit-backdrop-filter:blur(12px) saturate(1.4) brightness(1.04);backdrop-filter:blur(12px) saturate(1.4) brightness(1.04);
+  box-shadow:inset 0 1px 0 0 var(--gs-hi),inset 0 -1px 0 0 var(--gs-lo),0 0 2px 1px var(--gs-line) inset,0 0 12px 3px var(--gs-glow) inset,0 8px 24px rgba(0,0,0,.28)}
+html.dark :where(.pnl,.kpi,.gate,.empty,.ps){position:relative}
+html.dark :where(.pnl,.kpi,.gate,.empty,.ps)::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;padding:3px;
+  background:linear-gradient(150deg,var(--gs-rim-a),var(--gs-rim-b) 45%,var(--gs-rim-c) 60%,var(--gs-rim-d));
+  -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;
+  mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0)}
+html.dark .ps{background:linear-gradient(135deg,var(--gs-sh-a) 0%,transparent 42%,transparent 64%,var(--gs-sh-b) 100%),rgba(28,28,30,.62)!important;
+  -webkit-backdrop-filter:blur(28px) saturate(1.6);backdrop-filter:blur(28px) saturate(1.6)}
+html.dark .ps-back{background:rgba(0,0,0,.5);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+html.dark .gate input{color:#fff;border-color:rgba(255,255,255,.18)}
+html.dark .gate input:focus{border-color:var(--gold)}
+html.dark .gate .fl{background:rgba(122,31,53,.35);box-shadow:0 0 0 2px var(--gold);color:#f0a3b5}
+html.dark .gate button,html.dark .rng button[aria-pressed="true"]{background:#7a1f35;border-color:#7a1f35;color:#fdf6ec}
+
+/* the header stays the burgundy brand pill, with a soft glass edge */
+.sth{background:linear-gradient(270deg,#7a1f35,#9b2f4a);box-shadow:inset 0 1px 0 rgba(255,255,255,.22),0 10px 30px -12px rgba(122,31,53,.7)}
+.sth .own{background:#b8892b}
+
+/* numbers and bars that read on black: rose for burgundy, a lighter olive, gold */
+html.dark .sbar{background:rgba(255,255,255,.1)}
+html.dark .sbar i{background:linear-gradient(90deg,#9c2c47,#d0587a)}
+html.dark .sbar.ol i{background:linear-gradient(90deg,#6b7f3a,#a3b85e)}
+html.dark .drow .sbar i{background:linear-gradient(90deg,#b8892b,#e2c06e)}
+html.dark .tb{background:linear-gradient(#d0587a,#7a1f35)}
+html.dark .kpi{border-inline-start-color:#c2415f}
+html.dark .kpi:nth-child(2){border-inline-start-color:#a3b85e}
+html.dark .kpi:nth-child(3){border-inline-start-color:#e2c06e}
+html.dark .kpi:nth-child(4){border-inline-start-color:#f5ecdd}
+html.dark .feed .ic{background:rgba(240,163,181,.14);color:#f0a3b5}
+html.dark .feed .ic.dl{background:rgba(163,184,94,.16);color:#b9cc7c}
+html.dark .feed .ic.vw{background:rgba(255,255,255,.1);color:#fff}
+html.dark .row.tap:hover{background:rgba(255,255,255,.05)}
+html.dark .feed .who{text-decoration-color:rgba(255,255,255,.25)}
+html.dark .trial{background:#b8892b}
+@media (prefers-reduced-transparency:reduce){
+  html.dark :where(.pnl,.kpi,.gate,.empty,.ps,.done div,.note,.ps .kp div,.rng button,.foot button,.ps .x,.gate input){background:#1c1c1e!important;-webkit-backdrop-filter:none;backdrop-filter:none}
+}
+</style>
+<script defer src="fx/lightning.js?v=202612211510"></script>
 </head>
 <body>
 <div id="trial" class="trial" hidden></div>
