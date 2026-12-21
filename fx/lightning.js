@@ -678,7 +678,7 @@ function start(){
   document.body.insertBefore(box,document.body.firstChild);root.classList.add('lsp-on');
   let shown=false,mounted=false;
   function sync(){const on=wanted();if(on===shown)return;shown=on;
-    if(on){box.style.display='';if(!mounted){mounted=true;__mount(Lightning,{color:'#4d6bff',speed:.18},box)}requestAnimationFrame(()=>box.classList.add('on'))}
+    if(on){box.style.display='';if(!mounted){mounted=true;__mount(Lightning,{color:'#4d6bff',speed:.18,opacity:.55},box)}requestAnimationFrame(()=>box.classList.add('on'))}
     else{box.classList.remove('on');box.style.display='none'}} /* hidden: the original sees it leave the screen and stops drawing */
   new MutationObserver(sync).observe(root,{attributes:true,attributeFilter:['class']});
   new MutationObserver(sync).observe(document.body,{childList:true});
