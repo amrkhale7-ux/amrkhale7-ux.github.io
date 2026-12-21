@@ -3004,6 +3004,23 @@ html.lsp-on.dark .strip{background:rgba(0,0,0,.45)!important;-webkit-backdrop-fi
 /* Dec 21: in the dark theme the header band is the same black as the page under it (ribbons, logo and gold line unchanged) */
 html.dark .cover{background:#000}
 </style>
+<script id="back-spot">
+/* Dec 21 · back to the same spot after the iPhone's swipe from the left edge.
+   Safari's swipe shows its own picture of the old screen while the finger moves and can reset the page's place after we set it,
+   so after every step back we set the saved place again a few times over the next second, unless the person has started scrolling. */
+(function(){var se=document.scrollingElement||document.documentElement,touched=0;
+ function hs(){return location.hash==='#'?'':location.hash}
+ function stop(){touched=Date.now()}
+ addEventListener('touchstart',stop,{passive:true});addEventListener('wheel',stop,{passive:true});addEventListener('keydown',stop);
+ addEventListener('popstate',function(){var at=Date.now();
+  [0,60,160,320,600,1000].forEach(function(d){setTimeout(function(){
+   if(touched>at+30||document.querySelector('.vw,.nm-back'))return;
+   var v=(window.__oykaScr||{})[hs()];if(v==null)return;
+   if(Math.abs(scrollY-v)<3)return;
+   if(window.oykaLenis)try{window.oykaLenis.scrollTo(v,{immediate:true,force:true})}catch(e){}
+   se.scrollTop=v},d)})});
+})();
+</script>
 <script defer src="vendor/gsap.min.js?v=3.15.1"></script>
 <script defer src="vendor/lenis.min.js?v=1.3.32"></script>
 <script defer src="fx/lightning.js?v=202612210410"></script>
