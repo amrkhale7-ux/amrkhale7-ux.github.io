@@ -1,1 +1,788 @@
-{"mcq": [{"q": "Which of the following is a MAJOR Framingham criterion?", "o": ["Nocturnal cough", "S3 (third heart sound) gallop", "Hepatomegaly", "Effort dyspnea"], "a": 1}, {"q": "A CVP (central venous pressure) value that counts as a major criterion is:", "o": ["> 8 cm water", "> 12 cm water", "> 16 cm water", "> 20 cm water"], "a": 2}, {"q": "All of the following are minor Framingham criteria EXCEPT:", "o": ["Pleural effusion", "Bilateral ankle edema", "Tachycardia > 120 bpm", "Cardiomegaly in CXR (chest X-ray)"], "a": 3}, {"q": "Weight loss counted as a major criterion is:", "o": ["> 2 kg in 1 day", "> 4.5 kg in 5–7 days with treatment", "> 10 kg in a month", "> 1 kg per day for 3 days"], "a": 1}, {"q": "The tachycardia rate listed as a minor criterion is:", "o": ["> 90 bpm", "> 100 bpm", "> 110 bpm", "> 120 bpm"], "a": 3}, {"q": "JVP (jugular venous pressure) and CVP (central venous pressure) differ mainly in that:", "o": ["JVP (jugular venous pressure) is seen by eye, CVP (central venous pressure) is measured by a central line", "JVP (jugular venous pressure) is measured in the right atrium", "CVP (central venous pressure) is heard with the stethoscope", "They give different information"], "a": 0}, {"q": "In the hepatojugular reflux test, a patient with HF (heart failure) shows:", "o": ["No change in JVP (jugular venous pressure)", "A transient JVP (jugular venous pressure) rise only", "A fall in JVP (jugular venous pressure)", "A sustained JVP (jugular venous pressure) rise after release"], "a": 3}, {"q": "\"Rales\" in the Framingham criteria are also called:", "o": ["Wheezes", "Pleural rub", "Basal crepitations (crackles)", "Stridor"], "a": 2}, {"q": "The S3 (third heart sound) gallop is detected by:", "o": ["Inspection of the neck", "Auscultation with the stethoscope", "A chest X-ray", "Palpation of the liver"], "a": 1}, {"q": "A minor criterion alone is considered:", "o": ["Not enough, because each has many causes", "Diagnostic of HF (heart failure)", "Equal to a major criterion", "A sign of right HF (heart failure) only"], "a": 0}, {"q": "HF (heart failure) in a stable chronic patient who suddenly relapses is called:", "o": ["Acute HF (heart failure)", "Chronic HF (heart failure)", "High-output HF (heart failure)", "Acute on chronic HF (heart failure)"], "a": 3}, {"q": "In diastolic HF (heart failure) the main problem is:", "o": ["Weak contractility", "Volume overload with a normal heart", "Failure of relaxation and filling", "Valve rupture"], "a": 2}, {"q": "Another name for diastolic HF (heart failure) is HF (heart failure) with:", "o": ["reduced EF (ejection fraction)", "preserved EF (ejection fraction)", "mildly reduced EF (ejection fraction)", "high output"], "a": 1}, {"q": "High-output HF (heart failure) is best explained by:", "o": ["A normal heart facing a volume overload", "A weak pump", "Low EF (ejection fraction)", "Coronary ischemia"], "a": 0}, {"q": "An example of high-output HF (heart failure) given by the doctor is:", "o": ["Valve stenosis", "Myocardial infarction", "Hypertension", "Rapid blood transfusion"], "a": 3}, {"q": "HFrEF (HF with reduced ejection fraction) is defined by an LVEF (left ventricular ejection fraction) of:", "o": ["≤ 40%", "41–49%", "≥ 50%", "≤ 30%"], "a": 0}, {"q": "HFmrEF (HF with mildly reduced ejection fraction) is defined by an LVEF (left ventricular ejection fraction) of:", "o": ["≤ 40%", "41–49%", "≥ 50%", "35–45%"], "a": 1}, {"q": "Which phenotype needs objective evidence of LV (left ventricle) diastolic dysfunction and raised natriuretic peptides?", "o": ["HFpEF (HF with preserved ejection fraction)", "HFmrEF (HF with mildly reduced ejection fraction)", "HFrEF (HF with reduced ejection fraction)", "All three"], "a": 0}, {"q": "The investigation that calculates the ejection fraction is:", "o": ["ECG (electrocardiogram)", "Chest X-ray", "BNP (B-type natriuretic peptide)", "Echocardiography"], "a": 3}, {"q": "In the diagnostic algorithm, the FIRST test after suspecting HF (heart failure) is:", "o": ["Echocardiography", "Coronary angiography", "Natriuretic peptides", "Chest CT"], "a": 2}, {"q": "The NT-proBNP (N-terminal pro-B-type natriuretic peptide) cut-off in the diagnostic algorithm is:", "o": ["≥ 35 pg/mL", "≥ 125 pg/mL", "≥ 400 pg/mL", "≥ 1000 pg/mL"], "a": 1}, {"q": "The BNP (B-type natriuretic peptide) cut-off in the diagnostic algorithm is:", "o": ["≥ 35 pg/mL", "≥ 100 pg/mL", "≥ 125 pg/mL", "≥ 250 pg/mL"], "a": 0}, {"q": "If natriuretic peptides are normal, the algorithm says:", "o": ["HF (heart failure) confirmed", "Repeat echo yearly", "Start loop diuretics", "HF (heart failure) unlikely; consider other diagnoses"], "a": 3}, {"q": "Echocardiography may be done even without raised peptides when:", "o": ["The patient is young", "The ECG (electrocardiogram) is normal", "HF (heart failure) is strongly suspected or peptides are unavailable", "The patient has edema only"], "a": 2}, {"q": "Which drug is NOT one of the 4 pillars that improve mortality in HFrEF (HF with reduced ejection fraction)?", "o": ["Beta-blocker", "Loop diuretic", "MRA (mineralocorticoid receptor antagonist)", "Dapagliflozin"], "a": 1}, {"q": "Dapagliflozin and empagliflozin belong to:", "o": ["SGLT2 (sodium–glucose co- transporter 2) inhibitors", "ACE inhibitors", "Beta-blockers", "Loop diuretics"], "a": 0}, {"q": "The doctor preferred ARNI (angiotensin receptor–neprilysin inhibitor) over ACE-I (angiotensin-converting enzyme inhibitor) because ARNI (angiotensin receptor–neprilysin inhibitor):", "o": ["Is cheaper", "Raises EF (ejection fraction) directly", "Is a diuretic", "Works later in the pathway"], "a": 3}, {"q": "Beta-blockers help in HF (heart failure) mainly by:", "o": ["Increasing heart rate", "Removing fluid", "Reducing overactivity and arrhythmia", "Dilating veins only"], "a": 2}, {"q": "In HFrEF (HF with reduced ejection fraction), an ICD (implantable cardioverter-defibrillator) is considered with:", "o": ["LVEF (left ventricular ejection fraction) ≤ 35% and QRS < 130 ms", "LVEF (left ventricular ejection fraction) ≥ 50%", "LVEF (left ventricular ejection fraction) 41–49% and SR (sinus rhythm)", "Any LVEF (left ventricular ejection fraction) with ankle edema"], "a": 0}, {"q": "In acutely decompensated HF (heart failure) with hypoperfusion, the first step is loop diuretics plus considering:", "o": ["Inotropes", "Vasopressors", "Palliative care", "Renal replacement therapy"], "a": 0}], "written": [{"q": "List the major Framingham criteria for diagnosis of heart failure.", "a": ["PND (paroxysmal nocturnal dyspnea)", "Elevated JVP (jugular venous pressure)", "Rales", "Acute pulmonary edema", "Hepatojugular reflux", "CVP (central venous pressure) > 16 cm water", "Weight loss > 4.5 kg in 5–7 days with treatment", "S3 (third heart sound) gallop", "Cardiomegaly in CXR (chest X-ray)"]}, {"q": "List the minor Framingham criteria.", "a": ["Nocturnal cough", "Effort dyspnea", "Reduced FVC (forced vital capacity)", "Pleural effusion", "Tachycardia > 120 bpm", "Hepatomegaly", "Bilateral ankle edema"]}, {"q": "Give the reason: a single minor criterion cannot diagnose heart failure.", "a": ["Each minor criterion has many causes (e.g. nocturnal cough with chest infection)", "Effort dyspnea occurs in everyone on walking", "Minor criteria point to HF (heart failure) only when found with a major criterion"]}, {"q": "Compare JVP (jugular venous pressure) and CVP (central venous pressure).", "a": ["JVP (jugular venous pressure) → seen with the eye in the neck", "CVP (central venous pressure) → measured through a central line in the right atrium", "Both → reflect the raised venous pressure of HF (heart failure)", "CVP (central venous pressure) major criterion → > 16 cm water"]}, {"q": "Describe the hepatojugular reflux test and its result in HF (heart failure).", "a": ["Press on the liver for about 10 s", "Hepatic veins drain into the IVC (inferior vena cava) → right atrium", "Venous return rises → JVP (jugular venous pressure) rises", "Normal: transient rise, then back to baseline", "HF (heart failure): sustained rise for 10–30 s after release"]}, {"q": "Mention the chest findings among the major criteria.", "a": ["Rales = basal crepitations = crackles", "Acute pulmonary edema", "Cardiomegaly in CXR (chest X-ray)"]}, {"q": "Classify heart failure.", "a": ["Acute or chronic", "Left sided vs right sided", "Systolic vs diastolic", "High vs low cardiac output HF (heart failure)"]}, {"q": "Define acute, chronic and acute-on-chronic heart failure.", "a": ["Acute: develops over days", "Chronic: long-standing", "Acute on chronic: stable chronic patient with a sudden relapse"]}, {"q": "Compare systolic and diastolic heart failure.", "a": ["Systolic → pump / contraction failure, weak contractility", "Diastolic → relaxation / filling failure, contractility good", "Diastolic → e.g. hypertensive and ischemic patients; = HF (heart failure) with preserved EF (ejection fraction)"]}, {"q": "Explain high-output heart failure with an example.", "a": ["The heart itself is normal", "It faces a volume overload it cannot handle", "It normally deals with about 5–6 L", "Example: blood transfused very fast"]}, {"q": "Classify heart failure according to LVEF (ESC 2021).", "a": ["HFrEF (HF with reduced ejection fraction): LVEF (left ventricular ejection fraction) ≤ 40%", "HFmrEF (HF with mildly reduced ejection fraction): LVEF (left ventricular ejection fraction) 41–49%", "HFpEF (HF with preserved ejection fraction): LVEF (left ventricular ejection fraction) ≥ 50%", "All three: symptoms ± signs"]}, {"q": "What extra criterion does HFpEF (HF with preserved ejection fraction) need?", "a": ["Objective evidence of cardiac structural and/or functional abnormalities", "Consistent with LV (left ventricle) diastolic dysfunction / raised LV (left ventricle) filling pressures", "Including raised natriuretic peptides"]}, {"q": "What is the ejection fraction and how is it measured?", "a": ["A ratio that reflects the contractility of the heart", "Calculated by echocardiography", "Echo is investigation number 1 to confirm HF (heart failure)"]}, {"q": "Outline the diagnostic algorithm of heart failure.", "a": ["Suspected HF (heart failure): risk factors, symptoms/signs, abnormal ECG (electrocardiogram)", "NT-proBNP (N-terminal pro-B-type natriuretic peptide) ≥ 125 pg/mL or BNP (B-type natriuretic peptide) ≥ 35 pg/mL", "Echocardiography", "Abnormal findings → HF (heart failure) confirmed", "Define phenotype by LVEF (left ventricular ejection fraction)", "Determine aetiology and start treatment"]}, {"q": "When is heart failure considered unlikely in the algorithm?", "a": ["Normal NT-proBNP (N-terminal pro-B-type natriuretic peptide) / BNP (B-type natriuretic peptide)", "Or normal echocardiography findings", "Then consider other diagnoses"]}, {"q": "List the 4 drug groups that improve mortality and morbidity in HFrEF (HF with reduced ejection fraction).", "a": ["ACE-I (angiotensin-converting enzyme inhibitor) or ARNI (angiotensin receptor–neprilysin inhibitor)", "Beta-blocker", "MRA (mineralocorticoid receptor antagonist)", "Dapagliflozin / empagliflozin (SGLT2 inhibitors)"]}, {"q": "Give the reason: the loop diuretic is not one of the 4 pillars.", "a": ["It is symptomatic: relieves fluid retention", "It does not act on the pathophysiology", "Given when there is fluid retention, not routinely"]}, {"q": "Explain why ARNI (angiotensin receptor–neprilysin inhibitor) is preferred to ACE-I (angiotensin-converting enzyme inhibitor).", "a": ["Disease runs as a step-by-step pathway", "ACE-I (angiotensin-converting enzyme inhibitor) blocks angiotensin I → II in the middle of the pathway", "Angiotensin can still form by other routes", "ARNI (angiotensin receptor–neprilysin inhibitor) acts later in the pathway → better effect"]}, {"q": "State the device indications after the 4 drugs in HFrEF (HF with reduced ejection fraction).", "a": ["ICD (implantable cardioverter-defibrillator): LVEF (left ventricular ejection fraction) ≤ 35% and QRS < 130 ms", "CRT-D/P (cardiac resynchronisation therapy with defibrillator / pacemaker): SR (sinus rhythm), LVEF (left ventricular ejection fraction) ≤ 35% and QRS ≥ 130 ms", "CRT (cardiac resynchronisation therapy) class: QRS 130–149 ms Class IIa · QRS ≥ 150 ms Class I"]}, {"q": "Outline the management of acutely decompensated heart failure.", "a": ["No hypoperfusion: loop diuretics (Class I) → relief → medical therapy optimization", "No relief: increase dose and/or combine diuretics → renal replacement therapy or palliative care", "Hypoperfusion: loop diuretics + consider inotropes (Class IIb)", "No relief: vasopressors (norepinephrine) → MCS (mechanical circulatory support) and/or renal replacement therapy or palliative care"]}]}
+{
+ "mcq": [
+  {
+   "q": "Which of the following is a MAJOR Framingham criterion?",
+   "o": [
+    "Nocturnal cough",
+    "S3 (third heart sound) gallop",
+    "Hepatomegaly",
+    "Effort dyspnea"
+   ],
+   "a": 1,
+   "x": {
+    "r": "الـ S3 gallop من الـ major criteria، صوت زي جري الحصان بنسمعه بالسماعة.",
+    "w": [
+     "الكحة بالليل (Nocturnal cough) دي minor، ممكن تيجي من chest infection.",
+     "",
+     "تضخم الكبد (Hepatomegaly) من الـ minor criteria، مش major.",
+     "النهجان مع المجهود (Effort dyspnea) minor، كلنا بننهج لما نمشي."
+    ],
+    "p": "Framingham Criteria for HF"
+   }
+  },
+  {
+   "q": "A CVP (central venous pressure) value that counts as a major criterion is:",
+   "o": [
+    "> 8 cm water",
+    "> 12 cm water",
+    "> 16 cm water",
+    "> 20 cm water"
+   ],
+   "a": 2,
+   "x": {
+    "r": "الـ CVP اللي بنقيسه بالقسطرة لو أكتر من 16 cm water يبقى major criterion.",
+    "w": [
+     "8 مش الرقم اللي في الملف، الـ major هو CVP أكتر من 16 cm water.",
+     "12 مش مذكور في الملف، الرقم أكتر من 16 cm water.",
+     "",
+     "20 مش الرقم، الـ major بيبدأ من أكتر من 16 cm water."
+    ],
+    "p": "Framingham Criteria for HF"
+   }
+  },
+  {
+   "q": "All of the following are minor Framingham criteria EXCEPT:",
+   "o": [
+    "Pleural effusion",
+    "Bilateral ankle edema",
+    "Tachycardia > 120 bpm",
+    "Cardiomegaly in CXR (chest X-ray)"
+   ],
+   "a": 3,
+   "x": {
+    "r": "الـ Cardiomegaly في أشعة الصدر من الـ major criteria، مش minor.",
+    "w": [
+     "الـ Pleural effusion فعلاً من الـ minor criteria.",
+     "تورم الرجلين الاتنين (Bilateral ankle edema) فعلاً من الـ minor.",
+     "الـ Tachycardia أكتر من 120 bpm فعلاً من الـ minor criteria.",
+     ""
+    ],
+    "p": "Major Signs Explained & Minor Criteria"
+   }
+  },
+  {
+   "q": "Weight loss counted as a major criterion is:",
+   "o": [
+    "> 2 kg in 1 day",
+    "> 4.5 kg in 5–7 days with treatment",
+    "> 10 kg in a month",
+    "> 1 kg per day for 3 days"
+   ],
+   "a": 1,
+   "x": {
+    "r": "نزول الوزن أكتر من 4.5 kg في 5–7 أيام مع العلاج ده major criterion.",
+    "w": [
+     "2 kg في يوم مش موجود في الملف، الرقم أكتر من 4.5 kg في 5–7 أيام.",
+     "",
+     "10 kg في شهر مش موجود في الملف، الرقم أكتر من 4.5 kg في 5–7 أيام.",
+     "1 kg كل يوم مش موجود في الملف، الرقم أكتر من 4.5 kg في 5–7 أيام."
+    ],
+    "p": "Framingham Criteria for HF"
+   }
+  },
+  {
+   "q": "The tachycardia rate listed as a minor criterion is:",
+   "o": [
+    "> 90 bpm",
+    "> 100 bpm",
+    "> 110 bpm",
+    "> 120 bpm"
+   ],
+   "a": 3,
+   "x": {
+    "r": "الـ Tachycardia اللي في الـ minor criteria هي أكتر من 120 bpm.",
+    "w": [
+     "90 مش الرقم، الـ minor هو Tachycardia أكتر من 120 bpm.",
+     "100 مش الرقم اللي في الملف، الرقم أكتر من 120 bpm.",
+     "110 مش مذكور في الملف، الـ minor بيبدأ من أكتر من 120 bpm.",
+     ""
+    ],
+    "p": "Major Signs Explained & Minor Criteria"
+   }
+  },
+  {
+   "q": "JVP (jugular venous pressure) and CVP (central venous pressure) differ mainly in that:",
+   "o": [
+    "JVP (jugular venous pressure) is seen by eye, CVP (central venous pressure) is measured by a central line",
+    "JVP (jugular venous pressure) is measured in the right atrium",
+    "CVP (central venous pressure) is heard with the stethoscope",
+    "They give different information"
+   ],
+   "a": 0,
+   "x": {
+    "r": "الـ JVP بنشوفه بعينّا في الرقبة، والـ CVP بنقيسه بـ central line (قسطرة).",
+    "w": [
+     "",
+     "الـ JVP بيتشاف في الرقبة، مش بيتقاس في الـ right atrium.",
+     "الـ CVP بيتقاس بالقسطرة، مش بنسمعه بالسماعة.",
+     "الاتنين بيعبّروا عن نفس ضغط الأوردة، الفرق في طريقة القياس بس."
+    ],
+    "p": "Framingham Criteria for HF"
+   }
+  },
+  {
+   "q": "In the hepatojugular reflux test, a patient with HF (heart failure) shows:",
+   "o": [
+    "No change in JVP (jugular venous pressure)",
+    "A transient JVP (jugular venous pressure) rise only",
+    "A fall in JVP (jugular venous pressure)",
+    "A sustained JVP (jugular venous pressure) rise after release"
+   ],
+   "a": 3,
+   "x": {
+    "r": "في عيان الـ HF الـ JVP بيفضل عالي 10–30 ثانية بعد ما نشيل إيدنا (sustained rise).",
+    "w": [
+     "الـ JVP بيعلى لما ندوس على الكبد، مش بيفضل زي ما هو.",
+     "الارتفاع المؤقت (transient) ده في الشخص الطبيعي، مش عيان الـ HF.",
+     "الضغط على الكبد بيزوّد الـ venous return فالـ JVP بيعلى، مش بيقل.",
+     ""
+    ],
+    "p": "Major Signs Explained & Minor Criteria"
+   }
+  },
+  {
+   "q": "\"Rales\" in the Framingham criteria are also called:",
+   "o": [
+    "Wheezes",
+    "Pleural rub",
+    "Basal crepitations (crackles)",
+    "Stridor"
+   ],
+   "a": 2,
+   "x": {
+    "r": "الـ Rales هي نفسها الـ basal crepitations أو crackles، كلها نفس الحاجة.",
+    "w": [
+     "الـ Wheezes مش مذكورة في الملف، الـ rales اسمها basal crepitations.",
+     "الـ Pleural rub مش موجود في الملف، الـ rales اسمها التاني crackles.",
+     "",
+     "الـ Stridor مش مذكور في الملف، الـ rales هي الـ basal crepitations."
+    ],
+    "p": "Major Signs Explained & Minor Criteria"
+   }
+  },
+  {
+   "q": "The S3 (third heart sound) gallop is detected by:",
+   "o": [
+    "Inspection of the neck",
+    "Auscultation with the stethoscope",
+    "A chest X-ray",
+    "Palpation of the liver"
+   ],
+   "a": 1,
+   "x": {
+    "r": "الـ S3 gallop بنسمعه بالسماعة (Auscultation)، صوت زي جري الحصان.",
+    "w": [
+     "فحص الرقبة بالعين بيبيّن الـ JVP، مش الـ S3.",
+     "",
+     "الأشعة بتبيّن كبر القلب (Cardiomegaly)، مش صوت الـ S3.",
+     "الضغط على الكبد ده اختبار الـ Hepatojugular reflux، مش الـ S3."
+    ],
+    "p": "Major Signs Explained & Minor Criteria"
+   }
+  },
+  {
+   "q": "A minor criterion alone is considered:",
+   "o": [
+    "Not enough, because each has many causes",
+    "Diagnostic of HF (heart failure)",
+    "Equal to a major criterion",
+    "A sign of right HF (heart failure) only"
+   ],
+   "a": 0,
+   "x": {
+    "r": "الـ minor لوحدها ما تكفيش، لأن كل واحدة ليها أسباب كتير غير الـ HF.",
+    "w": [
+     "",
+     "الـ minor لوحدها مش بتشخّص HF، لازم تيجي معاها major.",
+     "الـ minor مش زي الـ major، الـ major هي اللي بتأكد إنه HF.",
+     "الملف ما ربطش الـ minor بالـ right HF، المشكلة إن ليها أسباب كتير."
+    ],
+    "p": "Framingham Criteria for HF"
+   }
+  },
+  {
+   "q": "HF (heart failure) in a stable chronic patient who suddenly relapses is called:",
+   "o": [
+    "Acute HF (heart failure)",
+    "Chronic HF (heart failure)",
+    "High-output HF (heart failure)",
+    "Acute on chronic HF (heart failure)"
+   ],
+   "a": 3,
+   "x": {
+    "r": "الـ acute on chronic يعني العيان كان stable وفجأة حصله relapse.",
+    "w": [
+     "الـ acute بيحصل خلال أيام، من غير ما يكون فيه HF قديم stable.",
+     "الـ chronic حالة قديمة مستمرة، من غير الانتكاسة المفاجئة.",
+     "الـ High-output يعني قلب سليم قدام volume overload، مش انتكاسة.",
+     ""
+    ],
+    "p": "Types of HF"
+   }
+  },
+  {
+   "q": "In diastolic HF (heart failure) the main problem is:",
+   "o": [
+    "Weak contractility",
+    "Volume overload with a normal heart",
+    "Failure of relaxation and filling",
+    "Valve rupture"
+   ],
+   "a": 2,
+   "x": {
+    "r": "في الـ diastolic HF الـ contractility كويسة بس القلب مش بيعمل relax ويتملي.",
+    "w": [
+     "ضعف الانقباض ده الـ systolic HF، مش الـ diastolic.",
+     "قلب سليم مع volume overload ده الـ High-output HF.",
+     "",
+     "قطع الصمام مش مذكور في الملف، الـ diastolic مشكلة في الـ relaxation."
+    ],
+    "p": "Types of HF"
+   }
+  },
+  {
+   "q": "Another name for diastolic HF (heart failure) is HF (heart failure) with:",
+   "o": [
+    "reduced EF (ejection fraction)",
+    "preserved EF (ejection fraction)",
+    "mildly reduced EF (ejection fraction)",
+    "high output"
+   ],
+   "a": 1,
+   "x": {
+    "r": "في الـ diastolic HF الانقباض كويس، فالـ EF بيبقى preserved.",
+    "w": [
+     "الـ reduced EF ده لما الـ contractility ضعيفة، يعني systolic.",
+     "",
+     "الـ mildly reduced هو الـ EF من 41–49%، مش اسم الـ diastolic.",
+     "الـ High output نوع تاني: قلب سليم مع volume overload."
+    ],
+    "p": "Types of HF"
+   }
+  },
+  {
+   "q": "High-output HF (heart failure) is best explained by:",
+   "o": [
+    "A normal heart facing a volume overload",
+    "A weak pump",
+    "Low EF (ejection fraction)",
+    "Coronary ischemia"
+   ],
+   "a": 0,
+   "x": {
+    "r": "الـ High-output HF قلب طبيعي متعود على 5–6 لتر، جاله volume overload مش قادر عليه.",
+    "w": [
+     "",
+     "الطرمبة الضعيفة دي الـ Low CO HF، القلب نفسه بيفشل.",
+     "الـ EF القليل ده الـ HFrEF، مش الـ High-output.",
+     "الـ Ischemia في الملف مثال للـ diastolic HF، مش الـ High-output."
+    ],
+    "p": "Types of HF"
+   }
+  },
+  {
+   "q": "An example of high-output HF (heart failure) given by the doctor is:",
+   "o": [
+    "Valve stenosis",
+    "Myocardial infarction",
+    "Hypertension",
+    "Rapid blood transfusion"
+   ],
+   "a": 3,
+   "x": {
+    "r": "مثال الدكتور للـ High-output HF هو نقل دم بسرعة جداً لقلب سليم.",
+    "w": [
+     "ضيق الصمام مش مذكور في الملف، المثال نقل دم بسرعة جداً.",
+     "الـ Myocardial infarction مش مثال الدكتور، المثال نقل دم بسرعة.",
+     "الضغط (Hypertension) مثال للـ diastolic HF، مش الـ High-output.",
+     ""
+    ],
+    "p": "Types of HF"
+   }
+  },
+  {
+   "q": "HFrEF (HF with reduced ejection fraction) is defined by an LVEF (left ventricular ejection fraction) of:",
+   "o": [
+    "≤ 40%",
+    "41–49%",
+    "≥ 50%",
+    "≤ 30%"
+   ],
+   "a": 0,
+   "x": {
+    "r": "الـ HFrEF هو LVEF من 40% وأقل.",
+    "w": [
+     "",
+     "41–49% ده الـ HFmrEF.",
+     "50% وأكتر ده الـ HFpEF.",
+     "30% مش في التقسيمة، الـ HFrEF من 40% وأقل."
+    ],
+    "p": "HF Phenotypes by LVEF"
+   }
+  },
+  {
+   "q": "HFmrEF (HF with mildly reduced ejection fraction) is defined by an LVEF (left ventricular ejection fraction) of:",
+   "o": [
+    "≤ 40%",
+    "41–49%",
+    "≥ 50%",
+    "35–45%"
+   ],
+   "a": 1,
+   "x": {
+    "r": "الـ HFmrEF هو LVEF من 41–49%.",
+    "w": [
+     "40% وأقل ده الـ HFrEF.",
+     "",
+     "50% وأكتر ده الـ HFpEF.",
+     "35–45% مش في التقسيمة، الـ HFmrEF من 41–49%."
+    ],
+    "p": "HF Phenotypes by LVEF"
+   }
+  },
+  {
+   "q": "Which phenotype needs objective evidence of LV (left ventricle) diastolic dysfunction and raised natriuretic peptides?",
+   "o": [
+    "HFpEF (HF with preserved ejection fraction)",
+    "HFmrEF (HF with mildly reduced ejection fraction)",
+    "HFrEF (HF with reduced ejection fraction)",
+    "All three"
+   ],
+   "a": 0,
+   "x": {
+    "r": "الـ HFpEF بس اللي محتاج criterion تالت: diastolic dysfunction وارتفاع الـ natriuretic peptides.",
+    "w": [
+     "",
+     "الـ HFmrEF محتاج symptoms والـ EF من 41–49% بس.",
+     "الـ HFrEF محتاج symptoms والـ EF من 40% وأقل بس.",
+     "مش التلاتة، الـ HFpEF لوحده اللي ليه الشرط التالت."
+    ],
+    "p": "HF Phenotypes by LVEF"
+   }
+  },
+  {
+   "q": "The investigation that calculates the ejection fraction is:",
+   "o": [
+    "ECG (electrocardiogram)",
+    "Chest X-ray",
+    "BNP (B-type natriuretic peptide)",
+    "Echocardiography"
+   ],
+   "a": 3,
+   "x": {
+    "r": "الـ Echo هو investigation رقم 1 اللي بيحسب الـ EF.",
+    "w": [
+     "الـ ECG بيبقى abnormal في مرحلة الشك، لكن مش بيحسب الـ EF.",
+     "أشعة الصدر بتبيّن كبر القلب، مش الـ EF.",
+     "الـ BNP تحليل دم في أول التشخيص، مش بيحسب الـ EF.",
+     ""
+    ],
+    "p": "HF Phenotypes by LVEF"
+   }
+  },
+  {
+   "q": "In the diagnostic algorithm, the FIRST test after suspecting HF (heart failure) is:",
+   "o": [
+    "Echocardiography",
+    "Coronary angiography",
+    "Natriuretic peptides",
+    "Chest CT"
+   ],
+   "a": 2,
+   "x": {
+    "r": "بعد الشك أول خطوة نسحب الـ natriuretic peptides (BNP أو NT-proBNP).",
+    "w": [
+     "الـ Echo بييجي بعد ما الـ peptides تطلع عالية.",
+     "القسطرة على الشرايين التاجية مش في خطوات التشخيص في الملف.",
+     "",
+     "الـ Chest CT مش مذكور في خطوات التشخيص في الملف."
+    ],
+    "p": "Diagnostic Algorithm for HF"
+   }
+  },
+  {
+   "q": "The NT-proBNP (N-terminal pro-B-type natriuretic peptide) cut-off in the diagnostic algorithm is:",
+   "o": [
+    "≥ 35 pg/mL",
+    "≥ 125 pg/mL",
+    "≥ 400 pg/mL",
+    "≥ 1000 pg/mL"
+   ],
+   "a": 1,
+   "x": {
+    "r": "الـ NT-proBNP لازم يبقى 125 pg/mL أو أكتر عشان نكمّل للـ echo.",
+    "w": [
+     "35 ده رقم الـ BNP، مش الـ NT-proBNP.",
+     "",
+     "400 مش موجود في الملف، الرقم 125 pg/mL.",
+     "1000 مش موجود في الملف، الرقم 125 pg/mL."
+    ],
+    "p": "Diagnostic Algorithm for HF"
+   }
+  },
+  {
+   "q": "The BNP (B-type natriuretic peptide) cut-off in the diagnostic algorithm is:",
+   "o": [
+    "≥ 35 pg/mL",
+    "≥ 100 pg/mL",
+    "≥ 125 pg/mL",
+    "≥ 250 pg/mL"
+   ],
+   "a": 0,
+   "x": {
+    "r": "الـ BNP لازم يبقى 35 pg/mL أو أكتر عشان نكمّل للـ echo.",
+    "w": [
+     "",
+     "100 مش موجود في الملف، رقم الـ BNP هو 35 pg/mL.",
+     "125 ده رقم الـ NT-proBNP، مش الـ BNP.",
+     "250 مش موجود في الملف، رقم الـ BNP هو 35 pg/mL."
+    ],
+    "p": "Diagnostic Algorithm for HF"
+   }
+  },
+  {
+   "q": "If natriuretic peptides are normal, the algorithm says:",
+   "o": [
+    "HF (heart failure) confirmed",
+    "Repeat echo yearly",
+    "Start loop diuretics",
+    "HF (heart failure) unlikely; consider other diagnoses"
+   ],
+   "a": 3,
+   "x": {
+    "r": "لو الـ natriuretic peptides نورمال يبقى HF unlikely وندوّر على تشخيص تاني.",
+    "w": [
+     "الـ peptides الطبيعية بتبعد التشخيص، مش بتأكده.",
+     "متابعة الـ echo كل سنة مش مذكورة، الطبيعي معناه HF unlikely.",
+     "الـ diuretic علاج، والـ peptides الطبيعية معناها ندوّر على تشخيص تاني.",
+     ""
+    ],
+    "p": "Diagnostic Algorithm for HF"
+   }
+  },
+  {
+   "q": "Echocardiography may be done even without raised peptides when:",
+   "o": [
+    "The patient is young",
+    "The ECG (electrocardiogram) is normal",
+    "HF (heart failure) is strongly suspected or peptides are unavailable",
+    "The patient has edema only"
+   ],
+   "a": 2,
+   "x": {
+    "r": "ممكن نعمل echo على طول لو الشك في الـ HF قوي أو التحليل مش متاح.",
+    "w": [
+     "سن العيان مش من الاستثناءات، الاستثناء الشك القوي أو عدم توفر التحليل.",
+     "الـ ECG الطبيعي مش استثناء، الـ ECG الـ abnormal هو اللي بيرفع الشك.",
+     "",
+     "الـ edema لوحده مش من الاستثناءات المذكورة في الخطوات."
+    ],
+    "p": "Diagnostic Algorithm for HF"
+   }
+  },
+  {
+   "q": "Which drug is NOT one of the 4 pillars that improve mortality in HFrEF (HF with reduced ejection fraction)?",
+   "o": [
+    "Beta-blocker",
+    "Loop diuretic",
+    "MRA (mineralocorticoid receptor antagonist)",
+    "Dapagliflozin"
+   ],
+   "a": 1,
+   "x": {
+    "r": "الـ loop diuretic للـ fluid retention بس، يعني symptomatic ومش من الأربعة.",
+    "w": [
+     "الـ Beta-blocker من الأربع أدوية اللي بتحسّن الـ mortality.",
+     "",
+     "الـ MRA من الأربع أدوية، بيعمل aldosterone block.",
+     "الـ Dapagliflozin من الـ SGLT2 inhibitors، العمود الرابع من الأربعة."
+    ],
+    "p": "Management of HFrEF"
+   }
+  },
+  {
+   "q": "Dapagliflozin and empagliflozin belong to:",
+   "o": [
+    "SGLT2 (sodium–glucose co- transporter 2) inhibitors",
+    "ACE inhibitors",
+    "Beta-blockers",
+    "Loop diuretics"
+   ],
+   "a": 0,
+   "x": {
+    "r": "الـ Dapagliflozin والـ Empagliflozin من الـ SGLT2 inhibitors، أدوية سكر بتفيد الـ HF.",
+    "w": [
+     "",
+     "الـ ACE inhibitors بتقفل تحويل angiotensin I لـ II، مجموعة تانية.",
+     "الـ Beta-blockers بتقلل الـ overactivity، مجموعة تانية.",
+     "الـ Loop diuretics للمية الزيادة، مش نفس المجموعة."
+    ],
+    "p": "Management of HFrEF"
+   }
+  },
+  {
+   "q": "The doctor preferred ARNI (angiotensin receptor–neprilysin inhibitor) over ACE-I (angiotensin-converting enzyme inhibitor) because ARNI (angiotensin receptor–neprilysin inhibitor):",
+   "o": [
+    "Is cheaper",
+    "Raises EF (ejection fraction) directly",
+    "Is a diuretic",
+    "Works later in the pathway"
+   ],
+   "a": 3,
+   "x": {
+    "r": "الـ ARNI بيشتغل في آخر الـ pathway، فبيقفل الطرق التانية للـ angiotensin وأحسن.",
+    "w": [
+     "السعر مش مذكور في الملف، الميزة إنه بيشتغل في آخر الـ pathway.",
+     "مش موجود في الملف، الـ ARNI أحسن لأنه في آخر الـ pathway.",
+     "الـ ARNI مش diuretic، ده بيعمل RAAS block.",
+     ""
+    ],
+    "p": "Management of HFrEF"
+   }
+  },
+  {
+   "q": "Beta-blockers help in HF (heart failure) mainly by:",
+   "o": [
+    "Increasing heart rate",
+    "Removing fluid",
+    "Reducing overactivity and arrhythmia",
+    "Dilating veins only"
+   ],
+   "a": 2,
+   "x": {
+    "r": "الـ Beta-blocker بيقلل الـ overactivity بتاعة القلب الفاشل ويقلل الـ arrhythmia.",
+    "w": [
+     "الـ Beta-blocker بيهدّي القلب، مش بيزوّد الـ heart rate.",
+     "شيل المية شغل الـ loop diuretic، مش الـ Beta-blocker.",
+     "",
+     "توسيع الأوردة مش مذكور في الملف كدور للـ Beta-blocker."
+    ],
+    "p": "Management of HFrEF"
+   }
+  },
+  {
+   "q": "In HFrEF (HF with reduced ejection fraction), an ICD (implantable cardioverter-defibrillator) is considered with:",
+   "o": [
+    "LVEF (left ventricular ejection fraction) ≤ 35% and QRS < 130 ms",
+    "LVEF (left ventricular ejection fraction) ≥ 50%",
+    "LVEF (left ventricular ejection fraction) 41–49% and SR (sinus rhythm)",
+    "Any LVEF (left ventricular ejection fraction) with ankle edema"
+   ],
+   "a": 0,
+   "x": {
+    "r": "بعد الأربع أدوية لو الـ EF لسه 35% وأقل والـ QRS أقل من 130 ms نفكر في ICD.",
+    "w": [
+     "",
+     "EF 50% وأكتر ده HFpEF، ومش من شروط الأجهزة.",
+     "41–49% ده HFmrEF، والأجهزة بتبدأ من EF 35% وأقل.",
+     "تورم الرجلين مش شرط للـ ICD، الشرط EF 35% وأقل."
+    ],
+    "p": "HFrEF Devices"
+   }
+  },
+  {
+   "q": "In acutely decompensated HF (heart failure) with hypoperfusion, the first step is loop diuretics plus considering:",
+   "o": [
+    "Inotropes",
+    "Vasopressors",
+    "Palliative care",
+    "Renal replacement therapy"
+   ],
+   "a": 0,
+   "x": {
+    "r": "لو فيه hypoperfusion نبدأ loop diuretics ونفكر في inotropes (Class IIb).",
+    "w": [
+     "",
+     "الـ Vasopressors زي النورأدرينالين بتيجي بعد كده لو مفيش تحسن.",
+     "الـ Palliative care آخر خطوة لما كل حاجة تفشل.",
+     "الغسيل الكلوي متأخر، مع الـ organ damage المستمر."
+    ],
+    "p": "Acutely Decompensated HF"
+   }
+  }
+ ],
+ "written": [
+  {
+   "q": "List the major Framingham criteria for diagnosis of heart failure.",
+   "a": [
+    "PND (paroxysmal nocturnal dyspnea)",
+    "Elevated JVP (jugular venous pressure)",
+    "Rales",
+    "Acute pulmonary edema",
+    "Hepatojugular reflux",
+    "CVP (central venous pressure) > 16 cm water",
+    "Weight loss > 4.5 kg in 5–7 days with treatment",
+    "S3 (third heart sound) gallop",
+    "Cardiomegaly in CXR (chest X-ray)"
+   ]
+  },
+  {
+   "q": "List the minor Framingham criteria.",
+   "a": [
+    "Nocturnal cough",
+    "Effort dyspnea",
+    "Reduced FVC (forced vital capacity)",
+    "Pleural effusion",
+    "Tachycardia > 120 bpm",
+    "Hepatomegaly",
+    "Bilateral ankle edema"
+   ]
+  },
+  {
+   "q": "Give the reason: a single minor criterion cannot diagnose heart failure.",
+   "a": [
+    "Each minor criterion has many causes (e.g. nocturnal cough with chest infection)",
+    "Effort dyspnea occurs in everyone on walking",
+    "Minor criteria point to HF (heart failure) only when found with a major criterion"
+   ]
+  },
+  {
+   "q": "Compare JVP (jugular venous pressure) and CVP (central venous pressure).",
+   "a": [
+    "JVP (jugular venous pressure) → seen with the eye in the neck",
+    "CVP (central venous pressure) → measured through a central line in the right atrium",
+    "Both → reflect the raised venous pressure of HF (heart failure)",
+    "CVP (central venous pressure) major criterion → > 16 cm water"
+   ]
+  },
+  {
+   "q": "Describe the hepatojugular reflux test and its result in HF (heart failure).",
+   "a": [
+    "Press on the liver for about 10 s",
+    "Hepatic veins drain into the IVC (inferior vena cava) → right atrium",
+    "Venous return rises → JVP (jugular venous pressure) rises",
+    "Normal: transient rise, then back to baseline",
+    "HF (heart failure): sustained rise for 10–30 s after release"
+   ]
+  },
+  {
+   "q": "Mention the chest findings among the major criteria.",
+   "a": [
+    "Rales = basal crepitations = crackles",
+    "Acute pulmonary edema",
+    "Cardiomegaly in CXR (chest X-ray)"
+   ]
+  },
+  {
+   "q": "Classify heart failure.",
+   "a": [
+    "Acute or chronic",
+    "Left sided vs right sided",
+    "Systolic vs diastolic",
+    "High vs low cardiac output HF (heart failure)"
+   ]
+  },
+  {
+   "q": "Define acute, chronic and acute-on-chronic heart failure.",
+   "a": [
+    "Acute: develops over days",
+    "Chronic: long-standing",
+    "Acute on chronic: stable chronic patient with a sudden relapse"
+   ]
+  },
+  {
+   "q": "Compare systolic and diastolic heart failure.",
+   "a": [
+    "Systolic → pump / contraction failure, weak contractility",
+    "Diastolic → relaxation / filling failure, contractility good",
+    "Diastolic → e.g. hypertensive and ischemic patients; = HF (heart failure) with preserved EF (ejection fraction)"
+   ]
+  },
+  {
+   "q": "Explain high-output heart failure with an example.",
+   "a": [
+    "The heart itself is normal",
+    "It faces a volume overload it cannot handle",
+    "It normally deals with about 5–6 L",
+    "Example: blood transfused very fast"
+   ]
+  },
+  {
+   "q": "Classify heart failure according to LVEF (ESC 2021).",
+   "a": [
+    "HFrEF (HF with reduced ejection fraction): LVEF (left ventricular ejection fraction) ≤ 40%",
+    "HFmrEF (HF with mildly reduced ejection fraction): LVEF (left ventricular ejection fraction) 41–49%",
+    "HFpEF (HF with preserved ejection fraction): LVEF (left ventricular ejection fraction) ≥ 50%",
+    "All three: symptoms ± signs"
+   ]
+  },
+  {
+   "q": "What extra criterion does HFpEF (HF with preserved ejection fraction) need?",
+   "a": [
+    "Objective evidence of cardiac structural and/or functional abnormalities",
+    "Consistent with LV (left ventricle) diastolic dysfunction / raised LV (left ventricle) filling pressures",
+    "Including raised natriuretic peptides"
+   ]
+  },
+  {
+   "q": "What is the ejection fraction and how is it measured?",
+   "a": [
+    "A ratio that reflects the contractility of the heart",
+    "Calculated by echocardiography",
+    "Echo is investigation number 1 to confirm HF (heart failure)"
+   ]
+  },
+  {
+   "q": "Outline the diagnostic algorithm of heart failure.",
+   "a": [
+    "Suspected HF (heart failure): risk factors, symptoms/signs, abnormal ECG (electrocardiogram)",
+    "NT-proBNP (N-terminal pro-B-type natriuretic peptide) ≥ 125 pg/mL or BNP (B-type natriuretic peptide) ≥ 35 pg/mL",
+    "Echocardiography",
+    "Abnormal findings → HF (heart failure) confirmed",
+    "Define phenotype by LVEF (left ventricular ejection fraction)",
+    "Determine aetiology and start treatment"
+   ]
+  },
+  {
+   "q": "When is heart failure considered unlikely in the algorithm?",
+   "a": [
+    "Normal NT-proBNP (N-terminal pro-B-type natriuretic peptide) / BNP (B-type natriuretic peptide)",
+    "Or normal echocardiography findings",
+    "Then consider other diagnoses"
+   ]
+  },
+  {
+   "q": "List the 4 drug groups that improve mortality and morbidity in HFrEF (HF with reduced ejection fraction).",
+   "a": [
+    "ACE-I (angiotensin-converting enzyme inhibitor) or ARNI (angiotensin receptor–neprilysin inhibitor)",
+    "Beta-blocker",
+    "MRA (mineralocorticoid receptor antagonist)",
+    "Dapagliflozin / empagliflozin (SGLT2 inhibitors)"
+   ]
+  },
+  {
+   "q": "Give the reason: the loop diuretic is not one of the 4 pillars.",
+   "a": [
+    "It is symptomatic: relieves fluid retention",
+    "It does not act on the pathophysiology",
+    "Given when there is fluid retention, not routinely"
+   ]
+  },
+  {
+   "q": "Explain why ARNI (angiotensin receptor–neprilysin inhibitor) is preferred to ACE-I (angiotensin-converting enzyme inhibitor).",
+   "a": [
+    "Disease runs as a step-by-step pathway",
+    "ACE-I (angiotensin-converting enzyme inhibitor) blocks angiotensin I → II in the middle of the pathway",
+    "Angiotensin can still form by other routes",
+    "ARNI (angiotensin receptor–neprilysin inhibitor) acts later in the pathway → better effect"
+   ]
+  },
+  {
+   "q": "State the device indications after the 4 drugs in HFrEF (HF with reduced ejection fraction).",
+   "a": [
+    "ICD (implantable cardioverter-defibrillator): LVEF (left ventricular ejection fraction) ≤ 35% and QRS < 130 ms",
+    "CRT-D/P (cardiac resynchronisation therapy with defibrillator / pacemaker): SR (sinus rhythm), LVEF (left ventricular ejection fraction) ≤ 35% and QRS ≥ 130 ms",
+    "CRT (cardiac resynchronisation therapy) class: QRS 130–149 ms Class IIa · QRS ≥ 150 ms Class I"
+   ]
+  },
+  {
+   "q": "Outline the management of acutely decompensated heart failure.",
+   "a": [
+    "No hypoperfusion: loop diuretics (Class I) → relief → medical therapy optimization",
+    "No relief: increase dose and/or combine diuretics → renal replacement therapy or palliative care",
+    "Hypoperfusion: loop diuretics + consider inotropes (Class IIb)",
+    "No relief: vasopressors (norepinephrine) → MCS (mechanical circulatory support) and/or renal replacement therapy or palliative care"
+   ]
+  }
+ ]
+}

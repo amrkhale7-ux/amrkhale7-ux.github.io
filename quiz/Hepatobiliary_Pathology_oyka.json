@@ -1,1 +1,775 @@
-{"mcq": [{"q": "The central vein lies at the ____ of the hepatic lobule:", "o": ["Periphery", "Centre", "Portal tract", "Capsule"], "a": 1}, {"q": "Which is NOT a clinico-pathological type of viral hepatitis?", "o": ["Acute", "Chronic carrier", "Fulminating", "Granulomatous"], "a": 3}, {"q": "A chronic carrier is a person who:", "o": ["Has fulminant disease", "Has cirrhosis", "Carries and transmits the virus without symptoms", "Has hepatocellular carcinoma"], "a": 2}, {"q": "The only DNA (deoxyribonucleic acid) hepatitis virus is:", "o": ["HAV (hepatitis A virus)", "HBV (hepatitis B virus)", "HCV (hepatitis C virus)", "HEV (hepatitis E virus)"], "a": 1}, {"q": "Hepatitis A spreads by the:", "o": ["Faeco-oral route", "Parenteral route", "Sexual route only", "Air"], "a": 0}, {"q": "The longest incubation period is in hepatitis:", "o": ["A", "C", "B", "E"], "a": 2}, {"q": "Hepatitis D infects only with:", "o": ["Hepatitis A", "Hepatitis C", "Hepatitis E", "Hepatitis B"], "a": 3}, {"q": "Fulminating hepatitis in pregnant patients is typical of hepatitis:", "o": ["A", "B", "E", "D"], "a": 2}, {"q": "Hepatocellular carcinoma does NOT follow hepatitis:", "o": ["B", "A", "C", "D"], "a": 1}, {"q": "The prognosis of hepatitis A is:", "o": ["Excellent", "Poor", "Worse with age", "Moderate"], "a": 0}, {"q": "In acute viral hepatitis, injury is most marked in:", "o": ["Zone 3 (centrilobular)", "Zone 1", "Portal tracts only", "Capsule"], "a": 0}, {"q": "Councilman bodies represent:", "o": ["Fatty change", "Apoptotic hepatocytes", "Ground glass cells", "Granulomas"], "a": 1}, {"q": "Hydropic degeneration of hepatocytes is also called:", "o": ["Steatosis", "Cholestasis", "Dysplasia", "Ballooning"], "a": 3}, {"q": "Necrosis of isolated or small clusters of hepatocytes is:", "o": ["Bridging necrosis", "Piecemeal necrosis", "Dropout necrosis", "Multiacinar necrosis"], "a": 2}, {"q": "In acute viral hepatitis the framework is:", "o": ["Destroyed", "Replaced by nodules", "Preserved", "Calcified"], "a": 2}, {"q": "Complete recovery from acute viral hepatitis occurs in:", "o": ["50%", "70%", "10%", "95% or more"], "a": 3}, {"q": "Chronic viral hepatitis starts at the:", "o": ["Interface between lobule and portal tract", "Central vein", "Capsule", "Gall bladder"], "a": 0}, {"q": "Piecemeal necrosis is also called:", "o": ["Interface hepatitis", "Dropout necrosis", "Councilman necrosis", "Coagulative necrosis"], "a": 0}, {"q": "Steatosis in chronic hepatitis is typical of:", "o": ["HCV (hepatitis C virus)", "HBV (hepatitis B virus)", "HAV (hepatitis A virus)", "HEV (hepatitis E virus)"], "a": 0}, {"q": "Ground glass hepatocytes are seen in:", "o": ["HCV (hepatitis C virus)", "HAV (hepatitis A virus)", "Hemochromatosis", "HBV (hepatitis B virus)"], "a": 3}, {"q": "Bridging fibrosis is a feature of:", "o": ["Reversible damage", "Normal liver", "Irreversible damage", "Acute hepatitis only"], "a": 2}, {"q": "Staging of chronic hepatitis depends on:", "o": ["Necro-inflammatory activity", "Viral load", "Degree of fibrosis", "Liver size"], "a": 2}, {"q": "In METAVIR, F4 means:", "o": ["No fibrosis", "Cirrhosis", "Portal fibrosis", "Few septa"], "a": 1}, {"q": "Liver cirrhosis is:", "o": ["Acute and reversible", "Focal and benign", "A tumour", "Chronic, diffuse and irreversible"], "a": 3}, {"q": "Micronodular cirrhosis has nodules:", "o": ["Over 3 mm", "Over 1 cm", "Absent", "Under 3 mm"], "a": 3}, {"q": "Alcoholic cirrhosis is usually:", "o": ["Micronodular", "Macronodular", "Mixed only", "Not nodular"], "a": 0}, {"q": "Bronzed diabetes is:", "o": ["Wilson disease", "Hemochromatosis", "Galactosaemia", "Primary biliary cirrhosis"], "a": 1}, {"q": "A green cirrhotic liver suggests:", "o": ["Biliary cirrhosis", "Alcoholic cirrhosis", "Hemochromatosis", "Nutritional cirrhosis"], "a": 0}, {"q": "Caput medusae results from:", "o": ["Hypoproteinemia", "Portal hypertension", "Hepatorenal syndrome", "Hypoglycemia"], "a": 1}, {"q": "Flapping tremor is a sign of:", "o": ["Foetor hepatica", "Hepatic encephalopathy", "Ascites", "Gynaecomastia"], "a": 1}], "written": [{"q": "Describe the normal histology of the hepatic lobule.", "a": ["Hexagonal lobule with a central vein in the middle", "Portal tracts at the periphery: portal vein, hepatic artery, bile duct", "Hepatocyte plates separated by sinusoids"]}, {"q": "Define viral hepatitis and list its clinico- pathological types.", "a": ["Hepatic inflammation caused by hepatitis viruses", "Acute · chronic · fulminating", "Chronic carrier → carries and transmits without symptoms"]}, {"q": "Compare hepatitis viruses as regards genome and spread.", "a": ["All RNA except HBV → DNA", "HAV → faeco-oral; HEV → water borne", "HBV, HCV, HDV → parenteral"]}, {"q": "Give the incubation periods of hepatitis viruses.", "a": ["A 15–45 days · B 30–180 days", "C 20–90 days · D 30–50 days", "E 15–60 days"]}, {"q": "Give the illnesses caused by each hepatitis virus.", "a": ["A → acute, rarely fulminating; no chronic, no carrier", "B and C → acute, fulminating, chronic, carrier", "D → co-infection or super-infection with B", "E → acute; fulminating in pregnant patients"]}, {"q": "Which hepatitis viruses lead to HCC (hepatocellular carcinoma), and give their prognosis.", "a": ["HCC → B +, C +, D +/-; A and E none", "Prognosis → A excellent, B worse with age, C moderate", "D → acute good, chronic poor; E good"]}, {"q": "Describe the gross and clinical picture of acute viral hepatitis.", "a": ["Etiology → HAV, HEV, HBV, HCV", "Gross → liver enlarged, yellowish green", "Clinical → nausea, vomiting, abdominal pain, then jaundice"]}, {"q": "Describe hepatocellular injury in acute viral hepatitis.", "a": ["Most marked in zone 3 (centrilobular)", "Hydropic degeneration (ballooning)", "Acidophilic shrunken cells → Councilman bodies", "Dropout necrosis; bridging necrosis (more severe)"]}, {"q": "Give the other microscopic features of acute viral hepatitis.", "a": ["Lymphocytes, macrophages, plasma cells in portal tracts and lobules", "Cholestasis", "Regeneration of surviving hepatocytes", "Framework preserved"]}, {"q": "What is the fate of acute viral hepatitis?", "a": ["Complete recovery in 95% or more", "Acute fulminating hepatitis (HBV, HCV, HEV in pregnancy)", "Chronic hepatitis", "Chronic carrier"]}, {"q": "Define chronic viral hepatitis and give its etiology.", "a": ["Chronic necro-inflammatory disease", "Starts at the interface between lobule and portal tract", "Etiology → HBV ± HDV, HCV, mixed"]}, {"q": "Describe inflammation and necrosis in chronic hepatitis.", "a": ["Lymphocytes in portal tracts and hepatic lobule", "Piecemeal (interface) necrosis at the limiting plate", "Spotty, bridging and multiacinar necrosis"]}, {"q": "Describe fibrosis and other features of chronic hepatitis.", "a": ["Fibrosis → portal, bridging (irreversible), cirrhosis", "Steatosis and lymphoid aggregates in HCV", "Ground glass hepatocytes in HBV", "Dysplasia (precancerous); ballooning; cholestasis"]}, {"q": "Explain grading and staging of chronic hepatitis.", "a": ["Grading → necro-inflammatory activity", "Staging → degree of fibrosis (METAVIR F0–F4)", "Correlate with diagnosis and interferon therapy"]}, {"q": "Define liver cirrhosis.", "a": ["Chronic diffuse irreversible liver disease", "Progressive diffuse necrosis with framework destruction", "Repair by regeneration nodules and fibrosis", "Architecture and function not restored"]}, {"q": "Give the morphologic classification of cirrhosis.", "a": ["Micronodular → under 3 mm : alcoholic, nutritional", "Macronodular → over 3 mm : post-necrotic, post- hepatitic", "Mixed → micro and macro parts"]}, {"q": "Describe hemochromatosis.", "a": ["Iron-storage disorder: excess iron in parenchymal cells", "Triad → micronodular pigment cirrhosis", "→ diabetes mellitus", "→ skin pigmentation (bronzed diabetes)"]}, {"q": "Describe the gross and microscopic features of cirrhosis.", "a": ["Gross → reduced (enlarged in biliary), firm, nodular", "Colour → yellow, green (biliary), dark brown (hemochromatosis)", "Micro → architecture lost; nodules with absent or eccentric central vein", "Fibrous septa with inflammatory cells and bile ducts"]}, {"q": "Give the effects of portal hypertension and the causes of ascites.", "a": ["Portal HTN → splenomegaly, ascites", "→ varices, piles, caput medusae", "Ascites → portal HTN, hypoproteinemia, hyperaldosteronism"]}, {"q": "List the manifestations of hepatocellular failure.", "a": ["Jaundice; hypoproteinemia; vitamin deficiency; hypoglycemia", "Bleeding and anemia; high estrogen; hyperaldosteronism", "Hepatic encephalopathy (flapping tremor, coma); foetor hepatica", "Ascites; hepatorenal syndrome"]}]}
+{
+ "mcq": [
+  {
+   "q": "The central vein lies at the ____ of the hepatic lobule:",
+   "o": [
+    "Periphery",
+    "Centre",
+    "Portal tract",
+    "Capsule"
+   ],
+   "a": 1,
+   "x": {
+    "r": "الـ central vein في نص الـ hepatic lobule، والـ portal tracts على الأطراف.",
+    "w": [
+     "الأطراف فيها الـ portal tracts، مش الـ central vein.",
+     "",
+     "الـ portal tract فيه portal vein و hepatic artery و bile duct، مش الـ central vein.",
+     "الـ capsule مش مذكورة في شكل الـ lobule."
+    ],
+    "p": "Normal Liver & Viral Hepatitis"
+   }
+  },
+  {
+   "q": "Which is NOT a clinico-pathological type of viral hepatitis?",
+   "o": [
+    "Acute",
+    "Chronic carrier",
+    "Fulminating",
+    "Granulomatous"
+   ],
+   "a": 3,
+   "x": {
+    "r": "الأنواع الأربعة: acute و chronic و fulminating و chronic carrier، ومفيش granulomatous.",
+    "w": [
+     "الـ acute من الأنواع الأربعة.",
+     "الـ chronic carrier من الأنواع الأربعة.",
+     "الـ fulminating من الأنواع الأربعة.",
+     ""
+    ],
+    "p": "Normal Liver & Viral Hepatitis"
+   }
+  },
+  {
+   "q": "A chronic carrier is a person who:",
+   "o": [
+    "Has fulminant disease",
+    "Has cirrhosis",
+    "Carries and transmits the virus without symptoms",
+    "Has hepatocellular carcinoma"
+   ],
+   "a": 2,
+   "x": {
+    "r": "الـ carrier شايل الفيروس وبيعديه من غير ما يبان عليه أي أعراض.",
+    "w": [
+     "الـ fulminant نوع لوحده، والـ carrier مالوش أعراض.",
+     "الـ cirrhosis مضاعفة، مش تعريف الـ carrier.",
+     "",
+     "الـ HCC مضاعفة، والـ carrier مالوش أعراض."
+    ],
+    "p": "Normal Liver & Viral Hepatitis"
+   }
+  },
+  {
+   "q": "The only DNA (deoxyribonucleic acid) hepatitis virus is:",
+   "o": [
+    "HAV (hepatitis A virus)",
+    "HBV (hepatitis B virus)",
+    "HCV (hepatitis C virus)",
+    "HEV (hepatitis E virus)"
+   ],
+   "a": 1,
+   "x": {
+    "r": "كل فيروسات الـ hepatitis RNA ما عدا الـ HBV فهو الـ DNA الوحيد.",
+    "w": [
+     "الـ HAV فيروس RNA.",
+     "",
+     "الـ HCV فيروس RNA.",
+     "الـ HEV فيروس RNA."
+    ],
+    "p": "Hepatitis Viruses A to E"
+   }
+  },
+  {
+   "q": "Hepatitis A spreads by the:",
+   "o": [
+    "Faeco-oral route",
+    "Parenteral route",
+    "Sexual route only",
+    "Air"
+   ],
+   "a": 0,
+   "x": {
+    "r": "الـ hepatitis A بيتنقل faeco-oral من أكل ملوث.",
+    "w": [
+     "",
+     "الـ parenteral ده B و C و D.",
+     "الجنسي بس مش مذكور، الـ A بيتنقل بالأكل.",
+     "الهوا مش مذكور في الملف."
+    ],
+    "p": "Hepatitis Viruses A to E"
+   }
+  },
+  {
+   "q": "The longest incubation period is in hepatitis:",
+   "o": [
+    "A",
+    "C",
+    "B",
+    "E"
+   ],
+   "a": 2,
+   "x": {
+    "r": "أطول incubation في الـ B: من 30 لـ 180 يوم.",
+    "w": [
+     "الـ A أقصر واحد: 15–45 يوم.",
+     "الـ C من 20 لـ 90 يوم، أقل من الـ B.",
+     "",
+     "الـ E من 15 لـ 60 يوم."
+    ],
+    "p": "Hepatitis Viruses A to E"
+   }
+  },
+  {
+   "q": "Hepatitis D infects only with:",
+   "o": [
+    "Hepatitis A",
+    "Hepatitis C",
+    "Hepatitis E",
+    "Hepatitis B"
+   ],
+   "a": 3,
+   "x": {
+    "r": "الـ HDV لازم ييجي مع الـ HBV كـ co-infection أو super-infection.",
+    "w": [
+     "الـ A مالوش علاقة بالـ D.",
+     "الـ C مش شرط للـ D.",
+     "الـ E مش شرط للـ D.",
+     ""
+    ],
+    "p": "Hepatitis Viruses · Illness & Prognosis"
+   }
+  },
+  {
+   "q": "Fulminating hepatitis in pregnant patients is typical of hepatitis:",
+   "o": [
+    "A",
+    "B",
+    "E",
+    "D"
+   ],
+   "a": 2,
+   "x": {
+    "r": "الـ HEV بيعمل fulminating hepatitis في الحوامل.",
+    "w": [
+     "الـ A نادراً ما يبقى fulminating.",
+     "الـ B ممكن يبقى fulminating بس مش مرتبط بالحمل في الجدول.",
+     "",
+     "الـ D لازم مع الـ B ومش مرتبط بالحمل."
+    ],
+    "p": "Hepatitis Viruses · Illness & Prognosis"
+   }
+  },
+  {
+   "q": "Hepatocellular carcinoma does NOT follow hepatitis:",
+   "o": [
+    "B",
+    "A",
+    "C",
+    "D"
+   ],
+   "a": 1,
+   "x": {
+    "r": "الـ HCC مش بيحصل خالص مع الـ hepatitis A.",
+    "w": [
+     "الـ B بيعمل HCC.",
+     "",
+     "الـ C بيعمل HCC.",
+     "الـ D ممكن (+/-) عشان بييجي مع الـ B."
+    ],
+    "p": "Hepatitis Viruses · Illness & Prognosis"
+   }
+  },
+  {
+   "q": "The prognosis of hepatitis A is:",
+   "o": [
+    "Excellent",
+    "Poor",
+    "Worse with age",
+    "Moderate"
+   ],
+   "a": 0,
+   "x": {
+    "r": "الـ prognosis بتاع الـ hepatitis A excellent.",
+    "w": [
+     "",
+     "مش poor، الـ A مالوش chronic ولا carrier.",
+     "worse with age ده الـ B.",
+     "الـ moderate ده الـ C."
+    ],
+    "p": "Hepatitis Viruses · Illness & Prognosis"
+   }
+  },
+  {
+   "q": "In acute viral hepatitis, injury is most marked in:",
+   "o": [
+    "Zone 3 (centrilobular)",
+    "Zone 1",
+    "Portal tracts only",
+    "Capsule"
+   ],
+   "a": 0,
+   "x": {
+    "r": "الإصابة في الـ acute hepatitis أوضح في zone 3 (centrilobular).",
+    "w": [
+     "",
+     "zone 1 مش المذكورة، الصح zone 3.",
+     "الالتهاب في الـ portal tracts والـ lobule مع بعض، مش الـ portal بس.",
+     "الـ capsule مش مذكورة في الإصابة."
+    ],
+    "p": "Acute Viral Hepatitis"
+   }
+  },
+  {
+   "q": "Councilman bodies represent:",
+   "o": [
+    "Fatty change",
+    "Apoptotic hepatocytes",
+    "Ground glass cells",
+    "Granulomas"
+   ],
+   "a": 1,
+   "x": {
+    "r": "الـ Councilman bodies خلايا acidophilic منكمشة حصلها apoptosis.",
+    "w": [
+     "الـ fatty change (steatosis) في الـ HCV.",
+     "",
+     "الـ ground glass cells في الـ HBV.",
+     "الـ granulomas مش مذكورة في الـ hepatitis."
+    ],
+    "p": "Acute Viral Hepatitis"
+   }
+  },
+  {
+   "q": "Hydropic degeneration of hepatocytes is also called:",
+   "o": [
+    "Steatosis",
+    "Cholestasis",
+    "Dysplasia",
+    "Ballooning"
+   ],
+   "a": 3,
+   "x": {
+    "r": "الـ hydropic degeneration اسمها التاني ballooning يعني خلية منفوخة.",
+    "w": [
+     "الـ steatosis يعني fatty liver.",
+     "الـ cholestasis تجمع الـ bile.",
+     "الـ dysplasia تغيير precancerous في الـ chronic.",
+     ""
+    ],
+    "p": "Acute Viral Hepatitis"
+   }
+  },
+  {
+   "q": "Necrosis of isolated or small clusters of hepatocytes is:",
+   "o": [
+    "Bridging necrosis",
+    "Piecemeal necrosis",
+    "Dropout necrosis",
+    "Multiacinar necrosis"
+   ],
+   "a": 2,
+   "x": {
+    "r": "الـ dropout necrosis خلية لوحدها أو مجموعة صغيرة بتتكسر.",
+    "w": [
+     "الـ bridging كوبري من الـ central vein للـ portal tract.",
+     "الـ piecemeal عند الـ limiting plate في الـ chronic.",
+     "",
+     "الـ multiacinar من أنواع الـ necrosis في الـ chronic، مش خلايا معزولة."
+    ],
+    "p": "Acute Viral Hepatitis"
+   }
+  },
+  {
+   "q": "In acute viral hepatitis the framework is:",
+   "o": [
+    "Destroyed",
+    "Replaced by nodules",
+    "Preserved",
+    "Calcified"
+   ],
+   "a": 2,
+   "x": {
+    "r": "في الـ acute الإصابة mild فبيحصل regeneration والـ framework بيفضل preserved.",
+    "w": [
+     "تدمير الـ framework ده في الـ cirrhosis.",
+     "الـ nodules في الـ cirrhosis.",
+     "",
+     "الـ calcification مش مذكورة في الـ acute hepatitis."
+    ],
+    "p": "Acute Viral Hepatitis"
+   }
+  },
+  {
+   "q": "Complete recovery from acute viral hepatitis occurs in:",
+   "o": [
+    "50%",
+    "70%",
+    "10%",
+    "95% or more"
+   ],
+   "a": 3,
+   "x": {
+    "r": "الـ complete recovery من الـ acute hepatitis في 95% أو أكتر.",
+    "w": [
+     "50% مش موجودة في الملف، الصح 95%.",
+     "70% مش موجودة في الملف، الصح 95%.",
+     "10% مش موجودة في الملف، الصح 95%.",
+     ""
+    ],
+    "p": "Acute Hepatitis · Pictures & Fate"
+   }
+  },
+  {
+   "q": "Chronic viral hepatitis starts at the:",
+   "o": [
+    "Interface between lobule and portal tract",
+    "Central vein",
+    "Capsule",
+    "Gall bladder"
+   ],
+   "a": 0,
+   "x": {
+    "r": "الـ chronic hepatitis بيبدأ عند الـ interface بين الـ lobule والـ portal tract.",
+    "w": [
+     "",
+     "الـ central vein (zone 3) مكان الإصابة في الـ acute.",
+     "الـ capsule مش مذكورة.",
+     "الـ gall bladder مش مذكورة في الملف."
+    ],
+    "p": "Chronic Viral Hepatitis"
+   }
+  },
+  {
+   "q": "Piecemeal necrosis is also called:",
+   "o": [
+    "Interface hepatitis",
+    "Dropout necrosis",
+    "Councilman necrosis",
+    "Coagulative necrosis"
+   ],
+   "a": 0,
+   "x": {
+    "r": "الـ piecemeal necrosis اسمها التاني interface hepatitis.",
+    "w": [
+     "",
+     "الـ dropout خلايا معزولة في الـ acute.",
+     "الـ Councilman bodies دي apoptosis، مش اسم للـ piecemeal.",
+     "الـ coagulative necrosis مش مذكورة في الملف."
+    ],
+    "p": "Chronic Viral Hepatitis"
+   }
+  },
+  {
+   "q": "Steatosis in chronic hepatitis is typical of:",
+   "o": [
+    "HCV (hepatitis C virus)",
+    "HBV (hepatitis B virus)",
+    "HAV (hepatitis A virus)",
+    "HEV (hepatitis E virus)"
+   ],
+   "a": 0,
+   "x": {
+    "r": "الـ steatosis في الـ chronic hepatitis علامة الـ HCV.",
+    "w": [
+     "",
+     "الـ HBV علامته الـ ground glass hepatocytes.",
+     "الـ HAV مالوش chronic.",
+     "الـ HEV مالوش chronic."
+    ],
+    "p": "Chronic Viral Hepatitis"
+   }
+  },
+  {
+   "q": "Ground glass hepatocytes are seen in:",
+   "o": [
+    "HCV (hepatitis C virus)",
+    "HAV (hepatitis A virus)",
+    "Hemochromatosis",
+    "HBV (hepatitis B virus)"
+   ],
+   "a": 3,
+   "x": {
+    "r": "الـ ground glass hepatocytes بتظهر في الـ HBV.",
+    "w": [
+     "الـ HCV علامته steatosis و lymphoid aggregates.",
+     "الـ HAV مالوش chronic.",
+     "الـ hemochromatosis ترسب حديد، مش ground glass.",
+     ""
+    ],
+    "p": "Chronic Viral Hepatitis"
+   }
+  },
+  {
+   "q": "Bridging fibrosis is a feature of:",
+   "o": [
+    "Reversible damage",
+    "Normal liver",
+    "Irreversible damage",
+    "Acute hepatitis only"
+   ],
+   "a": 2,
+   "x": {
+    "r": "الـ bridging fibrosis معناه irreversible damage.",
+    "w": [
+     "العكس، الـ bridging fibrosis مش بيرجع.",
+     "الكبد الطبيعي مفيهوش fibrosis.",
+     "",
+     "الـ fibrosis في الـ chronic، والـ acute الـ framework بيفضل preserved."
+    ],
+    "p": "Chronic Viral Hepatitis"
+   }
+  },
+  {
+   "q": "Staging of chronic hepatitis depends on:",
+   "o": [
+    "Necro-inflammatory activity",
+    "Viral load",
+    "Degree of fibrosis",
+    "Liver size"
+   ],
+   "a": 2,
+   "x": {
+    "r": "الـ staging بيعتمد على درجة الـ fibrosis.",
+    "w": [
+     "الـ necro-inflammatory activity ده الـ grading.",
+     "الـ viral load مش مذكور في الملف.",
+     "",
+     "حجم الكبد مش مذكور في الـ staging."
+    ],
+    "p": "Grading & Staging"
+   }
+  },
+  {
+   "q": "In METAVIR, F4 means:",
+   "o": [
+    "No fibrosis",
+    "Cirrhosis",
+    "Portal fibrosis",
+    "Few septa"
+   ],
+   "a": 1,
+   "x": {
+    "r": "في الـ METAVIR الـ F4 يعني cirrhosis.",
+    "w": [
+     "مفيش fibrosis ده F0.",
+     "",
+     "الـ portal fibrosis ده F1.",
+     "الـ few septa ده F2."
+    ],
+    "p": "Grading & Staging"
+   }
+  },
+  {
+   "q": "Liver cirrhosis is:",
+   "o": [
+    "Acute and reversible",
+    "Focal and benign",
+    "A tumour",
+    "Chronic, diffuse and irreversible"
+   ],
+   "a": 3,
+   "x": {
+    "r": "الـ cirrhosis مرض chronic و diffuse و irreversible.",
+    "w": [
+     "مش acute ومش بيرجع، الـ architecture مش بيتصلح.",
+     "مش focal، ده diffuse.",
+     "مش ورم، ده necrosis مع regeneration و fibrosis.",
+     ""
+    ],
+    "p": "Liver Cirrhosis · Definition & Morphology"
+   }
+  },
+  {
+   "q": "Micronodular cirrhosis has nodules:",
+   "o": [
+    "Over 3 mm",
+    "Over 1 cm",
+    "Absent",
+    "Under 3 mm"
+   ],
+   "a": 3,
+   "x": {
+    "r": "الـ micronodular فيه nodules صغيرة منتظمة أقل من 3 مم.",
+    "w": [
+     "أكبر من 3 مم ده الـ macronodular.",
+     "أكبر من 1 سم مش مذكور، الحد 3 مم.",
+     "الـ nodules موجودة دايماً في الـ cirrhosis.",
+     ""
+    ],
+    "p": "Liver Cirrhosis · Definition & Morphology"
+   }
+  },
+  {
+   "q": "Alcoholic cirrhosis is usually:",
+   "o": [
+    "Micronodular",
+    "Macronodular",
+    "Mixed only",
+    "Not nodular"
+   ],
+   "a": 0,
+   "x": {
+    "r": "الـ alcoholic cirrhosis غالباً micronodular.",
+    "w": [
+     "",
+     "الـ macronodular ده الـ post-necrotic والـ Wilson.",
+     "الـ mixed ده الـ post-hepatitic.",
+     "الـ cirrhosis دايماً nodular."
+    ],
+    "p": "Cirrhosis · Etiology"
+   }
+  },
+  {
+   "q": "Bronzed diabetes is:",
+   "o": [
+    "Wilson disease",
+    "Hemochromatosis",
+    "Galactosaemia",
+    "Primary biliary cirrhosis"
+   ],
+   "a": 1,
+   "x": {
+    "r": "الـ bronzed diabetes هو الـ hemochromatosis: cirrhosis و diabetes وجلد برونز.",
+    "w": [
+     "الـ Wilson بيعمل macronodular cirrhosis، مش bronzed.",
+     "",
+     "الـ galactosaemia بيعمل micronodular، مش bronzed diabetes.",
+     "الـ biliary cirrhosis لونه أخضر."
+    ],
+    "p": "Cirrhosis · Etiology"
+   }
+  },
+  {
+   "q": "A green cirrhotic liver suggests:",
+   "o": [
+    "Biliary cirrhosis",
+    "Alcoholic cirrhosis",
+    "Hemochromatosis",
+    "Nutritional cirrhosis"
+   ],
+   "a": 0,
+   "x": {
+    "r": "اللون الأخضر علامة الـ biliary cirrhosis عشان الـ bile متراكم.",
+    "w": [
+     "",
+     "الـ alcoholic لونه أصفر.",
+     "الـ hemochromatosis لونه بني غامق.",
+     "الـ nutritional لونه أصفر."
+    ],
+    "p": "Cirrhosis · Gross & Microscopy"
+   }
+  },
+  {
+   "q": "Caput medusae results from:",
+   "o": [
+    "Hypoproteinemia",
+    "Portal hypertension",
+    "Hepatorenal syndrome",
+    "Hypoglycemia"
+   ],
+   "a": 1,
+   "x": {
+    "r": "الـ caput medusae من الـ portal hypertension لما الـ porto-systemic collaterals تفتح.",
+    "w": [
+     "الـ hypoproteinemia بتعمل ascites بالـ osmotic pressure الواطي.",
+     "",
+     "الـ hepatorenal syndrome بيعمل renal failure.",
+     "الـ hypoglycemia من الـ metabolic effects لفشل الكبد."
+    ],
+    "p": "Cirrhosis · Portal Hypertension & Complications"
+   }
+  },
+  {
+   "q": "Flapping tremor is a sign of:",
+   "o": [
+    "Foetor hepatica",
+    "Hepatic encephalopathy",
+    "Ascites",
+    "Gynaecomastia"
+   ],
+   "a": 1,
+   "x": {
+    "r": "الـ flapping tremor علامة الـ hepatic encephalopathy.",
+    "w": [
+     "الـ foetor hepatica ريحة نفس حلوة (methyl mercaptan).",
+     "",
+     "الـ ascites مية في البطن.",
+     "الـ gynaecomastia من زيادة الإستروجين في الرجالة."
+    ],
+    "p": "Ascites & Hepatocellular Failure"
+   }
+  }
+ ],
+ "written": [
+  {
+   "q": "Describe the normal histology of the hepatic lobule.",
+   "a": [
+    "Hexagonal lobule with a central vein in the middle",
+    "Portal tracts at the periphery: portal vein, hepatic artery, bile duct",
+    "Hepatocyte plates separated by sinusoids"
+   ]
+  },
+  {
+   "q": "Define viral hepatitis and list its clinico- pathological types.",
+   "a": [
+    "Hepatic inflammation caused by hepatitis viruses",
+    "Acute · chronic · fulminating",
+    "Chronic carrier → carries and transmits without symptoms"
+   ]
+  },
+  {
+   "q": "Compare hepatitis viruses as regards genome and spread.",
+   "a": [
+    "All RNA except HBV → DNA",
+    "HAV → faeco-oral; HEV → water borne",
+    "HBV, HCV, HDV → parenteral"
+   ]
+  },
+  {
+   "q": "Give the incubation periods of hepatitis viruses.",
+   "a": [
+    "A 15–45 days · B 30–180 days",
+    "C 20–90 days · D 30–50 days",
+    "E 15–60 days"
+   ]
+  },
+  {
+   "q": "Give the illnesses caused by each hepatitis virus.",
+   "a": [
+    "A → acute, rarely fulminating; no chronic, no carrier",
+    "B and C → acute, fulminating, chronic, carrier",
+    "D → co-infection or super-infection with B",
+    "E → acute; fulminating in pregnant patients"
+   ]
+  },
+  {
+   "q": "Which hepatitis viruses lead to HCC (hepatocellular carcinoma), and give their prognosis.",
+   "a": [
+    "HCC → B +, C +, D +/-; A and E none",
+    "Prognosis → A excellent, B worse with age, C moderate",
+    "D → acute good, chronic poor; E good"
+   ]
+  },
+  {
+   "q": "Describe the gross and clinical picture of acute viral hepatitis.",
+   "a": [
+    "Etiology → HAV, HEV, HBV, HCV",
+    "Gross → liver enlarged, yellowish green",
+    "Clinical → nausea, vomiting, abdominal pain, then jaundice"
+   ]
+  },
+  {
+   "q": "Describe hepatocellular injury in acute viral hepatitis.",
+   "a": [
+    "Most marked in zone 3 (centrilobular)",
+    "Hydropic degeneration (ballooning)",
+    "Acidophilic shrunken cells → Councilman bodies",
+    "Dropout necrosis; bridging necrosis (more severe)"
+   ]
+  },
+  {
+   "q": "Give the other microscopic features of acute viral hepatitis.",
+   "a": [
+    "Lymphocytes, macrophages, plasma cells in portal tracts and lobules",
+    "Cholestasis",
+    "Regeneration of surviving hepatocytes",
+    "Framework preserved"
+   ]
+  },
+  {
+   "q": "What is the fate of acute viral hepatitis?",
+   "a": [
+    "Complete recovery in 95% or more",
+    "Acute fulminating hepatitis (HBV, HCV, HEV in pregnancy)",
+    "Chronic hepatitis",
+    "Chronic carrier"
+   ]
+  },
+  {
+   "q": "Define chronic viral hepatitis and give its etiology.",
+   "a": [
+    "Chronic necro-inflammatory disease",
+    "Starts at the interface between lobule and portal tract",
+    "Etiology → HBV ± HDV, HCV, mixed"
+   ]
+  },
+  {
+   "q": "Describe inflammation and necrosis in chronic hepatitis.",
+   "a": [
+    "Lymphocytes in portal tracts and hepatic lobule",
+    "Piecemeal (interface) necrosis at the limiting plate",
+    "Spotty, bridging and multiacinar necrosis"
+   ]
+  },
+  {
+   "q": "Describe fibrosis and other features of chronic hepatitis.",
+   "a": [
+    "Fibrosis → portal, bridging (irreversible), cirrhosis",
+    "Steatosis and lymphoid aggregates in HCV",
+    "Ground glass hepatocytes in HBV",
+    "Dysplasia (precancerous); ballooning; cholestasis"
+   ]
+  },
+  {
+   "q": "Explain grading and staging of chronic hepatitis.",
+   "a": [
+    "Grading → necro-inflammatory activity",
+    "Staging → degree of fibrosis (METAVIR F0–F4)",
+    "Correlate with diagnosis and interferon therapy"
+   ]
+  },
+  {
+   "q": "Define liver cirrhosis.",
+   "a": [
+    "Chronic diffuse irreversible liver disease",
+    "Progressive diffuse necrosis with framework destruction",
+    "Repair by regeneration nodules and fibrosis",
+    "Architecture and function not restored"
+   ]
+  },
+  {
+   "q": "Give the morphologic classification of cirrhosis.",
+   "a": [
+    "Micronodular → under 3 mm : alcoholic, nutritional",
+    "Macronodular → over 3 mm : post-necrotic, post- hepatitic",
+    "Mixed → micro and macro parts"
+   ]
+  },
+  {
+   "q": "Describe hemochromatosis.",
+   "a": [
+    "Iron-storage disorder: excess iron in parenchymal cells",
+    "Triad → micronodular pigment cirrhosis",
+    "→ diabetes mellitus",
+    "→ skin pigmentation (bronzed diabetes)"
+   ]
+  },
+  {
+   "q": "Describe the gross and microscopic features of cirrhosis.",
+   "a": [
+    "Gross → reduced (enlarged in biliary), firm, nodular",
+    "Colour → yellow, green (biliary), dark brown (hemochromatosis)",
+    "Micro → architecture lost; nodules with absent or eccentric central vein",
+    "Fibrous septa with inflammatory cells and bile ducts"
+   ]
+  },
+  {
+   "q": "Give the effects of portal hypertension and the causes of ascites.",
+   "a": [
+    "Portal HTN → splenomegaly, ascites",
+    "→ varices, piles, caput medusae",
+    "Ascites → portal HTN, hypoproteinemia, hyperaldosteronism"
+   ]
+  },
+  {
+   "q": "List the manifestations of hepatocellular failure.",
+   "a": [
+    "Jaundice; hypoproteinemia; vitamin deficiency; hypoglycemia",
+    "Bleeding and anemia; high estrogen; hyperaldosteronism",
+    "Hepatic encephalopathy (flapping tremor, coma); foetor hepatica",
+    "Ascites; hepatorenal syndrome"
+   ]
+  }
+ ]
+}

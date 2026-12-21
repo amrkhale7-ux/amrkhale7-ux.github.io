@@ -1,1 +1,790 @@
-{"mcq": [{"q": "Chronic bronchitis is defined clinically as productive cough for:", "o": ["6 months of 1 year", "3 months of 2 or more consecutive years", "3 months of 1 year only", "2 months of 3 consecutive years"], "a": 1}, {"q": "The basic pathophysiology of chronic bronchitis is:", "o": ["Destruction of alveolar walls", "Bronchial wall fibrosis pulling the bronchi", "Mucous cell hypertrophy and hyperplasia", "IgE-mediated mast cell degranulation"], "a": 2}, {"q": "The inflammatory cells of chronic bronchitis are mainly:", "o": ["Neutrophils only", "Eosinophils only", "Mast cells and basophils", "Lymphocytes, macrophages and plasma cells"], "a": 3}, {"q": "The \"blue bloater\" describes the patient with:", "o": ["Chronic bronchitis", "Emphysema", "Pneumoconiosis", "Restrictive lung disease"], "a": 0}, {"q": "All of the following are microscopic features of chronic bronchitis EXCEPT:", "o": ["Hyperplastic mucous cells in bronchial glands", "Squamous metaplasia", "Curschmann spirals", "Picture of accompanying emphysema"], "a": 2}, {"q": "Emphysema is permanent dilatation of airways:", "o": ["Proximal to the main bronchi", "Distal to terminal bronchioles with wall destruction", "Of medium-sized bronchi with obstruction", "Distal to terminal bronchioles without wall destruction"], "a": 1}, {"q": "Dilatation of air spaces WITHOUT destruction of their walls is called:", "o": ["Hyperinflation", "Emphysema", "Bronchiectasis", "Atelectasis"], "a": 0}, {"q": "Alpha-1 antitrypsin normally:", "o": ["Stimulates B cells to make IgE (immunoglobulin E)", "Recruits eosinophils", "Is made in the lung by neutrophils", "Inhibits neutrophil elastase"], "a": 3}, {"q": "Smoking leads to emphysema mainly by:", "o": ["Recruiting neutrophils that carry elastases", "Causing mucous gland hyperplasia only", "Releasing TGF-beta (transforming growth factor beta) from macrophages", "Stimulating IL5 (interleukin 5) release"], "a": 0}, {"q": "Destruction of the elastic tissue in emphysema results in:", "o": ["Less stretch and more recoil", "Marked stretch and less recoil", "Fibrosis and smaller lung volumes", "Reversible bronchoconstriction"], "a": 1}, {"q": "Emphysema in a young patient suggests:", "o": ["Cigarette smoking", "Immotile cilia syndrome", "Hereditary alpha-1 antitrypsin deficiency", "Asbestos exposure"], "a": 2}, {"q": "The emphysema type common in cigarette smokers is:", "o": ["Panacinar", "Distal acinar", "Paraseptal", "Centriacinar"], "a": 3}, {"q": "Panacinar emphysema typically affects:", "o": ["Upper segments of upper lobes", "Lower lung zones", "Subpleural regions along septa only", "Medium-sized bronchi"], "a": 1}, {"q": "Rupture of distal acinar emphysema causes:", "o": ["Pneumothorax", "Hemoptysis", "Status asthmaticus", "Amyloidosis"], "a": 0}, {"q": "The acinus is made of:", "o": ["Terminal bronchiole + bronchus + alveoli", "Main bronchus + lobar bronchus", "Respiratory bronchiole + alveolar duct + alveolar sac", "Alveolar sac only"], "a": 2}, {"q": "Clubbing of the fingers and tachypnea in a \"pink puffer\" point to:", "o": ["Bronchial asthma", "Emphysema", "Chronic bronchitis", "Atopic asthma"], "a": 1}, {"q": "Bronchial asthma is BEST described as:", "o": ["Chronic immunologic disorder with reversible bronchoconstriction", "Permanent dilatation of the bronchi", "Fibrosis of the lung parenchyma", "Irreversible destruction of alveolar walls"], "a": 0}, {"q": "Which finding fits NON-atopic asthma?", "o": ["Positive skin test", "Raised IgE (immunoglobulin E)", "Strong family history", "Viral infection trigger with normal IgE (immunoglobulin E)"], "a": 3}, {"q": "Aspirin-induced asthma is due to COX (cyclooxygenase) inhibition causing:", "o": ["More PGE2 (prostaglandin E2) and less leukotrienes", "Less PGE2 (prostaglandin E2) and more leukotrienes", "More IgE (immunoglobulin E) production", "More alpha-1 antitrypsin"], "a": 1}, {"q": "In asthma, IgE (immunoglobulin E) production is stimulated by:", "o": ["IL5 (interleukin 5)", "IL13 (interleukin 13)", "IL4 (interleukin 4)", "TGF-beta (transforming growth factor beta)"], "a": 2}, {"q": "The interleukin that recruits eosinophils in asthma is:", "o": ["IL4 (interleukin 4)", "IL5 (interleukin 5)", "IL13 (interleukin 13)", "IL2"], "a": 1}, {"q": "Charcot-Leyden crystals in asthma are found in:", "o": ["Mucous plugs rich in eosinophils", "The basement membrane", "Alveolar walls", "Pleural fluid"], "a": 0}, {"q": "Status asthmaticus is:", "o": ["A mild attack relieved by rest", "Severe bronchoconstriction unresponsive to drugs", "The late phase reaction only", "A positive skin test"], "a": 1}, {"q": "The FIRST treatment step in an acute asthma attack, as the doctor stressed, is:", "o": ["An antibiotic", "Surgery", "A bronchodilator, quickly", "A mucolytic only"], "a": 2}, {"q": "Bronchiectasis mainly affects:", "o": ["Respiratory bronchioles", "Alveolar sacs", "Terminal bronchioles", "Medium-sized bronchi"], "a": 3}, {"q": "Bronchiectasis needs which combination?", "o": ["Obstruction alone", "Infection alone", "Obstruction and chronic infection together", "Allergy and IgE (immunoglobulin E)"], "a": 2}, {"q": "Which cause of bronchiectasis also affects fertility?", "o": ["Immotile cilia syndrome", "Foreign body", "Tumor", "Klebsiella pneumonia"], "a": 0}, {"q": "The distribution of bronchiectasis is mainly:", "o": ["Unilateral and apical", "Bilateral and basal", "Upper segments of upper lobes", "Subpleural along septa only"], "a": 1}, {"q": "The complication of bronchiectasis related to squamous metaplasia is:", "o": ["Hemoptysis", "Amyloidosis", "Lung abscess", "Squamous cell carcinoma"], "a": 3}, {"q": "Pneumoconiosis particles are MOST pathogenic at a size of:", "o": ["1-5 micrometers", "10-20 micrometers", "Over 50 micrometers", "Below 0.01 micrometers"], "a": 0}], "written": [{"q": "Define chronic bronchitis and give its predisposing factors.", "a": ["Definition: obstructive disease with chronic productive cough, no discernible cause", "Duration: 3 months of 2 or more consecutive years", "Heavy smokers", "Cigarette smoke and air pollutants"]}, {"q": "Explain the pathophysiology and clinical picture of chronic bronchitis.", "a": ["Key change: mucous cell hypertrophy and hyperplasia", "Result: mucus hypersecretion", "Productive cough, dyspnea, cyanosis", "Blue bloater: edema and cyanosis"]}, {"q": "Describe the gross and microscopic picture of chronic bronchitis.", "a": ["Gross: thick bronchial wall with smooth muscle hypertrophy; lumen filled with excess mucus", "Micro: hyperplastic mucous cells in bronchial glands", "Inflammatory infiltrate (chronic cells), thick muscle layer", "Squamous metaplasia", "Picture of accompanying emphysema", "Complication: cor pulmonale"]}, {"q": "Define emphysema. Why is dilatation alone not enough?", "a": ["Emphysema: permanent dilatation of airways distal to terminal bronchioles", "With destruction of their walls", "Dilatation without destruction: hyperinflation (overinflation), not emphysema"]}, {"q": "Give the etiology and clinical picture of emphysema.", "a": ["Cigarette smoking", "Hereditary alpha-1 antitrypsin deficiency (young patients)", "Dyspnea, tachypnea: \"pink puffer\"", "Clubbing of fingers"]}, {"q": "Explain the pathophysiology of emphysema.", "a": ["Alpha-1 antitrypsin (liver) normally inhibits neutrophil elastase", "Deficient in hereditary deficiency and in smokers", "Smoking recruits neutrophils carrying elastases", "Elastolytic activity takes the upper hand", "Elastic tissue destroyed: marked stretch, less recoil", "Airways distal to terminal bronchioles dilate with wall destruction"]}, {"q": "Compare centriacinar and panacinar emphysema.", "a": ["Centriacinar: central acinus (respiratory bronchiole); upper segments of upper lobes; cigarette smokers", "Panacinar: whole acinus; lower lung zones; alpha-1 antitrypsin deficiency"]}, {"q": "Describe distal acinar emphysema and its important complication.", "a": ["Part: distal acinus (alveolar sac)", "Distribution: subpleural, along septa, upper lung", "Common in: next to scarring or atelectasis", "Complication: rupture → pneumothorax"]}, {"q": "List the complications of emphysema.", "a": ["Respiratory failure: progressive loss of effective lung function", "Cor pulmonale: right-sided heart failure", "Pneumothorax: rupture of bullae into the pleura"]}, {"q": "Define bronchial asthma.", "a": ["Chronic immunologic airway disorder", "Paroxysmal reversible bronchoconstriction", "From increased airway sensitivity to many stimuli", "With bronchial wall inflammation and increased mucus"]}, {"q": "Compare atopic and non-atopic asthma.", "a": ["Atopic: IgE-mediated type 1 ; allergen; family history; positive skin test; raised IgE (immunoglobulin E)", "Non-atopic: viral infection or pollutants; no family history; negative skin test; normal IgE (immunoglobulin E)"]}, {"q": "Give the reason: aspirin can induce asthma.", "a": ["Aspirin and some NSAIDs (non-steroidal anti-inflammatory drug) inhibit COX (cyclooxygenase)", "Less PGE2 (prostaglandin E2)", "More leukotrienes → bronchoconstriction", "Frequency: uncommon"]}, {"q": "Explain the pathophysiology of atopic asthma.", "a": ["Allergen exposure in a genetically predisposed person", "Th2 (T helper 2) cells secrete IL4 (interleukin 4), IL5 (interleukin 5), IL13 (interleukin 13)", "IL4 (interleukin 4) → B cells → IgE (immunoglobulin E)", "IgE (immunoglobulin E) binds Fc (fragment crystallizable) receptors of submucosal mast cells", "Re-exposure → degranulation: histamine and mediators", "Early and late phase reactions; IL5 (interleukin 5) recruits eosinophils"]}, {"q": "Describe the microscopic picture of bronchial asthma.", "a": ["Thick bronchial wall: gland hypertrophy, muscle hyperplasia", "Denuded mucosa; thick basement membrane", "Edema and eosinophil-rich submucosal infiltrate", "Mucous plugs with Charcot-Leyden crystals", "Curschmann spirals: whorls of shed epithelium"]}, {"q": "What is status asthmaticus?", "a": ["Severe bronchoconstriction", "Unresponsive to drugs", "Cyanosis", "Death from respiratory failure"]}, {"q": "Define bronchiectasis and list its causes.", "a": ["Definition: permanent dilatation of medium-sized bronchi mainly", "Due to: bronchial obstruction and chronic infection", "Obstruction: foreign body, mucous plug, tumor (localized)", "Cystic fibrosis (generalized)", "Immotile cilia syndrome (generalized)", "Suppurative pneumonia: Staph. aureus, Klebsiella"]}, {"q": "Give the reason: bronchiectasis affects the bronchi, not the terminal or respiratory bronchioles.", "a": ["Bronchi have cartilage and smooth muscle", "Their destruction lets the wall dilate permanently", "Terminal and respiratory bronchioles have no cartilage or smooth muscle"]}, {"q": "Explain how bronchial obstruction leads to bronchiectasis.", "a": ["Obstruction by foreign body, tumor or mucous plug", "Secretions accumulate distal to it", "Chronic infection", "Peribronchial fibrosis", "Fibrosis pulls on the bronchial wall", "Permanent bronchial dilatation"]}, {"q": "Describe the morphology and complications of bronchiectasis.", "a": ["Gross: bilateral, basal; up to 4 times normal; saccular or cylindrical", "Micro: ulcerated mucosa, squamous metaplasia, infiltrate", "Spread, hemoptysis, cor pulmonale", "Squamous cell carcinoma, lung abscess, secondary amyloidosis"]}, {"q": "Define pneumoconiosis and describe restrictive lung disease features.", "a": ["Pneumoconiosis: lung disorders from inhaled mineral dusts: coal, asbestos, silica", "Particle: 1-5 micrometers most pathogenic; asbestos carcinogenic", "Restrictive: parenchymal fibrosis, lung volumes fall", "End stage: honeycomb lung; macrophages release TGF- beta (transforming growth factor beta)"]}]}
+{
+ "mcq": [
+  {
+   "q": "Chronic bronchitis is defined clinically as productive cough for:",
+   "o": [
+    "6 months of 1 year",
+    "3 months of 2 or more consecutive years",
+    "3 months of 1 year only",
+    "2 months of 3 consecutive years"
+   ],
+   "a": 1,
+   "x": {
+    "r": "التعريف: كحة ببلغم 3 شهور في السنة على الأقل لمدة سنتين ورا بعض أو أكتر.",
+    "w": [
+     "مش 6 شهور، الدكتورة صححتها: 3 شهور في السنة لمدة سنتين.",
+     "",
+     "سنة واحدة مش كفاية، لازم سنتين ورا بعض على الأقل.",
+     "مش شهرين ولا 3 سنين، التعريف 3 شهور لمدة سنتين ورا بعض."
+    ],
+    "p": "Chronic Bronchitis · definition & pathophysiology"
+   }
+  },
+  {
+   "q": "The basic pathophysiology of chronic bronchitis is:",
+   "o": [
+    "Destruction of alveolar walls",
+    "Bronchial wall fibrosis pulling the bronchi",
+    "Mucous cell hypertrophy and hyperplasia",
+    "IgE-mediated mast cell degranulation"
+   ],
+   "a": 2,
+   "x": {
+    "r": "أساس المرض hypertrophy و hyperplasia للـ mucous cells فيحصل mucus hypersecretion.",
+    "w": [
+     "تكسير حيطان الـ alveoli ده الـ emphysema.",
+     "الـ fibrosis اللي بتشد الشعب ده الـ bronchiectasis.",
+     "",
+     "الـ IgE والـ mast cells دي آلية الـ asthma."
+    ],
+    "p": "Chronic Bronchitis · definition & pathophysiology"
+   }
+  },
+  {
+   "q": "The inflammatory cells of chronic bronchitis are mainly:",
+   "o": [
+    "Neutrophils only",
+    "Eosinophils only",
+    "Mast cells and basophils",
+    "Lymphocytes, macrophages and plasma cells"
+   ],
+   "a": 3,
+   "x": {
+    "r": "الخلايا الالتهابية chronic: lymphocytes و macrophages و plasma cells، مش neutrophils.",
+    "w": [
+     "الدكتورة قالت صراحة مش neutrophils، لأن الاسم نفسه chronic.",
+     "الـ Eosinophils مرتبطة بالـ asthma، مش الـ chronic bronchitis.",
+     "الـ mast cells بتاعة الـ asthma، والـ basophils مش مذكورة في الملف.",
+     ""
+    ],
+    "p": "Chronic Bronchitis · morphology"
+   }
+  },
+  {
+   "q": "The \"blue bloater\" describes the patient with:",
+   "o": [
+    "Chronic bronchitis",
+    "Emphysema",
+    "Pneumoconiosis",
+    "Restrictive lung disease"
+   ],
+   "a": 0,
+   "x": {
+    "r": "الـ Blue bloater لقب مريض الـ chronic bronchitis: أزرق من الـ cyanosis ومنفوخ من الـ edema.",
+    "w": [
+     "",
+     "مريض الـ Emphysema لقبه pink puffer.",
+     "الـ Pneumoconiosis مرض شغل من تراب المعادن، مالوش اللقب ده.",
+     "الـ Restrictive مشكلته fibrosis في الـ parenchyma، مالوش اللقب ده."
+    ],
+    "p": "Chronic Bronchitis · definition & pathophysiology"
+   }
+  },
+  {
+   "q": "All of the following are microscopic features of chronic bronchitis EXCEPT:",
+   "o": [
+    "Hyperplastic mucous cells in bronchial glands",
+    "Squamous metaplasia",
+    "Curschmann spirals",
+    "Picture of accompanying emphysema"
+   ],
+   "a": 2,
+   "x": {
+    "r": "الـ Curschmann spirals من ميكروسكوب الـ asthma، مش الـ chronic bronchitis.",
+    "w": [
+     "الـ mucous cells المتضخمة في الغدد أول علامة ميكروسكوبية للـ chronic bronchitis.",
+     "الـ Squamous metaplasia موجودة في ميكروسكوب الـ chronic bronchitis.",
+     "",
+     "صورة الـ emphysema المصاحبة مكتوبة في ميكروسكوب الـ chronic bronchitis."
+    ],
+    "p": "Chronic Bronchitis · morphology"
+   }
+  },
+  {
+   "q": "Emphysema is permanent dilatation of airways:",
+   "o": [
+    "Proximal to the main bronchi",
+    "Distal to terminal bronchioles with wall destruction",
+    "Of medium-sized bronchi with obstruction",
+    "Distal to terminal bronchioles without wall destruction"
+   ],
+   "a": 1,
+   "x": {
+    "r": "الـ Emphysema توسع دايم بعد الـ terminal bronchioles مع destruction لحيطانها.",
+    "w": [
+     "مش قبل الـ main bronchi، التوسع بعد الـ terminal bronchioles.",
+     "",
+     "توسع الـ medium-sized bronchi ده الـ bronchiectasis.",
+     "من غير destruction يبقى hyperinflation، الدكتورة قالت لازم الكلمتين."
+    ],
+    "p": "Emphysema · definition & features"
+   }
+  },
+  {
+   "q": "Dilatation of air spaces WITHOUT destruction of their walls is called:",
+   "o": [
+    "Hyperinflation",
+    "Emphysema",
+    "Bronchiectasis",
+    "Atelectasis"
+   ],
+   "a": 0,
+   "x": {
+    "r": "توسع من غير تكسير الحيطان اسمه hyperinflation (overinflation).",
+    "w": [
+     "",
+     "الـ Emphysema لازم فيه destruction للحيطان مع التوسع.",
+     "الـ Bronchiectasis توسع دايم للـ medium-sized bronchi، مش الـ air spaces.",
+     "الـ Atelectasis مذكورة بس كمكان جنبه distal acinar، مش التعريف ده."
+    ],
+    "p": "Emphysema · definition & features"
+   }
+  },
+  {
+   "q": "Alpha-1 antitrypsin normally:",
+   "o": [
+    "Stimulates B cells to make IgE (immunoglobulin E)",
+    "Recruits eosinophils",
+    "Is made in the lung by neutrophils",
+    "Inhibits neutrophil elastase"
+   ],
+   "a": 3,
+   "x": {
+    "r": "الـ Alpha-1 antitrypsin بيتعمل في الكبد ووظيفته يوقف الـ neutrophil elastase.",
+    "w": [
+     "اللي بيخلي الـ B cells تعمل IgE هو الـ IL4.",
+     "اللي بيجيب الـ eosinophils هو الـ IL5.",
+     "مش بيتعمل في الرئة من الـ neutrophils، بيتعمل في الكبد.",
+     ""
+    ],
+    "p": "Emphysema · pathophysiology"
+   }
+  },
+  {
+   "q": "Smoking leads to emphysema mainly by:",
+   "o": [
+    "Recruiting neutrophils that carry elastases",
+    "Causing mucous gland hyperplasia only",
+    "Releasing TGF-beta (transforming growth factor beta) from macrophages",
+    "Stimulating IL5 (interleukin 5) release"
+   ],
+   "a": 0,
+   "x": {
+    "r": "التدخين بيجيب neutrophils شايلة elastase يكسّر الـ elastic tissue.",
+    "w": [
+     "",
+     "الـ mucous gland hyperplasia دي آلية الـ chronic bronchitis.",
+     "الـ TGF-beta من الـ macrophages آلية الـ restrictive fibrosis.",
+     "الـ IL5 بيجيب eosinophils في الـ asthma."
+    ],
+    "p": "Emphysema · pathophysiology"
+   }
+  },
+  {
+   "q": "Destruction of the elastic tissue in emphysema results in:",
+   "o": [
+    "Less stretch and more recoil",
+    "Marked stretch and less recoil",
+    "Fibrosis and smaller lung volumes",
+    "Reversible bronchoconstriction"
+   ],
+   "a": 1,
+   "x": {
+    "r": "تكسير الـ elastic tissue بيخلي الرئة تتمط جامد ومترجعش (less recoil).",
+    "w": [
+     "بالعكس، الـ recoil بيقل والرئة بتتمط أكتر.",
+     "",
+     "الـ fibrosis وصغر حجم الرئة دي الـ restrictive diseases.",
+     "الـ bronchoconstriction الـ reversible ده الـ asthma."
+    ],
+    "p": "Emphysema · pathophysiology"
+   }
+  },
+  {
+   "q": "Emphysema in a young patient suggests:",
+   "o": [
+    "Cigarette smoking",
+    "Immotile cilia syndrome",
+    "Hereditary alpha-1 antitrypsin deficiency",
+    "Asbestos exposure"
+   ],
+   "a": 2,
+   "x": {
+    "r": "الـ emphysema في سن صغير بيشاور على hereditary alpha-1 antitrypsin deficiency.",
+    "w": [
+     "التدخين سبب تاني بس مش مرتبط بالسن الصغير في الملف.",
+     "الـ Immotile cilia syndrome سبب للـ bronchiectasis.",
+     "",
+     "الـ Asbestos من أسباب الـ pneumoconiosis."
+    ],
+    "p": "Emphysema · definition & features"
+   }
+  },
+  {
+   "q": "The emphysema type common in cigarette smokers is:",
+   "o": [
+    "Panacinar",
+    "Distal acinar",
+    "Paraseptal",
+    "Centriacinar"
+   ],
+   "a": 3,
+   "x": {
+    "r": "الـ Centriacinar هو النوع الشائع في المدخنين.",
+    "w": [
+     "الـ Panacinar مرتبط بالـ alpha-1 antitrypsin deficiency.",
+     "الـ Distal acinar جنب الـ scarring أو الـ atelectasis.",
+     "الـ Paraseptal هو نفسه الـ distal acinar، مش بتاع المدخنين.",
+     ""
+    ],
+    "p": "Types of Emphysema"
+   }
+  },
+  {
+   "q": "Panacinar emphysema typically affects:",
+   "o": [
+    "Upper segments of upper lobes",
+    "Lower lung zones",
+    "Subpleural regions along septa only",
+    "Medium-sized bronchi"
+   ],
+   "a": 1,
+   "x": {
+    "r": "الـ Panacinar توزيعه في الـ lower lung zones.",
+    "w": [
+     "الـ upper segments of upper lobes ده توزيع الـ centriacinar.",
+     "",
+     "الـ subpleural جنب الـ septa ده الـ distal acinar.",
+     "الـ medium-sized bronchi مكان الـ bronchiectasis."
+    ],
+    "p": "Types of Emphysema"
+   }
+  },
+  {
+   "q": "Rupture of distal acinar emphysema causes:",
+   "o": [
+    "Pneumothorax",
+    "Hemoptysis",
+    "Status asthmaticus",
+    "Amyloidosis"
+   ],
+   "a": 0,
+   "x": {
+    "r": "انفجار الـ distal acinar emphysema بيعمل pneumothorax.",
+    "w": [
+     "",
+     "الـ Hemoptysis من مضاعفات الـ bronchiectasis.",
+     "الـ Status asthmaticus أزمة ربو شديدة، مش من الـ emphysema.",
+     "الـ Amyloidosis من مضاعفات الـ bronchiectasis."
+    ],
+    "p": "Types of Emphysema"
+   }
+  },
+  {
+   "q": "The acinus is made of:",
+   "o": [
+    "Terminal bronchiole + bronchus + alveoli",
+    "Main bronchus + lobar bronchus",
+    "Respiratory bronchiole + alveolar duct + alveolar sac",
+    "Alveolar sac only"
+   ],
+   "a": 2,
+   "x": {
+    "r": "الـ Acinus = respiratory bronchiole + alveolar duct + alveolar sac.",
+    "w": [
+     "الـ terminal bronchiole والـ bronchus مش جزء من الـ acinus.",
+     "الـ main والـ lobar bronchi بعيد عن الـ acinus خالص.",
+     "",
+     "الـ alveolar sac لوحده ده الجزء البعيد بس، مش الـ acinus كله."
+    ],
+    "p": "Types of Emphysema"
+   }
+  },
+  {
+   "q": "Clubbing of the fingers and tachypnea in a \"pink puffer\" point to:",
+   "o": [
+    "Bronchial asthma",
+    "Emphysema",
+    "Chronic bronchitis",
+    "Atopic asthma"
+   ],
+   "a": 1,
+   "x": {
+    "r": "الـ clubbing والـ tachypnea في الـ pink puffer صورة الـ emphysema.",
+    "w": [
+     "الـ Bronchial asthma بتيجي نوبات cough و wheeze، مش pink puffer.",
+     "",
+     "الـ Chronic bronchitis مريضه blue bloater.",
+     "الـ Atopic asthma نوع من الربو، مش pink puffer."
+    ],
+    "p": "Emphysema · definition & features"
+   }
+  },
+  {
+   "q": "Bronchial asthma is BEST described as:",
+   "o": [
+    "Chronic immunologic disorder with reversible bronchoconstriction",
+    "Permanent dilatation of the bronchi",
+    "Fibrosis of the lung parenchyma",
+    "Irreversible destruction of alveolar walls"
+   ],
+   "a": 0,
+   "x": {
+    "r": "الـ asthma مرض chronic immunologic فيه bronchoconstriction نوبات و reversible.",
+    "w": [
+     "",
+     "التوسع الدايم للشعب ده الـ bronchiectasis.",
+     "الـ fibrosis في الـ parenchyma ده الـ restrictive.",
+     "تكسير حيطان الـ alveoli الدايم ده الـ emphysema."
+    ],
+    "p": "Bronchial Asthma · definition & types"
+   }
+  },
+  {
+   "q": "Which finding fits NON-atopic asthma?",
+   "o": [
+    "Positive skin test",
+    "Raised IgE (immunoglobulin E)",
+    "Strong family history",
+    "Viral infection trigger with normal IgE (immunoglobulin E)"
+   ],
+   "a": 3,
+   "x": {
+    "r": "الـ Non-atopic: viral infection أو pollutants، والـ IgE نورمال والـ skin test سلبي.",
+    "w": [
+     "الـ skin test الإيجابي علامة الـ atopic.",
+     "الـ IgE العالي علامة الـ atopic.",
+     "الـ family history في الـ atopic، والـ non-atopic مفيهوش.",
+     ""
+    ],
+    "p": "Bronchial Asthma · definition & types"
+   }
+  },
+  {
+   "q": "Aspirin-induced asthma is due to COX (cyclooxygenase) inhibition causing:",
+   "o": [
+    "More PGE2 (prostaglandin E2) and less leukotrienes",
+    "Less PGE2 (prostaglandin E2) and more leukotrienes",
+    "More IgE (immunoglobulin E) production",
+    "More alpha-1 antitrypsin"
+   ],
+   "a": 1,
+   "x": {
+    "r": "الـ COX inhibition بيقلل الـ PGE2 ويزود الـ leukotrienes.",
+    "w": [
+     "بالعكس، الـ PGE2 بيقل والـ leukotrienes بتزيد.",
+     "",
+     "الـ IgE العالي بتاع الـ atopic asthma، مش الـ aspirin.",
+     "الـ alpha-1 antitrypsin بتاع الـ emphysema، مالوش علاقة بالـ aspirin."
+    ],
+    "p": "Bronchial Asthma · definition & types"
+   }
+  },
+  {
+   "q": "In asthma, IgE (immunoglobulin E) production is stimulated by:",
+   "o": [
+    "IL5 (interleukin 5)",
+    "IL13 (interleukin 13)",
+    "IL4 (interleukin 4)",
+    "TGF-beta (transforming growth factor beta)"
+   ],
+   "a": 2,
+   "x": {
+    "r": "الـ IL4 هو اللي بيخلي الـ B cells تعمل IgE.",
+    "w": [
+     "الـ IL5 بيجيب الـ eosinophils، مش بيعمل IgE.",
+     "الـ IL13 بيطلع من الـ Th2 بس الملف مربطش بيه الـ IgE.",
+     "",
+     "الـ TGF-beta بتاع الـ fibrosis في الـ restrictive."
+    ],
+    "p": "Asthma · pathophysiology"
+   }
+  },
+  {
+   "q": "The interleukin that recruits eosinophils in asthma is:",
+   "o": [
+    "IL4 (interleukin 4)",
+    "IL5 (interleukin 5)",
+    "IL13 (interleukin 13)",
+    "IL2"
+   ],
+   "a": 1,
+   "x": {
+    "r": "الـ IL5 هو اللي بيجيب الـ eosinophils.",
+    "w": [
+     "الـ IL4 بيخلي الـ B cells تعمل IgE.",
+     "",
+     "الـ IL13 بيطلع من الـ Th2 بس الملف مقالش إنه بيجيب eosinophils.",
+     "الـ IL2 مش مذكور في الملف."
+    ],
+    "p": "Asthma · pathophysiology"
+   }
+  },
+  {
+   "q": "Charcot-Leyden crystals in asthma are found in:",
+   "o": [
+    "Mucous plugs rich in eosinophils",
+    "The basement membrane",
+    "Alveolar walls",
+    "Pleural fluid"
+   ],
+   "a": 0,
+   "x": {
+    "r": "الـ Charcot-Leyden crystals موجودة في الـ mucous plugs الغنية بالـ eosinophils.",
+    "w": [
+     "",
+     "الـ basement membrane بتبقى تخينة بس مش مكان الـ crystals.",
+     "حيطان الـ alveoli بتتكسر في الـ emphysema، مش مكان الـ crystals.",
+     "الـ pleural fluid مش مذكور في الملف."
+    ],
+    "p": "Asthma · morphology & course"
+   }
+  },
+  {
+   "q": "Status asthmaticus is:",
+   "o": [
+    "A mild attack relieved by rest",
+    "Severe bronchoconstriction unresponsive to drugs",
+    "The late phase reaction only",
+    "A positive skin test"
+   ],
+   "a": 1,
+   "x": {
+    "r": "الـ Status asthmaticus أزمة bronchoconstriction شديدة مش بترد على العلاج.",
+    "w": [
+     "بالعكس، دي أزمة شديدة مش بتروح بالراحة وممكن تموّت.",
+     "",
+     "الـ late phase reaction جزء من آلية الأزمة، مش ده التعريف.",
+     "الـ skin test الإيجابي علامة الـ atopic asthma."
+    ],
+    "p": "Asthma · morphology & course"
+   }
+  },
+  {
+   "q": "The FIRST treatment step in an acute asthma attack, as the doctor stressed, is:",
+   "o": [
+    "An antibiotic",
+    "Surgery",
+    "A bronchodilator, quickly",
+    "A mucolytic only"
+   ],
+   "a": 2,
+   "x": {
+    "r": "الدكتورة قالت أول خطوة bronchodilator بسرعة عشان الـ mediators قافلة الشعب.",
+    "w": [
+     "الـ antibiotic مش أول خطوة، الأزمة bronchoconstriction مش عدوى.",
+     "الجراحة مش مذكورة في علاج الأزمة.",
+     "",
+     "الـ mucolytic مش مذكور، الأول bronchodilator بسرعة."
+    ],
+    "p": "Asthma · pathophysiology"
+   }
+  },
+  {
+   "q": "Bronchiectasis mainly affects:",
+   "o": [
+    "Respiratory bronchioles",
+    "Alveolar sacs",
+    "Terminal bronchioles",
+    "Medium-sized bronchi"
+   ],
+   "a": 3,
+   "x": {
+    "r": "الـ Bronchiectasis توسع دايم في الـ medium-sized bronchi أساساً.",
+    "w": [
+     "الـ respiratory bronchioles مفيهاش cartilage ولا smooth muscle فمش مكانه.",
+     "الـ alveolar sacs مكان الـ distal acinar emphysema.",
+     "الـ terminal bronchioles مفيهاش cartilage ولا smooth muscle، والدكتورة قالت مش هي.",
+     ""
+    ],
+    "p": "Bronchiectasis · definition, etiology & pathophysiology"
+   }
+  },
+  {
+   "q": "Bronchiectasis needs which combination?",
+   "o": [
+    "Obstruction alone",
+    "Infection alone",
+    "Obstruction and chronic infection together",
+    "Allergy and IgE (immunoglobulin E)"
+   ],
+   "a": 2,
+   "x": {
+    "r": "لازم obstruction و chronic infection مع بعض عشان يحصل bronchiectasis.",
+    "w": [
+     "الدكتورة قالت الـ obstruction لوحده لأ.",
+     "الـ infection لوحده لأ، لازم الاتنين مع بعض.",
+     "",
+     "الـ allergy والـ IgE آلية الـ asthma."
+    ],
+    "p": "Bronchiectasis · definition, etiology & pathophysiology"
+   }
+  },
+  {
+   "q": "Which cause of bronchiectasis also affects fertility?",
+   "o": [
+    "Immotile cilia syndrome",
+    "Foreign body",
+    "Tumor",
+    "Klebsiella pneumonia"
+   ],
+   "a": 0,
+   "x": {
+    "r": "الـ Immotile cilia syndrome بيضعف تنضيف الـ cilia وكمان بيأثر على الخصوبة.",
+    "w": [
+     "",
+     "الـ foreign body سبب obstruction موضعي ومالوش علاقة بالخصوبة.",
+     "الـ tumor سبب obstruction موضعي ومالوش علاقة بالخصوبة.",
+     "الـ Klebsiella سبب suppurative infection ومالوش علاقة بالخصوبة."
+    ],
+    "p": "Bronchiectasis · definition, etiology & pathophysiology"
+   }
+  },
+  {
+   "q": "The distribution of bronchiectasis is mainly:",
+   "o": [
+    "Unilateral and apical",
+    "Bilateral and basal",
+    "Upper segments of upper lobes",
+    "Subpleural along septa only"
+   ],
+   "a": 1,
+   "x": {
+    "r": "توزيع الـ bronchiectasis أساساً bilateral و basal يعني في الـ lower lobes.",
+    "w": [
+     "بالعكس، هو bilateral و basal مش unilateral و apical.",
+     "",
+     "الـ upper segments of upper lobes توزيع الـ centriacinar emphysema.",
+     "الـ subpleural جنب الـ septa توزيع الـ distal acinar emphysema."
+    ],
+    "p": "Bronchiectasis · morphology"
+   }
+  },
+  {
+   "q": "The complication of bronchiectasis related to squamous metaplasia is:",
+   "o": [
+    "Hemoptysis",
+    "Amyloidosis",
+    "Lung abscess",
+    "Squamous cell carcinoma"
+   ],
+   "a": 3,
+   "x": {
+    "r": "الـ squamous metaplasia ممكن تمهد للـ squamous cell carcinoma.",
+    "w": [
+     "الـ Hemoptysis نزيف من حيطة الشعبة الملتهبة، مش من الـ metaplasia.",
+     "الـ Amyloidosis هنا secondary، مالهاش علاقة بالـ metaplasia.",
+     "الـ Lung abscess مضاعفة ممكن يجيلها gangrene، مش من الـ metaplasia.",
+     ""
+    ],
+    "p": "Bronchiectasis · complications"
+   }
+  },
+  {
+   "q": "Pneumoconiosis particles are MOST pathogenic at a size of:",
+   "o": [
+    "1-5 micrometers",
+    "10-20 micrometers",
+    "Over 50 micrometers",
+    "Below 0.01 micrometers"
+   ],
+   "a": 0,
+   "x": {
+    "r": "الجزيئات اللي حجمها 1-5 micrometers هي الأخطر.",
+    "w": [
+     "",
+     "10-20 micrometers مش مذكور في الملف، الأخطر 1-5.",
+     "أكبر من 50 micrometers مش مذكور، الأخطر 1-5.",
+     "أقل من 0.01 micrometers مش مذكور، الأخطر 1-5."
+    ],
+    "p": "Pneumoconiosis"
+   }
+  }
+ ],
+ "written": [
+  {
+   "q": "Define chronic bronchitis and give its predisposing factors.",
+   "a": [
+    "Definition: obstructive disease with chronic productive cough, no discernible cause",
+    "Duration: 3 months of 2 or more consecutive years",
+    "Heavy smokers",
+    "Cigarette smoke and air pollutants"
+   ]
+  },
+  {
+   "q": "Explain the pathophysiology and clinical picture of chronic bronchitis.",
+   "a": [
+    "Key change: mucous cell hypertrophy and hyperplasia",
+    "Result: mucus hypersecretion",
+    "Productive cough, dyspnea, cyanosis",
+    "Blue bloater: edema and cyanosis"
+   ]
+  },
+  {
+   "q": "Describe the gross and microscopic picture of chronic bronchitis.",
+   "a": [
+    "Gross: thick bronchial wall with smooth muscle hypertrophy; lumen filled with excess mucus",
+    "Micro: hyperplastic mucous cells in bronchial glands",
+    "Inflammatory infiltrate (chronic cells), thick muscle layer",
+    "Squamous metaplasia",
+    "Picture of accompanying emphysema",
+    "Complication: cor pulmonale"
+   ]
+  },
+  {
+   "q": "Define emphysema. Why is dilatation alone not enough?",
+   "a": [
+    "Emphysema: permanent dilatation of airways distal to terminal bronchioles",
+    "With destruction of their walls",
+    "Dilatation without destruction: hyperinflation (overinflation), not emphysema"
+   ]
+  },
+  {
+   "q": "Give the etiology and clinical picture of emphysema.",
+   "a": [
+    "Cigarette smoking",
+    "Hereditary alpha-1 antitrypsin deficiency (young patients)",
+    "Dyspnea, tachypnea: \"pink puffer\"",
+    "Clubbing of fingers"
+   ]
+  },
+  {
+   "q": "Explain the pathophysiology of emphysema.",
+   "a": [
+    "Alpha-1 antitrypsin (liver) normally inhibits neutrophil elastase",
+    "Deficient in hereditary deficiency and in smokers",
+    "Smoking recruits neutrophils carrying elastases",
+    "Elastolytic activity takes the upper hand",
+    "Elastic tissue destroyed: marked stretch, less recoil",
+    "Airways distal to terminal bronchioles dilate with wall destruction"
+   ]
+  },
+  {
+   "q": "Compare centriacinar and panacinar emphysema.",
+   "a": [
+    "Centriacinar: central acinus (respiratory bronchiole); upper segments of upper lobes; cigarette smokers",
+    "Panacinar: whole acinus; lower lung zones; alpha-1 antitrypsin deficiency"
+   ]
+  },
+  {
+   "q": "Describe distal acinar emphysema and its important complication.",
+   "a": [
+    "Part: distal acinus (alveolar sac)",
+    "Distribution: subpleural, along septa, upper lung",
+    "Common in: next to scarring or atelectasis",
+    "Complication: rupture → pneumothorax"
+   ]
+  },
+  {
+   "q": "List the complications of emphysema.",
+   "a": [
+    "Respiratory failure: progressive loss of effective lung function",
+    "Cor pulmonale: right-sided heart failure",
+    "Pneumothorax: rupture of bullae into the pleura"
+   ]
+  },
+  {
+   "q": "Define bronchial asthma.",
+   "a": [
+    "Chronic immunologic airway disorder",
+    "Paroxysmal reversible bronchoconstriction",
+    "From increased airway sensitivity to many stimuli",
+    "With bronchial wall inflammation and increased mucus"
+   ]
+  },
+  {
+   "q": "Compare atopic and non-atopic asthma.",
+   "a": [
+    "Atopic: IgE-mediated type 1 ; allergen; family history; positive skin test; raised IgE (immunoglobulin E)",
+    "Non-atopic: viral infection or pollutants; no family history; negative skin test; normal IgE (immunoglobulin E)"
+   ]
+  },
+  {
+   "q": "Give the reason: aspirin can induce asthma.",
+   "a": [
+    "Aspirin and some NSAIDs (non-steroidal anti-inflammatory drug) inhibit COX (cyclooxygenase)",
+    "Less PGE2 (prostaglandin E2)",
+    "More leukotrienes → bronchoconstriction",
+    "Frequency: uncommon"
+   ]
+  },
+  {
+   "q": "Explain the pathophysiology of atopic asthma.",
+   "a": [
+    "Allergen exposure in a genetically predisposed person",
+    "Th2 (T helper 2) cells secrete IL4 (interleukin 4), IL5 (interleukin 5), IL13 (interleukin 13)",
+    "IL4 (interleukin 4) → B cells → IgE (immunoglobulin E)",
+    "IgE (immunoglobulin E) binds Fc (fragment crystallizable) receptors of submucosal mast cells",
+    "Re-exposure → degranulation: histamine and mediators",
+    "Early and late phase reactions; IL5 (interleukin 5) recruits eosinophils"
+   ]
+  },
+  {
+   "q": "Describe the microscopic picture of bronchial asthma.",
+   "a": [
+    "Thick bronchial wall: gland hypertrophy, muscle hyperplasia",
+    "Denuded mucosa; thick basement membrane",
+    "Edema and eosinophil-rich submucosal infiltrate",
+    "Mucous plugs with Charcot-Leyden crystals",
+    "Curschmann spirals: whorls of shed epithelium"
+   ]
+  },
+  {
+   "q": "What is status asthmaticus?",
+   "a": [
+    "Severe bronchoconstriction",
+    "Unresponsive to drugs",
+    "Cyanosis",
+    "Death from respiratory failure"
+   ]
+  },
+  {
+   "q": "Define bronchiectasis and list its causes.",
+   "a": [
+    "Definition: permanent dilatation of medium-sized bronchi mainly",
+    "Due to: bronchial obstruction and chronic infection",
+    "Obstruction: foreign body, mucous plug, tumor (localized)",
+    "Cystic fibrosis (generalized)",
+    "Immotile cilia syndrome (generalized)",
+    "Suppurative pneumonia: Staph. aureus, Klebsiella"
+   ]
+  },
+  {
+   "q": "Give the reason: bronchiectasis affects the bronchi, not the terminal or respiratory bronchioles.",
+   "a": [
+    "Bronchi have cartilage and smooth muscle",
+    "Their destruction lets the wall dilate permanently",
+    "Terminal and respiratory bronchioles have no cartilage or smooth muscle"
+   ]
+  },
+  {
+   "q": "Explain how bronchial obstruction leads to bronchiectasis.",
+   "a": [
+    "Obstruction by foreign body, tumor or mucous plug",
+    "Secretions accumulate distal to it",
+    "Chronic infection",
+    "Peribronchial fibrosis",
+    "Fibrosis pulls on the bronchial wall",
+    "Permanent bronchial dilatation"
+   ]
+  },
+  {
+   "q": "Describe the morphology and complications of bronchiectasis.",
+   "a": [
+    "Gross: bilateral, basal; up to 4 times normal; saccular or cylindrical",
+    "Micro: ulcerated mucosa, squamous metaplasia, infiltrate",
+    "Spread, hemoptysis, cor pulmonale",
+    "Squamous cell carcinoma, lung abscess, secondary amyloidosis"
+   ]
+  },
+  {
+   "q": "Define pneumoconiosis and describe restrictive lung disease features.",
+   "a": [
+    "Pneumoconiosis: lung disorders from inhaled mineral dusts: coal, asbestos, silica",
+    "Particle: 1-5 micrometers most pathogenic; asbestos carcinogenic",
+    "Restrictive: parenchymal fibrosis, lung volumes fall",
+    "End stage: honeycomb lung; macrophages release TGF- beta (transforming growth factor beta)"
+   ]
+  }
+ ]
+}

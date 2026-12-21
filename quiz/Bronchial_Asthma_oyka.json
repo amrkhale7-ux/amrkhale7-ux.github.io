@@ -1,1 +1,788 @@
-{"mcq": [{"q": "The MOST important word in the definition of bronchial asthma is:", "o": ["Heterogeneous", "Chronic airway inflammation", "Expiratory", "Coughing"], "a": 1}, {"q": "Atopy is defined as:", "o": ["Production of abnormal amounts of IgE (immunoglobulin E) in response to environmental allergens", "Airways narrowing too easily to a stimulus", "Fixed airflow obstruction", "Neutrophilic airway inflammation"], "a": 0}, {"q": "Airway hyperresponsiveness means that the airways:", "o": ["Dilate after exercise", "Are permanently narrowed", "Narrow too easily or too much in response to a provoking stimulus", "Secrete no mucus"], "a": 2}, {"q": "Regarding sex as a risk factor, childhood asthma is:", "o": ["Equal in both sexes", "More in girls", "Absent in boys", "More in boys, then more in females thereafter"], "a": 3}, {"q": "Occupational asthma has been associated with over:", "o": ["300 substances", "30 substances", "3000 substances", "50 substances"], "a": 0}, {"q": "Tobacco smoke in asthma is associated with all the following EXCEPT:", "o": ["Increased severity", "Better response to treatment", "Difficult asthma control", "Low response to treatment"], "a": 1}, {"q": "The main inflammatory cells of asthma include all EXCEPT:", "o": ["Eosinophils", "Mast cells", "CD4 (cluster of differentiation 4) T lymphocytes", "Platelets"], "a": 3}, {"q": "The mediators the doctor stressed because drugs can block them are:", "o": ["Bradykinins and nitric oxide", "Prostaglandins and leukotrienes", "Chemokines and histamine", "Platelet activating factor and cytokines"], "a": 1}, {"q": "The early-phase asthmatic response results mainly from activation of:", "o": ["Neutrophils", "Plasma cells", "Mast cells bearing allergen-specific IgE (immunoglobulin E)", "Fibroblasts"], "a": 2}, {"q": "Which is NOT an effect of early-phase mediators?", "o": ["Smooth muscle contraction", "Mucus hypersecretion", "Airway edema", "Bronchial smooth muscle relaxation"], "a": 3}, {"q": "The late-phase response explains why the asthmatic should:", "o": ["Use the reliever only during attacks", "Continue the anti-inflammatory even when well", "Avoid all inhalers", "Take antibiotics regularly"], "a": 1}, {"q": "Untreated chronic inflammation over years leads to:", "o": ["Remodeling with fixed obstruction", "Complete cure", "Pleural effusion", "Pulmonary embolism"], "a": 0}, {"q": "The universal symptom present in every asthmatic during the attack is:", "o": ["Cough", "Fever", "Hemoptysis", "Wheeze"], "a": 3}, {"q": "All are diagnostic criteria of asthma symptoms EXCEPT:", "o": ["More than one symptom", "Worse at night or early morning", "Constant intensity all day", "Respond to anti-asthma therapy"], "a": 2}, {"q": "An attack that persists despite treatment is called:", "o": ["Acute severe asthma", "Cough-variant asthma", "Brittle asthma", "Atopy"], "a": 0}, {"q": "Cough-variant asthma is characterized by:", "o": ["Loud wheeze", "Cough only, more in children, after excluding other causes", "Fixed obstruction", "Fever and sputum"], "a": 1}, {"q": "Between attacks the asthmatic patient is clinically free EXCEPT in:", "o": ["Atopic asthma", "Childhood asthma", "Chronic asthma", "Seasonal asthma"], "a": 2}, {"q": "Spirometry in asthma shows:", "o": ["Restrictive pattern", "Normal or obstructive pattern with reversible airflow limitation", "Irreversible obstruction only", "Low diffusion only"], "a": 1}, {"q": "PEFR (peak expiratory flow rate) is used in asthma mainly to examine:", "o": ["Variability", "Lung volumes", "Diffusion capacity", "Oxygen saturation"], "a": 0}, {"q": "A patient with typical asthma symptoms has normal spirometry. The next test is:", "o": ["Chest CT", "Sputum culture", "Echocardiography", "Bronchial provocation test"], "a": 3}, {"q": "A positive bronchial provocation test is a decrease in FEV1 (forced expiratory volume in 1 second) of:", "o": ["5%", "10%", "20%", "50%"], "a": 2}, {"q": "Bronchial provocation tests are NOT recommended because they:", "o": ["Are rarely diagnostic and can cause life-threatening bronchospasm", "Need general anaesthesia", "Are always positive", "Need a biopsy"], "a": 0}, {"q": "A marker of airway inflammation in asthma is sputum eosinophilia of more than:", "o": ["10%", "2%", "20%", "0.5%"], "a": 1}, {"q": "The advantages of inhalation therapy include all EXCEPT:", "o": ["High airway concentration", "Minimal systemic side effects", "Fast onset of bronchodilators", "Maximal systemic absorption"], "a": 3}, {"q": "Which drug is a reliever (rescue) medication?", "o": ["Inhaled corticosteroid", "Leukotriene modifier", "Short-acting β2 agonist", "Anti-IgE"], "a": 2}, {"q": "Sympathomimetic bronchodilators act by:", "o": ["Activating adenyl cyclase to raise cyclic AMP (adenosine monophosphate)", "Blocking acetylcholine", "Inhibiting phosphodiesterase", "Blocking leukotriene receptors"], "a": 0}, {"q": "The bronchodilator given ONLY by inhalation is:", "o": ["Theophylline", "Salbutamol", "Anticholinergic (ipratropium / tiotropium)", "Prednisolone"], "a": 2}, {"q": "Theophyllines are given by all routes EXCEPT:", "o": ["Oral", "IV (intravenous)", "Rectal", "Inhalation"], "a": 3}, {"q": "The main anti-inflammatory drugs in asthma are:", "o": ["Leukotriene modifiers", "Cromones", "Steroids", "Antihistamines"], "a": 2}, {"q": "In the ER (emergency room), the target oxygen saturation for an adult asthmatic on the slide is:", "o": ["93–95%", "85–88%", "98–100%", "80–85%"], "a": 0}], "written": [{"q": "Define bronchial asthma (GINA 2025).", "a": ["heterogeneous disease", "usually characterized by chronic airway inflammation", "history of wheeze, shortness of breath, chest tightness and cough", "symptoms vary over time and in intensity", "with variable expiratory airflow limitation"]}, {"q": "Define atopy and airway hyperresponsiveness.", "a": ["Atopy: abnormal amounts of IgE (immunoglobulin E) in response to environmental allergens", "Hyperresponsiveness: airways narrow too easily or too much in response to a provoking stimulus"]}, {"q": "List the host risk factors of asthma.", "a": ["genetic predisposition (heritable component)", "obesity", "sex: more in boys in childhood, more in females thereafter"]}, {"q": "Enumerate the environmental risk factors of asthma.", "a": ["indoor allergens (house dust, mites, cockroach, fungi)", "outdoor allergens (pollens, fungi, molds)", "indoor air pollution (cooking with gas, wood, kerosene)", "outdoor air pollution (smog, ozone, nitrogen oxides, traffic)", "occupational sensitizers ( > 300 substances)", "tobacco smoke", "respiratory infections (viruses, Chlamydia)", "diet (cow's milk, soy, fish, eggs)", "low socioeconomic status"]}, {"q": "Mention the inflammatory cells and mediators of asthma.", "a": ["Cells: eosinophils, mast cells, CD4 (cluster of differentiation 4) T lymphocytes", "Mediators: chemokines, cytokines, histamine, prostaglandins, cysteinyl leukotrienes, nitric oxide, platelet activating factor, bradykinins"]}, {"q": "Describe the early-phase asthmatic response.", "a": ["activation of cells bearing allergen-specific IgE (immunoglobulin E), especially mast cells", "secretion of mediators", "airway smooth muscle contraction", "mucus hypersecretion", "airway edema (vasodilatation & microvascular leakage)", "airway thickening"]}, {"q": "Describe the late-phase response and give the reason for continuing anti-inflammatory therapy.", "a": ["increased airway responsiveness", "bronchial inflammation: eosinophils, basophils, lymphocytes, monocytes recruited with enhanced survival", "central and peripheral airways inflamed", "inflammation continues after the attack resolves", "untreated → remodeling and fixed obstruction → so ICS (inhaled corticosteroids) is continued even when well"]}, {"q": "Mention the diagnostic criteria of asthma symptoms.", "a": ["more than one asthma symptom", "variable over time and intensity", "worse at night or early morning", "triggered by exercise, allergen, irritants, cold air, viral infection", "respond to anti-asthma therapy"]}, {"q": "What are the history features that support asthma?", "a": ["clinically free between attacks (except chronic asthma)", "seasonal variability", "positive family history of asthma or allergy", "history of atopic disease: allergic rhinitis, urticaria, eczema, hay fever, spring catarrh"]}, {"q": "Mention the role of spirometry and PEFR (peak expiratory flow rate) in asthma.", "a": ["Spirometry: normal or obstructive pattern with reversible airflow limitation", "PEFR (peak expiratory flow rate): examines the variability of asthma (morning vs night)"]}, {"q": "Discuss bronchial provocation tests.", "a": ["assess airway hyper-responsiveness", "agents: inhaled methacholine, histamine, inhaled mannitol, exercise challenge", "positive: 20% decrease in FEV1 (forced expiratory volume in 1 second)", "not recommended: rarely diagnostic, can cause life- threatening bronchospasm"]}, {"q": "List the other investigations of asthma.", "a": ["allergic component: skin test, total and specific IgE (immunoglobulin E)", "markers of inflammation: sputum eosinophilia > 2% , exhaled NO & CO", "radiographic studies, blood tests, extensive lung function: to exclude other conditions"]}, {"q": "Mention the preventive measures of asthma.", "a": ["prevent sensitization: avoid tobacco, exclusive breast feeding, avoid cats/allergens", "reduce exposure to risk factors (smoking, environmental, occupational)", "yearly influenza vaccine in moderate–severe asthma", "treat comorbidities: rhinitis, sinusitis, polyposis, GERD (gastro-oesophageal reflux disease)"]}, {"q": "How do you assess asthma control?", "a": ["past 4 weeks : daytime symptoms > twice/week", "any night waking", "reliever needed > twice/week", "any activity limitation", "Result: none = well controlled; 1–2 = partly; 3–4 = uncontrolled"]}, {"q": "Give the advantages of inhalation therapy and its types.", "a": ["high concentrations delivered to the airways", "minimal systemic absorption and side effects", "fast onset of bronchodilators", "Types: pMDI (± spacer, soft mist); DPI (aerolizer, breezhaler, turbohaler, discus, handihaler, ellipta)"]}, {"q": "Compare controllers and relievers.", "a": ["Controllers: maintenance: ICS (inhaled corticosteroids), leukotriene modifiers, LABA (long-acting β2 agonist), SR theophylline, cromones, anti-IgE, systemic GCs (glucocorticoids), oral anti-allergic", "Relievers: rescue: SABA (short-acting β2 agonist), short-acting anticholinergic; fast onset, short duration"]}, {"q": "Mention the mechanism and routes of the three bronchodilator groups.", "a": ["Sympathomimetics: activate adenyl cyclase → ↑ cyclic AMP (adenosine monophosphate) → relaxation", "Anticholinergics: competitive antagonists of acetylcholine; inhalation only", "Theophyllines: inhibit phosphodiesterases; all routes except inhalation"]}, {"q": "Classify the anti-inflammatory drugs of asthma.", "a": ["Steroids: main: systemic (hydrocortisone, dexamethasone, methylprednisolone …) and inhaled (beclomethasone, budesonide, fluticasone, ciclesonide)", "Leukotriene modifiers: oral: montelukast, pranlukast, zafirlukast; zileuton", "Anti-IgE: SC (subcutaneous) omalizumab: severe allergic asthma > 6 years , step 5", "Anti-IL5: mepolizumab, benralizumab, reslizumab: severe eosinophilic asthma > 12"]}, {"q": "Define asthma exacerbation and list features of a life-threatening attack.", "a": ["acute or subacute worsening from usual status requiring change in treatment", "severe dyspnea, bradycardia, central cyanosis", "confusion, drowsiness, silent chest, paradoxical thoraco-abdominal movement", "ABG (arterial blood gases): PaCO2 (arterial CO₂ tension) > 50 mmHg , PaO2 (arterial O₂ tension) < 60 mmHg , pH < 7.35"]}, {"q": "Outline the ER (emergency room) management of acute asthma and the indications of ICU (intensive care unit) admission.", "a": ["assessment of severity", "controlled O₂: 93–95% (children 94–98% )", "inhaled SABA (short-acting β2 agonist) ± ipratropium (nebulizer or pMDI + spacer)", "systemic steroid: prednisolone 1 mg /kg, max 50 mg , 5–7 days", "IV (intravenous) MgSO₄ 2 g over 20 min (not routine); IM (intramuscular) epinephrine if anaphylaxis; heliox in severe attacks", "ICU (intensive care unit): no response / worsening; confusion or coma; SaO2 (arterial O₂ saturation) < 90% , PaO2 (arterial O₂ tension) < 60 , PaCO2 (arterial CO₂ tension) > 45 rising, pH < 7.3"]}]}
+{
+ "mcq": [
+  {
+   "q": "The MOST important word in the definition of bronchial asthma is:",
+   "o": [
+    "Heterogeneous",
+    "Chronic airway inflammation",
+    "Expiratory",
+    "Coughing"
+   ],
+   "a": 1,
+   "x": {
+    "r": "الدكتور قال أهم كلمة في التعريف هي chronic airway inflammation، مزمن ومش بيخف، بس بنعمل control.",
+    "w": [
+     "الـ Heterogeneous معناها إن العيانين مش شبه بعض، بس مش أهم كلمة.",
+     "",
+     "الـ Expiratory جزء من الـ variable expiratory airflow limitation، مش أهم كلمة.",
+     "الكحة عرض من الأعراض الأربعة، مش أهم كلمة في التعريف."
+    ],
+    "p": "Definition, atopy & airway hyperresponsiveness"
+   }
+  },
+  {
+   "q": "Atopy is defined as:",
+   "o": [
+    "Production of abnormal amounts of IgE (immunoglobulin E) in response to environmental allergens",
+    "Airways narrowing too easily to a stimulus",
+    "Fixed airflow obstruction",
+    "Neutrophilic airway inflammation"
+   ],
+   "a": 0,
+   "x": {
+    "r": "الـ Atopy هو إن الجسم يطلّع IgE بكميات غير طبيعية قدام الـ allergens اللي في البيئة.",
+    "w": [
+     "",
+     "ضيق الشعب بسهولة من مثير ده تعريف الـ airway hyperresponsiveness.",
+     "الـ Fixed obstruction ده آخر الـ remodeling، مش الـ atopy.",
+     "الالتهاب الـ neutrophilic ده من مسار الـ Th-1، مش تعريف الـ atopy."
+    ],
+    "p": "Definition, atopy & airway hyperresponsiveness"
+   }
+  },
+  {
+   "q": "Airway hyperresponsiveness means that the airways:",
+   "o": [
+    "Dilate after exercise",
+    "Are permanently narrowed",
+    "Narrow too easily or too much in response to a provoking stimulus",
+    "Secrete no mucus"
+   ],
+   "a": 2,
+   "x": {
+    "r": "الـ Hyperresponsiveness يعني الشعب بتضيق بسهولة أو بزيادة من مثير بسيط.",
+    "w": [
+     "الشعب في الأزمة بتضيق مش بتوسع، والمجهود نفسه trigger للأتاك.",
+     "الضيق الدايم ده الـ fixed obstruction بعد الـ remodeling، مش الـ hyperresponsiveness.",
+     "",
+     "الـ mucus بيزيد في الأزمة (mucus hypersecretion)، مش بيختفي."
+    ],
+    "p": "Definition, atopy & airway hyperresponsiveness"
+   }
+  },
+  {
+   "q": "Regarding sex as a risk factor, childhood asthma is:",
+   "o": [
+    "Equal in both sexes",
+    "More in girls",
+    "Absent in boys",
+    "More in boys, then more in females thereafter"
+   ],
+   "a": 3,
+   "x": {
+    "r": "الأزمة في الطفولة أكتر في الولاد، وبعد كده بتبقى أكتر في البنات.",
+    "w": [
+     "مش متساوية، في الطفولة الولاد أكتر.",
+     "البنات بتزيد بعد الطفولة، لكن في الطفولة الولاد أكتر.",
+     "الولاد مش بعيد عنهم، بالعكس هما الأكتر في الطفولة.",
+     ""
+    ],
+    "p": "Risk factors"
+   }
+  },
+  {
+   "q": "Occupational asthma has been associated with over:",
+   "o": [
+    "300 substances",
+    "30 substances",
+    "3000 substances",
+    "50 substances"
+   ],
+   "a": 0,
+   "x": {
+    "r": "الـ Occupational asthma ليها علاقة بأكتر من 300 مادة في بيئة الشغل.",
+    "w": [
+     "",
+     "30 أقل من الرقم، الملف قال أكتر من 300 مادة.",
+     "3000 مش الرقم، الملف قال أكتر من 300 مادة.",
+     "50 مش الرقم، الملف قال أكتر من 300 مادة."
+    ],
+    "p": "Risk factors"
+   }
+  },
+  {
+   "q": "Tobacco smoke in asthma is associated with all the following EXCEPT:",
+   "o": [
+    "Increased severity",
+    "Better response to treatment",
+    "Difficult asthma control",
+    "Low response to treatment"
+   ],
+   "a": 1,
+   "x": {
+    "r": "دخان السجاير بيقلل الاستجابة للعلاج، مش بيحسّنها.",
+    "w": [
+     "زيادة الشدة (Increased severity) فعلاً من تأثير التدخين.",
+     "",
+     "صعوبة السيطرة على الأزمة فعلاً من تأثير التدخين.",
+     "قلة الاستجابة للعلاج فعلاً من تأثير التدخين."
+    ],
+    "p": "Risk factors"
+   }
+  },
+  {
+   "q": "The main inflammatory cells of asthma include all EXCEPT:",
+   "o": [
+    "Eosinophils",
+    "Mast cells",
+    "CD4 (cluster of differentiation 4) T lymphocytes",
+    "Platelets"
+   ],
+   "a": 3,
+   "x": {
+    "r": "الصفايح (Platelets) مش من خلايا الالتهاب في الأزمة؛ الخلايا eosinophils وmast cells وCD4 T cells.",
+    "w": [
+     "الـ Eosinophils من أهم خلايا الأزمة، والدكتور قال لازم تحفظها.",
+     "الـ Mast cells من أهم خلايا الأزمة مع الـ eosinophils.",
+     "الـ CD4 T lymphocytes من خلايا الالتهاب في الأزمة.",
+     ""
+    ],
+    "p": "Immunologic airway inflammation"
+   }
+  },
+  {
+   "q": "The mediators the doctor stressed because drugs can block them are:",
+   "o": [
+    "Bradykinins and nitric oxide",
+    "Prostaglandins and leukotrienes",
+    "Chemokines and histamine",
+    "Platelet activating factor and cytokines"
+   ],
+   "a": 1,
+   "x": {
+    "r": "أهم mediators هي الـ prostaglandins والـ leukotrienes عشان نقدر ندي دوا يقفل الـ receptors بتاعتهم.",
+    "w": [
+     "الـ Bradykinins والـ nitric oxide من الـ mediators، بس الدكتور ما ركزش عليهم.",
+     "",
+     "الـ Chemokines والـ histamine في القائمة، بس مش اللي الدكتور ركّز عليهم.",
+     "الـ PAF والـ cytokines في القائمة، بس الأدوية المقصودة على الـ prostaglandins والـ leukotrienes."
+    ],
+    "p": "Immunologic airway inflammation"
+   }
+  },
+  {
+   "q": "The early-phase asthmatic response results mainly from activation of:",
+   "o": [
+    "Neutrophils",
+    "Plasma cells",
+    "Mast cells bearing allergen-specific IgE (immunoglobulin E)",
+    "Fibroblasts"
+   ],
+   "a": 2,
+   "x": {
+    "r": "الـ early phase بيبدأ بتنشيط الخلايا اللي عليها IgE خاص بالـ allergen، وأهمها الـ mast cells.",
+    "w": [
+     "الـ Neutrophils من مسار الـ Th-1، مش أساس الـ early phase.",
+     "الـ Plasma cells مش مذكورة في الـ early phase في الملف.",
+     "",
+     "الـ Fibroblasts مش مذكورة في الملف، الأساس الـ mast cells."
+    ],
+    "p": "Immunologic airway inflammation"
+   }
+  },
+  {
+   "q": "Which is NOT an effect of early-phase mediators?",
+   "o": [
+    "Smooth muscle contraction",
+    "Mucus hypersecretion",
+    "Airway edema",
+    "Bronchial smooth muscle relaxation"
+   ],
+   "a": 3,
+   "x": {
+    "r": "الـ mediators بتعمل انقباض للعضلة، مش ارتخاء.",
+    "w": [
+     "انقباض العضلة الملسا فعلاً من تأثير الـ early phase.",
+     "زيادة الـ mucus فعلاً من تأثير الـ early phase.",
+     "الـ Airway edema فعلاً من تأثير الـ early phase.",
+     ""
+    ],
+    "p": "Immunologic airway inflammation"
+   }
+  },
+  {
+   "q": "The late-phase response explains why the asthmatic should:",
+   "o": [
+    "Use the reliever only during attacks",
+    "Continue the anti-inflammatory even when well",
+    "Avoid all inhalers",
+    "Take antibiotics regularly"
+   ],
+   "a": 1,
+   "x": {
+    "r": "الـ late phase معناه إن الالتهاب لسه شغال بعد الأتاك، فالعيان يكمّل الـ anti-inflammatory حتى وهو كويس.",
+    "w": [
+     "الـ reliever بس مش كفاية، الالتهاب شغال في الخفا بعد الأتاك.",
+     "",
+     "البخاخات هي أساس العلاج، والـ ICS هي الـ cornerstone.",
+     "المضادات الحيوية مش مذكورة كعلاج منتظم للأزمة في الملف."
+    ],
+    "p": "Immunologic airway inflammation"
+   }
+  },
+  {
+   "q": "Untreated chronic inflammation over years leads to:",
+   "o": [
+    "Remodeling with fixed obstruction",
+    "Complete cure",
+    "Pleural effusion",
+    "Pulmonary embolism"
+   ],
+   "a": 0,
+   "x": {
+    "r": "الالتهاب المستمر سنين من غير علاج بيعمل remodeling وينتهي بـ fixed obstruction زي الـ COPD.",
+    "w": [
+     "",
+     "الأزمة مزمنة ومش بتخف، بنعمل control بس.",
+     "الـ Pleural effusion مش مذكور كنتيجة للالتهاب المزمن في الملف.",
+     "الـ Pulmonary embolism مش مذكور في الملف، النتيجة remodeling."
+    ],
+    "p": "Immunologic airway inflammation"
+   }
+  },
+  {
+   "q": "The universal symptom present in every asthmatic during the attack is:",
+   "o": [
+    "Cough",
+    "Fever",
+    "Hemoptysis",
+    "Wheeze"
+   ],
+   "a": 3,
+   "x": {
+    "r": "الـ universal symptom هو الـ wheeze، مفيش أزماتيك مش بيعمله في الأتاك.",
+    "w": [
+     "الكحة عرض من الأعراض، بس مش موجودة في كل عيان زي الـ wheeze.",
+     "السخونية مش من أعراض الأزمة في الملف.",
+     "الـ Hemoptysis مش من أعراض الأزمة في الملف.",
+     ""
+    ],
+    "p": "Clinical manifestations & diagnostic criteria"
+   }
+  },
+  {
+   "q": "All are diagnostic criteria of asthma symptoms EXCEPT:",
+   "o": [
+    "More than one symptom",
+    "Worse at night or early morning",
+    "Constant intensity all day",
+    "Respond to anti-asthma therapy"
+   ],
+   "a": 2,
+   "x": {
+    "r": "الأعراض في الأزمة variable مع الوقت والشدة، مش ثابتة طول اليوم.",
+    "w": [
+     "أكتر من عرض واحد فعلاً من معايير التشخيص.",
+     "إنها تزيد بالليل أو الصبح بدري فعلاً من المعايير.",
+     "",
+     "الاستجابة لعلاج الأزمة فعلاً من المعايير."
+    ],
+    "p": "Clinical manifestations & diagnostic criteria"
+   }
+  },
+  {
+   "q": "An attack that persists despite treatment is called:",
+   "o": [
+    "Acute severe asthma",
+    "Cough-variant asthma",
+    "Brittle asthma",
+    "Atopy"
+   ],
+   "a": 0,
+   "x": {
+    "r": "لو الأتاك فضلت رغم العلاج تبقى acute severe asthma وممكن تبقى fatal.",
+    "w": [
+     "",
+     "الـ Cough-variant كحة بس من غير wheeze، مش أتاك مستمرة.",
+     "الـ Brittle asthma يعني variability أكتر من 40% وممكن يدخل أتاك في أي لحظة.",
+     "الـ Atopy زيادة الـ IgE قدام الـ allergens، مش نوع أتاك."
+    ],
+    "p": "Clinical manifestations & diagnostic criteria"
+   }
+  },
+  {
+   "q": "Cough-variant asthma is characterized by:",
+   "o": [
+    "Loud wheeze",
+    "Cough only, more in children, after excluding other causes",
+    "Fixed obstruction",
+    "Fever and sputum"
+   ],
+   "a": 1,
+   "x": {
+    "r": "الـ Cough-variant كحة بس من غير wheeze، أكتر في الأطفال، ومنقولهاش إلا بعد استبعاد الأسباب التانية.",
+    "w": [
+     "الـ cough-variant مفيهاش wheeze أصلاً، كحة بس.",
+     "",
+     "الـ Fixed obstruction ده الـ remodeling، مش الـ cough-variant.",
+     "السخونية والبلغم مش من صفات الـ cough-variant في الملف."
+    ],
+    "p": "Clinical manifestations & diagnostic criteria"
+   }
+  },
+  {
+   "q": "Between attacks the asthmatic patient is clinically free EXCEPT in:",
+   "o": [
+    "Atopic asthma",
+    "Childhood asthma",
+    "Chronic asthma",
+    "Seasonal asthma"
+   ],
+   "a": 2,
+   "x": {
+    "r": "بين الأزمات العيان بيبقى كويس إلا في الـ chronic asthma اللي مش بياخد بخاخة الكورتيزون باستمرار.",
+    "w": [
+     "الـ Atopic asthma العيان فيها بيبقى كويس بين الأزمات عادي.",
+     "أزمة الأطفال مش هي الاستثناء، الاستثناء الـ chronic asthma.",
+     "",
+     "التغيير الموسمي (Seasonal) بيأثر على مواعيد الأزمة، بس العيان بيبقى كويس بينها."
+    ],
+    "p": "Clinical manifestations & diagnostic criteria"
+   }
+  },
+  {
+   "q": "Spirometry in asthma shows:",
+   "o": [
+    "Restrictive pattern",
+    "Normal or obstructive pattern with reversible airflow limitation",
+    "Irreversible obstruction only",
+    "Low diffusion only"
+   ],
+   "a": 1,
+   "x": {
+    "r": "السبيرومتري في الأزمة بتطلع normal أو obstructive مع airflow limitation بترجع (reversible).",
+    "w": [
+     "الأزمة مرض انسدادي (obstructive)، مش restrictive.",
+     "",
+     "الانسداد في الأزمة reversible بعد الـ bronchodilator، مش ثابت.",
+     "الـ diffusion مش هو اللي بنقيسه في الأزمة في الملف."
+    ],
+    "p": "Investigations"
+   }
+  },
+  {
+   "q": "PEFR (peak expiratory flow rate) is used in asthma mainly to examine:",
+   "o": [
+    "Variability",
+    "Lung volumes",
+    "Diffusion capacity",
+    "Oxygen saturation"
+   ],
+   "a": 0,
+   "x": {
+    "r": "الـ PEFR بنستخدمه نقيس الـ variability بين الصبح وبالليل.",
+    "w": [
+     "",
+     "الـ PEFR جهاز بسيط بيدي رقم للنفخ، مش بيقيس lung volumes.",
+     "الـ PEFR مش بيقيس الـ diffusion، دوره الـ variability.",
+     "الـ PEFR مش بيقيس الأكسجين، دوره الـ variability."
+    ],
+    "p": "Investigations"
+   }
+  },
+  {
+   "q": "A patient with typical asthma symptoms has normal spirometry. The next test is:",
+   "o": [
+    "Chest CT",
+    "Sputum culture",
+    "Echocardiography",
+    "Bronchial provocation test"
+   ],
+   "a": 3,
+   "x": {
+    "r": "لو الأعراض أزمة والسبيرومتري normal نعمل bronchial provocation test.",
+    "w": [
+     "الـ Chest CT مش مذكور كخطوة بعد السبيرومتري الطبيعية.",
+     "مزرعة البلغم مش هي الخطوة دي، الخطوة provocation test.",
+     "الـ Echo مش من فحوصات الأزمة في الملف.",
+     ""
+    ],
+    "p": "Investigations"
+   }
+  },
+  {
+   "q": "A positive bronchial provocation test is a decrease in FEV1 (forced expiratory volume in 1 second) of:",
+   "o": [
+    "5%",
+    "10%",
+    "20%",
+    "50%"
+   ],
+   "a": 2,
+   "x": {
+    "r": "الـ provocation test يعتبر positive لو الـ FEV1 قل 20%.",
+    "w": [
+     "5% مش الرقم، الملف قال قلة 20% في الـ FEV1.",
+     "10% مش الرقم، الملف قال قلة 20%.",
+     "",
+     "50% مش الرقم، الملف قال قلة 20%."
+    ],
+    "p": "Investigations"
+   }
+  },
+  {
+   "q": "Bronchial provocation tests are NOT recommended because they:",
+   "o": [
+    "Are rarely diagnostic and can cause life-threatening bronchospasm",
+    "Need general anaesthesia",
+    "Are always positive",
+    "Need a biopsy"
+   ],
+   "a": 0,
+   "x": {
+    "r": "الـ provocation tests نادراً ما بتشخّص وممكن تعمل bronchospasm خطير على الحياة.",
+    "w": [
+     "",
+     "التخدير الكلي مش مذكور، السبب خطر الـ bronchospasm.",
+     "مش دايماً positive، بالعكس هي نادراً ما بتشخّص.",
+     "مفيش عينة (biopsy) في الاختبار ده، بنديله حاجة تضيّق ونقيس."
+    ],
+    "p": "Investigations"
+   }
+  },
+  {
+   "q": "A marker of airway inflammation in asthma is sputum eosinophilia of more than:",
+   "o": [
+    "10%",
+    "2%",
+    "20%",
+    "0.5%"
+   ],
+   "a": 1,
+   "x": {
+    "r": "من markers الالتهاب sputum eosinophilia أكتر من 2%.",
+    "w": [
+     "10% مش الرقم، الملف قال أكتر من 2%.",
+     "",
+     "20% ده رقم الـ variability والـ provocation، مش الـ eosinophils.",
+     "0.5% مش الرقم، الملف قال أكتر من 2%."
+    ],
+    "p": "Investigations"
+   }
+  },
+  {
+   "q": "The advantages of inhalation therapy include all EXCEPT:",
+   "o": [
+    "High airway concentration",
+    "Minimal systemic side effects",
+    "Fast onset of bronchodilators",
+    "Maximal systemic absorption"
+   ],
+   "a": 3,
+   "x": {
+    "r": "البخاخة بتقلل الامتصاص في الجسم (minimal systemic absorption)، مش بتزوده.",
+    "w": [
+     "التركيز العالي في الشعب فعلاً من مميزات البخاخة.",
+     "قلة الـ systemic side effects فعلاً من مميزات البخاخة.",
+     "سرعة مفعول موسعات الشعب فعلاً من مميزات البخاخة.",
+     ""
+    ],
+    "p": "Medications for asthma: routes & inhalation"
+   }
+  },
+  {
+   "q": "Which drug is a reliever (rescue) medication?",
+   "o": [
+    "Inhaled corticosteroid",
+    "Leukotriene modifier",
+    "Short-acting β2 agonist",
+    "Anti-IgE"
+   ],
+   "a": 2,
+   "x": {
+    "r": "الـ SABA هو الـ reliever، fast onset وshort duration ويتاخد وقت الأتاك.",
+    "w": [
+     "الـ ICS من الـ controllers، بيتاخد على طول.",
+     "الـ Leukotriene modifiers من الـ controllers، مش relievers.",
+     "",
+     "الـ Anti-IgE من الـ controllers، علاج biologic في step 5."
+    ],
+    "p": "Controllers vs relievers"
+   }
+  },
+  {
+   "q": "Sympathomimetic bronchodilators act by:",
+   "o": [
+    "Activating adenyl cyclase to raise cyclic AMP (adenosine monophosphate)",
+    "Blocking acetylcholine",
+    "Inhibiting phosphodiesterase",
+    "Blocking leukotriene receptors"
+   ],
+   "a": 0,
+   "x": {
+    "r": "الـ Sympathomimetics بتنشّط الـ adenyl cyclase فيزيد الـ cyclic AMP والعضلة ترتخي.",
+    "w": [
+     "",
+     "قفل الـ acetylcholine ده شغل الـ anticholinergics.",
+     "تثبيط الـ phosphodiesterase ده شغل الـ theophyllines.",
+     "قفل الـ leukotriene receptors ده شغل الـ leukotriene modifiers."
+    ],
+    "p": "Bronchodilators"
+   }
+  },
+  {
+   "q": "The bronchodilator given ONLY by inhalation is:",
+   "o": [
+    "Theophylline",
+    "Salbutamol",
+    "Anticholinergic (ipratropium / tiotropium)",
+    "Prednisolone"
+   ],
+   "a": 2,
+   "x": {
+    "r": "الـ Anticholinergics زي ipratropium وtiotropium بتتاخد inhalation بس، مفيش منها oral.",
+    "w": [
+     "الـ Theophylline بالعكس، كل الطرق إلا الاستنشاق.",
+     "الـ Salbutamol موجود بخاخة وشراب وأقراص وحقن.",
+     "",
+     "الـ Prednisolone كورتيزون systemic بيتاخد بالبق، مش استنشاق بس."
+    ],
+    "p": "Bronchodilators"
+   }
+  },
+  {
+   "q": "Theophyllines are given by all routes EXCEPT:",
+   "o": [
+    "Oral",
+    "IV (intravenous)",
+    "Rectal",
+    "Inhalation"
+   ],
+   "a": 3,
+   "x": {
+    "r": "الـ Theophylline بيتاخد بكل الطرق إلا الاستنشاق.",
+    "w": [
+     "الـ Oral (أقراص وشراب) فعلاً من طرق الـ theophylline.",
+     "الحقن الـ IV فعلاً من طرقه، ببطء على 10 دقايق على الأقل.",
+     "اللبوس (rectal) فعلاً من طرق الـ theophylline.",
+     ""
+    ],
+    "p": "Bronchodilators"
+   }
+  },
+  {
+   "q": "The main anti-inflammatory drugs in asthma are:",
+   "o": [
+    "Leukotriene modifiers",
+    "Cromones",
+    "Steroids",
+    "Antihistamines"
+   ],
+   "a": 2,
+   "x": {
+    "r": "الـ Steroids هي الـ main anti-inflammatory، والـ ICS هي الـ cornerstone.",
+    "w": [
+     "الـ Leukotriene modifiers مساعدة، الوحيدة اللي مفيهاش غير أقراص.",
+     "الـ Cromones من الـ controllers، مش الأساس.",
+     "",
+     "الـ Antihistamines مش مذكورة كمضاد التهاب أساسي في الملف."
+    ],
+    "p": "Anti-inflammatory drugs"
+   }
+  },
+  {
+   "q": "In the ER (emergency room), the target oxygen saturation for an adult asthmatic on the slide is:",
+   "o": [
+    "93–95%",
+    "85–88%",
+    "98–100%",
+    "80–85%"
+   ],
+   "a": 0,
+   "x": {
+    "r": "في الطوارئ الـ target saturation للكبير 93–95%.",
+    "w": [
+     "",
+     "85–88% أقل من الـ target، الرقم 93–95%.",
+     "94–98% ده للأطفال، و100% مش الـ target.",
+     "80–85% أقل بكتير، الـ target 93–95%."
+    ],
+    "p": "Treatment & management in the ER"
+   }
+  }
+ ],
+ "written": [
+  {
+   "q": "Define bronchial asthma (GINA 2025).",
+   "a": [
+    "heterogeneous disease",
+    "usually characterized by chronic airway inflammation",
+    "history of wheeze, shortness of breath, chest tightness and cough",
+    "symptoms vary over time and in intensity",
+    "with variable expiratory airflow limitation"
+   ]
+  },
+  {
+   "q": "Define atopy and airway hyperresponsiveness.",
+   "a": [
+    "Atopy: abnormal amounts of IgE (immunoglobulin E) in response to environmental allergens",
+    "Hyperresponsiveness: airways narrow too easily or too much in response to a provoking stimulus"
+   ]
+  },
+  {
+   "q": "List the host risk factors of asthma.",
+   "a": [
+    "genetic predisposition (heritable component)",
+    "obesity",
+    "sex: more in boys in childhood, more in females thereafter"
+   ]
+  },
+  {
+   "q": "Enumerate the environmental risk factors of asthma.",
+   "a": [
+    "indoor allergens (house dust, mites, cockroach, fungi)",
+    "outdoor allergens (pollens, fungi, molds)",
+    "indoor air pollution (cooking with gas, wood, kerosene)",
+    "outdoor air pollution (smog, ozone, nitrogen oxides, traffic)",
+    "occupational sensitizers ( > 300 substances)",
+    "tobacco smoke",
+    "respiratory infections (viruses, Chlamydia)",
+    "diet (cow's milk, soy, fish, eggs)",
+    "low socioeconomic status"
+   ]
+  },
+  {
+   "q": "Mention the inflammatory cells and mediators of asthma.",
+   "a": [
+    "Cells: eosinophils, mast cells, CD4 (cluster of differentiation 4) T lymphocytes",
+    "Mediators: chemokines, cytokines, histamine, prostaglandins, cysteinyl leukotrienes, nitric oxide, platelet activating factor, bradykinins"
+   ]
+  },
+  {
+   "q": "Describe the early-phase asthmatic response.",
+   "a": [
+    "activation of cells bearing allergen-specific IgE (immunoglobulin E), especially mast cells",
+    "secretion of mediators",
+    "airway smooth muscle contraction",
+    "mucus hypersecretion",
+    "airway edema (vasodilatation & microvascular leakage)",
+    "airway thickening"
+   ]
+  },
+  {
+   "q": "Describe the late-phase response and give the reason for continuing anti-inflammatory therapy.",
+   "a": [
+    "increased airway responsiveness",
+    "bronchial inflammation: eosinophils, basophils, lymphocytes, monocytes recruited with enhanced survival",
+    "central and peripheral airways inflamed",
+    "inflammation continues after the attack resolves",
+    "untreated → remodeling and fixed obstruction → so ICS (inhaled corticosteroids) is continued even when well"
+   ]
+  },
+  {
+   "q": "Mention the diagnostic criteria of asthma symptoms.",
+   "a": [
+    "more than one asthma symptom",
+    "variable over time and intensity",
+    "worse at night or early morning",
+    "triggered by exercise, allergen, irritants, cold air, viral infection",
+    "respond to anti-asthma therapy"
+   ]
+  },
+  {
+   "q": "What are the history features that support asthma?",
+   "a": [
+    "clinically free between attacks (except chronic asthma)",
+    "seasonal variability",
+    "positive family history of asthma or allergy",
+    "history of atopic disease: allergic rhinitis, urticaria, eczema, hay fever, spring catarrh"
+   ]
+  },
+  {
+   "q": "Mention the role of spirometry and PEFR (peak expiratory flow rate) in asthma.",
+   "a": [
+    "Spirometry: normal or obstructive pattern with reversible airflow limitation",
+    "PEFR (peak expiratory flow rate): examines the variability of asthma (morning vs night)"
+   ]
+  },
+  {
+   "q": "Discuss bronchial provocation tests.",
+   "a": [
+    "assess airway hyper-responsiveness",
+    "agents: inhaled methacholine, histamine, inhaled mannitol, exercise challenge",
+    "positive: 20% decrease in FEV1 (forced expiratory volume in 1 second)",
+    "not recommended: rarely diagnostic, can cause life- threatening bronchospasm"
+   ]
+  },
+  {
+   "q": "List the other investigations of asthma.",
+   "a": [
+    "allergic component: skin test, total and specific IgE (immunoglobulin E)",
+    "markers of inflammation: sputum eosinophilia > 2% , exhaled NO & CO",
+    "radiographic studies, blood tests, extensive lung function: to exclude other conditions"
+   ]
+  },
+  {
+   "q": "Mention the preventive measures of asthma.",
+   "a": [
+    "prevent sensitization: avoid tobacco, exclusive breast feeding, avoid cats/allergens",
+    "reduce exposure to risk factors (smoking, environmental, occupational)",
+    "yearly influenza vaccine in moderate–severe asthma",
+    "treat comorbidities: rhinitis, sinusitis, polyposis, GERD (gastro-oesophageal reflux disease)"
+   ]
+  },
+  {
+   "q": "How do you assess asthma control?",
+   "a": [
+    "past 4 weeks : daytime symptoms > twice/week",
+    "any night waking",
+    "reliever needed > twice/week",
+    "any activity limitation",
+    "Result: none = well controlled; 1–2 = partly; 3–4 = uncontrolled"
+   ]
+  },
+  {
+   "q": "Give the advantages of inhalation therapy and its types.",
+   "a": [
+    "high concentrations delivered to the airways",
+    "minimal systemic absorption and side effects",
+    "fast onset of bronchodilators",
+    "Types: pMDI (± spacer, soft mist); DPI (aerolizer, breezhaler, turbohaler, discus, handihaler, ellipta)"
+   ]
+  },
+  {
+   "q": "Compare controllers and relievers.",
+   "a": [
+    "Controllers: maintenance: ICS (inhaled corticosteroids), leukotriene modifiers, LABA (long-acting β2 agonist), SR theophylline, cromones, anti-IgE, systemic GCs (glucocorticoids), oral anti-allergic",
+    "Relievers: rescue: SABA (short-acting β2 agonist), short-acting anticholinergic; fast onset, short duration"
+   ]
+  },
+  {
+   "q": "Mention the mechanism and routes of the three bronchodilator groups.",
+   "a": [
+    "Sympathomimetics: activate adenyl cyclase → ↑ cyclic AMP (adenosine monophosphate) → relaxation",
+    "Anticholinergics: competitive antagonists of acetylcholine; inhalation only",
+    "Theophyllines: inhibit phosphodiesterases; all routes except inhalation"
+   ]
+  },
+  {
+   "q": "Classify the anti-inflammatory drugs of asthma.",
+   "a": [
+    "Steroids: main: systemic (hydrocortisone, dexamethasone, methylprednisolone …) and inhaled (beclomethasone, budesonide, fluticasone, ciclesonide)",
+    "Leukotriene modifiers: oral: montelukast, pranlukast, zafirlukast; zileuton",
+    "Anti-IgE: SC (subcutaneous) omalizumab: severe allergic asthma > 6 years , step 5",
+    "Anti-IL5: mepolizumab, benralizumab, reslizumab: severe eosinophilic asthma > 12"
+   ]
+  },
+  {
+   "q": "Define asthma exacerbation and list features of a life-threatening attack.",
+   "a": [
+    "acute or subacute worsening from usual status requiring change in treatment",
+    "severe dyspnea, bradycardia, central cyanosis",
+    "confusion, drowsiness, silent chest, paradoxical thoraco-abdominal movement",
+    "ABG (arterial blood gases): PaCO2 (arterial CO₂ tension) > 50 mmHg , PaO2 (arterial O₂ tension) < 60 mmHg , pH < 7.35"
+   ]
+  },
+  {
+   "q": "Outline the ER (emergency room) management of acute asthma and the indications of ICU (intensive care unit) admission.",
+   "a": [
+    "assessment of severity",
+    "controlled O₂: 93–95% (children 94–98% )",
+    "inhaled SABA (short-acting β2 agonist) ± ipratropium (nebulizer or pMDI + spacer)",
+    "systemic steroid: prednisolone 1 mg /kg, max 50 mg , 5–7 days",
+    "IV (intravenous) MgSO₄ 2 g over 20 min (not routine); IM (intramuscular) epinephrine if anaphylaxis; heliox in severe attacks",
+    "ICU (intensive care unit): no response / worsening; confusion or coma; SaO2 (arterial O₂ saturation) < 90% , PaO2 (arterial O₂ tension) < 60 , PaCO2 (arterial CO₂ tension) > 45 rising, pH < 7.3"
+   ]
+  }
+ ]
+}

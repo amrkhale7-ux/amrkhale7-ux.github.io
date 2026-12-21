@@ -1,1 +1,786 @@
-{"mcq": [{"q": "Constipation is defined by fewer than how many bowel movements per week?", "o": ["Five", "Three", "Seven", "One"], "a": 1}, {"q": "According to the lecture, constipation is best described as a:", "o": ["Disease of the liver", "Symptom", "Type of infection", "Congenital anomaly"], "a": 1}, {"q": "The mean prevalence of constipation in Europe is:", "o": ["8%", "16%", "17%", "28%"], "a": 2}, {"q": "The overall prevalence of constipation in the United States is:", "o": ["16%", "28%", "81%", "2%"], "a": 0}, {"q": "Which country reported the highest prevalence (28%) in Asia?", "o": ["China", "India", "Japan", "Canada"], "a": 2}, {"q": "The internal anal sphincter is under:", "o": ["Voluntary control", "Involuntary control", "Pudendal nerve control", "Cortical control only"], "a": 1}, {"q": "The external anal sphincter is controlled by the:", "o": ["Pudendal nerve", "Vagus nerve", "Sympathetic chain", "Enteric nervous system only"], "a": 0}, {"q": "The angle at the junction of the rectum and anal canal is nearly:", "o": ["35°", "45°", "90°", "180°"], "a": 2}, {"q": "The physiologic advantage of squatting is due to:", "o": ["Contraction of puborectalis", "Straightening of the anorectal junction", "Closure of the external sphincter", "Inhibition of peristalsis"], "a": 1}, {"q": "Food enters the cecum within:", "o": ["30 minutes", "3–4 hours", "24 hours", "3 days"], "a": 1}, {"q": "Defecation is postponed by contracting the external anal sphincter and the:", "o": ["Gluteal muscle", "Diaphragm", "Rectus abdominis", "Levator scapulae"], "a": 0}, {"q": "Which nerves inhibit colonic motility and are linked to stress?", "o": ["Parasympathetic", "Sympathetic", "Pudendal", "Pelvic"], "a": 1}, {"q": "Relaxation of the internal anal sphincter is caused by:", "o": ["Somatic signals", "Parasympathetic signals", "Sympathetic signals", "Voluntary effort"], "a": 1}, {"q": "Damage to the nerves controlling defecation (e.g. spinal cord injury) leads to:", "o": ["Neurogenic bowel", "Diverticulitis", "Hypercalcemia", "Colonic polyps"], "a": 0}, {"q": "All are common contributors to the pathophysiology of constipation EXCEPT:", "o": ["Reduced colonic motility", "Impaired rectal sensation", "Increased colonic transit speed", "Ineffective pelvic floor coordination"], "a": 2}, {"q": "The MOST common type of primary constipation is:", "o": ["Slow transit", "Outlet", "Normal transit", "Opioid-induced"], "a": 2}, {"q": "Pelvic floor muscles contracting instead of relaxing during defecation describes:", "o": ["Normal transit constipation", "Slow transit constipation", "Outlet constipation", "Secondary constipation"], "a": 2}, {"q": "A 45-year-old with good fiber intake defecates once every 5 days. The type is:", "o": ["Normal transit", "Slow transit", "Outlet", "Drug-induced"], "a": 1}, {"q": "The MOST common cause of constipation is:", "o": ["Opioids", "Low fiber diet", "Hypothyroidism", "Spinal cord injury"], "a": 1}, {"q": "Insoluble fiber:", "o": ["Dissolves easily in water", "Forms a gel", "Passes through the intestines almost unchanged", "Is absorbed in the stomach"], "a": 2}, {"q": "People with constipation are advised to drink about:", "o": ["2 glasses a day", "4 glasses a day", "8 glasses a day", "15 glasses a day"], "a": 2}, {"q": "Opioids cause constipation by:", "o": ["Blocking calcium channels", "Activating opioid receptors in the digestive tract", "Increasing water secretion", "Stimulating peristalsis"], "a": 1}, {"q": "Tricyclic antidepressants cause constipation through their:", "o": ["Anticholinergic effect", "Opioid effect", "Osmotic effect", "Bulk-forming effect"], "a": 0}, {"q": "Calcium channel blockers cause constipation because they:", "o": ["Relax the gut muscles", "Harden the stool directly", "Damage the pudendal nerve", "Increase thyroid hormone"], "a": 0}, {"q": "Frequent use of stimulant laxatives can lead to:", "o": ["Rebound constipation", "Hypercalcemia", "Diverticula", "Outlet constipation"], "a": 0}, {"q": "Which is a metabolic/endocrinal cause of constipation?", "o": ["Lupus", "Multiple sclerosis", "Hypercalcemia", "Scleroderma"], "a": 2}, {"q": "Diagnostic symptoms must be present in at least what percentage of defecations?", "o": ["10%", "25%", "50%", "75%"], "a": 1}, {"q": "Extensive testing is reserved for all EXCEPT:", "o": ["Blood in the stool", "Severe symptoms", "Older adults", "Young adults with a normal frequency"], "a": 3}, {"q": "Which test is used to assess anorectal function?", "o": ["Barium meal", "Anorectal manometry", "Serum calcium", "Thyroid test"], "a": 1}, {"q": "Laxatives in most cases should be:", "o": ["The first step of treatment", "The last resort under a doctor’s supervision", "Taken daily for prevention", "Avoided after pregnancy only"], "a": 1}], "written": [{"q": "Define constipation.", "a": ["a symptom in which you may have:", "fewer than 3 bowel movements a week", "stools that are hard, dry or lumpy", "stools that are difficult or painful to pass", "a feeling that not all stool has passed"]}, {"q": "Give the prevalence of constipation in different regions.", "a": ["Europe → 1 to 81% in different ethnicity, mean 17%", "Canada → chronic constipation nearly 2–27%", "United States → overall 16%", "China, India, Japan → 8 , 17 and 28%"]}, {"q": "What does the process of defecation involve?", "a": ["propulsion of stool through the colon to the rectum", "recognition of stool within the rectum", "conscious act of defecation then expulsion or evacuation"]}, {"q": "Compare the internal and external anal sphincters.", "a": ["Internal → involuntary control (smooth muscle), parasympathetic relaxation", "External → voluntary control (skeletal muscle), pudendal (somatic) nerve"]}, {"q": "Explain the physiologic advantage of squatting for defecation.", "a": ["nearly 90 ° angle at the rectum–anal canal junction", "the junction straightens with flexion of the hips", "sitting → puborectalis chokes the rectum", "squatting → puborectalis relaxed, rectum straight"]}, {"q": "Describe the physiology of defecation after ingestion.", "a": ["food enters the cecum within 3–4 hours", "reaches the rectum after several more hours", "rectal distension → reflex contraction of the rectum", "internal anal sphincter relaxes → feces pushed into the anal canal", "stretch receptors of the anoderm perceive the stool → decision"]}, {"q": "How is defecation expelled or postponed?", "a": ["Expel → relax external anal sphincter, squat, ↑ intra- abdominal pressure (Valsalva)", "Postpone → contract the external anal sphincter and the gluteal muscle"]}, {"q": "Mention the nervous control of defecation.", "a": ["ENS (enteric nervous system) → second brain: peristalsis and sphincter function", "Parasympathetic (sacral) → rectal/sigmoid contraction, internal sphincter relaxation via pelvic nerves", "Sympathetic (thoracolumbar) → inhibits motility, linked to stress", "Somatic (pudendal) → external anal sphincter, voluntary"]}, {"q": "List the steps of the defecation reflex.", "a": ["filling: feces stretch the rectal walls", "signal to brain: pelvic nerves → spinal cord → cerebrum → urge", "internal relaxation: parasympathetic", "voluntary control of the external sphincter", "expulsion: Valsalva while the external sphincter relaxes"]}, {"q": "What is the effect of nerve damage on defecation?", "a": ["damage (e.g. spinal cord injury, diabetes) disrupts signals", "→ neurogenic bowel", "causes constipation, incontinence or both", "coordination between rectum, sphincters and brain breaks down"]}, {"q": "Outline the pathophysiology of constipation.", "a": ["multifaceted, not entirely understood", "interplay of GIT (gastrointestinal tract), nervous system and pelvic muscles", "reduced colonic motility, delayed transit, impaired rectal sensation, pelvic floor incoordination", "hard dry stools: colon absorbs too much water or contractions are slow"]}, {"q": "Compare the types of primary (functional) constipation.", "a": ["NTC (normal transit constipation) → normal rate of defecation; difficulty, hard stool, abdominal pain or bloating (more common)", "STC (slow transit constipation) → sluggish colon, delayed movement of fecal matter", "Outlet → dysfunction or incoordination of pelvic floor muscle and/or anal sphincter"]}, {"q": "Define secondary constipation and list its causes.", "a": ["due to external factors, lifestyle habits, medical conditions or drug abuse", "low fiber diet, poor dietary habits, lack of fluid intake", "caffeine abuse, overuse of alcohol, sedentary lifestyle", "medications, endocrine disorders, neurologic disease, psychological issues"]}, {"q": "Explain the role of fiber in preventing constipation.", "a": ["low fiber + high fat diet = most common cause", "soluble fiber → soft, gel-like texture", "insoluble fiber → passes almost unchanged", "bulk and soft texture prevent hard, dry stools"]}, {"q": "How do opioids cause constipation?", "a": ["activate opioid receptors including the digestive tract", "moving and emptying of stomach content delayed", "stools remain in the intestines longer", "more fluid absorbed → dry, hard stools (OIC)"]}, {"q": "List the drugs that can cause constipation.", "a": ["opioids", "iron supplements", "tricyclic antidepressants", "antipsychotics (clozapine)", "calcium channel blockers", "NSAIDs (nonsteroidal anti-inflammatory drugs), acid reflux medications, oral contraceptives, overuse of laxatives"]}, {"q": "Classify the specific diseases causing constipation.", "a": ["Systemic → amyloidosis, lupus, scleroderma", "Metabolic & endocrinal → diabetes, thyroid, uremia, hypercalcemia", "Neurological → multiple sclerosis, Parkinson’s, chronic idiopathic intestinal pseudo-obstruction"]}, {"q": "List the guidelines for prevention of constipation.", "a": ["well-balanced diet: unprocessed bran, whole wheat, fresh fruits and vegetables", "drink plenty of fluids", "undisturbed toilet time after breakfast or dinner", "know your normal; do not rely unnecessarily on laxatives"]}, {"q": "Outline the diagnostic approach to constipation.", "a": ["history: duration, frequency, consistency, blood, toilet habits; eating, medication, activity", "two or more symptoms in at least 25% of defecations", "rectal exam: tone, tenderness, obstruction, blood", "blood, thyroid tests, serum calcium", "extensive: colorectal transit study, anorectal manometry, barium enema"]}, {"q": "Outline the treatment of constipation.", "a": ["understand that normal varies: 3 a day to 3 a week", "treat the cause; dietary and lifestyle modification", "fiber-rich diet, plenty of fluids, regular exercise, abdominal exercises", "undisturbed toilet time; never ignore the urge", "laxatives as the last resort under supervision"]}]}
+{
+ "mcq": [
+  {
+   "q": "Constipation is defined by fewer than how many bowel movements per week?",
+   "o": [
+    "Five",
+    "Three",
+    "Seven",
+    "One"
+   ],
+   "a": 1,
+   "x": {
+    "r": "الإمساك أقل من 3 مرات تبرز في الأسبوع مع علامة من الأربعة.",
+    "w": [
+     "5 مرات مش الرقم في الملف، الصح أقل من 3.",
+     "",
+     "7 مرات مش الرقم في الملف، الصح أقل من 3.",
+     "مرة واحدة مش الحد في الملف، الصح أقل من 3."
+    ],
+    "p": "What is Constipation?"
+   }
+  },
+  {
+   "q": "According to the lecture, constipation is best described as a:",
+   "o": [
+    "Disease of the liver",
+    "Symptom",
+    "Type of infection",
+    "Congenital anomaly"
+   ],
+   "a": 1,
+   "x": {
+    "r": "الإمساك عرض (Symptom) مش مرض.",
+    "w": [
+     "الإمساك مش مرض كبد، الملف قال عرض مش مرض.",
+     "",
+     "الإمساك مش عدوى، هو عرض ليه أسباب كتير.",
+     "الإمساك مش عيب خلقي، هو عرض."
+    ],
+    "p": "What is Constipation?"
+   }
+  },
+  {
+   "q": "The mean prevalence of constipation in Europe is:",
+   "o": [
+    "8%",
+    "16%",
+    "17%",
+    "28%"
+   ],
+   "a": 2,
+   "x": {
+    "r": "متوسط الإمساك في أوروبا 17%، والمدى من 1 لـ 81%.",
+    "w": [
+     "8% دي نسبة الصين.",
+     "16% دي نسبة أمريكا.",
+     "",
+     "28% دي نسبة اليابان."
+    ],
+    "p": "Prevalence varies worldwide"
+   }
+  },
+  {
+   "q": "The overall prevalence of constipation in the United States is:",
+   "o": [
+    "16%",
+    "28%",
+    "81%",
+    "2%"
+   ],
+   "a": 0,
+   "x": {
+    "r": "النسبة العامة في أمريكا 16%.",
+    "w": [
+     "",
+     "28% دي نسبة اليابان.",
+     "81% ده أعلى رقم في مدى أوروبا.",
+     "2% أقل رقم في مدى كندا (2–27%)."
+    ],
+    "p": "Prevalence varies worldwide"
+   }
+  },
+  {
+   "q": "Which country reported the highest prevalence (28%) in Asia?",
+   "o": [
+    "China",
+    "India",
+    "Japan",
+    "Canada"
+   ],
+   "a": 2,
+   "x": {
+    "r": "اليابان فيها أعلى نسبة في آسيا 28%.",
+    "w": [
+     "الصين نسبتها 8%.",
+     "الهند نسبتها 17%.",
+     "",
+     "كندا مش في آسيا، ونسبتها 2–27%."
+    ],
+    "p": "Prevalence varies worldwide"
+   }
+  },
+  {
+   "q": "The internal anal sphincter is under:",
+   "o": [
+    "Voluntary control",
+    "Involuntary control",
+    "Pudendal nerve control",
+    "Cortical control only"
+   ],
+   "a": 1,
+   "x": {
+    "r": "الـ Internal sphincter عضلة ملسا تحت تحكم لا إرادي (Involuntary).",
+    "w": [
+     "التحكم الإرادي ده الـ External sphincter.",
+     "",
+     "الـ Pudendal nerve بيتحكم في الـ External sphincter.",
+     "التحكم من المخ بس مش صح، الـ Internal لا إرادي."
+    ],
+    "p": "Anatomy · Rectum & Anal Canal"
+   }
+  },
+  {
+   "q": "The external anal sphincter is controlled by the:",
+   "o": [
+    "Pudendal nerve",
+    "Vagus nerve",
+    "Sympathetic chain",
+    "Enteric nervous system only"
+   ],
+   "a": 0,
+   "x": {
+    "r": "الـ External sphincter بيتحكم فيه الـ Pudendal nerve (Somatic).",
+    "w": [
+     "",
+     "الـ Vagus مش مذكور في الملف.",
+     "الـ Sympathetic بيقلل الحركة ومرتبط بالتوتر.",
+     "الـ ENS بيتحكم في الـ Peristalsis، مش الـ External sphincter."
+    ],
+    "p": "Nervous Control of Defecation"
+   }
+  },
+  {
+   "q": "The angle at the junction of the rectum and anal canal is nearly:",
+   "o": [
+    "35°",
+    "45°",
+    "90°",
+    "180°"
+   ],
+   "a": 2,
+   "x": {
+    "r": "الزاوية بين الـ Rectum والـ Anal canal تقريبًا 90° وإحنا قاعدين.",
+    "w": [
+     "35° دي الزاوية في الـ Squatting.",
+     "45° رقم مش في الملف، الصح 90°.",
+     "",
+     "180° مش في الملف، الصح 90°."
+    ],
+    "p": "The Anorectal Angle & Squatting"
+   }
+  },
+  {
+   "q": "The physiologic advantage of squatting is due to:",
+   "o": [
+    "Contraction of puborectalis",
+    "Straightening of the anorectal junction",
+    "Closure of the external sphincter",
+    "Inhibition of peristalsis"
+   ],
+   "a": 1,
+   "x": {
+    "r": "في الـ Squatting الـ Hip flexion بيفرد الـ Anorectal junction.",
+    "w": [
+     "الـ Puborectalis بيرتخي في الـ Squatting، مش بينقبض.",
+     "",
+     "قفل الـ External sphincter بيأجل الإخراج، مش ميزة القرفصة.",
+     "الـ Squatting مش بيوقف الـ Peristalsis."
+    ],
+    "p": "The Anorectal Angle & Squatting"
+   }
+  },
+  {
+   "q": "Food enters the cecum within:",
+   "o": [
+    "30 minutes",
+    "3–4 hours",
+    "24 hours",
+    "3 days"
+   ],
+   "a": 1,
+   "x": {
+    "r": "الأكل بيوصل الـ Cecum بعد 3–4 ساعات من الأكل.",
+    "w": [
+     "30 دقيقة مش في الملف، الصح 3–4 ساعات.",
+     "",
+     "24 ساعة مش في الملف، الصح 3–4 ساعات.",
+     "3 أيام مش في الملف، الصح 3–4 ساعات."
+    ],
+    "p": "Physiology of Defecation"
+   }
+  },
+  {
+   "q": "Defecation is postponed by contracting the external anal sphincter and the:",
+   "o": [
+    "Gluteal muscle",
+    "Diaphragm",
+    "Rectus abdominis",
+    "Levator scapulae"
+   ],
+   "a": 0,
+   "x": {
+    "r": "تأجيل الإخراج بيكون بقبض الـ External sphincter والعضلة الـ Gluteal.",
+    "w": [
+     "",
+     "الـ Diaphragm مش مذكور في التأجيل.",
+     "الـ Rectus abdominis بيتقبض في الإخراج (Valsalva)، مش التأجيل.",
+     "الـ Levator scapulae في الكتف ومالهاش علاقة."
+    ],
+    "p": "Physiology of Defecation"
+   }
+  },
+  {
+   "q": "Which nerves inhibit colonic motility and are linked to stress?",
+   "o": [
+    "Parasympathetic",
+    "Sympathetic",
+    "Pudendal",
+    "Pelvic"
+   ],
+   "a": 1,
+   "x": {
+    "r": "الـ Sympathetic بيقلل حركة القولون ومرتبط بالتوتر (Stress).",
+    "w": [
+     "الـ Parasympathetic بيزود انقباض الـ Rectum، مش بيقلله.",
+     "",
+     "الـ Pudendal بيتحكم في الـ External sphincter.",
+     "الـ Pelvic nerves طريق الـ Parasympathetic، مش بتقلل الحركة."
+    ],
+    "p": "Nervous Control of Defecation"
+   }
+  },
+  {
+   "q": "Relaxation of the internal anal sphincter is caused by:",
+   "o": [
+    "Somatic signals",
+    "Parasympathetic signals",
+    "Sympathetic signals",
+    "Voluntary effort"
+   ],
+   "a": 1,
+   "x": {
+    "r": "الـ Parasympathetic بيرخّي الـ Internal sphincter بشكل لا إرادي.",
+    "w": [
+     "الـ Somatic بيتحكم في الـ External sphincter.",
+     "",
+     "الـ Sympathetic بيقلل الحركة، مش بيرخّي الـ Internal.",
+     "المجهود الإرادي للـ External، والـ Internal لا إرادي."
+    ],
+    "p": "The Defecation Reflex"
+   }
+  },
+  {
+   "q": "Damage to the nerves controlling defecation (e.g. spinal cord injury) leads to:",
+   "o": [
+    "Neurogenic bowel",
+    "Diverticulitis",
+    "Hypercalcemia",
+    "Colonic polyps"
+   ],
+   "a": 0,
+   "x": {
+    "r": "تلف أعصاب الإخراج زي إصابة النخاع بيعمل Neurogenic bowel.",
+    "w": [
+     "",
+     "الـ Diverticulitis سبب Mechanical compression، مش تلف أعصاب.",
+     "الـ Hypercalcemia سبب Metabolic.",
+     "الـ Colonic polyps مش مذكورة في الملف."
+    ],
+    "p": "Nervous Control of Defecation"
+   }
+  },
+  {
+   "q": "All are common contributors to the pathophysiology of constipation EXCEPT:",
+   "o": [
+    "Reduced colonic motility",
+    "Impaired rectal sensation",
+    "Increased colonic transit speed",
+    "Ineffective pelvic floor coordination"
+   ],
+   "a": 2,
+   "x": {
+    "r": "سرعة مرور البراز مش سبب، المشكلة إن الـ Transit بيتأخر مش بيسرع.",
+    "w": [
+     "قلة حركة القولون من الأسباب الأربعة.",
+     "ضعف إحساس الـ Rectum من الأسباب الأربعة.",
+     "",
+     "عدم تناسق عضلات الـ Pelvic floor من الأسباب الأربعة."
+    ],
+    "p": "Pathophysiology"
+   }
+  },
+  {
+   "q": "The MOST common type of primary constipation is:",
+   "o": [
+    "Slow transit",
+    "Outlet",
+    "Normal transit",
+    "Opioid-induced"
+   ],
+   "a": 2,
+   "x": {
+    "r": "الـ Normal transit constipation (NTC) هو الأكتر انتشارًا.",
+    "w": [
+     "الـ Slow transit فيه القولون بطيء، بس مش الأشهر.",
+     "الـ Outlet سببه عدم تناسق عضلات الحوض.",
+     "",
+     "الـ Opioid-induced سبب Secondary، مش Primary."
+    ],
+    "p": "Types · Primary (Functional) Constipation"
+   }
+  },
+  {
+   "q": "Pelvic floor muscles contracting instead of relaxing during defecation describes:",
+   "o": [
+    "Normal transit constipation",
+    "Slow transit constipation",
+    "Outlet constipation",
+    "Secondary constipation"
+   ],
+   "a": 2,
+   "x": {
+    "r": "عضلات الحوض لما تنقبض بدل ما ترتخي ده Outlet constipation.",
+    "w": [
+     "الـ Normal transit فيه المعدل طبيعي لكن صعوبة وبراز ناشف.",
+     "الـ Slow transit فيه القولون بطيء.",
+     "",
+     "الـ Secondary سببه عوامل خارجية."
+    ],
+    "p": "Types · Primary (Functional) Constipation"
+   }
+  },
+  {
+   "q": "A 45-year-old with good fiber intake defecates once every 5 days. The type is:",
+   "o": [
+    "Normal transit",
+    "Slow transit",
+    "Outlet",
+    "Drug-induced"
+   ],
+   "a": 1,
+   "x": {
+    "r": "مرة كل 5 أيام مع ألياف كويسة يعني الـ Rate متأثر، فده Slow transit.",
+    "w": [
+     "الـ Normal transit المعدل مش متأثر، زي حالة الـ 29 سنة.",
+     "",
+     "الـ Outlet مشكلة تناسق عضلات، والحالة دي المعدل هو اللي متأثر.",
+     "مفيش دوا في الحالة، فمش Drug-induced."
+    ],
+    "p": "Types · Primary (Functional) Constipation"
+   }
+  },
+  {
+   "q": "The MOST common cause of constipation is:",
+   "o": [
+    "Opioids",
+    "Low fiber diet",
+    "Hypothyroidism",
+    "Spinal cord injury"
+   ],
+   "a": 1,
+   "x": {
+    "r": "أشهر سبب للإمساك أكل قليل الألياف وكتير الدهون.",
+    "w": [
+     "الـ Opioids سبب دوائي، بس مش الأشهر.",
+     "",
+     "الـ Hypothyroidism سبب Endocrine، مش الأشهر.",
+     "إصابة النخاع سبب عصبي، مش الأشهر."
+    ],
+    "p": "Lifestyle Causes"
+   }
+  },
+  {
+   "q": "Insoluble fiber:",
+   "o": [
+    "Dissolves easily in water",
+    "Forms a gel",
+    "Passes through the intestines almost unchanged",
+    "Is absorbed in the stomach"
+   ],
+   "a": 2,
+   "x": {
+    "r": "الـ Insoluble fiber بيعدي في الأمعاء تقريبًا من غير ما يتغير.",
+    "w": [
+     "اللي بيدوب في المية ده الـ Soluble fiber.",
+     "الـ Gel ده الـ Soluble fiber.",
+     "",
+     "الامتصاص في المعدة مش في الملف."
+    ],
+    "p": "Lifestyle Causes"
+   }
+  },
+  {
+   "q": "People with constipation are advised to drink about:",
+   "o": [
+    "2 glasses a day",
+    "4 glasses a day",
+    "8 glasses a day",
+    "15 glasses a day"
+   ],
+   "a": 2,
+   "x": {
+    "r": "مريض الإمساك محتاج 8 كوبايات مية في اليوم.",
+    "w": [
+     "كوبايتين مش في الملف، الصح 8.",
+     "4 كوبايات مش في الملف، الصح 8.",
+     "",
+     "15 كوباية مش في الملف، الصح 8."
+    ],
+    "p": "Lifestyle Causes"
+   }
+  },
+  {
+   "q": "Opioids cause constipation by:",
+   "o": [
+    "Blocking calcium channels",
+    "Activating opioid receptors in the digestive tract",
+    "Increasing water secretion",
+    "Stimulating peristalsis"
+   ],
+   "a": 1,
+   "x": {
+    "r": "الـ Opioids بتنشط الـ Opioid receptors في الجهاز الهضمي فالحركة بتبطأ والبراز ينشف.",
+    "w": [
+     "قفل الكالسيوم ده الـ Calcium channel blockers.",
+     "",
+     "زيادة إفراز المية عكس اللي بيحصل، البراز بينشف.",
+     "الـ Opioids بتبطّأ الحركة مش بتنشطها."
+    ],
+    "p": "Medications (1) · Opioids, Iron, Psychiatric Drugs"
+   }
+  },
+  {
+   "q": "Tricyclic antidepressants cause constipation through their:",
+   "o": [
+    "Anticholinergic effect",
+    "Opioid effect",
+    "Osmotic effect",
+    "Bulk-forming effect"
+   ],
+   "a": 0,
+   "x": {
+    "r": "الـ Tricyclic antidepressants بتعمل إمساك بالـ Anticholinergic effect (بتقفل الـ Acetylcholine).",
+    "w": [
+     "",
+     "الـ Opioid effect ده آلية الـ Opioids.",
+     "الـ Osmotic ده نوع من الملينات.",
+     "الـ Bulk-forming ده نوع من الملينات."
+    ],
+    "p": "Medications (1) · Opioids, Iron, Psychiatric Drugs"
+   }
+  },
+  {
+   "q": "Calcium channel blockers cause constipation because they:",
+   "o": [
+    "Relax the gut muscles",
+    "Harden the stool directly",
+    "Damage the pudendal nerve",
+    "Increase thyroid hormone"
+   ],
+   "a": 0,
+   "x": {
+    "r": "الـ Calcium channel blockers بترخّي عضلة القلب وكمان عضلات الأمعاء.",
+    "w": [
+     "",
+     "الملف قال إنها بترخّي العضلات، مش بتنشف البراز مباشرة.",
+     "الـ Pudendal nerve مالهوش علاقة بالدوا ده.",
+     "هرمون الغدة مش مذكور مع الدوا ده."
+    ],
+    "p": "Medications (2) · Other Drugs & Laxative Overuse"
+   }
+  },
+  {
+   "q": "Frequent use of stimulant laxatives can lead to:",
+   "o": [
+    "Rebound constipation",
+    "Hypercalcemia",
+    "Diverticula",
+    "Outlet constipation"
+   ],
+   "a": 0,
+   "x": {
+    "r": "كترة الملينات المنشطة بتخلي الجسم يعتمد عليها وتعمل Rebound constipation.",
+    "w": [
+     "",
+     "الـ Hypercalcemia سبب Metabolic، مش نتيجة الملينات.",
+     "الـ Diverticula مش نتيجة الملينات في الملف.",
+     "الـ Outlet نوع Primary سببه عضلات الحوض."
+    ],
+    "p": "Medications (2) · Other Drugs & Laxative Overuse"
+   }
+  },
+  {
+   "q": "Which is a metabolic/endocrinal cause of constipation?",
+   "o": [
+    "Lupus",
+    "Multiple sclerosis",
+    "Hypercalcemia",
+    "Scleroderma"
+   ],
+   "a": 2,
+   "x": {
+    "r": "الـ Hypercalcemia من الأسباب الـ Metabolic والـ Endocrine.",
+    "w": [
+     "الـ Lupus سبب Systemic.",
+     "الـ Multiple sclerosis سبب Neurological.",
+     "",
+     "الـ Scleroderma سبب Systemic."
+    ],
+    "p": "Specific Diseases & Intestinal Function"
+   }
+  },
+  {
+   "q": "Diagnostic symptoms must be present in at least what percentage of defecations?",
+   "o": [
+    "10%",
+    "25%",
+    "50%",
+    "75%"
+   ],
+   "a": 1,
+   "x": {
+    "r": "لازم عرضين على الأقل في 25% من مرات الإخراج.",
+    "w": [
+     "10% رقم مش في الملف، الصح 25%.",
+     "",
+     "50% رقم مش في الملف، الصح 25%.",
+     "75% رقم مش في الملف، الصح 25%."
+    ],
+    "p": "Diagnosis · History, Examination & Investigations"
+   }
+  },
+  {
+   "q": "Extensive testing is reserved for all EXCEPT:",
+   "o": [
+    "Blood in the stool",
+    "Severe symptoms",
+    "Older adults",
+    "Young adults with a normal frequency"
+   ],
+   "a": 3,
+   "x": {
+    "r": "الشاب بمعدل طبيعي مش محتاج فحوصات كتير، الفحوصات للحالات الشديدة والدم وكبار السن.",
+    "w": [
+     "الدم في البراز Red flag ومحتاج فحوصات.",
+     "الأعراض الشديدة محتاجة فحوصات.",
+     "كبار السن محتاجين فحوصات.",
+     ""
+    ],
+    "p": "Diagnosis · History, Examination & Investigations"
+   }
+  },
+  {
+   "q": "Which test is used to assess anorectal function?",
+   "o": [
+    "Barium meal",
+    "Anorectal manometry",
+    "Serum calcium",
+    "Thyroid test"
+   ],
+   "a": 1,
+   "x": {
+    "r": "الـ Anorectal manometry بيقيس وظيفة الـ Anorectum.",
+    "w": [
+     "الملف ذكر Barium enema، مش Barium meal.",
+     "",
+     "الـ Serum calcium تحليل دم لاستبعاد الأسباب الـ Metabolic.",
+     "تحليل الغدة لاستبعاد السبب الـ Endocrine، مش وظيفة الـ Anorectum."
+    ],
+    "p": "Diagnosis · History, Examination & Investigations"
+   }
+  },
+  {
+   "q": "Laxatives in most cases should be:",
+   "o": [
+    "The first step of treatment",
+    "The last resort under a doctor’s supervision",
+    "Taken daily for prevention",
+    "Avoided after pregnancy only"
+   ],
+   "a": 1,
+   "x": {
+    "r": "الملينات آخر حل وتحت إشراف الدكتور.",
+    "w": [
+     "أول خطوة الأكل والمية والرياضة، مش الملينات.",
+     "",
+     "الاستخدام اليومي بيعمل اعتماد وRebound constipation.",
+     "الحمل مش مذكور مع الملينات، الملف ذكره مع تمارين البطن."
+    ],
+    "p": "Laxatives"
+   }
+  }
+ ],
+ "written": [
+  {
+   "q": "Define constipation.",
+   "a": [
+    "a symptom in which you may have:",
+    "fewer than 3 bowel movements a week",
+    "stools that are hard, dry or lumpy",
+    "stools that are difficult or painful to pass",
+    "a feeling that not all stool has passed"
+   ]
+  },
+  {
+   "q": "Give the prevalence of constipation in different regions.",
+   "a": [
+    "Europe → 1 to 81% in different ethnicity, mean 17%",
+    "Canada → chronic constipation nearly 2–27%",
+    "United States → overall 16%",
+    "China, India, Japan → 8 , 17 and 28%"
+   ]
+  },
+  {
+   "q": "What does the process of defecation involve?",
+   "a": [
+    "propulsion of stool through the colon to the rectum",
+    "recognition of stool within the rectum",
+    "conscious act of defecation then expulsion or evacuation"
+   ]
+  },
+  {
+   "q": "Compare the internal and external anal sphincters.",
+   "a": [
+    "Internal → involuntary control (smooth muscle), parasympathetic relaxation",
+    "External → voluntary control (skeletal muscle), pudendal (somatic) nerve"
+   ]
+  },
+  {
+   "q": "Explain the physiologic advantage of squatting for defecation.",
+   "a": [
+    "nearly 90 ° angle at the rectum–anal canal junction",
+    "the junction straightens with flexion of the hips",
+    "sitting → puborectalis chokes the rectum",
+    "squatting → puborectalis relaxed, rectum straight"
+   ]
+  },
+  {
+   "q": "Describe the physiology of defecation after ingestion.",
+   "a": [
+    "food enters the cecum within 3–4 hours",
+    "reaches the rectum after several more hours",
+    "rectal distension → reflex contraction of the rectum",
+    "internal anal sphincter relaxes → feces pushed into the anal canal",
+    "stretch receptors of the anoderm perceive the stool → decision"
+   ]
+  },
+  {
+   "q": "How is defecation expelled or postponed?",
+   "a": [
+    "Expel → relax external anal sphincter, squat, ↑ intra- abdominal pressure (Valsalva)",
+    "Postpone → contract the external anal sphincter and the gluteal muscle"
+   ]
+  },
+  {
+   "q": "Mention the nervous control of defecation.",
+   "a": [
+    "ENS (enteric nervous system) → second brain: peristalsis and sphincter function",
+    "Parasympathetic (sacral) → rectal/sigmoid contraction, internal sphincter relaxation via pelvic nerves",
+    "Sympathetic (thoracolumbar) → inhibits motility, linked to stress",
+    "Somatic (pudendal) → external anal sphincter, voluntary"
+   ]
+  },
+  {
+   "q": "List the steps of the defecation reflex.",
+   "a": [
+    "filling: feces stretch the rectal walls",
+    "signal to brain: pelvic nerves → spinal cord → cerebrum → urge",
+    "internal relaxation: parasympathetic",
+    "voluntary control of the external sphincter",
+    "expulsion: Valsalva while the external sphincter relaxes"
+   ]
+  },
+  {
+   "q": "What is the effect of nerve damage on defecation?",
+   "a": [
+    "damage (e.g. spinal cord injury, diabetes) disrupts signals",
+    "→ neurogenic bowel",
+    "causes constipation, incontinence or both",
+    "coordination between rectum, sphincters and brain breaks down"
+   ]
+  },
+  {
+   "q": "Outline the pathophysiology of constipation.",
+   "a": [
+    "multifaceted, not entirely understood",
+    "interplay of GIT (gastrointestinal tract), nervous system and pelvic muscles",
+    "reduced colonic motility, delayed transit, impaired rectal sensation, pelvic floor incoordination",
+    "hard dry stools: colon absorbs too much water or contractions are slow"
+   ]
+  },
+  {
+   "q": "Compare the types of primary (functional) constipation.",
+   "a": [
+    "NTC (normal transit constipation) → normal rate of defecation; difficulty, hard stool, abdominal pain or bloating (more common)",
+    "STC (slow transit constipation) → sluggish colon, delayed movement of fecal matter",
+    "Outlet → dysfunction or incoordination of pelvic floor muscle and/or anal sphincter"
+   ]
+  },
+  {
+   "q": "Define secondary constipation and list its causes.",
+   "a": [
+    "due to external factors, lifestyle habits, medical conditions or drug abuse",
+    "low fiber diet, poor dietary habits, lack of fluid intake",
+    "caffeine abuse, overuse of alcohol, sedentary lifestyle",
+    "medications, endocrine disorders, neurologic disease, psychological issues"
+   ]
+  },
+  {
+   "q": "Explain the role of fiber in preventing constipation.",
+   "a": [
+    "low fiber + high fat diet = most common cause",
+    "soluble fiber → soft, gel-like texture",
+    "insoluble fiber → passes almost unchanged",
+    "bulk and soft texture prevent hard, dry stools"
+   ]
+  },
+  {
+   "q": "How do opioids cause constipation?",
+   "a": [
+    "activate opioid receptors including the digestive tract",
+    "moving and emptying of stomach content delayed",
+    "stools remain in the intestines longer",
+    "more fluid absorbed → dry, hard stools (OIC)"
+   ]
+  },
+  {
+   "q": "List the drugs that can cause constipation.",
+   "a": [
+    "opioids",
+    "iron supplements",
+    "tricyclic antidepressants",
+    "antipsychotics (clozapine)",
+    "calcium channel blockers",
+    "NSAIDs (nonsteroidal anti-inflammatory drugs), acid reflux medications, oral contraceptives, overuse of laxatives"
+   ]
+  },
+  {
+   "q": "Classify the specific diseases causing constipation.",
+   "a": [
+    "Systemic → amyloidosis, lupus, scleroderma",
+    "Metabolic & endocrinal → diabetes, thyroid, uremia, hypercalcemia",
+    "Neurological → multiple sclerosis, Parkinson’s, chronic idiopathic intestinal pseudo-obstruction"
+   ]
+  },
+  {
+   "q": "List the guidelines for prevention of constipation.",
+   "a": [
+    "well-balanced diet: unprocessed bran, whole wheat, fresh fruits and vegetables",
+    "drink plenty of fluids",
+    "undisturbed toilet time after breakfast or dinner",
+    "know your normal; do not rely unnecessarily on laxatives"
+   ]
+  },
+  {
+   "q": "Outline the diagnostic approach to constipation.",
+   "a": [
+    "history: duration, frequency, consistency, blood, toilet habits; eating, medication, activity",
+    "two or more symptoms in at least 25% of defecations",
+    "rectal exam: tone, tenderness, obstruction, blood",
+    "blood, thyroid tests, serum calcium",
+    "extensive: colorectal transit study, anorectal manometry, barium enema"
+   ]
+  },
+  {
+   "q": "Outline the treatment of constipation.",
+   "a": [
+    "understand that normal varies: 3 a day to 3 a week",
+    "treat the cause; dietary and lifestyle modification",
+    "fiber-rich diet, plenty of fluids, regular exercise, abdominal exercises",
+    "undisturbed toilet time; never ignore the urge",
+    "laxatives as the last resort under supervision"
+   ]
+  }
+ ]
+}

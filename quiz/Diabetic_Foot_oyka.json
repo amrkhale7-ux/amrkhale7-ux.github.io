@@ -1,1 +1,784 @@
-{"mcq": [{"q": "The diabetic foot is associated with which of the following in people with diabetes?", "o": ["Neuropathy and/or PAD (peripheral arterial disease)", "Hepatic failure", "Hypothyroidism", "Anemia only"], "a": 0}, {"q": "According to the WHO (World Health Organization) and IWGDF (International Working Group on the Diabetic Foot), a DFU (diabetic foot ulcer) is a full-thickness wound located:", "o": ["Above the knee", "Below the ankle", "On the hand", "On the trunk"], "a": 1}, {"q": "Regarding the duration of a DFU (diabetic foot ulcer), the WHO (World Health Organization)/IWGDF (International Working Group on the Diabetic Foot) definition states it is:", "o": ["Present for at least 6 weeks", "Present for at least 3 months", "Irrespective of duration", "Present for less than 2 weeks"], "a": 2}, {"q": "Loss of protective sensation is caused by which type of neuropathy?", "o": ["Motor", "Autonomic", "Sensory", "Cranial"], "a": 2}, {"q": "Hammer toes and claw toes result mainly from:", "o": ["Sensory neuropathy", "Motor neuropathy", "Autonomic neuropathy", "Retinopathy"], "a": 1}, {"q": "Dry, cracked skin that promotes bacterial entry is due to:", "o": ["Autonomic neuropathy", "Motor neuropathy", "Peripheral arterial disease", "Hyperlipidemia"], "a": 0}, {"q": "In diabetes, atherosclerosis particularly affects the:", "o": ["Aorta only", "Coronary arteries only", "Distal arteries below the knee", "Carotid arteries only"], "a": 2}, {"q": "Which combination has the poorest prognosis?", "o": ["Neuropathy alone", "Neuropathy plus ischemia", "Infection alone", "Callus alone"], "a": 1}, {"q": "Hyperglycemia increases infection risk by impairing all of the following EXCEPT:", "o": ["Neutrophil function", "Chemotaxis", "Phagocytosis", "Platelet count"], "a": 3}, {"q": "Chronic or ischemic diabetic ulcers are typically infected by:", "o": ["Polymicrobial flora", "Viruses only", "Fungi only", "No organisms"], "a": 0}, {"q": "Which is a marker of microvascular disease among the contributing factors?", "o": ["Ill-fitting footwear", "Retinopathy", "Previous amputation", "Delayed presentation"], "a": 1}, {"q": "Which classification is described as the simplest and most used?", "o": ["IWGDF (International Working Group on the Diabetic Foot) classification", "Wagner–Meggitt", "Fontaine", "Rutherford"], "a": 1}, {"q": "Wagner grade 0 means:", "o": ["Superficial ulcer", "Intact skin, high-risk foot", "Localized gangrene", "Osteomyelitis"], "a": 1}, {"q": "A superficial ulcer involving skin only is Wagner grade:", "o": ["0", "1", "2", "3"], "a": 1}, {"q": "A deep ulcer penetrating to tendon, bone or joint capsule is Wagner grade:", "o": ["1", "2", "3", "4"], "a": 1}, {"q": "Osteomyelitis with a deep ulcer is classified as Wagner grade:", "o": ["2", "3", "4", "5"], "a": 1}, {"q": "Localized gangrene of the forefoot or heel is Wagner grade:", "o": ["2", "3", "4", "5"], "a": 2}, {"q": "Extensive gangrene of the entire foot is Wagner grade:", "o": ["2", "3", "4", "5"], "a": 3}, {"q": "The target HbA1c (glycated haemoglobin) in diabetic foot management, if possible, is:", "o": ["< 9%", "< 8%", "< 7%", "< 5%"], "a": 2}, {"q": "All are methods of pressure off-loading EXCEPT:", "o": ["Total contact cast", "Removable boot", "Specialized footwear", "Moist dressing"], "a": 3}, {"q": "For a mild diabetic foot infection, empiric antibiotics should cover:", "o": ["Gram-positive cocci", "Anaerobes only", "Fungi", "MRSA (methicillin-resistant Staphylococcus aureus) in all cases"], "a": 0}, {"q": "Which antibiotic is listed for mild infection?", "o": ["Vancomycin", "Cephalexin", "Carbapenem", "Linezolid"], "a": 1}, {"q": "Moderate to severe infection is treated with broad- spectrum agents such as:", "o": ["Cephalexin", "Amoxicillin-clavulanate", "Piperacillin-tazobactam", "Linezolid only"], "a": 2}, {"q": "MRSA (methicillin-resistant Staphylococcus aureus) coverage, when risk factors are present, uses:", "o": ["Vancomycin or linezolid", "Cephalexin", "Amoxicillin", "Metronidazole"], "a": 0}, {"q": "Revascularization is indicated in:", "o": ["Grade 0 foot", "Ischemic ulcers or gangrene", "Every superficial ulcer", "Dry skin"], "a": 1}, {"q": "Which is NOT a revascularization method listed in the lecture?", "o": ["Percutaneous transluminal angioplasty", "Stenting", "Bypass surgery", "Skin grafting"], "a": 3}, {"q": "Amputation is indicated in all EXCEPT:", "o": ["Irreversible gangrene", "Life-threatening infection", "Non-salvageable limb", "Wagner grade 1 ulcer"], "a": 3}, {"q": "Annual foot risk assessment is recommended for:", "o": ["Only type 1 patients", "All diabetic patients", "Only amputees", "Only smokers"], "a": 1}, {"q": "Which statement about the mechanisms of diabetic foot is correct?", "o": ["Only one mechanism acts at a time", "They often coexist and potentiate one another", "Infection never coexists with ischemia", "Neuropathy protects the foot"], "a": 1}, {"q": "Debridement means removal of:", "o": ["Healthy skin", "Necrotic tissue and callus", "The whole foot", "The toenails"], "a": 1}], "written": [{"q": "Define the diabetic foot.", "a": ["a complex clinical syndrome", "encompasses infection, ulceration or destruction of tissues of the foot", "associated with neuropathy and/or PAD (peripheral arterial disease)", "in people with diabetes mellitus", "leads to prolonged hospitalization, amputation and ↑ mortality"]}, {"q": "Give the WHO (World Health Organization)/IWGDF (International Working Group on the Diabetic Foot) definition of diabetic foot ulcer.", "a": ["a full-thickness wound", "below the ankle in a diabetic patient", "irrespective of duration", "associated with neuropathy and/or ischemia"]}, {"q": "List the major pathogenic mechanisms of diabetic foot.", "a": ["peripheral neuropathy", "peripheral arterial disease (ischemia)", "infection", "they often coexist and potentiate one another"]}, {"q": "Explain the role of the three types of neuropathy in diabetic foot.", "a": ["Sensory → loss of protective sensation → unaware of trauma, heat, pressure", "Motor → imbalance of intrinsic foot muscles → hammer toes, claw toes, prominent metatarsal heads → abnormal pressure points", "Autonomic → ↓ sweating → dry, cracked skin → bacterial entry"]}, {"q": "Explain how PAD (peripheral arterial disease) contributes to diabetic foot.", "a": ["diabetes accelerates atherosclerosis in distal arteries (below the knee)", "→ tissue hypoxia", "impaired oxygen delivery → poor wound healing", "↑ susceptibility to infection", "neuropathy + ischemia (neuroischemic foot) → poorest prognosis"]}, {"q": "Why does infection spread rapidly in the diabetic foot?", "a": ["hyperglycemia impairs neutrophil function", "impairs chemotaxis and phagocytosis → reduced host defence", "starts after a small skin break or ulcer", "progresses rapidly due to impaired immunity and tissue ischemia"]}, {"q": "List the common pathogens of diabetic foot infection.", "a": ["Staphylococcus aureus", "Streptococcus spp.", "Enterobacteriaceae", "Pseudomonas", "polymicrobial flora in chronic or ischemic ulcers"]}, {"q": "List the additional contributing factors of diabetic foot.", "a": ["poor glycemic control", "foot deformities and ill-fitting footwear", "previous ulceration or amputation", "CKD (chronic kidney disease) and retinopathy (markers of microvascular disease)", "delayed presentation and inadequate care"]}, {"q": "Describe the Wagner–Meggitt classification.", "a": ["Grade 0 → intact skin, high-risk foot (deformity, callus)", "Grade 1 → superficial ulcer, skin only", "Grade 2 → deep ulcer to tendon, bone or joint capsule", "Grade 3 → abscess, osteomyelitis or joint sepsis", "Grade 4 → localized gangrene of forefoot or heel", "Grade 5 → extensive gangrene of entire foot"]}, {"q": "What are the aims of diabetic foot management?", "a": ["control infection", "promote wound healing", "correct ischemia", "prevent recurrence", "management is multidisciplinary"]}, {"q": "List the general measures in the treatment of diabetic foot.", "a": ["glycemic control: HbA1c (glycated haemoglobin) < 7% if possible", "pressure off-loading", "wound care: debridement, moist dressings, exudate control, clean wound", "smoking cessation and lipid control"]}, {"q": "List the methods of pressure off-loading.", "a": ["total contact cast", "removable boot", "specialized footwear"]}, {"q": "Outline empiric antibiotic therapy according to severity.", "a": ["Mild → cover Gram-positive cocci: amoxicillin- clavulanate, cephalexin", "Moderate to severe → broad-spectrum: piperacillin- tazobactam, carbapenems or combination", "MRSA (methicillin-resistant Staphylococcus aureus) risk factors → vancomycin, linezolid"]}, {"q": "Mention the surgical part of infection control.", "a": ["surgical debridement of necrotic tissue", "abscess drainage", "treatment of osteomyelitis", "then culture-based antibiotic adjustment"]}, {"q": "What are the indications and methods of revascularization?", "a": ["Indications → ischemic ulcers or gangrene", "Methods → PTA (percutaneous transluminal angioplasty), stenting or bypass surgery", "Benefit → limb salvage and wound healing"]}, {"q": "Give the indications of amputation in diabetic foot.", "a": ["irreversible gangrene", "life-threatening infection", "non-salvageable limb"]}, {"q": "List the preventive measures of diabetic foot.", "a": ["regular foot inspection and podiatric care", "education on footwear and daily hygiene", "annual foot risk assessment for all diabetic patients", "early treatment of minor lesions"]}, {"q": "Compare debridement and amputation.", "a": ["Debridement → removal of necrotic tissue and callus", "Amputation → irreversible gangrene, life-threatening infection, non-salvageable limb"]}, {"q": "Why is the neuroischemic foot important?", "a": ["coexistence of neuropathy and ischemia", "has the poorest prognosis"]}, {"q": "Why is diabetic foot considered serious?", "a": ["one of the most serious and disabling complications of diabetes", "prolonged hospitalization", "lower extremity amputation", "increased mortality"]}]}
+{
+ "mcq": [
+  {
+   "q": "The diabetic foot is associated with which of the following in people with diabetes?",
+   "o": [
+    "Neuropathy and/or PAD (peripheral arterial disease)",
+    "Hepatic failure",
+    "Hypothyroidism",
+    "Anemia only"
+   ],
+   "a": 0,
+   "x": {
+    "r": "الـ Diabetic foot مرتبط بالـ neuropathy و/أو الـ PAD عند مريض السكر.",
+    "w": [
+     "",
+     "فشل الكبد مش مذكور في التعريف، الأساس neuropathy و/أو PAD.",
+     "الـ Hypothyroidism مش مذكور في الملف خالص.",
+     "الأنيميا مش جزء من تعريف الـ diabetic foot."
+    ],
+    "p": "Definition of Diabetic Foot"
+   }
+  },
+  {
+   "q": "According to the WHO (World Health Organization) and IWGDF (International Working Group on the Diabetic Foot), a DFU (diabetic foot ulcer) is a full-thickness wound located:",
+   "o": [
+    "Above the knee",
+    "Below the ankle",
+    "On the hand",
+    "On the trunk"
+   ],
+   "a": 1,
+   "x": {
+    "r": "الـ DFU جرح full-thickness تحت الـ ankle عند مريض السكر.",
+    "w": [
+     "فوق الركبة مش مكان الـ DFU، التعريف بيقول تحت الـ ankle.",
+     "",
+     "الإيد مش مكان الـ DFU، المكان تحت الـ ankle في القدم.",
+     "الجذع مش مكان الـ DFU، المكان تحت الـ ankle."
+    ],
+    "p": "Definition of Diabetic Foot"
+   }
+  },
+  {
+   "q": "Regarding the duration of a DFU (diabetic foot ulcer), the WHO (World Health Organization)/IWGDF (International Working Group on the Diabetic Foot) definition states it is:",
+   "o": [
+    "Present for at least 6 weeks",
+    "Present for at least 3 months",
+    "Irrespective of duration",
+    "Present for less than 2 weeks"
+   ],
+   "a": 2,
+   "x": {
+    "r": "التعريف بيقول irrespective of duration، يعني مش مهم الجرح بقاله قد إيه.",
+    "w": [
+     "مفيش مدة 6 أسابيع في التعريف، المدة مش مهمة.",
+     "مفيش 3 شهور في التعريف، المدة مش مهمة.",
+     "",
+     "مفيش شرط أقل من أسبوعين، المدة مش مهمة خالص."
+    ],
+    "p": "Definition of Diabetic Foot"
+   }
+  },
+  {
+   "q": "Loss of protective sensation is caused by which type of neuropathy?",
+   "o": [
+    "Motor",
+    "Autonomic",
+    "Sensory",
+    "Cranial"
+   ],
+   "a": 2,
+   "x": {
+    "r": "الـ Sensory neuropathy بتضيّع الـ protective sensation، فالعيان مش بيحس بالإصابة.",
+    "w": [
+     "الـ Motor بتعمل deformities زي الـ hammer toes، مش فقد الإحساس.",
+     "الـ Autonomic بتقلل العرق فالجلد ينشف، مش فقد الإحساس.",
+     "",
+     "الأعصاب المخية (Cranial) مش مذكورة في الملف."
+    ],
+    "p": "Peripheral Neuropathy"
+   }
+  },
+  {
+   "q": "Hammer toes and claw toes result mainly from:",
+   "o": [
+    "Sensory neuropathy",
+    "Motor neuropathy",
+    "Autonomic neuropathy",
+    "Retinopathy"
+   ],
+   "a": 1,
+   "x": {
+    "r": "الـ Motor neuropathy بتعمل imbalance في عضلات القدم فتطلع hammer وclaw toes.",
+    "w": [
+     "الـ Sensory بتضيّع الإحساس، مش بتعمل تشوهات الصوابع.",
+     "",
+     "الـ Autonomic بتنشّف الجلد وتشققه، مش تشوهات.",
+     "الـ Retinopathy علامة microvascular disease، مالهاش علاقة بالصوابع."
+    ],
+    "p": "Peripheral Neuropathy"
+   }
+  },
+  {
+   "q": "Dry, cracked skin that promotes bacterial entry is due to:",
+   "o": [
+    "Autonomic neuropathy",
+    "Motor neuropathy",
+    "Peripheral arterial disease",
+    "Hyperlipidemia"
+   ],
+   "a": 0,
+   "x": {
+    "r": "الـ Autonomic neuropathy بتقلل العرق فالجلد ينشف ويتشقق والبكتيريا تدخل بسهولة.",
+    "w": [
+     "",
+     "الـ Motor بتعمل deformities، مش جلد ناشف.",
+     "الـ PAD بتعمل tissue hypoxia، مش جلد ناشف من قلة العرق.",
+     "زيادة الدهون بتعمل atheroma، مش جلد ناشف."
+    ],
+    "p": "Peripheral Neuropathy"
+   }
+  },
+  {
+   "q": "In diabetes, atherosclerosis particularly affects the:",
+   "o": [
+    "Aorta only",
+    "Coronary arteries only",
+    "Distal arteries below the knee",
+    "Carotid arteries only"
+   ],
+   "a": 2,
+   "x": {
+    "r": "السكر بيسرّع الـ atherosclerosis خصوصاً في الشرايين البعيدة تحت الركبة.",
+    "w": [
+     "الملف ما ذكرش الـ aorta، التركيز على الشرايين البعيدة تحت الركبة.",
+     "الشرايين التاجية مش هي المقصودة هنا، المقصود تحت الركبة.",
+     "",
+     "الـ Carotid مش مذكورة هنا، الإصابة في الشرايين تحت الركبة."
+    ],
+    "p": "Peripheral Arterial Disease (Ischemia)"
+   }
+  },
+  {
+   "q": "Which combination has the poorest prognosis?",
+   "o": [
+    "Neuropathy alone",
+    "Neuropathy plus ischemia",
+    "Infection alone",
+    "Callus alone"
+   ],
+   "a": 1,
+   "x": {
+    "r": "الـ neuropathy مع الـ ischemia اسمها neuroischemic foot وده أسوأ prognosis.",
+    "w": [
+     "الـ Neuropathy لوحدها أخف من لما ييجي معاها ischemia.",
+     "",
+     "الـ Infection لوحدها مش الأسوأ، الأسوأ neuropathy مع ischemia.",
+     "الـ Callus لوحده بداية الـ pressure ulcer، مش أسوأ prognosis."
+    ],
+    "p": "Peripheral Arterial Disease (Ischemia)"
+   }
+  },
+  {
+   "q": "Hyperglycemia increases infection risk by impairing all of the following EXCEPT:",
+   "o": [
+    "Neutrophil function",
+    "Chemotaxis",
+    "Phagocytosis",
+    "Platelet count"
+   ],
+   "a": 3,
+   "x": {
+    "r": "السكر العالي بيضعّف الـ neutrophils والـ chemotaxis والـ phagocytosis، والصفايح مش مذكورة.",
+    "w": [
+     "ضعف شغل الـ neutrophils فعلاً من تأثير السكر العالي.",
+     "الـ Chemotaxis فعلاً بيقل مع السكر العالي.",
+     "الـ Phagocytosis فعلاً بيقل مع السكر العالي.",
+     ""
+    ],
+    "p": "Infection"
+   }
+  },
+  {
+   "q": "Chronic or ischemic diabetic ulcers are typically infected by:",
+   "o": [
+    "Polymicrobial flora",
+    "Viruses only",
+    "Fungi only",
+    "No organisms"
+   ],
+   "a": 0,
+   "x": {
+    "r": "القرح المزمنة أو الـ ischemic بيبقى فيها polymicrobial flora.",
+    "w": [
+     "",
+     "الفيروسات مش مذكورة كسبب في الملف، الميكروبات بكتيريا متعددة.",
+     "الفطريات مش مذكورة كسبب في الملف.",
+     "القرح دي ملوثة أصلاً، مش خالية من الميكروبات."
+    ],
+    "p": "Infection"
+   }
+  },
+  {
+   "q": "Which is a marker of microvascular disease among the contributing factors?",
+   "o": [
+    "Ill-fitting footwear",
+    "Retinopathy",
+    "Previous amputation",
+    "Delayed presentation"
+   ],
+   "a": 1,
+   "x": {
+    "r": "الـ Retinopathy والـ CKD علامات على الـ microvascular disease.",
+    "w": [
+     "الجزمة الغلط عامل ميكانيكي مع الـ deformities، مش علامة microvascular.",
+     "",
+     "الـ amputation القديمة عامل خطورة، بس مش علامة microvascular.",
+     "التأخير في الكشف عامل خطورة، بس مش علامة microvascular."
+    ],
+    "p": "Additional Contributing Factors"
+   }
+  },
+  {
+   "q": "Which classification is described as the simplest and most used?",
+   "o": [
+    "IWGDF (International Working Group on the Diabetic Foot) classification",
+    "Wagner–Meggitt",
+    "Fontaine",
+    "Rutherford"
+   ],
+   "a": 1,
+   "x": {
+    "r": "الـ Wagner–Meggitt هو التقسيم الأبسط والأكتر استخداماً.",
+    "w": [
+     "الـ IWGDF في الملف تبع تعريف الـ DFU، مش التقسيم الأبسط.",
+     "",
+     "الـ Fontaine مش مذكور في الملف.",
+     "الـ Rutherford مش مذكور في الملف."
+    ],
+    "p": "Wagner–Meggitt Classification"
+   }
+  },
+  {
+   "q": "Wagner grade 0 means:",
+   "o": [
+    "Superficial ulcer",
+    "Intact skin, high-risk foot",
+    "Localized gangrene",
+    "Osteomyelitis"
+   ],
+   "a": 1,
+   "x": {
+    "r": "Grade 0 يعني الجلد سليم بس القدم high-risk فيها deformity أو callus.",
+    "w": [
+     "القرحة السطحية دي Grade 1.",
+     "",
+     "الـ gangrene المحدودة دي Grade 4.",
+     "الـ Osteomyelitis دي Grade 3."
+    ],
+    "p": "Wagner–Meggitt Classification"
+   }
+  },
+  {
+   "q": "A superficial ulcer involving skin only is Wagner grade:",
+   "o": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "a": 1,
+   "x": {
+    "r": "Grade 1 قرحة سطحية في الجلد بس.",
+    "w": [
+     "Grade 0 الجلد سليم من غير قرحة.",
+     "",
+     "Grade 2 قرحة عميقة بتوصل للـ tendon أو العضم أو الـ joint capsule.",
+     "Grade 3 قرحة عميقة مع abscess أو osteomyelitis."
+    ],
+    "p": "Wagner–Meggitt Classification"
+   }
+  },
+  {
+   "q": "A deep ulcer penetrating to tendon, bone or joint capsule is Wagner grade:",
+   "o": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "a": 1,
+   "x": {
+    "r": "Grade 2 قرحة عميقة بتوصل للـ tendon أو العضم أو الـ joint capsule.",
+    "w": [
+     "Grade 1 قرحة سطحية في الجلد بس.",
+     "",
+     "Grade 3 فيه abscess أو osteomyelitis أو joint sepsis.",
+     "Grade 4 فيه gangrene محدودة في مقدمة القدم أو الكعب."
+    ],
+    "p": "Wagner–Meggitt Classification"
+   }
+  },
+  {
+   "q": "Osteomyelitis with a deep ulcer is classified as Wagner grade:",
+   "o": [
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "a": 1,
+   "x": {
+    "r": "Grade 3 قرحة عميقة مع abscess أو osteomyelitis أو joint sepsis.",
+    "w": [
+     "Grade 2 عميقة للعضم من غير osteomyelitis.",
+     "",
+     "Grade 4 فيه gangrene محدودة.",
+     "Grade 5 فيه gangrene في القدم كلها."
+    ],
+    "p": "Wagner–Meggitt Classification"
+   }
+  },
+  {
+   "q": "Localized gangrene of the forefoot or heel is Wagner grade:",
+   "o": [
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "a": 2,
+   "x": {
+    "r": "Grade 4 يعني gangrene محدودة في مقدمة القدم أو الكعب.",
+    "w": [
+     "Grade 2 قرحة عميقة من غير gangrene.",
+     "Grade 3 فيه abscess أو osteomyelitis.",
+     "",
+     "Grade 5 الـ gangrene في القدم كلها، مش محدودة."
+    ],
+    "p": "Wagner–Meggitt Classification"
+   }
+  },
+  {
+   "q": "Extensive gangrene of the entire foot is Wagner grade:",
+   "o": [
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "a": 3,
+   "x": {
+    "r": "Grade 5 يعني gangrene في القدم كلها، وده آخر درجة.",
+    "w": [
+     "Grade 2 قرحة عميقة من غير gangrene.",
+     "Grade 3 فيه abscess أو osteomyelitis.",
+     "Grade 4 gangrene محدودة في مقدمة القدم أو الكعب بس.",
+     ""
+    ],
+    "p": "Wagner–Meggitt Classification"
+   }
+  },
+  {
+   "q": "The target HbA1c (glycated haemoglobin) in diabetic foot management, if possible, is:",
+   "o": [
+    "< 9%",
+    "< 8%",
+    "< 7%",
+    "< 5%"
+   ],
+   "a": 2,
+   "x": {
+    "r": "الـ target إن الـ HbA1c يبقى أقل من 7% لو أمكن.",
+    "w": [
+     "أقل من 9% مش الـ target، الرقم أقل من 7%.",
+     "أقل من 8% مش الرقم، الملف قال أقل من 7%.",
+     "",
+     "أقل من 5% مش الرقم، الملف قال أقل من 7%."
+    ],
+    "p": "Treatment · General Measures"
+   }
+  },
+  {
+   "q": "All are methods of pressure off-loading EXCEPT:",
+   "o": [
+    "Total contact cast",
+    "Removable boot",
+    "Specialized footwear",
+    "Moist dressing"
+   ],
+   "a": 3,
+   "x": {
+    "r": "الـ Moist dressing من الـ wound care، مش من طرق الـ off-loading.",
+    "w": [
+     "الـ Total contact cast فعلاً من طرق الـ off-loading.",
+     "الـ Removable boot فعلاً من طرق الـ off-loading.",
+     "الجزمة المتفصلة (Specialized footwear) فعلاً من طرق الـ off-loading.",
+     ""
+    ],
+    "p": "Treatment · General Measures"
+   }
+  },
+  {
+   "q": "For a mild diabetic foot infection, empiric antibiotics should cover:",
+   "o": [
+    "Gram-positive cocci",
+    "Anaerobes only",
+    "Fungi",
+    "MRSA (methicillin-resistant Staphylococcus aureus) in all cases"
+   ],
+   "a": 0,
+   "x": {
+    "r": "الـ infection الـ mild بنغطي فيها الـ Gram-positive cocci.",
+    "w": [
+     "",
+     "الـ Anaerobes لوحدها مش مذكورة، الـ mild تغطية Gram-positive cocci.",
+     "الفطريات مش مذكورة في التغطية.",
+     "تغطية الـ MRSA بس لو فيه risk factors، مش في كل الحالات."
+    ],
+    "p": "Treatment · Infection Control"
+   }
+  },
+  {
+   "q": "Which antibiotic is listed for mild infection?",
+   "o": [
+    "Vancomycin",
+    "Cephalexin",
+    "Carbapenem",
+    "Linezolid"
+   ],
+   "a": 1,
+   "x": {
+    "r": "الـ Cephalexin من أمثلة علاج الـ mild infection مع الـ amoxicillin-clavulanate.",
+    "w": [
+     "الـ Vancomycin لتغطية الـ MRSA.",
+     "",
+     "الـ Carbapenem للـ moderate to severe.",
+     "الـ Linezolid لتغطية الـ MRSA."
+    ],
+    "p": "Treatment · Infection Control"
+   }
+  },
+  {
+   "q": "Moderate to severe infection is treated with broad- spectrum agents such as:",
+   "o": [
+    "Cephalexin",
+    "Amoxicillin-clavulanate",
+    "Piperacillin-tazobactam",
+    "Linezolid only"
+   ],
+   "a": 2,
+   "x": {
+    "r": "الـ moderate to severe بتاخد broad-spectrum زي piperacillin-tazobactam أو carbapenems.",
+    "w": [
+     "الـ Cephalexin للـ mild infection.",
+     "الـ Amoxicillin-clavulanate للـ mild infection.",
+     "",
+     "الـ Linezolid لتغطية الـ MRSA، مش الـ broad-spectrum المعتاد."
+    ],
+    "p": "Treatment · Infection Control"
+   }
+  },
+  {
+   "q": "MRSA (methicillin-resistant Staphylococcus aureus) coverage, when risk factors are present, uses:",
+   "o": [
+    "Vancomycin or linezolid",
+    "Cephalexin",
+    "Amoxicillin",
+    "Metronidazole"
+   ],
+   "a": 0,
+   "x": {
+    "r": "تغطية الـ MRSA بالـ vancomycin أو الـ linezolid.",
+    "w": [
+     "",
+     "الـ Cephalexin للـ mild infection، مش MRSA.",
+     "الـ Amoxicillin لوحده مش مذكور، والـ amoxicillin-clavulanate للـ mild.",
+     "الـ Metronidazole مش مذكور في الملف."
+    ],
+    "p": "Treatment · Infection Control"
+   }
+  },
+  {
+   "q": "Revascularization is indicated in:",
+   "o": [
+    "Grade 0 foot",
+    "Ischemic ulcers or gangrene",
+    "Every superficial ulcer",
+    "Dry skin"
+   ],
+   "a": 1,
+   "x": {
+    "r": "الـ Revascularization بتتعمل في الـ ischemic ulcers أو الـ gangrene.",
+    "w": [
+     "Grade 0 الجلد سليم، محتاج حماية القدم بس.",
+     "",
+     "مش كل قرحة سطحية، الـ revascularization للقرح الـ ischemic.",
+     "الجلد الناشف من الـ autonomic neuropathy، مش سبب للـ revascularization."
+    ],
+    "p": "Revascularization & Surgical Intervention"
+   }
+  },
+  {
+   "q": "Which is NOT a revascularization method listed in the lecture?",
+   "o": [
+    "Percutaneous transluminal angioplasty",
+    "Stenting",
+    "Bypass surgery",
+    "Skin grafting"
+   ],
+   "a": 3,
+   "x": {
+    "r": "الـ Skin grafting مش من طرق الـ revascularization؛ الطرق PTA وstenting وbypass.",
+    "w": [
+     "الـ PTA فعلاً من طرق الـ revascularization.",
+     "الـ Stenting فعلاً من طرق الـ revascularization.",
+     "الـ Bypass surgery فعلاً من طرق الـ revascularization.",
+     ""
+    ],
+    "p": "Revascularization & Surgical Intervention"
+   }
+  },
+  {
+   "q": "Amputation is indicated in all EXCEPT:",
+   "o": [
+    "Irreversible gangrene",
+    "Life-threatening infection",
+    "Non-salvageable limb",
+    "Wagner grade 1 ulcer"
+   ],
+   "a": 3,
+   "x": {
+    "r": "قرحة Grade 1 سطحية علاجها wound care وoff-loading، مش amputation.",
+    "w": [
+     "الـ gangrene اللي مش هترجع فعلاً من دواعي الـ amputation.",
+     "الـ infection الخطيرة على الحياة فعلاً من دواعي الـ amputation.",
+     "الرجل اللي مش هتتنقذ فعلاً من دواعي الـ amputation.",
+     ""
+    ],
+    "p": "Revascularization & Surgical Intervention"
+   }
+  },
+  {
+   "q": "Annual foot risk assessment is recommended for:",
+   "o": [
+    "Only type 1 patients",
+    "All diabetic patients",
+    "Only amputees",
+    "Only smokers"
+   ],
+   "a": 1,
+   "x": {
+    "r": "الـ Annual risk assessment لكل مرضى السكر.",
+    "w": [
+     "مش type 1 بس، الكشف السنوي لكل مرضى السكر.",
+     "",
+     "مش اللي اتبترلهم بس، الكشف لكل مرضى السكر.",
+     "مش المدخنين بس، الكشف لكل مرضى السكر."
+    ],
+    "p": "Prevention"
+   }
+  },
+  {
+   "q": "Which statement about the mechanisms of diabetic foot is correct?",
+   "o": [
+    "Only one mechanism acts at a time",
+    "They often coexist and potentiate one another",
+    "Infection never coexists with ischemia",
+    "Neuropathy protects the foot"
+   ],
+   "a": 1,
+   "x": {
+    "r": "الميكانيزمات غالباً بتيجي مع بعض وكل واحدة بتقوّي التانية.",
+    "w": [
+     "مش واحدة بس، الميكانيزمات غالباً بتيجي مع بعض.",
+     "",
+     "الـ Infection بتيجي مع الـ ischemia، والـ ischemia بتزوّد قابلية العدوى.",
+     "الـ Neuropathy مش بتحمي، بالعكس بتخلي العيان مش حاسس بالإصابة."
+    ],
+    "p": "Pathophysiology · Overview"
+   }
+  },
+  {
+   "q": "Debridement means removal of:",
+   "o": [
+    "Healthy skin",
+    "Necrotic tissue and callus",
+    "The whole foot",
+    "The toenails"
+   ],
+   "a": 1,
+   "x": {
+    "r": "الـ Debridement يعني شيل الـ necrotic tissue والـ callus.",
+    "w": [
+     "الجلد السليم مش بيتشال، اللي بيتشال الجزء الميت.",
+     "",
+     "شيل القدم كلها ده الـ amputation، مش الـ debridement.",
+     "قص الضوافر من نصايح الوقاية، مش الـ debridement."
+    ],
+    "p": "Revascularization & Surgical Intervention"
+   }
+  }
+ ],
+ "written": [
+  {
+   "q": "Define the diabetic foot.",
+   "a": [
+    "a complex clinical syndrome",
+    "encompasses infection, ulceration or destruction of tissues of the foot",
+    "associated with neuropathy and/or PAD (peripheral arterial disease)",
+    "in people with diabetes mellitus",
+    "leads to prolonged hospitalization, amputation and ↑ mortality"
+   ]
+  },
+  {
+   "q": "Give the WHO (World Health Organization)/IWGDF (International Working Group on the Diabetic Foot) definition of diabetic foot ulcer.",
+   "a": [
+    "a full-thickness wound",
+    "below the ankle in a diabetic patient",
+    "irrespective of duration",
+    "associated with neuropathy and/or ischemia"
+   ]
+  },
+  {
+   "q": "List the major pathogenic mechanisms of diabetic foot.",
+   "a": [
+    "peripheral neuropathy",
+    "peripheral arterial disease (ischemia)",
+    "infection",
+    "they often coexist and potentiate one another"
+   ]
+  },
+  {
+   "q": "Explain the role of the three types of neuropathy in diabetic foot.",
+   "a": [
+    "Sensory → loss of protective sensation → unaware of trauma, heat, pressure",
+    "Motor → imbalance of intrinsic foot muscles → hammer toes, claw toes, prominent metatarsal heads → abnormal pressure points",
+    "Autonomic → ↓ sweating → dry, cracked skin → bacterial entry"
+   ]
+  },
+  {
+   "q": "Explain how PAD (peripheral arterial disease) contributes to diabetic foot.",
+   "a": [
+    "diabetes accelerates atherosclerosis in distal arteries (below the knee)",
+    "→ tissue hypoxia",
+    "impaired oxygen delivery → poor wound healing",
+    "↑ susceptibility to infection",
+    "neuropathy + ischemia (neuroischemic foot) → poorest prognosis"
+   ]
+  },
+  {
+   "q": "Why does infection spread rapidly in the diabetic foot?",
+   "a": [
+    "hyperglycemia impairs neutrophil function",
+    "impairs chemotaxis and phagocytosis → reduced host defence",
+    "starts after a small skin break or ulcer",
+    "progresses rapidly due to impaired immunity and tissue ischemia"
+   ]
+  },
+  {
+   "q": "List the common pathogens of diabetic foot infection.",
+   "a": [
+    "Staphylococcus aureus",
+    "Streptococcus spp.",
+    "Enterobacteriaceae",
+    "Pseudomonas",
+    "polymicrobial flora in chronic or ischemic ulcers"
+   ]
+  },
+  {
+   "q": "List the additional contributing factors of diabetic foot.",
+   "a": [
+    "poor glycemic control",
+    "foot deformities and ill-fitting footwear",
+    "previous ulceration or amputation",
+    "CKD (chronic kidney disease) and retinopathy (markers of microvascular disease)",
+    "delayed presentation and inadequate care"
+   ]
+  },
+  {
+   "q": "Describe the Wagner–Meggitt classification.",
+   "a": [
+    "Grade 0 → intact skin, high-risk foot (deformity, callus)",
+    "Grade 1 → superficial ulcer, skin only",
+    "Grade 2 → deep ulcer to tendon, bone or joint capsule",
+    "Grade 3 → abscess, osteomyelitis or joint sepsis",
+    "Grade 4 → localized gangrene of forefoot or heel",
+    "Grade 5 → extensive gangrene of entire foot"
+   ]
+  },
+  {
+   "q": "What are the aims of diabetic foot management?",
+   "a": [
+    "control infection",
+    "promote wound healing",
+    "correct ischemia",
+    "prevent recurrence",
+    "management is multidisciplinary"
+   ]
+  },
+  {
+   "q": "List the general measures in the treatment of diabetic foot.",
+   "a": [
+    "glycemic control: HbA1c (glycated haemoglobin) < 7% if possible",
+    "pressure off-loading",
+    "wound care: debridement, moist dressings, exudate control, clean wound",
+    "smoking cessation and lipid control"
+   ]
+  },
+  {
+   "q": "List the methods of pressure off-loading.",
+   "a": [
+    "total contact cast",
+    "removable boot",
+    "specialized footwear"
+   ]
+  },
+  {
+   "q": "Outline empiric antibiotic therapy according to severity.",
+   "a": [
+    "Mild → cover Gram-positive cocci: amoxicillin- clavulanate, cephalexin",
+    "Moderate to severe → broad-spectrum: piperacillin- tazobactam, carbapenems or combination",
+    "MRSA (methicillin-resistant Staphylococcus aureus) risk factors → vancomycin, linezolid"
+   ]
+  },
+  {
+   "q": "Mention the surgical part of infection control.",
+   "a": [
+    "surgical debridement of necrotic tissue",
+    "abscess drainage",
+    "treatment of osteomyelitis",
+    "then culture-based antibiotic adjustment"
+   ]
+  },
+  {
+   "q": "What are the indications and methods of revascularization?",
+   "a": [
+    "Indications → ischemic ulcers or gangrene",
+    "Methods → PTA (percutaneous transluminal angioplasty), stenting or bypass surgery",
+    "Benefit → limb salvage and wound healing"
+   ]
+  },
+  {
+   "q": "Give the indications of amputation in diabetic foot.",
+   "a": [
+    "irreversible gangrene",
+    "life-threatening infection",
+    "non-salvageable limb"
+   ]
+  },
+  {
+   "q": "List the preventive measures of diabetic foot.",
+   "a": [
+    "regular foot inspection and podiatric care",
+    "education on footwear and daily hygiene",
+    "annual foot risk assessment for all diabetic patients",
+    "early treatment of minor lesions"
+   ]
+  },
+  {
+   "q": "Compare debridement and amputation.",
+   "a": [
+    "Debridement → removal of necrotic tissue and callus",
+    "Amputation → irreversible gangrene, life-threatening infection, non-salvageable limb"
+   ]
+  },
+  {
+   "q": "Why is the neuroischemic foot important?",
+   "a": [
+    "coexistence of neuropathy and ischemia",
+    "has the poorest prognosis"
+   ]
+  },
+  {
+   "q": "Why is diabetic foot considered serious?",
+   "a": [
+    "one of the most serious and disabling complications of diabetes",
+    "prolonged hospitalization",
+    "lower extremity amputation",
+    "increased mortality"
+   ]
+  }
+ ]
+}

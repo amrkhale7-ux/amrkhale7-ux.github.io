@@ -1,1 +1,780 @@
-{"mcq": [{"q": "Hashimoto thyroiditis is also called:", "o": ["Chronic lymphocytic thyroiditis", "Subacute granulomatous thyroiditis", "Fibrous thyroiditis", "Toxic goiter"], "a": 0}, {"q": "Antibodies in Hashimoto thyroiditis are directed against:", "o": ["TSH (thyroid-stimulating hormone) receptor", "Thyroglobulin and thyroid peroxidase", "Calcitonin", "Insulin"], "a": 1}, {"q": "Hurthle cells are characterized by:", "o": ["Clear nuclei with grooves", "Abundant eosinophilic cytoplasm", "Amyloid", "Psammoma bodies"], "a": 1}, {"q": "The feared complication of Hashimoto thyroiditis is:", "o": ["Medullary carcinoma", "Neuroblastoma", "Lymphoma", "Pheochromocytoma"], "a": 2}, {"q": "De Quervain thyroiditis is caused by:", "o": ["Autoimmunity against TSH (thyroid-stimulating hormone) receptor", "Iodine deficiency", "Radiation", "A viral or post-viral process"], "a": 3}, {"q": "Which thyroiditis is painful?", "o": ["Hashimoto", "Riedel", "De Quervain", "Graves"], "a": 2}, {"q": "Riedel thyroiditis may be mistaken for:", "o": ["Colloid goiter", "Graves disease", "Cretinism", "Carcinoma"], "a": 3}, {"q": "In Graves disease, autoantibodies are directed against the:", "o": ["Thyroglobulin", "C cells", "TSH (thyroid-stimulating hormone) receptor", "Parathyroid"], "a": 2}, {"q": "TGI (thyroid growth immunoglobulin) in Graves disease causes:", "o": ["Follicular epithelial proliferation", "T3 (triiodothyronine) and T4 (thyroxine) release", "Follicle destruction", "Fibrosis"], "a": 0}, {"q": "The colloid in Graves disease is:", "o": ["Abundant", "Calcified", "Replaced by granulomas", "Low (high secretion)"], "a": 3}, {"q": "Pretibial myxedema is a feature of:", "o": ["Hashimoto", "Graves disease", "Cretinism", "Riedel"], "a": 1}, {"q": "All are causes of thyrotoxicosis EXCEPT:", "o": ["Graves hyperplasia", "Functioning adenoma", "Toxic nodular goiter", "Cretinism"], "a": 3}, {"q": "Which is a cardiac effect of thyrotoxicosis?", "o": ["Bradycardia", "Atrial fibrillation", "Cardiomegaly from myxedema", "Hypotension only"], "a": 1}, {"q": "Secondary hypothyroidism is due to:", "o": ["Hashimoto", "Iodine excess", "Low TSH (thyroid-stimulating hormone)", "Radiation"], "a": 2}, {"q": "Hypothyroidism in infants is called:", "o": ["Cretinism", "Myxedema", "Addison disease", "Conn syndrome"], "a": 0}, {"q": "Goiter is defined as thyroid enlargement that is:", "o": ["Neither neoplastic nor inflammatory", "Inflammatory", "Neoplastic", "Always toxic"], "a": 0}, {"q": "Endemic goiter occurs in areas of:", "o": ["High iodine", "High altitude only", "Low iodine", "Radiation"], "a": 2}, {"q": "Multinodular goiter results from:", "o": ["A single viral attack", "Recurrent hyperplasia and involution", "Autoantibodies to TSH (thyroid-stimulating hormone) receptor", "C-cell hyperplasia"], "a": 1}, {"q": "Psammoma bodies are characteristic of:", "o": ["Follicular carcinoma", "Medullary carcinoma", "Anaplastic carcinoma", "Papillary carcinoma"], "a": 3}, {"q": "Papillary carcinoma spreads mainly to:", "o": ["Bone by blood", "Brain", "Lymph nodes", "Liver"], "a": 2}, {"q": "Follicular carcinoma differs from follicular adenoma by:", "o": ["Colloid amount", "Capsular and vascular invasion", "Size only", "Psammoma bodies"], "a": 1}, {"q": "Medullary carcinoma arises from:", "o": ["Follicular cells", "Hurthle cells", "Lymphocytes", "C cells"], "a": 3}, {"q": "Amyloid deposits and elevated calcitonin are seen in:", "o": ["Papillary carcinoma", "Hashimoto", "Medullary carcinoma", "Goiter"], "a": 2}, {"q": "Secondary hyperparathyroidism is MOST associated with:", "o": ["Renal failure", "Adenoma", "Carcinoma", "Radiation"], "a": 0}, {"q": "Osteitis fibrosa cystica is a skeletal change of:", "o": ["Hyperparathyroidism", "Hypothyroidism", "Pheochromocytoma", "Type 1 diabetes"], "a": 0}, {"q": "Conn syndrome is due to high:", "o": ["Cortisol from ACTH (adrenocorticotropic hormone)", "Aldosterone", "Catecholamines", "Calcitonin"], "a": 1}, {"q": "Waterhouse-Friderichsen syndrome is an:", "o": ["Chronic adrenal insufficiency", "Acute adrenal insufficiency due to severe hemorrhage", "Adrenal adenoma", "Pituitary adenoma"], "a": 1}, {"q": "About 10% malignant and secretes catecholamines:", "o": ["Neuroblastoma", "Medullary carcinoma", "Microadenoma", "Pheochromocytoma"], "a": 3}, {"q": "A pituitary adenoma under 1 cm is called:", "o": ["Microadenoma", "Macroadenoma", "Craniopharyngioma", "Paraganglioma"], "a": 0}, {"q": "Amyloid deposition in the islets is a feature of:", "o": ["Type 2 diabetes", "Type 1 diabetes", "Hashimoto", "Addison disease"], "a": 0}], "written": [{"q": "Describe the pathogenesis and morphology of Hashimoto thyroiditis.", "a": ["Autoimmune; antibodies to thyroglobulin and thyroid peroxidase", "Painless diffuse enlargement; lymphoid follicles", "Follicular destruction; Hurthle cells (eosinophilic cytoplasm)"]}, {"q": "Give the clinical course and complications of Hashimoto thyroiditis.", "a": ["Transient thyrotoxicosis", "Then hypothyroidism", "Complications → lymphoma", "→ papillary thyroid carcinoma"]}, {"q": "Describe De Quervain thyroiditis.", "a": ["Viral or post-viral; T-cell mediated damage", "Neutrophils → granulomas (giant cells) → fibrosis", "Painful thyroid enlargement"]}, {"q": "Describe Riedel thyroiditis.", "a": ["Extensive fibrosis extending beyond the capsule", "Involves thyroid and contiguous structures", "Hard, fixed thyroid mass", "Resembles carcinoma"]}, {"q": "Explain the pathogenesis of Graves disease.", "a": ["Autoantibodies against the TSH receptor", "TSI → binds TSH receptor → T3 and T4 release", "TGI → binds TSH receptor → follicular epithelial proliferation"]}, {"q": "Describe the morphology and clinical picture of Graves disease.", "a": ["Symmetric, vascular; hyperplasia, low colloid, lymphocytes", "Thyrotoxicosis; ophthalmopathy → exophthalmos", "Pretibial myxedema"]}, {"q": "List the causes and cardiac and nervous effects of thyrotoxicosis.", "a": ["Causes → Graves, functioning adenoma, toxic nodular goiter", "Tachycardia, arrhythmias (AF), heart failure", "Tremor, anxiety, insomnia"]}, {"q": "List the other effects of thyrotoxicosis.", "a": ["Exophthalmos; muscle weakness; heat intolerance", "Diarrhea; osteoporosis and fracture", "Sympathetic hyperstimulation"]}, {"q": "Compare cretinism and myxedema.", "a": ["Cretinism → infants: impaired musculoskeletal and CNS development", "Cretinism → mental retardation, short stature, protruded tongue, umbilical hernia", "Myxedema → adults: mucopolysaccharide-rich ground substance", "Myxedema → fatigue, cold intolerance, constipation, cardiomegaly"]}, {"q": "Define goiter and give its types.", "a": ["Thyroid enlargement neither neoplastic nor inflammatory", "Endemic → low iodine areas · sporadic → ↑ demand in young females", "Diffuse simple → hyperplasia, high TSH, euthyroid", "Colloid → after iodine correction", "Multinodular → recurrent hyperplasia and involution, fibrosis"]}, {"q": "Describe the features of papillary carcinoma.", "a": ["Age 25–50 ; prior radiation is a risk factor", "Solitary or multifocal", "Papillae with psammoma bodies", "Nuclei → overlapping, pseudo-inclusions, clear, grooved", "Spread → mainly lymph nodes"]}, {"q": "Compare follicular adenoma and follicular carcinoma.", "a": ["Adenoma → benign, solitary, intact capsule", "Adenoma → may function → thyrotoxicosis", "Carcinoma → capsular and vascular invasion", "Carcinoma → blood spread to bone and lung"]}, {"q": "Describe anaplastic and medullary carcinomas.", "a": ["Anaplastic → undifferentiated, old age, spindle and giant cells", "Medullary → arises from C cells", "Medullary → amyloid deposits", "Medullary → elevated calcitonin"]}, {"q": "Give the causes and effects of hyperparathyroidism.", "a": ["Primary → adenoma, hyperplasia, carcinoma", "Secondary → renal failure", "PTH mobilizes bone calcium → osteitis fibrosa cystica", "Hypercalcemia → urinary stones, nephrocalcinosis, metastatic calcification"]}, {"q": "List the causes of hypoparathyroidism.", "a": ["Surgical removal", "Autoimmune", "Genetic"]}, {"q": "Describe the disorders of the adrenal cortex.", "a": ["Hyperfunction → hyperplasia, adenoma or carcinoma", "Conn syndrome → high aldosterone; Cushing → high ACTH", "Acute insufficiency → Waterhouse-Friderichsen, sudden steroid withdrawal", "Chronic insufficiency → Addison disease"]}, {"q": "Compare neuroblastoma and pheochromocytoma.", "a": ["Neuroblastoma → malignant, embryonal; round blue cells; rosettes", "Pheochromocytoma → about 10% malignant", "Pheochromocytoma → catecholamines → hypertension; urine VMA", "Outside adrenal → paraganglioma (carotid body)"]}, {"q": "Describe pituitary adenoma.", "a": ["Mass in the sella turcica", "Functioning → GH, ACTH, TSH or prolactin", "Non-functioning → destroys pituitary → hypopituitarism", "Under 1 cm → microadenoma; monomorphic cells"]}, {"q": "Compare type 1 and type 2 diabetes mellitus.", "a": ["Type 1 → autoimmune islet destruction", "Type 1 → genetic or environmental trigger (virus); childhood", "Type 2 → environmental, genetic and metabolic factors", "Type 2 → insulin resistance; amyloid in islets"]}, {"q": "List the complications of diabetes mellitus.", "a": ["Microangiopathy → neuropathy, nephropathy, retinopathy", "Atherosclerosis → angina, MI, cerebral ischemia, diabetic foot", "Pyelonephritis; nephrotic syndrome; renal failure"]}]}
+{
+ "mcq": [
+  {
+   "q": "Hashimoto thyroiditis is also called:",
+   "o": [
+    "Chronic lymphocytic thyroiditis",
+    "Subacute granulomatous thyroiditis",
+    "Fibrous thyroiditis",
+    "Toxic goiter"
+   ],
+   "a": 0,
+   "x": {
+    "r": "هاشيموتو اسمه التاني chronic lymphocytic thyroiditis عشان فيه lymphocytes كتير.",
+    "w": [
+     "",
+     "الـ subacute granulomatous ده الـ De Quervain.",
+     "الـ fibrosis اللي بتطلع بره الـ capsule ده الـ Riedel.",
+     "الـ toxic goiter ده الـ Graves."
+    ],
+    "p": "Hashimoto Thyroiditis"
+   }
+  },
+  {
+   "q": "Antibodies in Hashimoto thyroiditis are directed against:",
+   "o": [
+    "TSH (thyroid-stimulating hormone) receptor",
+    "Thyroglobulin and thyroid peroxidase",
+    "Calcitonin",
+    "Insulin"
+   ],
+   "a": 1,
+   "x": {
+    "r": "الـ antibodies في هاشيموتو ضد الـ thyroglobulin والـ thyroid peroxidase.",
+    "w": [
+     "الـ antibodies ضد الـ TSH receptor ده الـ Graves.",
+     "",
+     "الـ calcitonin بيطلع من الـ C cells في الـ medullary carcinoma.",
+     "الإنسولين مش مذكور في هاشيموتو."
+    ],
+    "p": "Hashimoto Thyroiditis"
+   }
+  },
+  {
+   "q": "Hurthle cells are characterized by:",
+   "o": [
+    "Clear nuclei with grooves",
+    "Abundant eosinophilic cytoplasm",
+    "Amyloid",
+    "Psammoma bodies"
+   ],
+   "a": 1,
+   "x": {
+    "r": "الـ Hurthle cells خلايا كبيرة سيتوبلازمها eosinophilic كتير.",
+    "w": [
+     "الـ clear nuclei والـ grooves دي علامات الـ papillary carcinoma.",
+     "",
+     "الـ amyloid في الـ medullary carcinoma والـ type 2 DM.",
+     "الـ psammoma bodies في الـ papillary carcinoma."
+    ],
+    "p": "Hashimoto Thyroiditis"
+   }
+  },
+  {
+   "q": "The feared complication of Hashimoto thyroiditis is:",
+   "o": [
+    "Medullary carcinoma",
+    "Neuroblastoma",
+    "Lymphoma",
+    "Pheochromocytoma"
+   ],
+   "a": 2,
+   "x": {
+    "r": "المضاعفة اللي بنخاف منها في هاشيموتو هي الـ lymphoma.",
+    "w": [
+     "الـ medullary carcinoma من الـ C cells ومش مذكور كمضاعفة لهاشيموتو.",
+     "الـ neuroblastoma ورم في الـ adrenal medulla.",
+     "",
+     "الـ pheochromocytoma ورم في الـ adrenal medulla."
+    ],
+    "p": "Hashimoto Thyroiditis"
+   }
+  },
+  {
+   "q": "De Quervain thyroiditis is caused by:",
+   "o": [
+    "Autoimmunity against TSH (thyroid-stimulating hormone) receptor",
+    "Iodine deficiency",
+    "Radiation",
+    "A viral or post-viral process"
+   ],
+   "a": 3,
+   "x": {
+    "r": "الـ De Quervain سببه viral أو post-viral مع T-cell mediated damage.",
+    "w": [
+     "الـ antibodies ضد الـ TSH receptor ده الـ Graves.",
+     "نقص اليود سبب الـ endemic goiter.",
+     "الإشعاع risk factor للـ papillary carcinoma.",
+     ""
+    ],
+    "p": "De Quervain & Riedel Thyroiditis"
+   }
+  },
+  {
+   "q": "Which thyroiditis is painful?",
+   "o": [
+    "Hashimoto",
+    "Riedel",
+    "De Quervain",
+    "Graves"
+   ],
+   "a": 2,
+   "x": {
+    "r": "الـ De Quervain بيعمل painful thyroid enlargement.",
+    "w": [
+     "هاشيموتو painless.",
+     "الـ Riedel painless بس hard و fixed.",
+     "",
+     "الـ Graves مش مذكور إنه بيوجع."
+    ],
+    "p": "De Quervain & Riedel Thyroiditis"
+   }
+  },
+  {
+   "q": "Riedel thyroiditis may be mistaken for:",
+   "o": [
+    "Colloid goiter",
+    "Graves disease",
+    "Cretinism",
+    "Carcinoma"
+   ],
+   "a": 3,
+   "x": {
+    "r": "الـ Riedel بيعمل كتلة hard و fixed فبيشبه الـ carcinoma.",
+    "w": [
+     "الـ colloid goiter diffuse و symmetric مش hard fixed.",
+     "الـ Graves تضخم symmetric أحمر fleshy.",
+     "الـ cretinism ده hypothyroidism في الأطفال.",
+     ""
+    ],
+    "p": "De Quervain & Riedel Thyroiditis"
+   }
+  },
+  {
+   "q": "In Graves disease, autoantibodies are directed against the:",
+   "o": [
+    "Thyroglobulin",
+    "C cells",
+    "TSH (thyroid-stimulating hormone) receptor",
+    "Parathyroid"
+   ],
+   "a": 2,
+   "x": {
+    "r": "في الـ Graves الـ autoantibodies ضد الـ TSH receptor وبتنشطه.",
+    "w": [
+     "الـ thyroglobulin هدف الـ antibodies في هاشيموتو.",
+     "الـ C cells أصل الـ medullary carcinoma.",
+     "",
+     "الـ parathyroid مش هدف الـ antibodies في الـ Graves."
+    ],
+    "p": "Graves Disease"
+   }
+  },
+  {
+   "q": "TGI (thyroid growth immunoglobulin) in Graves disease causes:",
+   "o": [
+    "Follicular epithelial proliferation",
+    "T3 (triiodothyronine) and T4 (thyroxine) release",
+    "Follicle destruction",
+    "Fibrosis"
+   ],
+   "a": 0,
+   "x": {
+    "r": "الـ TGI بتربط على الـ TSH receptor وتزود الـ follicular epithelial proliferation.",
+    "w": [
+     "",
+     "طلوع الـ T3 والـ T4 ده شغل الـ TSI.",
+     "تكسير الـ follicles ده هاشيموتو.",
+     "الـ fibrosis ده الـ Riedel."
+    ],
+    "p": "Graves Disease"
+   }
+  },
+  {
+   "q": "The colloid in Graves disease is:",
+   "o": [
+    "Abundant",
+    "Calcified",
+    "Replaced by granulomas",
+    "Low (high secretion)"
+   ],
+   "a": 3,
+   "x": {
+    "r": "الـ colloid في الـ Graves قليل عشان الغدة بتفرز طول الوقت.",
+    "w": [
+     "الـ colloid الكتير ده الـ colloid goiter.",
+     "الـ calcification مش مذكورة في الـ colloid بتاع الـ Graves.",
+     "الـ granulomas في الـ De Quervain.",
+     ""
+    ],
+    "p": "Graves Disease"
+   }
+  },
+  {
+   "q": "Pretibial myxedema is a feature of:",
+   "o": [
+    "Hashimoto",
+    "Graves disease",
+    "Cretinism",
+    "Riedel"
+   ],
+   "a": 1,
+   "x": {
+    "r": "الـ pretibial myxedema من علامات الـ Graves مع الـ exophthalmos.",
+    "w": [
+     "هاشيموتو بيعمل hypothyroidism، مش الـ pretibial myxedema.",
+     "",
+     "الـ cretinism ده hypothyroidism في الأطفال.",
+     "الـ Riedel كتلة hard fixed من الـ fibrosis."
+    ],
+    "p": "Graves Disease"
+   }
+  },
+  {
+   "q": "All are causes of thyrotoxicosis EXCEPT:",
+   "o": [
+    "Graves hyperplasia",
+    "Functioning adenoma",
+    "Toxic nodular goiter",
+    "Cretinism"
+   ],
+   "a": 3,
+   "x": {
+    "r": "الـ cretinism ده hypothyroidism في الأطفال، مش سبب thyrotoxicosis.",
+    "w": [
+     "الـ Graves (hyperplasia) من أسباب الـ thyrotoxicosis.",
+     "الـ functioning adenoma من الأسباب التلاتة.",
+     "الـ toxic nodular goiter من الأسباب التلاتة.",
+     ""
+    ],
+    "p": "Thyrotoxicosis"
+   }
+  },
+  {
+   "q": "Which is a cardiac effect of thyrotoxicosis?",
+   "o": [
+    "Bradycardia",
+    "Atrial fibrillation",
+    "Cardiomegaly from myxedema",
+    "Hypotension only"
+   ],
+   "a": 1,
+   "x": {
+    "r": "الـ thyrotoxicosis بيعمل arrhythmias زي الـ AF.",
+    "w": [
+     "العكس، بيعمل tachycardia.",
+     "",
+     "الـ cardiomegaly مع الـ myxedema ده hypothyroidism.",
+     "الـ hypotension مش مذكور، المذكور tachycardia و AF و heart failure."
+    ],
+    "p": "Thyrotoxicosis"
+   }
+  },
+  {
+   "q": "Secondary hypothyroidism is due to:",
+   "o": [
+    "Hashimoto",
+    "Iodine excess",
+    "Low TSH (thyroid-stimulating hormone)",
+    "Radiation"
+   ],
+   "a": 2,
+   "x": {
+    "r": "الـ secondary hypothyroidism سببه إن الـ TSH قليل.",
+    "w": [
+     "هاشيموتو سبب primary، المشكلة في الغدة نفسها.",
+     "زيادة اليود مش مذكورة في الملف.",
+     "",
+     "الإشعاع مش مذكور كسبب للـ secondary."
+    ],
+    "p": "Hypothyroidism"
+   }
+  },
+  {
+   "q": "Hypothyroidism in infants is called:",
+   "o": [
+    "Cretinism",
+    "Myxedema",
+    "Addison disease",
+    "Conn syndrome"
+   ],
+   "a": 0,
+   "x": {
+    "r": "الـ hypothyroidism في الأطفال اسمه cretinism.",
+    "w": [
+     "",
+     "الـ myxedema ده في الكبار.",
+     "الـ Addison نقص هرمونات الـ adrenal cortex المزمن.",
+     "الـ Conn زيادة الـ aldosterone."
+    ],
+    "p": "Hypothyroidism"
+   }
+  },
+  {
+   "q": "Goiter is defined as thyroid enlargement that is:",
+   "o": [
+    "Neither neoplastic nor inflammatory",
+    "Inflammatory",
+    "Neoplastic",
+    "Always toxic"
+   ],
+   "a": 0,
+   "x": {
+    "r": "الـ goiter تضخم في الغدة مش neoplastic ولا inflammatory.",
+    "w": [
+     "",
+     "الالتهاب ده thyroiditis، مش goiter.",
+     "الورم ده adenoma أو carcinoma، مش goiter.",
+     "الـ diffuse simple goiter مثلاً euthyroid، مش دايماً toxic."
+    ],
+    "p": "Goiter"
+   }
+  },
+  {
+   "q": "Endemic goiter occurs in areas of:",
+   "o": [
+    "High iodine",
+    "High altitude only",
+    "Low iodine",
+    "Radiation"
+   ],
+   "a": 2,
+   "x": {
+    "r": "الـ endemic goiter في الأماكن اللي فيها يود قليل.",
+    "w": [
+     "اليود العالي مش مذكور، السبب قلة اليود.",
+     "الارتفاع مش مذكور في الملف.",
+     "",
+     "الإشعاع risk factor للـ papillary carcinoma."
+    ],
+    "p": "Goiter"
+   }
+  },
+  {
+   "q": "Multinodular goiter results from:",
+   "o": [
+    "A single viral attack",
+    "Recurrent hyperplasia and involution",
+    "Autoantibodies to TSH (thyroid-stimulating hormone) receptor",
+    "C-cell hyperplasia"
+   ],
+   "a": 1,
+   "x": {
+    "r": "الـ multinodular goiter من hyperplasia و involution بيتكرروا فيحصل fibrosis.",
+    "w": [
+     "الفيروس سبب الـ De Quervain.",
+     "",
+     "الـ antibodies ضد الـ TSH receptor ده الـ Graves.",
+     "الـ C cells أصل الـ medullary carcinoma."
+    ],
+    "p": "Goiter"
+   }
+  },
+  {
+   "q": "Psammoma bodies are characteristic of:",
+   "o": [
+    "Follicular carcinoma",
+    "Medullary carcinoma",
+    "Anaplastic carcinoma",
+    "Papillary carcinoma"
+   ],
+   "a": 3,
+   "x": {
+    "r": "الـ psammoma bodies (calcifications) علامة الـ papillary carcinoma.",
+    "w": [
+     "الـ follicular بيتعرف بالـ capsular و vascular invasion.",
+     "الـ medullary فيه amyloid و calcitonin.",
+     "الـ anaplastic فيه spindle و giant cells.",
+     ""
+    ],
+    "p": "Follicular Adenoma & Papillary Carcinoma"
+   }
+  },
+  {
+   "q": "Papillary carcinoma spreads mainly to:",
+   "o": [
+    "Bone by blood",
+    "Brain",
+    "Lymph nodes",
+    "Liver"
+   ],
+   "a": 2,
+   "x": {
+    "r": "الـ papillary carcinoma بينتشر أساساً للـ lymph nodes.",
+    "w": [
+     "الانتشار بالدم للعضم ده الـ follicular carcinoma.",
+     "المخ مش مذكور في انتشاره.",
+     "",
+     "الكبد مش مذكور، الانتشار للـ lymph nodes."
+    ],
+    "p": "Follicular Adenoma & Papillary Carcinoma"
+   }
+  },
+  {
+   "q": "Follicular carcinoma differs from follicular adenoma by:",
+   "o": [
+    "Colloid amount",
+    "Capsular and vascular invasion",
+    "Size only",
+    "Psammoma bodies"
+   ],
+   "a": 1,
+   "x": {
+    "r": "الـ follicular carcinoma بيخترق الـ capsule والأوعية، والـ adenoma لأ.",
+    "w": [
+     "كمية الـ colloid مش هي الفرق في الملف.",
+     "",
+     "الحجم مش الفرق، الفرق الـ invasion.",
+     "الـ psammoma bodies في الـ papillary."
+    ],
+    "p": "Other Thyroid Carcinomas"
+   }
+  },
+  {
+   "q": "Medullary carcinoma arises from:",
+   "o": [
+    "Follicular cells",
+    "Hurthle cells",
+    "Lymphocytes",
+    "C cells"
+   ],
+   "a": 3,
+   "x": {
+    "r": "الـ medullary carcinoma بيطلع من الـ C cells.",
+    "w": [
+     "الـ follicular cells أصل الـ follicular adenoma والـ carcinoma.",
+     "الـ Hurthle cells في هاشيموتو.",
+     "الـ lymphocytes أصل الـ lymphoma مش الـ medullary.",
+     ""
+    ],
+    "p": "Other Thyroid Carcinomas"
+   }
+  },
+  {
+   "q": "Amyloid deposits and elevated calcitonin are seen in:",
+   "o": [
+    "Papillary carcinoma",
+    "Hashimoto",
+    "Medullary carcinoma",
+    "Goiter"
+   ],
+   "a": 2,
+   "x": {
+    "r": "الـ medullary carcinoma فيه amyloid و calcitonin عالي عشان أصله الـ C cells.",
+    "w": [
+     "الـ papillary فيه psammoma bodies.",
+     "هاشيموتو فيه Hurthle cells و lymphoid follicles.",
+     "",
+     "الـ goiter تضخم مش ورم ومفيهوش calcitonin."
+    ],
+    "p": "Other Thyroid Carcinomas"
+   }
+  },
+  {
+   "q": "Secondary hyperparathyroidism is MOST associated with:",
+   "o": [
+    "Renal failure",
+    "Adenoma",
+    "Carcinoma",
+    "Radiation"
+   ],
+   "a": 0,
+   "x": {
+    "r": "الـ secondary hyperparathyroidism سببه الـ renal failure.",
+    "w": [
+     "",
+     "الـ adenoma سبب primary.",
+     "الـ carcinoma سبب primary.",
+     "الإشعاع مش مذكور في أسباب الـ parathyroid."
+    ],
+    "p": "Parathyroid Disorders"
+   }
+  },
+  {
+   "q": "Osteitis fibrosa cystica is a skeletal change of:",
+   "o": [
+    "Hyperparathyroidism",
+    "Hypothyroidism",
+    "Pheochromocytoma",
+    "Type 1 diabetes"
+   ],
+   "a": 0,
+   "x": {
+    "r": "الـ osteitis fibrosa cystica تغيير في العضم في الـ hyperparathyroidism عشان الـ PTH بيسحب الكالسيوم.",
+    "w": [
+     "",
+     "الـ hypothyroidism بيعمل cretinism أو myxedema.",
+     "الـ pheochromocytoma بيعمل hypertension.",
+     "الـ type 1 DM مالوش علاقة بالـ osteitis fibrosa cystica في الملف."
+    ],
+    "p": "Parathyroid Disorders"
+   }
+  },
+  {
+   "q": "Conn syndrome is due to high:",
+   "o": [
+    "Cortisol from ACTH (adrenocorticotropic hormone)",
+    "Aldosterone",
+    "Catecholamines",
+    "Calcitonin"
+   ],
+   "a": 1,
+   "x": {
+    "r": "الـ Conn syndrome بسبب aldosterone عالي.",
+    "w": [
+     "الـ ACTH العالي من الـ pituitary ده الـ Cushing.",
+     "",
+     "الـ catecholamines بيطلعها الـ pheochromocytoma.",
+     "الـ calcitonin من الـ medullary carcinoma."
+    ],
+    "p": "Adrenal Gland"
+   }
+  },
+  {
+   "q": "Waterhouse-Friderichsen syndrome is an:",
+   "o": [
+    "Chronic adrenal insufficiency",
+    "Acute adrenal insufficiency due to severe hemorrhage",
+    "Adrenal adenoma",
+    "Pituitary adenoma"
+   ],
+   "a": 1,
+   "x": {
+    "r": "الـ Waterhouse-Friderichsen ده acute adrenal insufficiency من نزيف شديد.",
+    "w": [
+     "الـ chronic insufficiency اسمه Addison.",
+     "",
+     "الـ adrenal adenoma ورم ومش insufficiency.",
+     "الـ pituitary adenoma كتلة في الـ sella turcica."
+    ],
+    "p": "Adrenal Gland"
+   }
+  },
+  {
+   "q": "About 10% malignant and secretes catecholamines:",
+   "o": [
+    "Neuroblastoma",
+    "Medullary carcinoma",
+    "Microadenoma",
+    "Pheochromocytoma"
+   ],
+   "a": 3,
+   "x": {
+    "r": "الـ pheochromocytoma حوالي 10% malignant وبيطلع catecholamines.",
+    "w": [
+     "الـ neuroblastoma malignant و embryonal بـ round blue cells.",
+     "الـ medullary carcinoma بيطلع calcitonin.",
+     "الـ microadenoma ورم pituitary أقل من 1 سم.",
+     ""
+    ],
+    "p": "Adrenal Gland"
+   }
+  },
+  {
+   "q": "A pituitary adenoma under 1 cm is called:",
+   "o": [
+    "Microadenoma",
+    "Macroadenoma",
+    "Craniopharyngioma",
+    "Paraganglioma"
+   ],
+   "a": 0,
+   "x": {
+    "r": "الـ pituitary adenoma الأقل من 1 سم اسمه microadenoma.",
+    "w": [
+     "",
+     "الـ macroadenoma مش مذكور، والحد 1 سم للـ micro.",
+     "الـ craniopharyngioma مش مذكور في الملف.",
+     "الـ paraganglioma ورم بره الـ adrenal زي carotid body."
+    ],
+    "p": "Pituitary Adenoma"
+   }
+  },
+  {
+   "q": "Amyloid deposition in the islets is a feature of:",
+   "o": [
+    "Type 2 diabetes",
+    "Type 1 diabetes",
+    "Hashimoto",
+    "Addison disease"
+   ],
+   "a": 0,
+   "x": {
+    "r": "ترسب الـ amyloid في الـ islets من علامات الـ type 2 DM.",
+    "w": [
+     "",
+     "الـ type 1 فيه autoimmune islet destruction مش amyloid.",
+     "هاشيموتو في الغدة الدرقية مش الـ islets.",
+     "الـ Addison نقص هرمونات الـ adrenal."
+    ],
+    "p": "Diabetes Mellitus"
+   }
+  }
+ ],
+ "written": [
+  {
+   "q": "Describe the pathogenesis and morphology of Hashimoto thyroiditis.",
+   "a": [
+    "Autoimmune; antibodies to thyroglobulin and thyroid peroxidase",
+    "Painless diffuse enlargement; lymphoid follicles",
+    "Follicular destruction; Hurthle cells (eosinophilic cytoplasm)"
+   ]
+  },
+  {
+   "q": "Give the clinical course and complications of Hashimoto thyroiditis.",
+   "a": [
+    "Transient thyrotoxicosis",
+    "Then hypothyroidism",
+    "Complications → lymphoma",
+    "→ papillary thyroid carcinoma"
+   ]
+  },
+  {
+   "q": "Describe De Quervain thyroiditis.",
+   "a": [
+    "Viral or post-viral; T-cell mediated damage",
+    "Neutrophils → granulomas (giant cells) → fibrosis",
+    "Painful thyroid enlargement"
+   ]
+  },
+  {
+   "q": "Describe Riedel thyroiditis.",
+   "a": [
+    "Extensive fibrosis extending beyond the capsule",
+    "Involves thyroid and contiguous structures",
+    "Hard, fixed thyroid mass",
+    "Resembles carcinoma"
+   ]
+  },
+  {
+   "q": "Explain the pathogenesis of Graves disease.",
+   "a": [
+    "Autoantibodies against the TSH receptor",
+    "TSI → binds TSH receptor → T3 and T4 release",
+    "TGI → binds TSH receptor → follicular epithelial proliferation"
+   ]
+  },
+  {
+   "q": "Describe the morphology and clinical picture of Graves disease.",
+   "a": [
+    "Symmetric, vascular; hyperplasia, low colloid, lymphocytes",
+    "Thyrotoxicosis; ophthalmopathy → exophthalmos",
+    "Pretibial myxedema"
+   ]
+  },
+  {
+   "q": "List the causes and cardiac and nervous effects of thyrotoxicosis.",
+   "a": [
+    "Causes → Graves, functioning adenoma, toxic nodular goiter",
+    "Tachycardia, arrhythmias (AF), heart failure",
+    "Tremor, anxiety, insomnia"
+   ]
+  },
+  {
+   "q": "List the other effects of thyrotoxicosis.",
+   "a": [
+    "Exophthalmos; muscle weakness; heat intolerance",
+    "Diarrhea; osteoporosis and fracture",
+    "Sympathetic hyperstimulation"
+   ]
+  },
+  {
+   "q": "Compare cretinism and myxedema.",
+   "a": [
+    "Cretinism → infants: impaired musculoskeletal and CNS development",
+    "Cretinism → mental retardation, short stature, protruded tongue, umbilical hernia",
+    "Myxedema → adults: mucopolysaccharide-rich ground substance",
+    "Myxedema → fatigue, cold intolerance, constipation, cardiomegaly"
+   ]
+  },
+  {
+   "q": "Define goiter and give its types.",
+   "a": [
+    "Thyroid enlargement neither neoplastic nor inflammatory",
+    "Endemic → low iodine areas · sporadic → ↑ demand in young females",
+    "Diffuse simple → hyperplasia, high TSH, euthyroid",
+    "Colloid → after iodine correction",
+    "Multinodular → recurrent hyperplasia and involution, fibrosis"
+   ]
+  },
+  {
+   "q": "Describe the features of papillary carcinoma.",
+   "a": [
+    "Age 25–50 ; prior radiation is a risk factor",
+    "Solitary or multifocal",
+    "Papillae with psammoma bodies",
+    "Nuclei → overlapping, pseudo-inclusions, clear, grooved",
+    "Spread → mainly lymph nodes"
+   ]
+  },
+  {
+   "q": "Compare follicular adenoma and follicular carcinoma.",
+   "a": [
+    "Adenoma → benign, solitary, intact capsule",
+    "Adenoma → may function → thyrotoxicosis",
+    "Carcinoma → capsular and vascular invasion",
+    "Carcinoma → blood spread to bone and lung"
+   ]
+  },
+  {
+   "q": "Describe anaplastic and medullary carcinomas.",
+   "a": [
+    "Anaplastic → undifferentiated, old age, spindle and giant cells",
+    "Medullary → arises from C cells",
+    "Medullary → amyloid deposits",
+    "Medullary → elevated calcitonin"
+   ]
+  },
+  {
+   "q": "Give the causes and effects of hyperparathyroidism.",
+   "a": [
+    "Primary → adenoma, hyperplasia, carcinoma",
+    "Secondary → renal failure",
+    "PTH mobilizes bone calcium → osteitis fibrosa cystica",
+    "Hypercalcemia → urinary stones, nephrocalcinosis, metastatic calcification"
+   ]
+  },
+  {
+   "q": "List the causes of hypoparathyroidism.",
+   "a": [
+    "Surgical removal",
+    "Autoimmune",
+    "Genetic"
+   ]
+  },
+  {
+   "q": "Describe the disorders of the adrenal cortex.",
+   "a": [
+    "Hyperfunction → hyperplasia, adenoma or carcinoma",
+    "Conn syndrome → high aldosterone; Cushing → high ACTH",
+    "Acute insufficiency → Waterhouse-Friderichsen, sudden steroid withdrawal",
+    "Chronic insufficiency → Addison disease"
+   ]
+  },
+  {
+   "q": "Compare neuroblastoma and pheochromocytoma.",
+   "a": [
+    "Neuroblastoma → malignant, embryonal; round blue cells; rosettes",
+    "Pheochromocytoma → about 10% malignant",
+    "Pheochromocytoma → catecholamines → hypertension; urine VMA",
+    "Outside adrenal → paraganglioma (carotid body)"
+   ]
+  },
+  {
+   "q": "Describe pituitary adenoma.",
+   "a": [
+    "Mass in the sella turcica",
+    "Functioning → GH, ACTH, TSH or prolactin",
+    "Non-functioning → destroys pituitary → hypopituitarism",
+    "Under 1 cm → microadenoma; monomorphic cells"
+   ]
+  },
+  {
+   "q": "Compare type 1 and type 2 diabetes mellitus.",
+   "a": [
+    "Type 1 → autoimmune islet destruction",
+    "Type 1 → genetic or environmental trigger (virus); childhood",
+    "Type 2 → environmental, genetic and metabolic factors",
+    "Type 2 → insulin resistance; amyloid in islets"
+   ]
+  },
+  {
+   "q": "List the complications of diabetes mellitus.",
+   "a": [
+    "Microangiopathy → neuropathy, nephropathy, retinopathy",
+    "Atherosclerosis → angina, MI, cerebral ischemia, diabetic foot",
+    "Pyelonephritis; nephrotic syndrome; renal failure"
+   ]
+  }
+ ]
+}

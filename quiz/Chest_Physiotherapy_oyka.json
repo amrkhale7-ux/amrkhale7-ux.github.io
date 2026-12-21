@@ -1,1 +1,790 @@
-{"mcq": [{"q": "Which of the following is a SHORT-term aim of chest physiotherapy?", "o": ["Prevent postural deformities", "Improve exercise tolerance", "Reduce work of breathing", "Improve quality of life"], "a": 2}, {"q": "Which of the following is a long-term goal of chest physiotherapy?", "o": ["Facilitate weaning from the ventilator", "Prevent postural deformities", "Improve gaseous exchange", "Improve delivery of mechanical ventilation"], "a": 1}, {"q": "Splinting belongs to which branch of physiotherapy in the lecture diagram?", "o": ["Prevent deformities", "Respiratory", "Rehabilitation", "Weaning"], "a": 0}, {"q": "Conventional chest physiotherapy includes all of the following EXCEPT:", "o": ["Gravity-assisted drainage", "Percussion", "Directed coughing / huffing", "Suction"], "a": 3}, {"q": "What may be given before treatment to assist sputum clearance in some patients?", "o": ["Long-acting steroids", "Short-acting inhaled bronchodilators", "Anticoagulants", "Sedatives"], "a": 1}, {"q": "Removing secretions normalizes which lung volume?", "o": ["Tidal volume", "Vital capacity", "Functional residual capacity", "Residual volume"], "a": 2}, {"q": "Postural drainage mainly depends on:", "o": ["Lung volume", "Gravity", "Positive expiratory pressure", "Cough reflex only"], "a": 1}, {"q": "Postural drainage to PREVENT accumulation of secretions is indicated in:", "o": ["Prolonged bed rest", "Lung contusion", "Rib fracture", "Unstable pneumothorax"], "a": 0}, {"q": "Which is an absolute contraindication of postural drainage?", "o": ["Severe osteoporosis", "Uncontrolled hypertension", "Pulmonary embolism", "Active hemoptysis"], "a": 3}, {"q": "Increased intracranial pressure is a relative contraindication of postural drainage when it is above:", "o": ["10 mmHg", "15 mmHg", "20 mmHg", "40 mmHg"], "a": 2}, {"q": "In the figures, the foot of the bed for draining the middle lobe is raised:", "o": ["35 cm (14 in)", "46 cm (18 in)", "20 cm (8 in)", "Not raised"], "a": 0}, {"q": "Which lower lobe segment is drained with the bed FLAT?", "o": ["Anterior basal", "Lateral basal", "Superior segment", "Posterior basal"], "a": 2}, {"q": "Both upper lobes apical segments are drained in which position?", "o": ["Prone, head down", "Upright sitting", "Supine, foot raised 46 cm", "Side-lying, head down"], "a": 1}, {"q": "The posterior basal segments of both lower lobes are drained in:", "o": ["Supine with foot raised", "Side-lying flat", "Upright sitting", "Prone with pillows under hip and knees, foot raised"], "a": 3}, {"q": "Which finding on assessment suggests secretions in the airway?", "o": ["Crackles or rhonchi", "Normal vesicular breath sounds", "Normal oxygen saturation", "Stable vital signs"], "a": 0}, {"q": "The indication for assistive manual techniques is:", "o": ["Bronchospasm", "Sputum volume or consistency needing extra manipulation", "Recent pacemaker", "Low platelet count"], "a": 1}, {"q": "Which is a contraindication to external manipulation of the thorax (in addition to PD (postural drainage) contraindications)?", "o": ["Cystic fibrosis", "Pneumonia", "Subcutaneous emphysema", "Chronic bronchitis"], "a": 2}, {"q": "Percussion is performed with:", "o": ["Cupped hands over the involved segment", "Flat palms over the sternum", "Closed fists", "Fingertips only"], "a": 0}, {"q": "Percussion is applied during:", "o": ["Inspiration only", "Expiration only", "Breath hold only", "Both inspiration and expiration"], "a": 3}, {"q": "The correct sound of percussion should be:", "o": ["Dull", "Hollow", "Slapping", "Silent"], "a": 1}, {"q": "Which is a contraindication to percussion?", "o": ["Chronic bronchitis", "Atelectasis", "Unstable angina", "Post-operative pain-free patient"], "a": 2}, {"q": "The frequency of manual vibration is:", "o": ["1–5 Hz", "12–20 Hz", "25–40 Hz", "50–60 Hz"], "a": 1}, {"q": "Vibration is applied:", "o": ["Throughout expiration with mild compression", "Throughout inspiration only", "Before the drainage position", "Only with the bed flat"], "a": 0}, {"q": "Shaking (rib springing) differs from vibration in that shaking has:", "o": ["Higher frequency", "No chest compression", "Use only during inspiration", "Higher intensity with more pressure"], "a": 3}, {"q": "Which of the following is NOT an indication of manual hyperinflation?", "o": ["Aid removal of secretions", "Aid reinflation of atelectatic segments", "Undrained pneumothorax", "Hyperoxygenation before suction"], "a": 2}, {"q": "The correct sequence of manual hyperinflation is:", "o": ["Fast inspiration → hold → slow release", "Slow deep inspiration → inspiratory hold → fast expiratory release", "Slow inspiration → no hold → slow release", "Fast inspiration → fast release"], "a": 1}, {"q": "Which is a contraindication of manual hyperinflation?", "o": ["Atelectasis", "Excess secretions", "Weak cough", "Patient on high PEEP (positive end-expiratory pressure)"], "a": 3}, {"q": "The suction pressure for an adult is:", "o": ["−100 to −120 mmHg", "−80 to −100 mmHg", "−60 to −80 mmHg", "−150 to −200 mmHg"], "a": 0}, {"q": "The suction catheter diameter must be:", "o": ["Equal to the endotracheal tube", "Twice the endotracheal tube", "Less than half the endotracheal tube", "Any size if sterile"], "a": 2}, {"q": "Which is a hazard of suctioning?", "o": ["Improved oxygenation", "Reduced intracranial pressure", "Decreased infection risk", "Cardiac arrhythmias"], "a": 3}], "written": [{"q": "Define chest physiotherapy and list what its treatments are designed to do.", "a": ["Group of treatments designed to:", "Improve respiratory efficiency", "Eliminate secretions from the respiratory system", "Promote expansion of the lungs", "Strengthen respiratory muscles"]}, {"q": "List the short-term aims of chest physiotherapy.", "a": ["Remove obstructive secretions from the airways, thereby:", "Reducing work of breathing", "Improving delivery of mechanical ventilation", "Improving gaseous exchange", "Preventing & resolving respiratory complications", "Facilitating early weaning"]}, {"q": "Mention the three branches of physiotherapy in the lecture diagram with their components.", "a": ["Respiratory: clear secretions · re-expand collapsed lobes · V/Q (ventilation/perfusion) matching · weaning", "Rehabilitation: muscle strengthening · thoracic mobility · movement reeducation · ex tolerance", "Prevent deformities: stretching · splinting · positioning"]}, {"q": "Why is it important to remove secretions?", "a": ["Enhance gas exchange", "Improve V/Q (ventilation/perfusion) matching", "Reduce work of breathing", "Normalize the FRC (functional residual capacity)", "Neglect → infection → inflammation → lung damage"]}, {"q": "Define conventional chest physiotherapy.", "a": ["Any combination of gravity-assisted drainage", "Percussion", "Vibrations", "Directed coughing / huffing", "Short-acting inhaled bronchodilators before may help"]}, {"q": "Give the indications of postural drainage to prevent accumulation of secretions.", "a": ["Pulmonary diseases with ↑ production or viscosity of mucus", "e.g. chronic bronchitis and cystic fibrosis", "Patients on prolonged bed rest"]}, {"q": "Give the indications of postural drainage to remove accumulated secretions.", "a": ["Acute or chronic lung disease: pneumonia, atelectasis, acute infections, COPD (chronic obstructive pulmonary disease)", "Very weak or elderly patients", "Post-surgical patients after general anesthesia with painful incisions", "Ventilated patients if stable"]}, {"q": "List the assessment items before postural drainage.", "a": ["Excessive sputum · effectiveness of cough", "History treated successfully with PDT (postural drainage therapy)", "↓ Breath sounds, crackles or rhonchi", "Change in vital signs · abnormal chest X-ray", "Deteriorating arterial blood gas · oxygen saturation"]}, {"q": "Enumerate the absolute contraindications of postural drainage.", "a": ["Acute hemorrhage with hemodynamic instability", "Unstable head and neck injury", "Recent spinal injury or surgery", "Rib fractures", "Active hemoptysis", "Unstable pneumothorax"]}, {"q": "Enumerate the relative contraindications of postural drainage.", "a": ["Increased ICP ( > 20 mmHg )", "Severe osteoporosis · pulmonary embolism", "Severe pulmonary edema or large pleural effusions", "Uncontrolled hypertension · recent myocardial infarction", "Recent esophageal surgery / distended abdomen · high bleeding risk"]}, {"q": "Compare the drainage positions of the middle lobe, lower basal segments and lower superior segments.", "a": ["Middle lobe: foot raised 35 cm (14 in)", "Lower basal: foot raised 46 cm (18 in)", "Superior: prone, bed flat"]}, {"q": "List the contraindications to external manipulation of the thorax added to those of PD (postural drainage).", "a": ["Osteoporosis · coagulopathy · osteomyelitis of ribs", "Chest wall pain · bronchospasm · suspected TB", "Recent pacemaker · burns, wounds, skin infection", "Skin grafts / flaps · epidural or spinal anesthesia", "Subcutaneous emphysema · lung contusion"]}, {"q": "Describe the technique of percussion.", "a": ["Rhythmical force with cupped hands over the involved segments", "Patient in the postural drainage position", "During both inspiration and expiration", "Sound hollow · force equal B/L (bilateral) · patient comfort", "Cover skin with a towel or gown"]}, {"q": "Explain the mechanism of percussion.", "a": ["Wave of energy through chest wall to lungs", "Loosens secretions from the bronchial wall", "Moves them proximally", "Removal of secretions"]}, {"q": "Enumerate the contraindications to percussion.", "a": ["Over bony prominence · osteoporotic bone", "Spinal fusion · over tumor area", "Pulmonary embolus", "Easy hemorrhage (low platelets, anticoagulants)", "Unstable angina · chest wall pain"]}, {"q": "Compare vibration and shaking.", "a": ["Vibration: co-contraction · throughout expiration · mild compression · 12–20 Hz", "Shaking: rhythmic bouncing · concurrent compression · throughout exhalation · usable in PD (postural drainage) position"]}, {"q": "Give the indications and technique of manual hyperinflation.", "a": ["Indications: remove secretions · reinflate atelectasis · hyperoxygenation before suction", "Technique: slow deep inspiration → inspiratory hold → fast expiratory release"]}, {"q": "Enumerate the contraindications of manual hyperinflation.", "a": ["Undrained pneumothorax", "Severe bronchospasm", "Gross cardiovascular instability (arrhythmias, hypovolemia)", "Unexplained hemoptysis", "High PEEP (positive end-expiratory pressure)"]}, {"q": "Mention the suction pressures and precautions.", "a": ["Pressures: adult −100 to −120 · child −80 to −100 · infant −60 to −80 mmHg", "Catheter < ½ endotracheal tube diameter", "Vacuum as low as possible · only when indicated", "Hyperventilate & hyper-oxygenate before"]}, {"q": "List the hazards and routes of suctioning.", "a": ["Hazards: mucosal trauma · arrhythmias · hypoxia · ↑ ICP (intracranial pressure) · infection", "Routes: nasal & oral · endotracheal · tracheostomy"]}]}
+{
+ "mcq": [
+  {
+   "q": "Which of the following is a SHORT-term aim of chest physiotherapy?",
+   "o": [
+    "Prevent postural deformities",
+    "Improve exercise tolerance",
+    "Reduce work of breathing",
+    "Improve quality of life"
+   ],
+   "a": 2,
+   "x": {
+    "r": "تقليل الـ work of breathing من الـ Short-term aim، لما نشيل الـ secretions اللي سادة الـ airways.",
+    "w": [
+     "منع الـ postural deformities ده من الـ Long-term goals، مش short-term.",
+     "تحسين الـ exercise tolerance هدف long-term، مش short-term.",
+     "",
+     "تحسين الـ quality of life هدف long-term، بييجي بعد ما نقلل المجهود."
+    ],
+    "p": "Definition & Aims"
+   }
+  },
+  {
+   "q": "Which of the following is a long-term goal of chest physiotherapy?",
+   "o": [
+    "Facilitate weaning from the ventilator",
+    "Prevent postural deformities",
+    "Improve gaseous exchange",
+    "Improve delivery of mechanical ventilation"
+   ],
+   "a": 1,
+   "x": {
+    "r": "منع الـ postural deformities أول هدف في الـ Long-term goals.",
+    "w": [
+     "تسهيل الـ weaning من الـ ventilator ده short-term aim.",
+     "",
+     "تحسين الـ gaseous exchange ده short-term aim بعد شيل الـ secretions.",
+     "تحسين توصيل الـ mechanical ventilation ده short-term aim، مش long-term."
+    ],
+    "p": "Definition & Aims"
+   }
+  },
+  {
+   "q": "Splinting belongs to which branch of physiotherapy in the lecture diagram?",
+   "o": [
+    "Prevent deformities",
+    "Respiratory",
+    "Rehabilitation",
+    "Weaning"
+   ],
+   "a": 0,
+   "x": {
+    "r": "الـ Splinting تحت فرع Prevent deformities مع الـ stretching والـ positioning.",
+    "w": [
+     "",
+     "فرع Respiratory فيه clear secretions و re-expand lobes و V/Q و weaning، مفيهوش splinting.",
+     "فرع Rehabilitation فيه strengthening و thoracic mobility و reeducation و ex. tolerance.",
+     "الـ Weaning بند جوه فرع Respiratory، مش فرع لوحده."
+    ],
+    "p": "Scope of Physiotherapy"
+   }
+  },
+  {
+   "q": "Conventional chest physiotherapy includes all of the following EXCEPT:",
+   "o": [
+    "Gravity-assisted drainage",
+    "Percussion",
+    "Directed coughing / huffing",
+    "Suction"
+   ],
+   "a": 3,
+   "x": {
+    "r": "الـ Conventional chest physiotherapy هو gravity drainage و percussion و vibration و coughing/huffing، والـ suction مش منهم.",
+    "w": [
+     "الـ Gravity-assisted drainage أول جزء في الـ conventional chest physiotherapy.",
+     "الـ Percussion جزء من الـ conventional chest physiotherapy بعد الـ drainage.",
+     "الـ Directed coughing / huffing آخر جزء في الـ conventional chest physiotherapy.",
+     ""
+    ],
+    "p": "Postural Drainage"
+   }
+  },
+  {
+   "q": "What may be given before treatment to assist sputum clearance in some patients?",
+   "o": [
+    "Long-acting steroids",
+    "Short-acting inhaled bronchodilators",
+    "Anticoagulants",
+    "Sedatives"
+   ],
+   "a": 1,
+   "x": {
+    "r": "الملف قال إن الـ Short-acting inhaled bronchodilators قبل العلاج ممكن تساعد في طلوع البلغم.",
+    "w": [
+     "الـ Long-acting steroids مش موجودة في الملف، الصح short-acting bronchodilators.",
+     "",
+     "الـ Anticoagulants مذكورة كـ bleeding risk في موانع الـ percussion، مش قبل العلاج.",
+     "الـ Sedatives مش موجودة في الملف، الصح short-acting bronchodilators."
+    ],
+    "p": "Postural Drainage"
+   }
+  },
+  {
+   "q": "Removing secretions normalizes which lung volume?",
+   "o": [
+    "Tidal volume",
+    "Vital capacity",
+    "Functional residual capacity",
+    "Residual volume"
+   ],
+   "a": 2,
+   "x": {
+    "r": "من أسباب شيل الـ secretions إنه بيعمل Normalize للـ FRC (functional residual capacity).",
+    "w": [
+     "الـ Tidal volume مش مذكور في أسباب شيل الـ secretions، المذكور الـ FRC.",
+     "الـ Vital capacity مش مذكور هنا، الملف قال normalize the FRC.",
+     "",
+     "الـ Residual volume مش مذكور، الصح الـ FRC."
+    ],
+    "p": "Airway Clearance"
+   }
+  },
+  {
+   "q": "Postural drainage mainly depends on:",
+   "o": [
+    "Lung volume",
+    "Gravity",
+    "Positive expiratory pressure",
+    "Cough reflex only"
+   ],
+   "a": 1,
+   "x": {
+    "r": "الـ Postural drainage بيستخدم الـ gravity بوضع الجسم عشان ينزّل البلغم من مناطق معينة.",
+    "w": [
+     "الاعتماد على الـ lung volume ده الـ autogenic drainage، مش الـ postural.",
+     "",
+     "الـ Positive expiratory pressure ده الـ PEP والـ flutter، مش الـ postural drainage.",
+     "الكحة بتيجي في الآخر لما الـ secretions توصل الـ central airways، مش هي الأساس."
+    ],
+    "p": "Postural Drainage"
+   }
+  },
+  {
+   "q": "Postural drainage to PREVENT accumulation of secretions is indicated in:",
+   "o": [
+    "Prolonged bed rest",
+    "Lung contusion",
+    "Rib fracture",
+    "Unstable pneumothorax"
+   ],
+   "a": 0,
+   "x": {
+    "r": "الـ Prolonged bed rest من indications منع التراكم، لأن النايم على ضهره علطول بيحصله accumulation.",
+    "w": [
+     "",
+     "الـ Lung contusion من موانع الـ external manipulation، مش indication.",
+     "الـ Rib fractures من الـ absolute contraindications للـ postural drainage.",
+     "الـ Unstable pneumothorax من الـ absolute contraindications للـ postural drainage."
+    ],
+    "p": "Postural Drainage"
+   }
+  },
+  {
+   "q": "Which is an absolute contraindication of postural drainage?",
+   "o": [
+    "Severe osteoporosis",
+    "Uncontrolled hypertension",
+    "Pulmonary embolism",
+    "Active hemoptysis"
+   ],
+   "a": 3,
+   "x": {
+    "r": "الـ Active hemoptysis (كحة بدم) من الـ absolute contraindications للـ postural drainage.",
+    "w": [
+     "الـ Severe osteoporosis من الـ relative contraindications، مش absolute.",
+     "الـ Uncontrolled hypertension relative contraindication، مش absolute.",
+     "الـ Pulmonary embolism relative contraindication، مش absolute.",
+     ""
+    ],
+    "p": "Contraindications of Drainage"
+   }
+  },
+  {
+   "q": "Increased intracranial pressure is a relative contraindication of postural drainage when it is above:",
+   "o": [
+    "10 mmHg",
+    "15 mmHg",
+    "20 mmHg",
+    "40 mmHg"
+   ],
+   "a": 2,
+   "x": {
+    "r": "الـ ICP أكبر من 20 mmHg relative contraindication، وده الرقم الوحيد في الموانع.",
+    "w": [
+     "10 mmHg مش في الملف، الرقم الوحيد هو أكبر من 20 mmHg.",
+     "15 mmHg مش في الملف، الحد أكبر من 20 mmHg.",
+     "",
+     "40 mmHg مش في الملف، الحد أكبر من 20 mmHg."
+    ],
+    "p": "Contraindications of Drainage"
+   }
+  },
+  {
+   "q": "In the figures, the foot of the bed for draining the middle lobe is raised:",
+   "o": [
+    "35 cm (14 in)",
+    "46 cm (18 in)",
+    "20 cm (8 in)",
+    "Not raised"
+   ],
+   "a": 0,
+   "x": {
+    "r": "الـ middle lobe والـ lingula بنرفع فيهم رجل السرير 35 cm (14 in).",
+    "w": [
+     "",
+     "46 cm (18 in) ده للـ basal segments في الـ lower lobe.",
+     "20 cm (8 in) مش موجود في الملف، الـ middle lobe بيترفع 35 cm.",
+     "اللي مش بيترفع (flat) هو الـ superior segment في الـ lower lobe."
+    ],
+    "p": "Drainage Positions"
+   }
+  },
+  {
+   "q": "Which lower lobe segment is drained with the bed FLAT?",
+   "o": [
+    "Anterior basal",
+    "Lateral basal",
+    "Superior segment",
+    "Posterior basal"
+   ],
+   "a": 2,
+   "x": {
+    "r": "الـ superior segment في الـ lower lobe بيتعمل flat، لأنه متجه لفوق والرفع يخليه أسوأ.",
+    "w": [
+     "الـ Anterior basal بيترفع 46 cm والمريض supine.",
+     "الـ Lateral basal بيترفع 46 cm والمريض على جنبه.",
+     "",
+     "الـ Posterior basal بيترفع 46 cm والمريض prone."
+    ],
+    "p": "Drainage Positions"
+   }
+  },
+  {
+   "q": "Both upper lobes apical segments are drained in which position?",
+   "o": [
+    "Prone, head down",
+    "Upright sitting",
+    "Supine, foot raised 46 cm",
+    "Side-lying, head down"
+   ],
+   "a": 1,
+   "x": {
+    "r": "الـ apical segments للـ upper lobes بتتصرف والمريض upright sitting مايل لورا.",
+    "w": [
+     "الـ Prone بيجيب الـ posterior segments، مش الـ apical.",
+     "",
+     "الـ Supine مع رفع 46 cm ده للـ anterior basal في الـ lower lobe.",
+     "الـ Side-lying والراس تحت ده للـ middle lobe والـ lateral basal."
+    ],
+    "p": "Drainage Positions"
+   }
+  },
+  {
+   "q": "The posterior basal segments of both lower lobes are drained in:",
+   "o": [
+    "Supine with foot raised",
+    "Side-lying flat",
+    "Upright sitting",
+    "Prone with pillows under hip and knees, foot raised"
+   ],
+   "a": 3,
+   "x": {
+    "r": "الـ posterior basal بيتصرف prone ومخدات تحت الـ hip والركب، ورجل السرير مرفوعة 46 cm.",
+    "w": [
+     "الـ Supine مع رفع رجل السرير ده للـ anterior basal.",
+     "الـ Side-lying flat مش مذكور، اللي flat هو الـ superior segment وهو prone.",
+     "الـ Upright sitting للـ apical segments في الـ upper lobes.",
+     ""
+    ],
+    "p": "Drainage Positions"
+   }
+  },
+  {
+   "q": "Which finding on assessment suggests secretions in the airway?",
+   "o": [
+    "Crackles or rhonchi",
+    "Normal vesicular breath sounds",
+    "Normal oxygen saturation",
+    "Stable vital signs"
+   ],
+   "a": 0,
+   "x": {
+    "r": "الـ crackles أو الـ rhonchi أو قلة صوت النفس معناها إن فيه secretions في الـ airway.",
+    "w": [
+     "",
+     "صوت النفس الطبيعي مش علامة secretions، العلامة decreased sounds أو crackles.",
+     "الـ oxygen saturation بنقيسها، لكن القيمة الطبيعية مش علامة secretions.",
+     "العلامة في الـ assessment هي change in vital signs، مش إنها stable."
+    ],
+    "p": "Assessment"
+   }
+  },
+  {
+   "q": "The indication for assistive manual techniques is:",
+   "o": [
+    "Bronchospasm",
+    "Sputum volume or consistency needing extra manipulation",
+    "Recent pacemaker",
+    "Low platelet count"
+   ],
+   "a": 1,
+   "x": {
+    "r": "الـ indication إن كمية أو قوام البلغم محتاجة manipulation زيادة بعد الـ gravity.",
+    "w": [
+     "الـ Bronchospasm من موانع الـ external manipulation، مش indication.",
+     "",
+     "الـ pacemaker المتركب جديد من موانع الـ external manipulation.",
+     "قلة الـ platelets يعني bleeding risk، وده من موانع الـ percussion."
+    ],
+    "p": "Assistive Manual Techniques"
+   }
+  },
+  {
+   "q": "Which is a contraindication to external manipulation of the thorax (in addition to PD (postural drainage) contraindications)?",
+   "o": [
+    "Cystic fibrosis",
+    "Pneumonia",
+    "Subcutaneous emphysema",
+    "Chronic bronchitis"
+   ],
+   "a": 2,
+   "x": {
+    "r": "الـ Subcutaneous emphysema من موانع الـ external manipulation زيادة على موانع الـ PD.",
+    "w": [
+     "الـ Cystic fibrosis indication لمنع تراكم الـ secretions، مش مانع.",
+     "الـ Pneumonia indication لشيل الـ secretions المتراكمة، مش مانع.",
+     "",
+     "الـ Chronic bronchitis indication للـ postural drainage، مش مانع."
+    ],
+    "p": "Assistive Manual Techniques"
+   }
+  },
+  {
+   "q": "Percussion is performed with:",
+   "o": [
+    "Cupped hands over the involved segment",
+    "Flat palms over the sternum",
+    "Closed fists",
+    "Fingertips only"
+   ],
+   "a": 0,
+   "x": {
+    "r": "الـ Percussion قوة rhythmical بـ cupped hands فوق الـ segments المصابة عشان تفك البلغم.",
+    "w": [
+     "",
+     "الكف المفرود على الـ sternum مش الطريقة، لازم cupped hands فوق الـ segment.",
+     "الـ closed fists مش موجودة في الملف، الإيد بتبقى cupped.",
+     "الـ fingertips مش موجودة في الملف، الإيد كلها بتبقى cupped."
+    ],
+    "p": "Percussion"
+   }
+  },
+  {
+   "q": "Percussion is applied during:",
+   "o": [
+    "Inspiration only",
+    "Expiration only",
+    "Breath hold only",
+    "Both inspiration and expiration"
+   ],
+   "a": 3,
+   "x": {
+    "r": "الـ Percussion بيتعمل والمريض في وضع الـ PD أثناء الـ inspiration والـ expiration الاتنين.",
+    "w": [
+     "مش inspiration بس، الـ percussion بيتعمل في الاتنين.",
+     "الـ expiration بس ده للـ vibration والـ shaking.",
+     "الـ Breath hold مش مذكور للـ percussion في الملف.",
+     ""
+    ],
+    "p": "Percussion"
+   }
+  },
+  {
+   "q": "The correct sound of percussion should be:",
+   "o": [
+    "Dull",
+    "Hollow",
+    "Slapping",
+    "Silent"
+   ],
+   "a": 1,
+   "x": {
+    "r": "صوت الـ percussion الصح لازم يبقى hollow.",
+    "w": [
+     "صوت dull مش مذكور، الصح hollow.",
+     "",
+     "صوت slapping مش في الملف، الصح hollow لأن الإيد cupped.",
+     "لازم يبقى فيه صوت hollow، مش silent."
+    ],
+    "p": "Percussion"
+   }
+  },
+  {
+   "q": "Which is a contraindication to percussion?",
+   "o": [
+    "Chronic bronchitis",
+    "Atelectasis",
+    "Unstable angina",
+    "Post-operative pain-free patient"
+   ],
+   "a": 2,
+   "x": {
+    "r": "الـ Unstable angina من موانع الـ percussion.",
+    "w": [
+     "الـ Chronic bronchitis indication للـ drainage، مش مانع.",
+     "الـ Atelectasis indication لشيل الـ secretions، مش مانع.",
+     "",
+     "المانع هو الـ chest wall pain، فالمريض اللي مفيش عنده ألم مش مانع."
+    ],
+    "p": "Percussion"
+   }
+  },
+  {
+   "q": "The frequency of manual vibration is:",
+   "o": [
+    "1–5 Hz",
+    "12–20 Hz",
+    "25–40 Hz",
+    "50–60 Hz"
+   ],
+   "a": 1,
+   "x": {
+    "r": "تردد الـ vibration من 12 لـ 20 Hz.",
+    "w": [
+     "1–5 Hz مش في الملف، الـ vibration من 12 لـ 20 Hz.",
+     "",
+     "25–40 Hz مش في الملف، الـ vibration من 12 لـ 20 Hz.",
+     "50–60 Hz مش في الملف، الـ vibration من 12 لـ 20 Hz."
+    ],
+    "p": "Vibration & Shaking"
+   }
+  },
+  {
+   "q": "Vibration is applied:",
+   "o": [
+    "Throughout expiration with mild compression",
+    "Throughout inspiration only",
+    "Before the drainage position",
+    "Only with the bed flat"
+   ],
+   "a": 0,
+   "x": {
+    "r": "الـ Vibration بيتعمل طول الـ expiration مع compression خفيف على جدار الصدر.",
+    "w": [
+     "",
+     "مش في الـ inspiration، الـ vibration طول الـ expiration.",
+     "الـ vibration بيتعمل والمريض في الـ position فعلًا، مش قبله.",
+     "الـ vibration مش مربوط بسرير flat، بيتعمل فوق الـ segment المصاب."
+    ],
+    "p": "Vibration & Shaking"
+   }
+  },
+  {
+   "q": "Shaking (rib springing) differs from vibration in that shaking has:",
+   "o": [
+    "Higher frequency",
+    "No chest compression",
+    "Use only during inspiration",
+    "Higher intensity with more pressure"
+   ],
+   "a": 3,
+   "x": {
+    "r": "الـ shaking الـ intensity بتاعه أعلى وبضغط أكتر على الصدر من الـ vibration.",
+    "w": [
+     "بالعكس، الـ shaking الـ frequency بتاعه أقل من الـ vibration.",
+     "الـ shaking فيه compression للصدر، مش من غيره.",
+     "الـ shaking بيتعمل طول الـ exhalation، مش الـ inspiration.",
+     ""
+    ],
+    "p": "Vibration & Shaking"
+   }
+  },
+  {
+   "q": "Which of the following is NOT an indication of manual hyperinflation?",
+   "o": [
+    "Aid removal of secretions",
+    "Aid reinflation of atelectatic segments",
+    "Undrained pneumothorax",
+    "Hyperoxygenation before suction"
+   ],
+   "a": 2,
+   "x": {
+    "r": "الـ Undrained pneumothorax من موانع الـ manual hyperinflation، مش indication.",
+    "w": [
+     "شيل الـ secretions أول indication للـ manual hyperinflation.",
+     "إعادة نفخ الـ atelectatic segments indication للـ manual hyperinflation.",
+     "",
+     "الـ Hyperoxygenation قبل الـ suction indication للـ manual hyperinflation."
+    ],
+    "p": "Manual Hyperinflation"
+   }
+  },
+  {
+   "q": "The correct sequence of manual hyperinflation is:",
+   "o": [
+    "Fast inspiration → hold → slow release",
+    "Slow deep inspiration → inspiratory hold → fast expiratory release",
+    "Slow inspiration → no hold → slow release",
+    "Fast inspiration → fast release"
+   ],
+   "a": 1,
+   "x": {
+    "r": "الترتيب: slow deep inspiration ثم inspiratory hold ثم fast expiratory release.",
+    "w": [
+     "الـ inspiration لازم تبقى slow deep مش fast، وبعدها hold.",
+     "",
+     "لازم فيه inspiratory hold، والـ release يبقى fast مش slow.",
+     "الـ inspiration slow ومعاها hold، مش fast على طول."
+    ],
+    "p": "Manual Hyperinflation"
+   }
+  },
+  {
+   "q": "Which is a contraindication of manual hyperinflation?",
+   "o": [
+    "Atelectasis",
+    "Excess secretions",
+    "Weak cough",
+    "Patient on high PEEP (positive end-expiratory pressure)"
+   ],
+   "a": 3,
+   "x": {
+    "r": "المريض على high PEEP من موانع الـ manual hyperinflation.",
+    "w": [
+     "الـ Atelectasis indication لإعادة النفخ، مش مانع.",
+     "الـ secretions الزيادة indication للـ hyperinflation، مش مانع.",
+     "الـ weak cough من الحالات اللي بنستخدم فيها الـ hyperinflation أساسًا.",
+     ""
+    ],
+    "p": "Manual Hyperinflation"
+   }
+  },
+  {
+   "q": "The suction pressure for an adult is:",
+   "o": [
+    "−100 to −120 mmHg",
+    "−80 to −100 mmHg",
+    "−60 to −80 mmHg",
+    "−150 to −200 mmHg"
+   ],
+   "a": 0,
+   "x": {
+    "r": "ضغط الـ suction للـ adult من −100 لـ −120 mmHg.",
+    "w": [
+     "",
+     "−80 لـ −100 mmHg ده ضغط الـ child.",
+     "−60 لـ −80 mmHg ده ضغط الـ infant.",
+     "−150 لـ −200 mmHg مش في الملف، أعلى حاجة −120 mmHg."
+    ],
+    "p": "Suction"
+   }
+  },
+  {
+   "q": "The suction catheter diameter must be:",
+   "o": [
+    "Equal to the endotracheal tube",
+    "Twice the endotracheal tube",
+    "Less than half the endotracheal tube",
+    "Any size if sterile"
+   ],
+   "a": 2,
+   "x": {
+    "r": "الـ catheter لازم يبقى أقل من نص قطر الـ endotracheal tube عشان مايعملش hypoxia.",
+    "w": [
+     "مساوي للـ tube غلط، لازم أقل من نص قطره.",
+     "ضعف الـ tube غلط، الـ catheter لازم أقل من نص قطره.",
+     "",
+     "التعقيم لازم بس مش كفاية، المقاس لازم أقل من نص الـ tube."
+    ],
+    "p": "Suction"
+   }
+  },
+  {
+   "q": "Which is a hazard of suctioning?",
+   "o": [
+    "Improved oxygenation",
+    "Reduced intracranial pressure",
+    "Decreased infection risk",
+    "Cardiac arrhythmias"
+   ],
+   "a": 3,
+   "x": {
+    "r": "الـ Cardiac arrhythmias من hazards الـ suctioning.",
+    "w": [
+     "بالعكس، الـ suction ممكن يعمل hypoxia، مش يحسن الأكسجين.",
+     "بالعكس، الـ suction ممكن يرفع الـ intracranial pressure.",
+     "بالعكس، الـ infection من الـ hazards لو الـ catheter مش معقم.",
+     ""
+    ],
+    "p": "Suction"
+   }
+  }
+ ],
+ "written": [
+  {
+   "q": "Define chest physiotherapy and list what its treatments are designed to do.",
+   "a": [
+    "Group of treatments designed to:",
+    "Improve respiratory efficiency",
+    "Eliminate secretions from the respiratory system",
+    "Promote expansion of the lungs",
+    "Strengthen respiratory muscles"
+   ]
+  },
+  {
+   "q": "List the short-term aims of chest physiotherapy.",
+   "a": [
+    "Remove obstructive secretions from the airways, thereby:",
+    "Reducing work of breathing",
+    "Improving delivery of mechanical ventilation",
+    "Improving gaseous exchange",
+    "Preventing & resolving respiratory complications",
+    "Facilitating early weaning"
+   ]
+  },
+  {
+   "q": "Mention the three branches of physiotherapy in the lecture diagram with their components.",
+   "a": [
+    "Respiratory: clear secretions · re-expand collapsed lobes · V/Q (ventilation/perfusion) matching · weaning",
+    "Rehabilitation: muscle strengthening · thoracic mobility · movement reeducation · ex tolerance",
+    "Prevent deformities: stretching · splinting · positioning"
+   ]
+  },
+  {
+   "q": "Why is it important to remove secretions?",
+   "a": [
+    "Enhance gas exchange",
+    "Improve V/Q (ventilation/perfusion) matching",
+    "Reduce work of breathing",
+    "Normalize the FRC (functional residual capacity)",
+    "Neglect → infection → inflammation → lung damage"
+   ]
+  },
+  {
+   "q": "Define conventional chest physiotherapy.",
+   "a": [
+    "Any combination of gravity-assisted drainage",
+    "Percussion",
+    "Vibrations",
+    "Directed coughing / huffing",
+    "Short-acting inhaled bronchodilators before may help"
+   ]
+  },
+  {
+   "q": "Give the indications of postural drainage to prevent accumulation of secretions.",
+   "a": [
+    "Pulmonary diseases with ↑ production or viscosity of mucus",
+    "e.g. chronic bronchitis and cystic fibrosis",
+    "Patients on prolonged bed rest"
+   ]
+  },
+  {
+   "q": "Give the indications of postural drainage to remove accumulated secretions.",
+   "a": [
+    "Acute or chronic lung disease: pneumonia, atelectasis, acute infections, COPD (chronic obstructive pulmonary disease)",
+    "Very weak or elderly patients",
+    "Post-surgical patients after general anesthesia with painful incisions",
+    "Ventilated patients if stable"
+   ]
+  },
+  {
+   "q": "List the assessment items before postural drainage.",
+   "a": [
+    "Excessive sputum · effectiveness of cough",
+    "History treated successfully with PDT (postural drainage therapy)",
+    "↓ Breath sounds, crackles or rhonchi",
+    "Change in vital signs · abnormal chest X-ray",
+    "Deteriorating arterial blood gas · oxygen saturation"
+   ]
+  },
+  {
+   "q": "Enumerate the absolute contraindications of postural drainage.",
+   "a": [
+    "Acute hemorrhage with hemodynamic instability",
+    "Unstable head and neck injury",
+    "Recent spinal injury or surgery",
+    "Rib fractures",
+    "Active hemoptysis",
+    "Unstable pneumothorax"
+   ]
+  },
+  {
+   "q": "Enumerate the relative contraindications of postural drainage.",
+   "a": [
+    "Increased ICP ( > 20 mmHg )",
+    "Severe osteoporosis · pulmonary embolism",
+    "Severe pulmonary edema or large pleural effusions",
+    "Uncontrolled hypertension · recent myocardial infarction",
+    "Recent esophageal surgery / distended abdomen · high bleeding risk"
+   ]
+  },
+  {
+   "q": "Compare the drainage positions of the middle lobe, lower basal segments and lower superior segments.",
+   "a": [
+    "Middle lobe: foot raised 35 cm (14 in)",
+    "Lower basal: foot raised 46 cm (18 in)",
+    "Superior: prone, bed flat"
+   ]
+  },
+  {
+   "q": "List the contraindications to external manipulation of the thorax added to those of PD (postural drainage).",
+   "a": [
+    "Osteoporosis · coagulopathy · osteomyelitis of ribs",
+    "Chest wall pain · bronchospasm · suspected TB",
+    "Recent pacemaker · burns, wounds, skin infection",
+    "Skin grafts / flaps · epidural or spinal anesthesia",
+    "Subcutaneous emphysema · lung contusion"
+   ]
+  },
+  {
+   "q": "Describe the technique of percussion.",
+   "a": [
+    "Rhythmical force with cupped hands over the involved segments",
+    "Patient in the postural drainage position",
+    "During both inspiration and expiration",
+    "Sound hollow · force equal B/L (bilateral) · patient comfort",
+    "Cover skin with a towel or gown"
+   ]
+  },
+  {
+   "q": "Explain the mechanism of percussion.",
+   "a": [
+    "Wave of energy through chest wall to lungs",
+    "Loosens secretions from the bronchial wall",
+    "Moves them proximally",
+    "Removal of secretions"
+   ]
+  },
+  {
+   "q": "Enumerate the contraindications to percussion.",
+   "a": [
+    "Over bony prominence · osteoporotic bone",
+    "Spinal fusion · over tumor area",
+    "Pulmonary embolus",
+    "Easy hemorrhage (low platelets, anticoagulants)",
+    "Unstable angina · chest wall pain"
+   ]
+  },
+  {
+   "q": "Compare vibration and shaking.",
+   "a": [
+    "Vibration: co-contraction · throughout expiration · mild compression · 12–20 Hz",
+    "Shaking: rhythmic bouncing · concurrent compression · throughout exhalation · usable in PD (postural drainage) position"
+   ]
+  },
+  {
+   "q": "Give the indications and technique of manual hyperinflation.",
+   "a": [
+    "Indications: remove secretions · reinflate atelectasis · hyperoxygenation before suction",
+    "Technique: slow deep inspiration → inspiratory hold → fast expiratory release"
+   ]
+  },
+  {
+   "q": "Enumerate the contraindications of manual hyperinflation.",
+   "a": [
+    "Undrained pneumothorax",
+    "Severe bronchospasm",
+    "Gross cardiovascular instability (arrhythmias, hypovolemia)",
+    "Unexplained hemoptysis",
+    "High PEEP (positive end-expiratory pressure)"
+   ]
+  },
+  {
+   "q": "Mention the suction pressures and precautions.",
+   "a": [
+    "Pressures: adult −100 to −120 · child −80 to −100 · infant −60 to −80 mmHg",
+    "Catheter < ½ endotracheal tube diameter",
+    "Vacuum as low as possible · only when indicated",
+    "Hyperventilate & hyper-oxygenate before"
+   ]
+  },
+  {
+   "q": "List the hazards and routes of suctioning.",
+   "a": [
+    "Hazards: mucosal trauma · arrhythmias · hypoxia · ↑ ICP (intracranial pressure) · infection",
+    "Routes: nasal & oral · endotracheal · tracheostomy"
+   ]
+  }
+ ]
+}

@@ -1,1 +1,788 @@
-{"mcq": [{"q": "Heart failure is defined as inability of the heart to maintain cardiac output sufficient for body tissues requirement despite:", "o": ["high heart rate", "good venous return", "low afterload", "normal blood pressure"], "a": 1}, {"q": "Normal cardiac output is approximately:", "o": ["2 L/min", "10 L/min", "5 L/min", "8 L/min"], "a": 2}, {"q": "The normal LVEF (left ventricular ejection fraction) given in the lecture (SV/EDV) is about:", "o": ["50–70%", "30–40%", "20–30%", "80–95%"], "a": 0}, {"q": "All of the following belong to the diagnostic triad of HF (heart failure) EXCEPT:", "o": ["symptoms", "signs", "structural or functional defect", "family history"], "a": 3}, {"q": "Which is a sign (not a symptom) of HF (heart failure)?", "o": ["fatigue", "bilateral basal crepitation", "breathlessness", "none of them"], "a": 1}, {"q": "About what percentage of patients die within 5 years of HF (heart failure) diagnosis?", "o": ["10%", "25%", "75%", "50%"], "a": 3}, {"q": "Resistance the heart pumps against is:", "o": ["afterload", "preload", "contractility", "stroke volume"], "a": 0}, {"q": "In the failing heart, the Frank–Starling curve is:", "o": ["steeper than normal", "unchanged", "flat: more filling, little gain", "shifted to higher stroke volume"], "a": 2}, {"q": "In the vicious cycle of HF (heart failure), salt and water retention results mainly from:", "o": ["beta-blockers", "SNS (sympathetic nervous system) + RAAS (renin– angiotensin–aldosterone system) activation", "low heart rate", "NSAID withdrawal"], "a": 1}, {"q": "Hypertensive HF (heart failure) is classically:", "o": ["right-sided HF (heart failure)", "high-output HF (heart failure)", "left-sided HF (heart failure) due to systemic hypertension", "acute HF (heart failure)"], "a": 2}, {"q": "Which increases preload in left-sided HF (heart failure)?", "o": ["aortic stenosis", "aortic or mitral regurge", "systemic hypertension", "coarctation of aorta"], "a": 1}, {"q": "Which increases afterload of the right ventricle?", "o": ["tricuspid regurge", "VSD (ventricular septal defect)", "hyperdynamic circulation", "pulmonary hypertension"], "a": 3}, {"q": "Systolic HF (HFrEF) has an EF (ejection fraction) of:", "o": ["≤ 40%", "≥ 50%", "55–70%", "> 70%"], "a": 0}, {"q": "Ventricular hypertrophy with small cavity and normal EF (ejection fraction) describes:", "o": ["systolic HF (heart failure)", "acute HF (heart failure)", "low-output HF (heart failure)", "diastolic HF (heart failure)"], "a": 3}, {"q": "Acute HF (heart failure) is characterized by:", "o": ["edema and cardiomegaly", "gradual onset due to valvular disease", "no edema, no cardiomegaly", "normal cardiac output"], "a": 2}, {"q": "A water-hammer pulse with warm periphery suggests:", "o": ["HF (heart failure) with high cardiac output", "HF (heart failure) with low cardiac output", "acute HF (heart failure) due to MI (myocardial infarction)", "diastolic HF (heart failure)"], "a": 0}, {"q": "The MOST common cause of HF (heart failure) is:", "o": ["valve disease", "alcohol", "coronary disease", "chemotherapy"], "a": 2}, {"q": "NSAIDs (non-steroidal anti-inflammatory drugs) can trigger HF (heart failure) because they:", "o": ["slow heart rate", "retain salt and water", "lower blood pressure", "cause anemia"], "a": 1}, {"q": "Tension (pressure) overload of the ventricle leads to:", "o": ["dilation then weak contraction", "hypertrophy then ischemia and poor filling", "bradycardia", "redistribution of blood"], "a": 1}, {"q": "Redistribution of blood in HF (heart failure) aims to save blood supply to:", "o": ["skin and muscles", "kidney and liver", "gut", "brain and heart"], "a": 3}, {"q": "Orthopnea means:", "o": ["breathless lying flat", "waking at night gasping", "breathless on exertion only", "cough with pink sputum"], "a": 0}, {"q": "All are features of right-sided HF (heart failure) EXCEPT:", "o": ["raised JVP (jugular venous pressure)", "tender hepatomegaly", "PND (paroxysmal nocturnal dyspnea)", "ascites"], "a": 2}, {"q": "NYHA (New York Heart Association) class III means:", "o": ["no limitation", "symptoms at rest", "slight limitation", "symptoms with less than ordinary activity"], "a": 3}, {"q": "ACC/AHA (American College of Cardiology / American Heart Association) stage B means:", "o": ["at risk", "structural disease", "symptomatic HF (heart failure)", "refractory HF (heart failure)"], "a": 1}, {"q": "A BNP (B-type natriuretic peptide) below which value makes acute HF (heart failure) unlikely?", "o": ["100 pg/mL", "300 pg/mL", "35 pg/mL", "500 pg/mL"], "a": 0}, {"q": "CRT (cardiac resynchronization therapy) in HF (heart failure) is used to:", "o": ["shock to prevent sudden death", "resynchronize the ventricles", "assist the left ventricle", "open coronary arteries"], "a": 1}, {"q": "In a patient on beta-blockers, exercise intensity should be monitored by:", "o": ["target heart rate", "resting heart rate", "RPE (rating of perceived exertion)", "pulse pressure"], "a": 2}, {"q": "The target RPE (Borg 6–20) for exercise in HF (heart failure) is:", "o": ["6–10", "15–20", "18–20", "11–14"], "a": 3}, {"q": "Exercise should be stopped if:", "o": ["SpO₂ (peripheral oxygen saturation) falls below 90%", "heart rate rises mildly", "the patient talks in sentences", "RPE (rating of perceived exertion) is 12"], "a": 0}, {"q": "Exercise should be postponed if body weight increases by more than:", "o": ["1 kg in 7 days", "2 kg in 3 days", "5 kg in 1 month", "0.5 kg in 1 day"], "a": 1}], "written": [{"q": "Define heart failure and state its diagnostic triad.", "a": ["inability of heart to maintain CO (cardiac output) sufficient for body tissues requirement despite good venous return", "Symptoms: breathlessness, fatigue", "Signs: peripheral edema, tachycardia, tachypnea, bilateral basal crepitation, raised JVP (jugular venous pressure)", "Cause: structural or functional defect"]}, {"q": "Mention the normal values of cardiac output and ejection fraction with their equations.", "a": ["CO (cardiac output): = HR (heart rate) × SV (stroke volume) ≈ 5 L/min", "LVEF (left ventricular ejection fraction): = SV (stroke volume) / EDV (end-diastolic volume) ≈ 50–70%", "Echo: normal LVEF (left ventricular ejection fraction) 55–70%"]}, {"q": "Give the epidemiological figures that show why HF (heart failure) matters.", "a": ["≈ 64 M people live with HF (heart failure) worldwide", "2–3% of population have HF (heart failure)", "> 10% of people aged ≥ 70 years", "≈ 50% die within 5 years of diagnosis", "a leading cause of hospital admission in older adults"]}, {"q": "List the factors that control cardiac output with a definition of each.", "a": ["Preload: volume filling the ventricle", "Afterload: resistance the heart pumps against", "Contractility: force of ventricular squeeze", "Heart rate: no. of heart beats per minute"]}, {"q": "Explain the Frank–Starling curve in the normal and failing heart.", "a": ["Normal heart: more filling gives a stronger beat within certain limit", "Failing heart: flat curve: more filling, little gain"]}, {"q": "Describe the vicious cycle of HF (heart failure).", "a": ["heart injury lowers output", "SNS (sympathetic nervous system) + RAAS (renin–angiotensin– aldosterone system) activated", "salt and water retained", "preload and afterload rise", "ventricle remodels", "pump fails further → treatment aims to break this cycle"]}, {"q": "Classify HF (heart failure) according to etiology.", "a": ["Ischemic HF (heart failure): weak ventricular contraction due to ischemia", "Hypertensive HF (heart failure): left-sided HF (heart failure) due to systemic hypertension", "Valvular HF (heart failure): HF (heart failure) due to valvular stenosis / regurge"]}, {"q": "Mention the causes of left-sided HF (heart failure).", "a": ["↓ Contractility: MI (myocardial infarction), myopathy, myocarditis", "↑ Preload: aortic or mitral regurge, VSD (ventricular septal defect), hyperdynamic circulation", "↑ Afterload: aortic stenosis, systemic hypertension, coarctation of aorta"]}, {"q": "Compare systolic and diastolic HF (heart failure).", "a": ["Systolic: weak contraction → dilated thin ventricle → EF (ejection fraction) ≤ 40% → MI (myocardial infarction), cardiac myopathy, myocarditis", "Diastolic: poor relaxation → hypertrophy, small cavity → EF (ejection fraction) ≥ 50% → hypertension, older age, aortic stenosis, coarctation"]}, {"q": "Compare acute and chronic HF (heart failure).", "a": ["Acute: sudden onset (massive MI) → no edema, no cardiomegaly → low CO (cardiac output), low BP (blood pressure)", "Chronic: gradual onset (valvular disease) → edema, cardiomegaly → nearly normal CO (cardiac output) due to compensatory tachycardia"]}, {"q": "Compare HF (heart failure) with low and high cardiac output.", "a": ["Low CO (cardiac output): HF (heart failure) with low EF (systolic HF) → weak pulse, coldness of the periphery", "High CO (cardiac output): hyperdynamic circulation (e.g. thyrotoxicosis) → strong (water hammer) pulse, warm periphery → high CO (cardiac output) still not sufficient"]}, {"q": "List the triggers and risk factors of HF (heart failure).", "a": ["missed medicines or malnutrition", "infection: fever, chest infection", "arrhythmia: especially AF (atrial fibrillation)", "anemia and kidney disease", "NSAIDs (non-steroidal anti-inflammatory drugs): retain salt and water", "lifestyle: smoking, obesity, diabetes"]}, {"q": "Explain the salt and water retention mechanism in HF (heart failure).", "a": ["low COP (cardiac output) → poor kidney perfusion", "secretion of renin", "angiotensinogen → angiotensin 1 → angiotensin 2", "angiotensin 2 stimulates aldosterone secretion", "↑ salt and water retention"]}, {"q": "Mention the clinical picture of left-sided HF (heart failure).", "a": ["Dyspnea: on exertion, later at rest", "Orthopnea: breathless lying flat", "PND (paroxysmal nocturnal dyspnea): wakes at night gasping for air", "Cough: dry or frothy pink sputum", "Fatigue: low output to the muscles"]}, {"q": "State the NYHA (New York Heart Association) functional classes.", "a": ["I: no limitation: ordinary activity causes no symptoms", "II: slight limitation: symptoms with ordinary activity", "III: marked limitation: symptoms with less than ordinary activity", "IV: symptoms at rest: no activity without discomfort"]}, {"q": "How is HF (heart failure) diagnosed?", "a": ["History & exam: symptoms, edema, JVP (jugular venous pressure)", "ECG (electrocardiogram): rhythm, ischemia", "Chest X-ray: heart size, congestion", "Blood tests: BNP (B-type natriuretic peptide), kidney function, Hb (hemoglobin)", "Echo: EF (ejection fraction) and valves", "Advanced: MRI (magnetic resonance imaging), angiography"]}, {"q": "Mention the drug effects that matter to PTs (physical therapist) and how to deal with them.", "a": ["Beta-blockers: blunt HR (heart rate) → use RPE (rating of perceived exertion), not HR (heart rate)", "Diuretics: dizziness, cramps, low K⁺", "ACEi (angiotensin-converting enzyme inhibitor)", "/ ARB (angiotensin II receptor blocker)", "/ ARNI (angiotensin receptor–neprilysin inhibitor): low BP (blood pressure) → change position slowly", "Digoxin: nausea, arrhythmia risk"]}, {"q": "What does the PT (physical therapist) assess in a patient with HF (heart failure)?", "a": ["Vitals: HR (heart rate), BP (blood pressure), SpO₂ (peripheral oxygen saturation) at rest", "Symptoms: dyspnea, fatigue, Borg", "Fluid status: edema, weight, JVP (jugular venous pressure)", "Function: 6-minute walk test", "Medicines: beta-blocker, diuretics", "NYHA (New York Heart Association)", "class: sets starting dose"]}, {"q": "Write the exercise prescription (FITT) and intensity monitoring for HF (heart failure).", "a": ["Aerobic: 3–5 days/week , 20–60 min", "Resistance: 2–3 days/week , 8–15 reps", "Intensity: RPE (rating of perceived exertion) 11–14 (Borg 6–20 )", "Progression: start with 5–10 min bouts / weekly", "Monitoring: talk test, SpO₂ (peripheral oxygen saturation) ≥ 90% , BP (blood pressure) responds normally"]}, {"q": "When should exercise be stopped, and when postponed?", "a": ["Stop: chest pain or dizziness · excess dyspnea or pallor · SBP (systolic blood pressure) falls ≥ 10 mmHg · SpO₂ (peripheral oxygen saturation) < 90% · new arrhythmia", "Postpone: decompensated HF (heart failure) · weight up > 2 kg in 3 days · fever or acute illness · uncontrolled arrhythmia · new dyspnea at rest"]}]}
+{
+ "mcq": [
+  {
+   "q": "Heart failure is defined as inability of the heart to maintain cardiac output sufficient for body tissues requirement despite:",
+   "o": [
+    "high heart rate",
+    "good venous return",
+    "low afterload",
+    "normal blood pressure"
+   ],
+   "a": 1,
+   "x": {
+    "r": "الـ HF إن القلب ميقدرش يدي الأنسجة CO كفاية رغم إن الـ venous return كويس.",
+    "w": [
+     "الـ HR العالي مش جزء من التعريف، الشرط good venous return.",
+     "",
+     "الـ afterload الواطي مش في التعريف، الشرط good venous return.",
+     "الضغط الطبيعي مش في التعريف، الشرط good venous return."
+    ],
+    "p": "What is heart failure?"
+   }
+  },
+  {
+   "q": "Normal cardiac output is approximately:",
+   "o": [
+    "2 L/min",
+    "10 L/min",
+    "5 L/min",
+    "8 L/min"
+   ],
+   "a": 2,
+   "x": {
+    "r": "الـ Cardiac output الطبيعي حوالي 5 L/min.",
+    "w": [
+     "2 L/min مش موجودة في الملف، الطبيعي حوالي 5.",
+     "10 L/min مش موجودة في الملف، الطبيعي حوالي 5.",
+     "",
+     "8 L/min مش موجودة في الملف، الطبيعي حوالي 5."
+    ],
+    "p": "How the normal heart works"
+   }
+  },
+  {
+   "q": "The normal LVEF (left ventricular ejection fraction) given in the lecture (SV/EDV) is about:",
+   "o": [
+    "50–70%",
+    "30–40%",
+    "20–30%",
+    "80–95%"
+   ],
+   "a": 0,
+   "x": {
+    "r": "الـ LVEF الطبيعي (SV / EDV) حوالي 50–70%.",
+    "w": [
+     "",
+     "40% أو أقل ده reduced EF (HFrEF)، مش طبيعي.",
+     "20–30% أقل من 40% يعني reduced EF، مش طبيعي.",
+     "80–95% مش موجودة في الملف، الطبيعي 50–70%."
+    ],
+    "p": "How the normal heart works"
+   }
+  },
+  {
+   "q": "All of the following belong to the diagnostic triad of HF (heart failure) EXCEPT:",
+   "o": [
+    "symptoms",
+    "signs",
+    "structural or functional defect",
+    "family history"
+   ],
+   "a": 3,
+   "x": {
+    "r": "الـ triad: symptoms وsigns وstructural or functional defect، والـ family history مش منهم.",
+    "w": [
+     "الـ symptoms من الـ triad فعلاً (ضيق نفس وتعب).",
+     "الـ signs من الـ triad فعلاً (edema وJVP وcrepitation).",
+     "الـ structural or functional defect هو الضلع التالت في الـ triad.",
+     ""
+    ],
+    "p": "Diagnostic triad"
+   }
+  },
+  {
+   "q": "Which is a sign (not a symptom) of HF (heart failure)?",
+   "o": [
+    "fatigue",
+    "bilateral basal crepitation",
+    "breathlessness",
+    "none of them"
+   ],
+   "a": 1,
+   "x": {
+    "r": "الـ bilateral basal crepitation علامة (Sign) الدكتور بيسمعها وهو بيكشف.",
+    "w": [
+     "الـ fatigue عرض (Symptom) المريض بيشتكي منه.",
+     "",
+     "ضيق النفس عرض (Symptom) المريض بيشتكي منه.",
+     "غلط، الـ crepitation فعلاً sign."
+    ],
+    "p": "Symptoms vs signs"
+   }
+  },
+  {
+   "q": "About what percentage of patients die within 5 years of HF (heart failure) diagnosis?",
+   "o": [
+    "10%",
+    "25%",
+    "75%",
+    "50%"
+   ],
+   "a": 3,
+   "x": {
+    "r": "حوالي 50% من المرضى بيموتوا خلال 5 سنين من التشخيص.",
+    "w": [
+     "أكتر من 10% دي نسبة اللي عندهم HF من 70 سنة وفوق.",
+     "25% مش موجودة في الملف، الصح حوالي 50%.",
+     "75% مش موجودة في الملف، الصح حوالي 50%.",
+     ""
+    ],
+    "p": "Epidemiology"
+   }
+  },
+  {
+   "q": "Resistance the heart pumps against is:",
+   "o": [
+    "afterload",
+    "preload",
+    "contractility",
+    "stroke volume"
+   ],
+   "a": 0,
+   "x": {
+    "r": "الـ afterload هو المقاومة اللي القلب بيضخ ضدها.",
+    "w": [
+     "",
+     "الـ preload هو حجم الدم اللي بيملى الـ ventricle.",
+     "الـ contractility هي قوة انقباض الـ ventricle.",
+     "الـ SV هو الدم اللي بيتضخ في النبضة، مش مقاومة."
+    ],
+    "p": "The four determinants"
+   }
+  },
+  {
+   "q": "In the failing heart, the Frank–Starling curve is:",
+   "o": [
+    "steeper than normal",
+    "unchanged",
+    "flat: more filling, little gain",
+    "shifted to higher stroke volume"
+   ],
+   "a": 2,
+   "x": {
+    "r": "في القلب الفاشل الـ curve بتبقى flat: ملء أكتر ومكسب قليل.",
+    "w": [
+     "بالعكس، الـ curve في الفشل بتبقى مفلطحة مش أشد.",
+     "غلط، الـ curve بتتفلطح في الـ failure.",
+     "",
+     "بالعكس، القلب الفاشل بيقف عند SV أقل (حوالي 45 mL)."
+    ],
+    "p": "Normal vs failing heart"
+   }
+  },
+  {
+   "q": "In the vicious cycle of HF (heart failure), salt and water retention results mainly from:",
+   "o": [
+    "beta-blockers",
+    "SNS (sympathetic nervous system) + RAAS (renin– angiotensin–aldosterone system) activation",
+    "low heart rate",
+    "NSAID withdrawal"
+   ],
+   "a": 1,
+   "x": {
+    "r": "الكلى بيقل الدم ليها فالـ SNS والـ RAAS يتنشطوا ويحبسوا ملح ومية.",
+    "w": [
+     "الـ beta-blockers من العلاج، مش سبب احتباس الملح.",
+     "",
+     "بالعكس، الـ SNS بيزوّد الـ HR.",
+     "الـ NSAIDs نفسها بتحبس ملح ومية، مش وقفها."
+    ],
+    "p": "The Vicious Cycle"
+   }
+  },
+  {
+   "q": "Hypertensive HF (heart failure) is classically:",
+   "o": [
+    "right-sided HF (heart failure)",
+    "high-output HF (heart failure)",
+    "left-sided HF (heart failure) due to systemic hypertension",
+    "acute HF (heart failure)"
+   ],
+   "a": 2,
+   "x": {
+    "r": "الـ Hypertensive HF هو left-sided HF بسبب الـ systemic hypertension.",
+    "w": [
+     "الـ systemic hypertension بيتعب الشمال، مش اليمين.",
+     "الـ high-output بيحصل في الـ hyperdynamic circulation زي الـ thyrotoxicosis.",
+     "",
+     "الـ acute HF غالباً بسبب massive MI، مش الضغط."
+    ],
+    "p": "Three etiological types"
+   }
+  },
+  {
+   "q": "Which increases preload in left-sided HF (heart failure)?",
+   "o": [
+    "aortic stenosis",
+    "aortic or mitral regurge",
+    "systemic hypertension",
+    "coarctation of aorta"
+   ],
+   "a": 1,
+   "x": {
+    "r": "الـ regurge في الـ aortic أو الـ mitral بيزوّد الـ preload في الشمال.",
+    "w": [
+     "الـ aortic stenosis بيزوّد الـ afterload، مش الـ preload.",
+     "",
+     "الـ systemic hypertension بيزوّد الـ afterload.",
+     "الـ coarctation of aorta بيزوّد الـ afterload."
+    ],
+    "p": "Left vs Right HF"
+   }
+  },
+  {
+   "q": "Which increases afterload of the right ventricle?",
+   "o": [
+    "tricuspid regurge",
+    "VSD (ventricular septal defect)",
+    "hyperdynamic circulation",
+    "pulmonary hypertension"
+   ],
+   "a": 3,
+   "x": {
+    "r": "الـ pulmonary hypertension بيزوّد الـ afterload بتاع الـ right ventricle.",
+    "w": [
+     "الـ tricuspid regurge بيزوّد الـ preload مش الـ afterload.",
+     "الـ VSD بيزوّد الـ preload.",
+     "الـ hyperdynamic circulation بيزوّد الـ preload.",
+     ""
+    ],
+    "p": "Left vs Right HF"
+   }
+  },
+  {
+   "q": "Systolic HF (HFrEF) has an EF (ejection fraction) of:",
+   "o": [
+    "≤ 40%",
+    "≥ 50%",
+    "55–70%",
+    "> 70%"
+   ],
+   "a": 0,
+   "x": {
+    "r": "الـ Systolic HF (HFrEF) الـ EF بتاعه 40% أو أقل.",
+    "w": [
+     "",
+     "50% أو أكتر ده الـ HFpEF (diastolic).",
+     "55–70% ده الـ EF الطبيعي على الـ echo.",
+     "أكتر من 70% مش موجودة في الملف."
+    ],
+    "p": "Systolic (HFrEF) vs Diastolic (HFpEF)"
+   }
+  },
+  {
+   "q": "Ventricular hypertrophy with small cavity and normal EF (ejection fraction) describes:",
+   "o": [
+    "systolic HF (heart failure)",
+    "acute HF (heart failure)",
+    "low-output HF (heart failure)",
+    "diastolic HF (heart failure)"
+   ],
+   "a": 3,
+   "x": {
+    "r": "الـ Diastolic HF فيه hypertrophy للداخل وcavity صغيرة والـ EF طبيعي.",
+    "w": [
+     "الـ systolic فيه ventricle متوسع ورفيع والـ EF واطي.",
+     "الـ acute مفيهوش hypertrophy ولا cardiomegaly لأنه فجأة.",
+     "الـ low-output هو الـ systolic HF بنبض ضعيف وأطراف باردة.",
+     ""
+    ],
+    "p": "Systolic (HFrEF) vs Diastolic (HFpEF)"
+   }
+  },
+  {
+   "q": "Acute HF (heart failure) is characterized by:",
+   "o": [
+    "edema and cardiomegaly",
+    "gradual onset due to valvular disease",
+    "no edema, no cardiomegaly",
+    "normal cardiac output"
+   ],
+   "a": 2,
+   "x": {
+    "r": "الـ Acute HF بيحصل فجأة فمفيش وقت لـ edema ولا cardiomegaly.",
+    "w": [
+     "الـ edema والـ cardiomegaly ده الـ chronic HF.",
+     "البداية التدريجية بسبب الصمامات دي الـ chronic.",
+     "",
+     "الـ acute فيه low CO، والـ chronic هو اللي ممكن الـ CO فيه قريب من الطبيعي."
+    ],
+    "p": "Acute vs chronic"
+   }
+  },
+  {
+   "q": "A water-hammer pulse with warm periphery suggests:",
+   "o": [
+    "HF (heart failure) with high cardiac output",
+    "HF (heart failure) with low cardiac output",
+    "acute HF (heart failure) due to MI (myocardial infarction)",
+    "diastolic HF (heart failure)"
+   ],
+   "a": 0,
+   "x": {
+    "r": "نبض water hammer وأطراف دافية يبقى HF مع high cardiac output.",
+    "w": [
+     "",
+     "الـ low CO نبضه ضعيف وأطرافه باردة.",
+     "الـ acute بعد MI مالوش علاقة بالـ water hammer في الملف.",
+     "الـ diastolic HF مش مربوط في الملف بالـ water hammer."
+    ],
+    "p": "Low CO (cardiac output) vs high CO (cardiac output)"
+   }
+  },
+  {
+   "q": "The MOST common cause of HF (heart failure) is:",
+   "o": [
+    "valve disease",
+    "alcohol",
+    "coronary disease",
+    "chemotherapy"
+   ],
+   "a": 2,
+   "x": {
+    "r": "الـ Coronary disease هو أشهر سبب للـ HF (most common).",
+    "w": [
+     "أمراض الصمامات من الأسباب، بس مش الأشهر.",
+     "الكحول من الـ toxins، مش أشهر سبب.",
+     "",
+     "الـ chemotherapy من الـ toxins & drugs، مش الأشهر."
+    ],
+    "p": "Common causes"
+   }
+  },
+  {
+   "q": "NSAIDs (non-steroidal anti-inflammatory drugs) can trigger HF (heart failure) because they:",
+   "o": [
+    "slow heart rate",
+    "retain salt and water",
+    "lower blood pressure",
+    "cause anemia"
+   ],
+   "a": 1,
+   "x": {
+    "r": "الـ NSAIDs بتحبس ملح ومية فممكن تدخّل المريض في HF.",
+    "w": [
+     "الملف مربطش الـ NSAIDs بإبطاء القلب.",
+     "",
+     "الملف مربطش الـ NSAIDs بنزول الضغط.",
+     "الأنيميا trigger لوحدها، مش تأثير الـ NSAIDs."
+    ],
+    "p": "Triggers and risk factors"
+   }
+  },
+  {
+   "q": "Tension (pressure) overload of the ventricle leads to:",
+   "o": [
+    "dilation then weak contraction",
+    "hypertrophy then ischemia and poor filling",
+    "bradycardia",
+    "redistribution of blood"
+   ],
+   "a": 1,
+   "x": {
+    "r": "الـ tension overload بيعمل hypertrophy للداخل وبعدين ischemia وpoor filling.",
+    "w": [
+     "الـ dilation ثم weak contraction ده الـ volume overload.",
+     "",
+     "الـ bradycardia مش مذكورة، الـ tension overload بيعمل hypertrophy.",
+     "الـ redistribution بتحصل بالـ sympathetic مع قلة الـ CO."
+    ],
+    "p": "2 · Tension overload"
+   }
+  },
+  {
+   "q": "Redistribution of blood in HF (heart failure) aims to save blood supply to:",
+   "o": [
+    "skin and muscles",
+    "kidney and liver",
+    "gut",
+    "brain and heart"
+   ],
+   "a": 3,
+   "x": {
+    "r": "الـ redistribution بتقلل الدم للأطراف وتحفظه للمخ والقلب لأنهم مبيستحملوش ischemia.",
+    "w": [
+     "بالعكس، الجلد والعضلات (Periphery) هي اللي بيقل الدم ليها.",
+     "الكلى بالعكس بيحصلها poor perfusion، والدم بيتحفظ للمخ والقلب.",
+     "الأمعاء مش مذكورة، الدم بيتحفظ للمخ والقلب.",
+     ""
+    ],
+    "p": "4 · Redistribution of blood"
+   }
+  },
+  {
+   "q": "Orthopnea means:",
+   "o": [
+    "breathless lying flat",
+    "waking at night gasping",
+    "breathless on exertion only",
+    "cough with pink sputum"
+   ],
+   "a": 0,
+   "x": {
+    "r": "الـ Orthopnea يعني ضيق نفس وهو نايم مفرود.",
+    "w": [
+     "",
+     "الصحيان بالليل بينهج ده الـ PND.",
+     "ضيق النفس مع المجهود ده الـ dyspnea.",
+     "الكحة بالبلغم الوردي ده الـ cough في الـ left HF."
+    ],
+    "p": "Left-sided HF (heart failure) · lung congestion"
+   }
+  },
+  {
+   "q": "All are features of right-sided HF (heart failure) EXCEPT:",
+   "o": [
+    "raised JVP (jugular venous pressure)",
+    "tender hepatomegaly",
+    "PND (paroxysmal nocturnal dyspnea)",
+    "ascites"
+   ],
+   "a": 2,
+   "x": {
+    "r": "الـ PND من علامات الـ left-sided HF (احتقان الرئة)، مش اليمين.",
+    "w": [
+     "الـ raised JVP من علامات الـ right-sided فعلاً.",
+     "الكبد المتضخم المؤلم من علامات الـ right-sided فعلاً.",
+     "",
+     "الـ ascites من علامات الـ right-sided فعلاً."
+    ],
+    "p": "Right-sided HF (heart failure) · body congestion"
+   }
+  },
+  {
+   "q": "NYHA (New York Heart Association) class III means:",
+   "o": [
+    "no limitation",
+    "symptoms at rest",
+    "slight limitation",
+    "symptoms with less than ordinary activity"
+   ],
+   "a": 3,
+   "x": {
+    "r": "الـ NYHA class III أعراض مع مجهود أقل من العادي (Marked limitation).",
+    "w": [
+     "مفيش limitation ده class I.",
+     "الأعراض وهو مرتاح ده class IV.",
+     "الـ slight limitation ده class II.",
+     ""
+    ],
+    "p": "NYHA (New York Heart Association) functional class"
+   }
+  },
+  {
+   "q": "ACC/AHA (American College of Cardiology / American Heart Association) stage B means:",
+   "o": [
+    "at risk",
+    "structural disease",
+    "symptomatic HF (heart failure)",
+    "refractory HF (heart failure)"
+   ],
+   "a": 1,
+   "x": {
+    "r": "الـ ACC/AHA stage B يعني structural disease من غير أعراض.",
+    "w": [
+     "الـ at risk ده stage A.",
+     "",
+     "الـ symptomatic HF ده stage C.",
+     "الـ refractory HF ده stage D."
+    ],
+    "p": "ACC/AHA (American College of Cardiology / American Heart Association) stages of HF (heart failure)"
+   }
+  },
+  {
+   "q": "A BNP (B-type natriuretic peptide) below which value makes acute HF (heart failure) unlikely?",
+   "o": [
+    "100 pg/mL",
+    "300 pg/mL",
+    "35 pg/mL",
+    "500 pg/mL"
+   ],
+   "a": 0,
+   "x": {
+    "r": "الـ BNP أقل من 100 pg/mL يخلّي الـ acute HF مستبعد.",
+    "w": [
+     "",
+     "300 ده حد الـ NT-proBNP، مش الـ BNP.",
+     "35 ده حد الـ BNP في الـ chronic setting.",
+     "500 مش موجودة في الملف."
+    ],
+    "p": "Key tests: BNP (B-type natriuretic peptide) and echo"
+   }
+  },
+  {
+   "q": "CRT (cardiac resynchronization therapy) in HF (heart failure) is used to:",
+   "o": [
+    "shock to prevent sudden death",
+    "resynchronize the ventricles",
+    "assist the left ventricle",
+    "open coronary arteries"
+   ],
+   "a": 1,
+   "x": {
+    "r": "الـ CRT بيعمل resynchronization للـ ventricles زي الـ pacemaker.",
+    "w": [
+     "الـ shock لمنع الموت المفاجئ ده الـ ICD.",
+     "",
+     "مساعدة الـ left ventricle ده الـ LVAD.",
+     "فتح الشرايين التاجية ده الـ PCI (الدعامة)."
+    ],
+    "p": "Devices and surgery"
+   }
+  },
+  {
+   "q": "In a patient on beta-blockers, exercise intensity should be monitored by:",
+   "o": [
+    "target heart rate",
+    "resting heart rate",
+    "RPE (rating of perceived exertion)",
+    "pulse pressure"
+   ],
+   "a": 2,
+   "x": {
+    "r": "الـ beta-blocker بيكتم الـ HR، فبنستخدم الـ RPE (Borg scale) مش الـ HR.",
+    "w": [
+     "الـ target HR مضروب بالـ beta-blocker، فمنستخدمهوش.",
+     "الـ HR وهو مرتاح برضه متأثر بالـ beta-blocker.",
+     "",
+     "الـ pulse pressure مش مذكور في الملف."
+    ],
+    "p": "What each drug means for exercise"
+   }
+  },
+  {
+   "q": "The target RPE (Borg 6–20) for exercise in HF (heart failure) is:",
+   "o": [
+    "6–10",
+    "15–20",
+    "18–20",
+    "11–14"
+   ],
+   "a": 3,
+   "x": {
+    "r": "الـ target في الـ Borg (6–20) هو 11–14 يعني somewhat hard.",
+    "w": [
+     "6–10 ده الـ easy level، أقل من الهدف.",
+     "15–20 ده too hard، غلط نوصله.",
+     "18–20 جوه منطقة الـ too hard.",
+     ""
+    ],
+    "p": "Monitoring exercise intensity"
+   }
+  },
+  {
+   "q": "Exercise should be stopped if:",
+   "o": [
+    "SpO₂ (peripheral oxygen saturation) falls below 90%",
+    "heart rate rises mildly",
+    "the patient talks in sentences",
+    "RPE (rating of perceived exertion) is 12"
+   ],
+   "a": 0,
+   "x": {
+    "r": "نوقف التمرين لو الـ SpO2 نزل تحت 90%.",
+    "w": [
+     "",
+     "زيادة الـ HR الخفيفة مش من أسباب الإيقاف في الملف.",
+     "الكلام بجمل كاملة يعني الـ talk test كويس، مش نوقف.",
+     "RPE 12 جوه الـ target (11–14)، مش سبب للإيقاف."
+    ],
+    "p": "Stop or postpone exercise"
+   }
+  },
+  {
+   "q": "Exercise should be postponed if body weight increases by more than:",
+   "o": [
+    "1 kg in 7 days",
+    "2 kg in 3 days",
+    "5 kg in 1 month",
+    "0.5 kg in 1 day"
+   ],
+   "a": 1,
+   "x": {
+    "r": "نأجّل التمرين لو الوزن زاد أكتر من 2 kg في 3 أيام (احتباس سوائل).",
+    "w": [
+     "كيلو في 7 أيام مش موجود في الملف، الصح 2 kg في 3 أيام.",
+     "",
+     "5 kg في شهر مش موجودة في الملف.",
+     "نص كيلو في يوم مش موجود في الملف."
+    ],
+    "p": "Stop or postpone exercise"
+   }
+  }
+ ],
+ "written": [
+  {
+   "q": "Define heart failure and state its diagnostic triad.",
+   "a": [
+    "inability of heart to maintain CO (cardiac output) sufficient for body tissues requirement despite good venous return",
+    "Symptoms: breathlessness, fatigue",
+    "Signs: peripheral edema, tachycardia, tachypnea, bilateral basal crepitation, raised JVP (jugular venous pressure)",
+    "Cause: structural or functional defect"
+   ]
+  },
+  {
+   "q": "Mention the normal values of cardiac output and ejection fraction with their equations.",
+   "a": [
+    "CO (cardiac output): = HR (heart rate) × SV (stroke volume) ≈ 5 L/min",
+    "LVEF (left ventricular ejection fraction): = SV (stroke volume) / EDV (end-diastolic volume) ≈ 50–70%",
+    "Echo: normal LVEF (left ventricular ejection fraction) 55–70%"
+   ]
+  },
+  {
+   "q": "Give the epidemiological figures that show why HF (heart failure) matters.",
+   "a": [
+    "≈ 64 M people live with HF (heart failure) worldwide",
+    "2–3% of population have HF (heart failure)",
+    "> 10% of people aged ≥ 70 years",
+    "≈ 50% die within 5 years of diagnosis",
+    "a leading cause of hospital admission in older adults"
+   ]
+  },
+  {
+   "q": "List the factors that control cardiac output with a definition of each.",
+   "a": [
+    "Preload: volume filling the ventricle",
+    "Afterload: resistance the heart pumps against",
+    "Contractility: force of ventricular squeeze",
+    "Heart rate: no. of heart beats per minute"
+   ]
+  },
+  {
+   "q": "Explain the Frank–Starling curve in the normal and failing heart.",
+   "a": [
+    "Normal heart: more filling gives a stronger beat within certain limit",
+    "Failing heart: flat curve: more filling, little gain"
+   ]
+  },
+  {
+   "q": "Describe the vicious cycle of HF (heart failure).",
+   "a": [
+    "heart injury lowers output",
+    "SNS (sympathetic nervous system) + RAAS (renin–angiotensin– aldosterone system) activated",
+    "salt and water retained",
+    "preload and afterload rise",
+    "ventricle remodels",
+    "pump fails further → treatment aims to break this cycle"
+   ]
+  },
+  {
+   "q": "Classify HF (heart failure) according to etiology.",
+   "a": [
+    "Ischemic HF (heart failure): weak ventricular contraction due to ischemia",
+    "Hypertensive HF (heart failure): left-sided HF (heart failure) due to systemic hypertension",
+    "Valvular HF (heart failure): HF (heart failure) due to valvular stenosis / regurge"
+   ]
+  },
+  {
+   "q": "Mention the causes of left-sided HF (heart failure).",
+   "a": [
+    "↓ Contractility: MI (myocardial infarction), myopathy, myocarditis",
+    "↑ Preload: aortic or mitral regurge, VSD (ventricular septal defect), hyperdynamic circulation",
+    "↑ Afterload: aortic stenosis, systemic hypertension, coarctation of aorta"
+   ]
+  },
+  {
+   "q": "Compare systolic and diastolic HF (heart failure).",
+   "a": [
+    "Systolic: weak contraction → dilated thin ventricle → EF (ejection fraction) ≤ 40% → MI (myocardial infarction), cardiac myopathy, myocarditis",
+    "Diastolic: poor relaxation → hypertrophy, small cavity → EF (ejection fraction) ≥ 50% → hypertension, older age, aortic stenosis, coarctation"
+   ]
+  },
+  {
+   "q": "Compare acute and chronic HF (heart failure).",
+   "a": [
+    "Acute: sudden onset (massive MI) → no edema, no cardiomegaly → low CO (cardiac output), low BP (blood pressure)",
+    "Chronic: gradual onset (valvular disease) → edema, cardiomegaly → nearly normal CO (cardiac output) due to compensatory tachycardia"
+   ]
+  },
+  {
+   "q": "Compare HF (heart failure) with low and high cardiac output.",
+   "a": [
+    "Low CO (cardiac output): HF (heart failure) with low EF (systolic HF) → weak pulse, coldness of the periphery",
+    "High CO (cardiac output): hyperdynamic circulation (e.g. thyrotoxicosis) → strong (water hammer) pulse, warm periphery → high CO (cardiac output) still not sufficient"
+   ]
+  },
+  {
+   "q": "List the triggers and risk factors of HF (heart failure).",
+   "a": [
+    "missed medicines or malnutrition",
+    "infection: fever, chest infection",
+    "arrhythmia: especially AF (atrial fibrillation)",
+    "anemia and kidney disease",
+    "NSAIDs (non-steroidal anti-inflammatory drugs): retain salt and water",
+    "lifestyle: smoking, obesity, diabetes"
+   ]
+  },
+  {
+   "q": "Explain the salt and water retention mechanism in HF (heart failure).",
+   "a": [
+    "low COP (cardiac output) → poor kidney perfusion",
+    "secretion of renin",
+    "angiotensinogen → angiotensin 1 → angiotensin 2",
+    "angiotensin 2 stimulates aldosterone secretion",
+    "↑ salt and water retention"
+   ]
+  },
+  {
+   "q": "Mention the clinical picture of left-sided HF (heart failure).",
+   "a": [
+    "Dyspnea: on exertion, later at rest",
+    "Orthopnea: breathless lying flat",
+    "PND (paroxysmal nocturnal dyspnea): wakes at night gasping for air",
+    "Cough: dry or frothy pink sputum",
+    "Fatigue: low output to the muscles"
+   ]
+  },
+  {
+   "q": "State the NYHA (New York Heart Association) functional classes.",
+   "a": [
+    "I: no limitation: ordinary activity causes no symptoms",
+    "II: slight limitation: symptoms with ordinary activity",
+    "III: marked limitation: symptoms with less than ordinary activity",
+    "IV: symptoms at rest: no activity without discomfort"
+   ]
+  },
+  {
+   "q": "How is HF (heart failure) diagnosed?",
+   "a": [
+    "History & exam: symptoms, edema, JVP (jugular venous pressure)",
+    "ECG (electrocardiogram): rhythm, ischemia",
+    "Chest X-ray: heart size, congestion",
+    "Blood tests: BNP (B-type natriuretic peptide), kidney function, Hb (hemoglobin)",
+    "Echo: EF (ejection fraction) and valves",
+    "Advanced: MRI (magnetic resonance imaging), angiography"
+   ]
+  },
+  {
+   "q": "Mention the drug effects that matter to PTs (physical therapist) and how to deal with them.",
+   "a": [
+    "Beta-blockers: blunt HR (heart rate) → use RPE (rating of perceived exertion), not HR (heart rate)",
+    "Diuretics: dizziness, cramps, low K⁺",
+    "ACEi (angiotensin-converting enzyme inhibitor)",
+    "/ ARB (angiotensin II receptor blocker)",
+    "/ ARNI (angiotensin receptor–neprilysin inhibitor): low BP (blood pressure) → change position slowly",
+    "Digoxin: nausea, arrhythmia risk"
+   ]
+  },
+  {
+   "q": "What does the PT (physical therapist) assess in a patient with HF (heart failure)?",
+   "a": [
+    "Vitals: HR (heart rate), BP (blood pressure), SpO₂ (peripheral oxygen saturation) at rest",
+    "Symptoms: dyspnea, fatigue, Borg",
+    "Fluid status: edema, weight, JVP (jugular venous pressure)",
+    "Function: 6-minute walk test",
+    "Medicines: beta-blocker, diuretics",
+    "NYHA (New York Heart Association)",
+    "class: sets starting dose"
+   ]
+  },
+  {
+   "q": "Write the exercise prescription (FITT) and intensity monitoring for HF (heart failure).",
+   "a": [
+    "Aerobic: 3–5 days/week , 20–60 min",
+    "Resistance: 2–3 days/week , 8–15 reps",
+    "Intensity: RPE (rating of perceived exertion) 11–14 (Borg 6–20 )",
+    "Progression: start with 5–10 min bouts / weekly",
+    "Monitoring: talk test, SpO₂ (peripheral oxygen saturation) ≥ 90% , BP (blood pressure) responds normally"
+   ]
+  },
+  {
+   "q": "When should exercise be stopped, and when postponed?",
+   "a": [
+    "Stop: chest pain or dizziness · excess dyspnea or pallor · SBP (systolic blood pressure) falls ≥ 10 mmHg · SpO₂ (peripheral oxygen saturation) < 90% · new arrhythmia",
+    "Postpone: decompensated HF (heart failure) · weight up > 2 kg in 3 days · fever or acute illness · uncontrolled arrhythmia · new dyspnea at rest"
+   ]
+  }
+ ]
+}

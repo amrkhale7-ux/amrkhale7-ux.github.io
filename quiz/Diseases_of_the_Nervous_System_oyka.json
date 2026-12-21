@@ -1,1 +1,788 @@
-{"mcq": [{"q": "Compared with infections elsewhere, CNS (central nervous system) infections are:", "o": ["Very common", "Uncommon", "Always fatal", "Always viral"], "a": 1}, {"q": "Chronic granulomatous bacterial CNS (central nervous system) infection is exemplified by:", "o": ["Malaria", "Cryptococcosis", "TB (tuberculosis)", "Poliovirus"], "a": 2}, {"q": "Cryptococcosis is a:", "o": ["Bacterial infection", "Fungal infection", "Protozoal infection", "Viral infection"], "a": 1}, {"q": "The correct term for meningitis is leptomeningitis because:", "o": ["The dura is involved", "Only the brain is involved", "The pia is inevitably involved", "The skull is involved"], "a": 2}, {"q": "The commonest organism of meningitis in neonates is:", "o": ["Neisseria meningitidis", "Streptococcus pneumoniae", "TB (tuberculosis)", "E. coli"], "a": 3}, {"q": "In adolescents and young adults, meningitis is mainly due to:", "o": ["E. coli", "Malaria", "Neisseria meningitidis", "Cryptococcus"], "a": 2}, {"q": "Hydrocephalus after meningitis results from:", "o": ["Adrenal hemorrhage", "Berry aneurysm", "Brain abscess only", "Adhesions occluding the exit foramina of the 4th ventricle"], "a": 3}, {"q": "Thrombophlebitis complicating meningitis may lead to:", "o": ["Lucid interval", "Pyemia", "Gangrene", "Post-polio syndrome"], "a": 1}, {"q": "A hematogenous brain abscess is usually:", "o": ["Single, frontal", "Adjacent to trauma", "Multiple, often occipital", "In the spinal cord"], "a": 2}, {"q": "Projectile vomiting is a sign of:", "o": ["Raised intracranial pressure", "Peripheral neuropathy", "Myasthenia", "Hypotension"], "a": 0}, {"q": "All are complications of brain abscess EXCEPT:", "o": ["Increased intracranial pressure", "Lucid interval", "Rupture into ventricles", "Meningitis"], "a": 1}, {"q": "The MOST common cause of primary intracerebral hemorrhage is:", "o": ["Hypertension", "Trauma", "Vasculitis", "Berry aneurysm"], "a": 0}, {"q": "Hypertension weakens arterioles by causing:", "o": ["Calcification of the media", "Fatty streaks", "Hyaline changes and necrotization", "Granulomas"], "a": 2}, {"q": "Microscopically, intracerebral hemorrhage shows:", "o": ["Caseation", "Anoxic changes with edema", "Aschoff bodies", "Foam cells only"], "a": 1}, {"q": "The commonest cause of subarachnoid hemorrhage is rupture of a:", "o": ["Berry aneurysm", "Bridging vein", "Middle meningeal artery", "Capillary"], "a": 0}, {"q": "Berry aneurysms are found at the:", "o": ["Junction of arteries in the circle of Willis", "Middle meningeal artery", "Bridging veins", "Spinal cord"], "a": 0}, {"q": "Rupture of a berry aneurysm is MOST common in the:", "o": ["1st decade", "8th decade", "Neonatal period", "4th and 5th decades"], "a": 3}, {"q": "\"Worst headache of my life\" suggests:", "o": ["Subdural hematoma", "Meningioma", "Polio", "Subarachnoid hemorrhage"], "a": 3}, {"q": "Epidural hematoma almost always results from rupture of the:", "o": ["Bridging veins", "Circle of Willis", "Jugular vein", "Middle meningeal artery"], "a": 3}, {"q": "A lucid interval before loss of consciousness is typical of:", "o": ["Subdural hematoma", "Ischemic stroke", "Epidural hematoma", "Meningitis"], "a": 2}, {"q": "Subdural hematoma bleeds between:", "o": ["Skull and dura", "Dura and arachnoid", "Arachnoid and pia", "Inside the brain"], "a": 1}, {"q": "Ischemic strokes form about:", "o": ["70–80%", "20%", "5%", "100%"], "a": 0}, {"q": "Ischemic stroke leads to which type of necrosis?", "o": ["Liquefactive", "Coagulative", "Caseous", "Fat"], "a": 0}, {"q": "Poliovirus is mainly transmitted by:", "o": ["The fecal-oral route", "Mosquitoes", "Blood transfusion", "Sexual contact"], "a": 0}, {"q": "Poliovirus damages the:", "o": ["Anterior horns of the spinal cord", "Posterior columns", "Cerebellum", "Meninges only"], "a": 0}, {"q": "CSF (cerebrospinal fluid) in poliomyelitis shows:", "o": ["Neutrophilic pleocytosis", "Pus", "Lymphocytic pleocytosis", "Blood"], "a": 2}, {"q": "Abortive polio occurs in about:", "o": ["1%", "25%", "70%", "100%"], "a": 1}, {"q": "The commonest cause of peripheral sensory and motor axonopathy is:", "o": ["Diphtheria", "Diabetes", "Amyloid", "Malaria"], "a": 1}, {"q": "Amyloid neuropathy is confirmed by:", "o": ["Gram stain", "CSF (cerebrospinal fluid) culture", "Blood film", "Congo red staining"], "a": 3}, {"q": "Medulloblastoma mainly occurs in the:", "o": ["Cerebrum of adults", "Spinal nerves", "Meninges", "Cerebellum of children"], "a": 3}], "written": [{"q": "List the anatomical sites of CNS (central nervous system) infection.", "a": ["Meninges → meningitis, empyema", "Brain parenchyma → encephalitis, cerebritis, abscess", "Ventricles, choroid plexus and ependyma"]}, {"q": "Classify CNS (central nervous system) infections according to the cause.", "a": ["Bacterial → acute (pus forming) · chronic granulomatous (TB)", "Viral → acute (most common) · persistent over months to years", "Others → fungal (cryptococcosis) · protozoal (malaria)"]}, {"q": "Define bacterial meningitis and explain the term leptomeningitis.", "a": ["Inflammation of the arachnoid matter and CSF in the subarachnoid space", "The pia is inevitably involved → correct term leptomeningitis", "Extension into the brain → meningo-encephalitis"]}, {"q": "List the organisms of bacterial meningitis according to age.", "a": ["Neonates → E. coli", "Infants & children → Streptococcus pneumoniae & Neisseria meningitidis", "Adolescents & young adults → Neisseria meningitidis"]}, {"q": "List the complications of bacterial meningitis.", "a": ["Adhesions → occlusion of 4th ventricle foramina → hydrocephalus", "Arterial thrombosis → cerebral infarction", "Thrombophlebitis → pyemia", "Adrenal hemorrhage due to septicemia", "Fibrosis"]}, {"q": "How does the site of a brain abscess suggest its origin?", "a": ["Post-traumatic → adjacent to the trauma", "Direct spread → adjacent to the suppurative focus", "Hematogenous → usually multiple, often occipital lobe"]}, {"q": "Describe the clinical picture and complications of brain abscess.", "a": ["Raised intracranial pressure → headache, projectile vomiting", "Focal complaints incl. seizures", "Complications → increased intracranial pressure", "→ rupture into ventricles", "→ spread: meningitis, thrombophlebitis"]}, {"q": "List the types of intracranial hemorrhage.", "a": ["Epidural hematoma", "Subdural hematoma", "Subarachnoid hemorrhage", "Intracerebral (intraparenchymal) hemorrhage"]}, {"q": "Explain why hypertension is the commonest cause of intracerebral hemorrhage.", "a": ["Causes hyaline changes in arterioles", "Sometimes frank necrotization", "Vessel wall becomes weaker", "Prone to rupture"]}, {"q": "List the other causes of intracerebral hemorrhage.", "a": ["Systemic coagulation disorders", "Vasculitis", "A/V malformations", "Trauma → can, but unlikely"]}, {"q": "Describe the clinical picture and morphology of intracerebral hemorrhage.", "a": ["Large → devastating; small → slowly progressive", "Arterial bleed → headache, nausea, projectile vomiting", "Gross acute → central clot, compressed parenchyma", "Gross chronic → infarcts", "Micro → anoxic changes with edema"]}, {"q": "Describe the etiology of subarachnoid hemorrhage.", "a": ["Commonest → rupture of berry aneurysm", "Berry aneurysm → outpouching at arterial junctions of circle of Willis (congenital weakness)", "Rupture of damaged (vasculitis, atherosclerosis) or abnormal (AVM) BVs", "Smoking and hypertension predispose"]}, {"q": "Describe the clinical features of subarachnoid hemorrhage.", "a": ["Silent until rupture", "Rupture commonest in the 4th and 5th decades", "Spontaneous or with strain", "\"Worst headache of my life\""]}, {"q": "Compare epidural and subdural hematoma.", "a": ["Epidural → skull fracture; subdural → blunt trauma without fracture", "Epidural → middle meningeal artery; subdural → bridging veins", "Epidural → between dura and skull; subdural → dura and arachnoid", "Epidural → rapid ↑ pressure, lucid interval"]}, {"q": "Classify cerebral stroke with its causes.", "a": ["Ischemic → about 70–80% ; acute blockage → liquefactive necrosis", "Causes → thrombosis (atherosclerosis), embolism, hypoxia", "Hemorrhagic → 20% ; vessel bursts: intracerebral or subarachnoid"]}, {"q": "List the possible deficits in stroke.", "a": ["Motor problems", "Sensory problems", "New visual complaints", "New incoordination", "New deficits in language"]}, {"q": "Describe the transmission, pathogenesis and diagnosis of poliomyelitis.", "a": ["Fecal-oral; less commonly respiratory droplets", "Replicates in oropharynx and small intestine → blood → CNS", "Degeneration of anterior horns of the spinal cord", "CSF → lymphocytic pleocytosis, slight ↑ protein", "Virus from stool or throat"]}, {"q": "List the clinical forms of polio infection.", "a": ["Inapparent → no symptoms (most)", "Abortive → about 25% , flu-like, resolves in 1–2 weeks", "Nonparalytic aseptic meningitis → about 1%", "Paralytic → acute flaccid paralysis", "Post-polio syndrome → new weakness decades later"]}, {"q": "Give the types and causes of peripheral neuropathy.", "a": ["Demyelination → segmental sensory changes", "Axonal degeneration → fasciculations and atrophy", "Diabetic (commonest) → osmotic damage to Schwann cells", "Toxins → alcohol, heavy metals, diphtheria", "Amyloid (Congo red) · CIDP · paraneoplastic"]}, {"q": "Describe the important tumors of the nervous system.", "a": ["Gliomas → from glial cells; commonest primary brain tumor", "Glioblastoma → aggressive malignant astrocytoma", "Meningioma → from meninges; mostly benign", "Schwannoma → Schwann cells", "Medulloblastoma → embryonal malignant, cerebellum of children"]}]}
+{
+ "mcq": [
+  {
+   "q": "Compared with infections elsewhere, CNS (central nervous system) infections are:",
+   "o": [
+    "Very common",
+    "Uncommon",
+    "Always fatal",
+    "Always viral"
+   ],
+   "a": 1,
+   "x": {
+    "r": "عدوى الـ CNS قليلة (Uncommon) لو قارنّاها بالعدوى في باقي الجسم.",
+    "w": [
+     "بالعكس، الملف بيقول إنها قليلة مقارنة بباقي الجسم، مش كتيرة.",
+     "",
+     "الملف مقالش إنها دايماً بتموّت، قال بس إنها قليلة.",
+     "مش دايماً فيروسات، فيه bacterial و fungal و protozoal كمان."
+    ],
+    "p": "CNS Infection · Overview"
+   }
+  },
+  {
+   "q": "Chronic granulomatous bacterial CNS (central nervous system) infection is exemplified by:",
+   "o": [
+    "Malaria",
+    "Cryptococcosis",
+    "TB (tuberculosis)",
+    "Poliovirus"
+   ],
+   "a": 2,
+   "x": {
+    "r": "الـ TB هو مثال الـ bacterial infection المزمنة الـ chronic granulomatous.",
+    "w": [
+     "الملاريا دي protozoal، مش bacterial.",
+     "الـ Cryptococcosis دي fungal infection، مش bacterial.",
+     "",
+     "الـ Poliovirus ده viral، مش bacterial."
+    ],
+    "p": "CNS Infection · Overview"
+   }
+  },
+  {
+   "q": "Cryptococcosis is a:",
+   "o": [
+    "Bacterial infection",
+    "Fungal infection",
+    "Protozoal infection",
+    "Viral infection"
+   ],
+   "a": 1,
+   "x": {
+    "r": "الـ Cryptococcosis مثال الـ fungal infection في مجموعة Others.",
+    "w": [
+     "مش bacterial، أمثلة البكتيريا pus forming bacteria والـ TB.",
+     "",
+     "الـ protozoal مثالها الملاريا، مش الـ cryptococcosis.",
+     "مش viral، دي متصنفة fungal في الملف."
+    ],
+    "p": "CNS Infection · Overview"
+   }
+  },
+  {
+   "q": "The correct term for meningitis is leptomeningitis because:",
+   "o": [
+    "The dura is involved",
+    "Only the brain is involved",
+    "The pia is inevitably involved",
+    "The skull is involved"
+   ],
+   "a": 2,
+   "x": {
+    "r": "اسمه الصح leptomeningitis لأن الـ pia لازم تتأثر مع الـ arachnoid.",
+    "w": [
+     "الـ dura مش داخلة في التعريف، الالتهاب في الـ arachnoid والـ CSF والـ pia.",
+     "لو نزل للبرين نفسه يبقى اسمه meningo-encephalitis، مش سبب كلمة lepto.",
+     "",
+     "الجمجمة مش جزء من الالتهاب خالص، كلمة lepto معناها الـ arachnoid والـ pia."
+    ],
+    "p": "Bacterial (Septic) Meningitis"
+   }
+  },
+  {
+   "q": "The commonest organism of meningitis in neonates is:",
+   "o": [
+    "Neisseria meningitidis",
+    "Streptococcus pneumoniae",
+    "TB (tuberculosis)",
+    "E. coli"
+   ],
+   "a": 3,
+   "x": {
+    "r": "في الـ Neonates أشهر ميكروب للـ meningitis هو الـ E. coli.",
+    "w": [
+     "الـ Neisseria meningitidis بتاعة الأطفال الكبار والمراهقين والشباب، مش حديثي الولادة.",
+     "الـ Streptococcus pneumoniae بتاع الـ infants & children، مش الـ neonates.",
+     "الـ TB مش مكتوب في جدول الميكروبات حسب السن.",
+     ""
+    ],
+    "p": "Bacterial (Septic) Meningitis"
+   }
+  },
+  {
+   "q": "In adolescents and young adults, meningitis is mainly due to:",
+   "o": [
+    "E. coli",
+    "Malaria",
+    "Neisseria meningitidis",
+    "Cryptococcus"
+   ],
+   "a": 2,
+   "x": {
+    "r": "في الـ adolescents والـ young adults السبب الأساسي هو الـ Neisseria meningitidis.",
+    "w": [
+     "الـ E. coli ده بتاع الـ neonates.",
+     "الملاريا دي protozoal ومش من ميكروبات الـ meningitis في الجدول.",
+     "",
+     "الـ Cryptococcus ده fungal ومش في جدول الميكروبات حسب السن."
+    ],
+    "p": "Bacterial (Septic) Meningitis"
+   }
+  },
+  {
+   "q": "Hydrocephalus after meningitis results from:",
+   "o": [
+    "Adrenal hemorrhage",
+    "Berry aneurysm",
+    "Brain abscess only",
+    "Adhesions occluding the exit foramina of the 4th ventricle"
+   ],
+   "a": 3,
+   "x": {
+    "r": "الـ fibrous adhesions بتقفل فتحات خروج الـ 4th ventricle فالـ CSF مايطلعش ويحصل hydrocephalus.",
+    "w": [
+     "الـ Adrenal hemorrhage مضاعفة تانية جاية من الـ septicemia، مش سبب الـ hydrocephalus.",
+     "الـ Berry aneurysm سبب الـ subarachnoid hemorrhage، مش له علاقة بالـ hydrocephalus.",
+     "الـ brain abscess موضوع تاني، الـ hydrocephalus سببه الـ adhesions اللي بتقفل الفتحات.",
+     ""
+    ],
+    "p": "Meningitis · Complications"
+   }
+  },
+  {
+   "q": "Thrombophlebitis complicating meningitis may lead to:",
+   "o": [
+    "Lucid interval",
+    "Pyemia",
+    "Gangrene",
+    "Post-polio syndrome"
+   ],
+   "a": 1,
+   "x": {
+    "r": "الـ thrombus المتلوث في الوريد بيتكسر ويمشي في الدم ويعمل pyemia.",
+    "w": [
+     "الـ Lucid interval علامة الـ epidural hematoma، مش الـ thrombophlebitis.",
+     "",
+     "الـ Gangrene مش مذكورة في مضاعفات الـ meningitis في الملف.",
+     "الـ Post-polio syndrome من صور شلل الأطفال، مش من مضاعفات الـ meningitis."
+    ],
+    "p": "Meningitis · Complications"
+   }
+  },
+  {
+   "q": "A hematogenous brain abscess is usually:",
+   "o": [
+    "Single, frontal",
+    "Adjacent to trauma",
+    "Multiple, often occipital",
+    "In the spinal cord"
+   ],
+   "a": 2,
+   "x": {
+    "r": "الخراج اللي جاي من الدم (Hematogenous) غالباً multiple وكتير في الـ occipital lobe.",
+    "w": [
+     "الملف مقالش single frontal، الـ hematogenous بيكون multiple وغالباً occipital.",
+     "اللي جنب مكان الإصابة ده الـ post-traumatic abscess، مش الـ hematogenous.",
+     "",
+     "الـ spinal cord مش مذكور كمكان للخراج في الملف."
+    ],
+    "p": "Brain Abscess"
+   }
+  },
+  {
+   "q": "Projectile vomiting is a sign of:",
+   "o": [
+    "Raised intracranial pressure",
+    "Peripheral neuropathy",
+    "Myasthenia",
+    "Hypotension"
+   ],
+   "a": 0,
+   "x": {
+    "r": "الـ Projectile vomiting مع الصداع علامة زيادة الـ intracranial pressure.",
+    "w": [
+     "",
+     "الـ Peripheral neuropathy بتدي تنميل أو ضعف وضمور، مش ترجيع.",
+     "الـ Myasthenia مش مذكورة في الملف خالص.",
+     "الـ Hypotension مش مذكور، الترجيع ده من زيادة الضغط جوه الجمجمة."
+    ],
+    "p": "Brain Abscess"
+   }
+  },
+  {
+   "q": "All are complications of brain abscess EXCEPT:",
+   "o": [
+    "Increased intracranial pressure",
+    "Lucid interval",
+    "Rupture into ventricles",
+    "Meningitis"
+   ],
+   "a": 1,
+   "x": {
+    "r": "الـ Lucid interval علامة الـ epidural hematoma، ومش من مضاعفات الخراج.",
+    "w": [
+     "زيادة الـ intracranial pressure أول مضاعفة للخراج في الملف.",
+     "",
+     "انفجار الخراج جوه الـ ventricles من مضاعفاته المكتوبة.",
+     "انتشار العدوى وعمل meningitis من مضاعفات الخراج فعلاً."
+    ],
+    "p": "Brain Abscess"
+   }
+  },
+  {
+   "q": "The MOST common cause of primary intracerebral hemorrhage is:",
+   "o": [
+    "Hypertension",
+    "Trauma",
+    "Vasculitis",
+    "Berry aneurysm"
+   ],
+   "a": 0,
+   "x": {
+    "r": "الـ Hypertension هو أشهر سبب للـ intracerebral hemorrhage.",
+    "w": [
+     "",
+     "الـ Trauma ممكن بس الملف قال إنه مش السبب المعتاد.",
+     "الـ Vasculitis من الأسباب التانية، مش الأشهر.",
+     "الـ Berry aneurysm أشهر سبب للـ subarachnoid hemorrhage، مش الـ intracerebral."
+    ],
+    "p": "Intracerebral Hemorrhage"
+   }
+  },
+  {
+   "q": "Hypertension weakens arterioles by causing:",
+   "o": [
+    "Calcification of the media",
+    "Fatty streaks",
+    "Hyaline changes and necrotization",
+    "Granulomas"
+   ],
+   "a": 2,
+   "x": {
+    "r": "الضغط العالي بيعمل hyaline changes في الـ arterioles وأحياناً necrotization فالجدار يضعف ويتفجر.",
+    "w": [
+     "الـ Calcification of the media مش مذكورة في الملف.",
+     "الـ Fatty streaks مش هي اللي بتضعف الـ arterioles هنا.",
+     "",
+     "الـ Granulomas بتاعة الـ TB، مش بتاعة الـ hypertension."
+    ],
+    "p": "Intracerebral Hemorrhage"
+   }
+  },
+  {
+   "q": "Microscopically, intracerebral hemorrhage shows:",
+   "o": [
+    "Caseation",
+    "Anoxic changes with edema",
+    "Aschoff bodies",
+    "Foam cells only"
+   ],
+   "a": 1,
+   "x": {
+    "r": "ميكروسكوبياً الـ intracerebral hemorrhage بيبان فيه anoxic changes مع edema.",
+    "w": [
+     "الـ Caseation بتاعة الـ TB، مش النزيف.",
+     "",
+     "الـ Aschoff bodies مش مذكورة في الملف.",
+     "الـ Foam cells مش مذكورة، الملف قال anoxic changes مع edema."
+    ],
+    "p": "Intracerebral Hemorrhage"
+   }
+  },
+  {
+   "q": "The commonest cause of subarachnoid hemorrhage is rupture of a:",
+   "o": [
+    "Berry aneurysm",
+    "Bridging vein",
+    "Middle meningeal artery",
+    "Capillary"
+   ],
+   "a": 0,
+   "x": {
+    "r": "أشهر سبب للـ subarachnoid hemorrhage انفجار الـ berry aneurysm.",
+    "w": [
+     "",
+     "الـ Bridging veins سبب الـ subdural hematoma.",
+     "الـ Middle meningeal artery سبب الـ epidural hematoma.",
+     "الـ capillaries مش مذكورة كسبب في الملف."
+    ],
+    "p": "Subarachnoid Hemorrhage"
+   }
+  },
+  {
+   "q": "Berry aneurysms are found at the:",
+   "o": [
+    "Junction of arteries in the circle of Willis",
+    "Middle meningeal artery",
+    "Bridging veins",
+    "Spinal cord"
+   ],
+   "a": 0,
+   "x": {
+    "r": "الـ Berry aneurysm بيطلع عند نقط تقابل الشرايين في الـ circle of Willis.",
+    "w": [
+     "",
+     "الـ Middle meningeal artery مرتبطة بالـ epidural hematoma.",
+     "الـ Bridging veins مرتبطة بالـ subdural hematoma.",
+     "الـ spinal cord مش مكان الـ berry aneurysm."
+    ],
+    "p": "Subarachnoid Hemorrhage"
+   }
+  },
+  {
+   "q": "Rupture of a berry aneurysm is MOST common in the:",
+   "o": [
+    "1st decade",
+    "8th decade",
+    "Neonatal period",
+    "4th and 5th decades"
+   ],
+   "a": 3,
+   "x": {
+    "r": "انفجار الـ berry aneurysm أكتر في الـ 4th والـ 5th decades.",
+    "w": [
+     "الـ 1st decade مش مذكور، الأشهر 4th و 5th decades.",
+     "الـ 8th decade مش السن المذكور في الملف.",
+     "حديثي الولادة مش السن المذكور، بيفضل ساكت لحد الـ 4th و 5th decades.",
+     ""
+    ],
+    "p": "Subarachnoid Hemorrhage"
+   }
+  },
+  {
+   "q": "\"Worst headache of my life\" suggests:",
+   "o": [
+    "Subdural hematoma",
+    "Meningioma",
+    "Polio",
+    "Subarachnoid hemorrhage"
+   ],
+   "a": 3,
+   "x": {
+    "r": "\"Worst headache of my life\" هي العرض المميز للـ subarachnoid hemorrhage.",
+    "w": [
+     "الـ Subdural hematoma مرتبط بالـ bridging veins، مش بالجملة دي.",
+     "الـ Meningioma ورم معظمه benign، مش صداع مفاجئ.",
+     "الـ Polio بتدي flaccid paralysis، مش أسوأ صداع.",
+     ""
+    ],
+    "p": "Subarachnoid Hemorrhage"
+   }
+  },
+  {
+   "q": "Epidural hematoma almost always results from rupture of the:",
+   "o": [
+    "Bridging veins",
+    "Circle of Willis",
+    "Jugular vein",
+    "Middle meningeal artery"
+   ],
+   "a": 3,
+   "x": {
+    "r": "الـ epidural hematoma تقريباً دايماً من انفجار الـ middle meningeal artery.",
+    "w": [
+     "الـ Bridging veins بتاعة الـ subdural hematoma.",
+     "الـ circle of Willis مكان الـ berry aneurysm والـ subarachnoid hemorrhage.",
+     "الـ jugular vein مش مذكور في الملف.",
+     ""
+    ],
+    "p": "Epidural & Subdural Hematoma"
+   }
+  },
+  {
+   "q": "A lucid interval before loss of consciousness is typical of:",
+   "o": [
+    "Subdural hematoma",
+    "Ischemic stroke",
+    "Epidural hematoma",
+    "Meningitis"
+   ],
+   "a": 2,
+   "x": {
+    "r": "الـ Lucid interval قبل فقدان الوعي علامة الـ epidural hematoma.",
+    "w": [
+     "الـ Subdural hematoma نزيف وريدي من الـ bridging veins ومن غير lucid interval.",
+     "الـ Ischemic stroke بيدي neurologic deficit مفاجئ، مش lucid interval.",
+     "",
+     "الـ Meningitis مضاعفاتها hydrocephalus و pyemia، مش lucid interval."
+    ],
+    "p": "Epidural & Subdural Hematoma"
+   }
+  },
+  {
+   "q": "Subdural hematoma bleeds between:",
+   "o": [
+    "Skull and dura",
+    "Dura and arachnoid",
+    "Arachnoid and pia",
+    "Inside the brain"
+   ],
+   "a": 1,
+   "x": {
+    "r": "الـ Subdural hematoma مكانه بين الـ dura والـ arachnoid.",
+    "w": [
+     "بين الجمجمة والـ dura ده مكان الـ epidural hematoma.",
+     "",
+     "بين الـ arachnoid والـ pia ده الـ subarachnoid hemorrhage.",
+     "جوه البرين نفسه ده الـ intracerebral hemorrhage."
+    ],
+    "p": "Epidural & Subdural Hematoma"
+   }
+  },
+  {
+   "q": "Ischemic strokes form about:",
+   "o": [
+    "70–80%",
+    "20%",
+    "5%",
+    "100%"
+   ],
+   "a": 0,
+   "x": {
+    "r": "الـ Ischemic stroke حوالي 70–80% من الـ strokes.",
+    "w": [
+     "",
+     "الـ 20% دي نسبة الـ hemorrhagic stroke.",
+     "الـ 5% مش مذكورة في الملف.",
+     "مش كل الـ strokes ischemic، فيه 20% hemorrhagic."
+    ],
+    "p": "Cerebral Stroke"
+   }
+  },
+  {
+   "q": "Ischemic stroke leads to which type of necrosis?",
+   "o": [
+    "Liquefactive",
+    "Coagulative",
+    "Caseous",
+    "Fat"
+   ],
+   "a": 0,
+   "x": {
+    "r": "البرين بعد الـ ischemia بيعمل liquefactive necrosis زي الـ abscess.",
+    "w": [
+     "",
+     "الـ Coagulative مش نوع الـ necrosis في البرين.",
+     "الـ Caseous بتاعة الـ TB، مش البرين بعد الـ ischemia.",
+     "الـ Fat necrosis مش هي اللي بتحصل في البرين."
+    ],
+    "p": "Cerebral Stroke"
+   }
+  },
+  {
+   "q": "Poliovirus is mainly transmitted by:",
+   "o": [
+    "The fecal-oral route",
+    "Mosquitoes",
+    "Blood transfusion",
+    "Sexual contact"
+   ],
+   "a": 0,
+   "x": {
+    "r": "الـ Poliovirus بيتنقل أساساً fecal-oral من مية أو أكل ملوث.",
+    "w": [
+     "",
+     "الناموس مش طريقة عدوى الـ polio في الملف.",
+     "نقل الدم مش مذكور، الطريقة الأساسية fecal-oral.",
+     "الاتصال الجنسي مش مذكور، والطريقة الأقل هي respiratory droplets."
+    ],
+    "p": "Poliomyelitis"
+   }
+  },
+  {
+   "q": "Poliovirus damages the:",
+   "o": [
+    "Anterior horns of the spinal cord",
+    "Posterior columns",
+    "Cerebellum",
+    "Meninges only"
+   ],
+   "a": 0,
+   "x": {
+    "r": "الـ Poliovirus بيعمل degeneration للـ anterior horns of the spinal cord.",
+    "w": [
+     "",
+     "الـ Posterior columns مش مذكورة، الفيروس بيضرب الـ anterior horns.",
+     "الـ Cerebellum مكان الـ medulloblastoma، مش الـ polio.",
+     "الـ meninges بتتأثر بس في الـ aseptic meningitis، مش هي الأساس."
+    ],
+    "p": "Poliomyelitis"
+   }
+  },
+  {
+   "q": "CSF (cerebrospinal fluid) in poliomyelitis shows:",
+   "o": [
+    "Neutrophilic pleocytosis",
+    "Pus",
+    "Lymphocytic pleocytosis",
+    "Blood"
+   ],
+   "a": 2,
+   "x": {
+    "r": "الـ CSF في الـ polio فيه lymphocytic pleocytosis لأن الـ viral بيحب الـ lymphocytes.",
+    "w": [
+     "الـ Neutrophilic pleocytosis بتاعة الـ acute bacterial infection.",
+     "الـ Pus بتاعة الـ bacteria اللي بتعمل pus، مش الفيروس.",
+     "",
+     "الدم في الـ CSF مش مذكور في تشخيص الـ polio."
+    ],
+    "p": "Poliomyelitis"
+   }
+  },
+  {
+   "q": "Abortive polio occurs in about:",
+   "o": [
+    "1%",
+    "25%",
+    "70%",
+    "100%"
+   ],
+   "a": 1,
+   "x": {
+    "r": "الـ Abortive polio حوالي 25% وبيكون زي الإنفلونزا ويروح في 1–2 أسبوع.",
+    "w": [
+     "الـ 1% دي نسبة الـ aseptic meningitis.",
+     "",
+     "الـ 70% مش نسبة مذكورة للـ polio، دي نسبة الـ ischemic stroke.",
+     "مش كلهم، أغلب الناس inapparent ومن غير أعراض."
+    ],
+    "p": "Poliomyelitis · Clinical Forms"
+   }
+  },
+  {
+   "q": "The commonest cause of peripheral sensory and motor axonopathy is:",
+   "o": [
+    "Diphtheria",
+    "Diabetes",
+    "Amyloid",
+    "Malaria"
+   ],
+   "a": 1,
+   "x": {
+    "r": "الـ Diabetes أشهر سبب للـ peripheral sensory & motor axonopathy.",
+    "w": [
+     "الـ Diphtheria من الـ toxins، مش الأشهر.",
+     "",
+     "الـ Amyloid سبب تالت في القايمة، مش الأشهر.",
+     "الملاريا protozoal infection ومش من أسباب الـ neuropathy في الملف."
+    ],
+    "p": "Peripheral Neuropathy"
+   }
+  },
+  {
+   "q": "Amyloid neuropathy is confirmed by:",
+   "o": [
+    "Gram stain",
+    "CSF (cerebrospinal fluid) culture",
+    "Blood film",
+    "Congo red staining"
+   ],
+   "a": 3,
+   "x": {
+    "r": "الـ amyloid neuropathy بتتأكد بالـ Congo red stain.",
+    "w": [
+     "الـ Gram stain مش مذكور للـ amyloid.",
+     "الـ CSF culture بيعرّف البكتيريا في الخراج، مش الـ amyloid.",
+     "الـ Blood film مش مذكور في الملف.",
+     ""
+    ],
+    "p": "Peripheral Neuropathy"
+   }
+  },
+  {
+   "q": "Medulloblastoma mainly occurs in the:",
+   "o": [
+    "Cerebrum of adults",
+    "Spinal nerves",
+    "Meninges",
+    "Cerebellum of children"
+   ],
+   "a": 3,
+   "x": {
+    "r": "الـ Medulloblastoma ورم embryonal سريع وخبيث أساساً في الـ cerebellum عند الأطفال.",
+    "w": [
+     "مش في الـ cerebrum ولا الكبار، كلمة blastoma معناها سن صغير.",
+     "الـ spinal nerves مكان الـ schwannoma والـ neurofibroma.",
+     "الـ meninges مكان الـ meningioma.",
+     ""
+    ],
+    "p": "Tumors of the Nervous System"
+   }
+  }
+ ],
+ "written": [
+  {
+   "q": "List the anatomical sites of CNS (central nervous system) infection.",
+   "a": [
+    "Meninges → meningitis, empyema",
+    "Brain parenchyma → encephalitis, cerebritis, abscess",
+    "Ventricles, choroid plexus and ependyma"
+   ]
+  },
+  {
+   "q": "Classify CNS (central nervous system) infections according to the cause.",
+   "a": [
+    "Bacterial → acute (pus forming) · chronic granulomatous (TB)",
+    "Viral → acute (most common) · persistent over months to years",
+    "Others → fungal (cryptococcosis) · protozoal (malaria)"
+   ]
+  },
+  {
+   "q": "Define bacterial meningitis and explain the term leptomeningitis.",
+   "a": [
+    "Inflammation of the arachnoid matter and CSF in the subarachnoid space",
+    "The pia is inevitably involved → correct term leptomeningitis",
+    "Extension into the brain → meningo-encephalitis"
+   ]
+  },
+  {
+   "q": "List the organisms of bacterial meningitis according to age.",
+   "a": [
+    "Neonates → E. coli",
+    "Infants & children → Streptococcus pneumoniae & Neisseria meningitidis",
+    "Adolescents & young adults → Neisseria meningitidis"
+   ]
+  },
+  {
+   "q": "List the complications of bacterial meningitis.",
+   "a": [
+    "Adhesions → occlusion of 4th ventricle foramina → hydrocephalus",
+    "Arterial thrombosis → cerebral infarction",
+    "Thrombophlebitis → pyemia",
+    "Adrenal hemorrhage due to septicemia",
+    "Fibrosis"
+   ]
+  },
+  {
+   "q": "How does the site of a brain abscess suggest its origin?",
+   "a": [
+    "Post-traumatic → adjacent to the trauma",
+    "Direct spread → adjacent to the suppurative focus",
+    "Hematogenous → usually multiple, often occipital lobe"
+   ]
+  },
+  {
+   "q": "Describe the clinical picture and complications of brain abscess.",
+   "a": [
+    "Raised intracranial pressure → headache, projectile vomiting",
+    "Focal complaints incl. seizures",
+    "Complications → increased intracranial pressure",
+    "→ rupture into ventricles",
+    "→ spread: meningitis, thrombophlebitis"
+   ]
+  },
+  {
+   "q": "List the types of intracranial hemorrhage.",
+   "a": [
+    "Epidural hematoma",
+    "Subdural hematoma",
+    "Subarachnoid hemorrhage",
+    "Intracerebral (intraparenchymal) hemorrhage"
+   ]
+  },
+  {
+   "q": "Explain why hypertension is the commonest cause of intracerebral hemorrhage.",
+   "a": [
+    "Causes hyaline changes in arterioles",
+    "Sometimes frank necrotization",
+    "Vessel wall becomes weaker",
+    "Prone to rupture"
+   ]
+  },
+  {
+   "q": "List the other causes of intracerebral hemorrhage.",
+   "a": [
+    "Systemic coagulation disorders",
+    "Vasculitis",
+    "A/V malformations",
+    "Trauma → can, but unlikely"
+   ]
+  },
+  {
+   "q": "Describe the clinical picture and morphology of intracerebral hemorrhage.",
+   "a": [
+    "Large → devastating; small → slowly progressive",
+    "Arterial bleed → headache, nausea, projectile vomiting",
+    "Gross acute → central clot, compressed parenchyma",
+    "Gross chronic → infarcts",
+    "Micro → anoxic changes with edema"
+   ]
+  },
+  {
+   "q": "Describe the etiology of subarachnoid hemorrhage.",
+   "a": [
+    "Commonest → rupture of berry aneurysm",
+    "Berry aneurysm → outpouching at arterial junctions of circle of Willis (congenital weakness)",
+    "Rupture of damaged (vasculitis, atherosclerosis) or abnormal (AVM) BVs",
+    "Smoking and hypertension predispose"
+   ]
+  },
+  {
+   "q": "Describe the clinical features of subarachnoid hemorrhage.",
+   "a": [
+    "Silent until rupture",
+    "Rupture commonest in the 4th and 5th decades",
+    "Spontaneous or with strain",
+    "\"Worst headache of my life\""
+   ]
+  },
+  {
+   "q": "Compare epidural and subdural hematoma.",
+   "a": [
+    "Epidural → skull fracture; subdural → blunt trauma without fracture",
+    "Epidural → middle meningeal artery; subdural → bridging veins",
+    "Epidural → between dura and skull; subdural → dura and arachnoid",
+    "Epidural → rapid ↑ pressure, lucid interval"
+   ]
+  },
+  {
+   "q": "Classify cerebral stroke with its causes.",
+   "a": [
+    "Ischemic → about 70–80% ; acute blockage → liquefactive necrosis",
+    "Causes → thrombosis (atherosclerosis), embolism, hypoxia",
+    "Hemorrhagic → 20% ; vessel bursts: intracerebral or subarachnoid"
+   ]
+  },
+  {
+   "q": "List the possible deficits in stroke.",
+   "a": [
+    "Motor problems",
+    "Sensory problems",
+    "New visual complaints",
+    "New incoordination",
+    "New deficits in language"
+   ]
+  },
+  {
+   "q": "Describe the transmission, pathogenesis and diagnosis of poliomyelitis.",
+   "a": [
+    "Fecal-oral; less commonly respiratory droplets",
+    "Replicates in oropharynx and small intestine → blood → CNS",
+    "Degeneration of anterior horns of the spinal cord",
+    "CSF → lymphocytic pleocytosis, slight ↑ protein",
+    "Virus from stool or throat"
+   ]
+  },
+  {
+   "q": "List the clinical forms of polio infection.",
+   "a": [
+    "Inapparent → no symptoms (most)",
+    "Abortive → about 25% , flu-like, resolves in 1–2 weeks",
+    "Nonparalytic aseptic meningitis → about 1%",
+    "Paralytic → acute flaccid paralysis",
+    "Post-polio syndrome → new weakness decades later"
+   ]
+  },
+  {
+   "q": "Give the types and causes of peripheral neuropathy.",
+   "a": [
+    "Demyelination → segmental sensory changes",
+    "Axonal degeneration → fasciculations and atrophy",
+    "Diabetic (commonest) → osmotic damage to Schwann cells",
+    "Toxins → alcohol, heavy metals, diphtheria",
+    "Amyloid (Congo red) · CIDP · paraneoplastic"
+   ]
+  },
+  {
+   "q": "Describe the important tumors of the nervous system.",
+   "a": [
+    "Gliomas → from glial cells; commonest primary brain tumor",
+    "Glioblastoma → aggressive malignant astrocytoma",
+    "Meningioma → from meninges; mostly benign",
+    "Schwannoma → Schwann cells",
+    "Medulloblastoma → embryonal malignant, cerebellum of children"
+   ]
+  }
+ ]
+}

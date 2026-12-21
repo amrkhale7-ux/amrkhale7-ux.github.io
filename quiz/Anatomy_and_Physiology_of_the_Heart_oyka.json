@@ -1,1 +1,782 @@
-{"mcq": [{"q": "The adult heart weighs about:", "o": ["100–150 g", "250–350 g", "400–500 g", "600–700 g"], "a": 1}, {"q": "The resting cardiac output of an adult heart is about:", "o": ["1 L/min", "3 L/min", "10 L/min", "5 L/min"], "a": 3}, {"q": "The heart lies in the:", "o": ["middle mediastinum", "superior mediastinum", "posterior mediastinum", "anterior mediastinum"], "a": 0}, {"q": "The normal apex beat is felt at the:", "o": ["4th right ICS (intercostal space), sternal edge", "2nd left ICS (intercostal space), sternal edge", "5th left ICS (intercostal space), midclavicular line", "6th left ICS (intercostal space), anterior axillary line"], "a": 2}, {"q": "The superior and inferior mediastinum are divided by the sternal angle plane at:", "o": ["T1–T2", "T4–T5", "T7–T8", "T10–T11"], "a": 1}, {"q": "The right border of the heart is formed by the:", "o": ["right ventricle", "left atrium", "left ventricle", "right atrium"], "a": 3}, {"q": "The normal volume of pericardial fluid is:", "o": ["15–50 mL", "100–150 mL", "200–300 mL", "1–5 mL"], "a": 0}, {"q": "All of the following are features of cardiac tamponade EXCEPT:", "o": ["hypotension", "raised JVP (jugular venous pressure)", "pain that eases on leaning forward", "muffled heart sounds"], "a": 2}, {"q": "The thickest layer of the heart wall is the:", "o": ["epicardium", "myocardium", "endocardium", "fibrous pericardium"], "a": 1}, {"q": "The only structure that crosses the cardiac skeleton from atria to ventricles is the:", "o": ["coronary sinus", "SA (sinoatrial) nodal artery", "great cardiac vein", "AV (atrioventricular) bundle"], "a": 3}, {"q": "The diaphragmatic surface of the heart is formed mainly by the:", "o": ["left ventricle", "right atrium", "left atrium", "right ventricle"], "a": 0}, {"q": "The anterior interventricular groove contains the:", "o": ["PDA (posterior descending artery) and middle cardiac vein", "LAD (left anterior descending artery) and great cardiac vein", "RCA (right coronary artery) and small cardiac vein", "circumflex and coronary sinus"], "a": 1}, {"q": "The right atrium receives blood from all of the following EXCEPT:", "o": ["SVC (superior vena cava)", "IVC (inferior vena cava)", "pulmonary veins", "coronary sinus"], "a": 2}, {"q": "The wall thickness of the left ventricle is:", "o": ["1–2 mm", "3–5 mm", "15–20 mm", "8–12 mm"], "a": 3}, {"q": "Peak pressure in the right ventricle is about:", "o": ["25 mmHg", "80 mmHg", "120 mmHg", "200 mmHg"], "a": 0}, {"q": "Most ventricular septal defects occur in the:", "o": ["muscular septum", "fossa ovalis", "membranous septum", "interatrial septum"], "a": 2}, {"q": "The valve with only two cusps is the:", "o": ["tricuspid", "mitral", "pulmonary", "aortic"], "a": 1}, {"q": "Semilunar valves close mainly by:", "o": ["papillary muscle contraction", "chordae tendineae tension", "atrial contraction", "their pocket-like shape and backpressure"], "a": 3}, {"q": "The aortic area of auscultation is at the:", "o": ["2nd right ICS (intercostal space), sternal edge", "2nd left ICS (intercostal space), sternal edge", "left lower sternal edge", "5th left ICS (intercostal space), midclavicular"], "a": 0}, {"q": "The vessel most commonly occluded in myocardial infarction is the:", "o": ["RCA (right coronary artery)", "circumflex", "LAD (left anterior descending artery)", "obtuse marginal"], "a": 2}, {"q": "Coronary dominance is defined by the artery that gives the:", "o": ["SA (sinoatrial) nodal branch", "posterior descending artery", "LAD (left anterior descending artery)", "right marginal branch"], "a": 1}, {"q": "Inferior MI (myocardial infarction) may cause heart block because the RCA (right coronary artery) supplies the:", "o": ["SA (sinoatrial) node in all people", "bundle branches", "Purkinje fibres", "AV (atrioventricular) node in about 80%"], "a": 3}, {"q": "The great cardiac vein drains into the:", "o": ["coronary sinus", "left atrium", "SVC (superior vena cava)", "pulmonary trunk"], "a": 0}, {"q": "Cardiac pain is referred to the chest, arm and jaw through sympathetic segments:", "o": ["C1–C4", "T5–T9", "T1–T4", "L1–L2"], "a": 2}, {"q": "According to the doctor, most ventricular filling (≈ 70%) happens by:", "o": ["atrial contraction", "ventricular suction during relaxation", "papillary muscle action", "coronary sinus flow"], "a": 1}, {"q": "Which statement about the pulmonary circuit is correct?", "o": ["it is driven by the left ventricle", "it has high resistance", "peak pressure is ≈ 120 mmHg", "its function is gas exchange"], "a": 3}, {"q": "The cardiac action potential lasts about:", "o": ["250 ms", "2 ms", "25 ms", "1 s"], "a": 0}, {"q": "The intrinsic rate of the AV (atrioventricular) node is:", "o": ["60–100 bpm", "20–40 bpm", "40–60 bpm", "100–150 bpm"], "a": 2}, {"q": "On the ECG (electrocardiogram), the T wave represents:", "o": ["atrial depolarisation", "ventricular repolarisation", "ventricular depolarisation", "atrial repolarisation"], "a": 1}, {"q": "Hyperkalaemia on the ECG (electrocardiogram) shows:", "o": ["short QT interval", "flat T and U waves", "long QT interval", "peaked T waves and wide QRS"], "a": 3}], "written": [{"q": "Give the key numbers of the adult heart.", "a": ["Weight: 250–350 g", "Length: ≈ 12 cm base to apex", "Resting CO (cardiac output): ≈ 5 L/min", "Beats: ≈ 100,000 per day"]}, {"q": "Describe the position of the heart in the thorax.", "a": ["lies in the middle mediastinum, behind the sternum", "about 2/3 to the left of the midline", "base faces back and up", "apex points forward, down and left", "apex beat: 5th left ICS (intercostal space), midclavicular line"]}, {"q": "What does a laterally displaced apex beat suggest (doctor's example)?", "a": ["Lateral: right ventricle hypertrophy", "Lateral + downward: left ventricle hypertrophy"]}, {"q": "List the borders of the heart and what forms each.", "a": ["Right: right atrium ( 3rd–6th R costal cartilages)", "Inferior: RV (right ventricle) and apex", "Left: left ventricle", "Superior: atria, great vessels"]}, {"q": "Describe the pericardium.", "a": ["double-walled sac enclosing the heart", "fibrous layer: tough and inelastic", "serous layer: closed sac around the cavity", "15–50 mL of fluid reduces friction"]}, {"q": "Compare pericardial effusion and cardiac tamponade.", "a": ["Effusion: excess fluid in the pericardial cavity", "Tamponade: rapid fluid compresses the heart → hypotension, raised JVP (jugular venous pressure), muffled sounds", "Management: pericardiocentesis by the cardiac surgeon (doctor)"]}, {"q": "Name the layers of the heart wall with one feature of each.", "a": ["Epicardium: outer; mesothelium + fat; coronary vessels", "Myocardium: thickest; spiral muscle bundles", "Endocardium: inner; endothelium continuous with vessels"]}, {"q": "Give the functions of the cardiac skeleton.", "a": ["fibrous rings around the valve orifices", "insulation: separates atrial from ventricular muscle; only the AV (atrioventricular) bundle crosses", "attachment: anchors valve cusps and muscle fibres", "support: prevents over-dilatation of the orifices"]}, {"q": "What runs in the grooves of the heart?", "a": ["Coronary (AV): RCA (right coronary artery), circumflex, small cardiac vein, coronary sinus", "Anterior IV: LAD (left anterior descending artery) + great cardiac vein", "Posterior IV: PDA (posterior descending artery) + middle cardiac vein"]}, {"q": "Compare the right and left ventricles.", "a": ["Wall: RV (right ventricle) 3–5 mm · LV (left ventricle) 8–12 mm", "Shape: crescentic · circular", "Pressure: ≈ 25 · ≈ 120 mmHg", "Valves: tricuspid → pulmonary · mitral → aortic"]}, {"q": "List the four heart valves with their cusps and type.", "a": ["tricuspid: RA (right atrium) → RV (right ventricle), 3 cusps, AV (atrioventricular)", "mitral: LA (left atrium) → LV (left ventricle), 2 cusps, AV (atrioventricular)", "pulmonary: RV (right ventricle) → trunk, 3 cusps, semilunar", "aortic: LV (left ventricle) → aorta, 3 cusps, semilunar"]}, {"q": "How do AV (atrioventricular) and semilunar valves prevent backflow?", "a": ["AV (atrioventricular)", "valves: chordae tendineae + papillary muscles contract with the ventricle → no prolapse", "Semilunar: no papillary muscles; pocket shape, fibrous nodules, backpressure", "Failure: regurgitation, e.g. mitral prolapse"]}, {"q": "Give the auscultation areas of the heart valves.", "a": ["aortic: 2nd right ICS (intercostal space), sternal edge", "pulmonary: 2nd left ICS (intercostal space), sternal edge", "tricuspid: left lower sternal edge", "mitral: 5th left ICS (intercostal space), midclavicular"]}, {"q": "List the branches of the right coronary artery.", "a": ["SA (sinoatrial) nodal branch → SA (sinoatrial) node in ≈ 60%", "right marginal → RV (right ventricle) border", "AV (atrioventricular) nodal branch → AV (atrioventricular) node in ≈ 80%", "posterior descending → inferior wall + septum"]}, {"q": "Give the coronary territories and the result of occlusion.", "a": ["LAD (left anterior descending artery): anterior wall, septum → anterior MI (myocardial infarction)", "Circumflex: lateral wall → lateral MI (myocardial infarction)", "RCA (right coronary artery): inferior wall, RV (right ventricle) → inferior MI (± heart block)"]}, {"q": "Explain why atrial fibrillation is not life-threatening but ventricular fibrillation is (doctor).", "a": ["≈ 70% of ventricular filling by suction, ≈ 30% by atrial contraction", "AF (atrial fibrillation): filling continues → not life- threatening", "VF (ventricular fibrillation): chaotic, no output → death within ≈ 4 min", "needs CPR (cardiopulmonary resuscitation) / defibrillation"]}, {"q": "Compare cardiac and skeletal muscle.", "a": ["Control: involuntary · voluntary", "Nuclei: one central · many peripheral", "AP: ≈ 250 ms · ≈ 2 ms", "Tetany: not possible · possible"]}, {"q": "Describe the conduction system of the heart.", "a": ["SA (sinoatrial) node: 60–100 bpm, natural pacemaker", "AV (atrioventricular) node: 40–60 bpm, delay 0.1 s → ventricular filling", "bundle of His crosses the cardiac skeleton", "right + left bundle branches along the septum", "Purkinje fibres: 20–40 bpm; apex → base"]}, {"q": "Describe the normal ECG (electrocardiogram) waveform and basics.", "a": ["P wave: atrial depolarisation", "QRS: ventricular depolarisation (hides atrial repolarisation)", "T wave: ventricular repolarisation", "paper 25 mm/s ; small box 0.04 s ; 10 mm = 1 mV"]}, {"q": "How is heart rate calculated from the ECG (electrocardiogram), and what are the normal limits?", "a": ["300 ÷ large boxes between R waves", "1500 ÷ small boxes between R waves", "normal sinus rhythm 60–100 bpm", "bradycardia < 60 ; tachycardia > 100"]}]}
+{
+ "mcq": [
+  {
+   "q": "The adult heart weighs about:",
+   "o": [
+    "100–150 g",
+    "250–350 g",
+    "400–500 g",
+    "600–700 g"
+   ],
+   "a": 1,
+   "x": {
+    "r": "وزن قلب الكبير من 250 لـ 350 جرام.",
+    "w": [
+     "100–150 g مش في الملف، الوزن 250–350 g.",
+     "",
+     "400–500 g مش في الملف، الوزن 250–350 g.",
+     "600–700 g مش في الملف، الوزن 250–350 g."
+    ],
+    "p": "The Heart at a Glance"
+   }
+  },
+  {
+   "q": "The resting cardiac output of an adult heart is about:",
+   "o": [
+    "1 L/min",
+    "3 L/min",
+    "10 L/min",
+    "5 L/min"
+   ],
+   "a": 3,
+   "x": {
+    "r": "الـ resting cardiac output حوالي 5 لتر في الدقيقة.",
+    "w": [
+     "1 L/min مش في الملف، الـ output حوالي 5 L/min.",
+     "3 L/min مش في الملف، الـ output حوالي 5 L/min.",
+     "10 L/min مش في الملف، الـ output حوالي 5 L/min.",
+     ""
+    ],
+    "p": "The Heart at a Glance"
+   }
+  },
+  {
+   "q": "The heart lies in the:",
+   "o": [
+    "middle mediastinum",
+    "superior mediastinum",
+    "posterior mediastinum",
+    "anterior mediastinum"
+   ],
+   "a": 0,
+   "x": {
+    "r": "القلب في الـ middle mediastinum ورا الـ sternum.",
+    "w": [
+     "",
+     "الـ superior mediastinum فوق الـ sternal angle plane، مش مكان القلب.",
+     "الـ posterior mediastinum فيه الـ oesophagus والـ aorta.",
+     "الـ anterior mediastinum قدام القلب، مش فيه القلب."
+    ],
+    "p": "Position in the Thorax"
+   }
+  },
+  {
+   "q": "The normal apex beat is felt at the:",
+   "o": [
+    "4th right ICS (intercostal space), sternal edge",
+    "2nd left ICS (intercostal space), sternal edge",
+    "5th left ICS (intercostal space), midclavicular line",
+    "6th left ICS (intercostal space), anterior axillary line"
+   ],
+   "a": 2,
+   "x": {
+    "r": "الـ apex beat الطبيعي في الـ 5th left ICS على الـ midclavicular line.",
+    "w": [
+     "4th right ICS مش في الملف، الـ apex beat شمال في الـ 5th ICS.",
+     "2nd left ICS عند الـ sternal edge ده الـ pulmonary area.",
+     "",
+     "الـ apex لو اتزق lateral ده معناه hypertrophy، مش الطبيعي."
+    ],
+    "p": "Position in the Thorax"
+   }
+  },
+  {
+   "q": "The superior and inferior mediastinum are divided by the sternal angle plane at:",
+   "o": [
+    "T1–T2",
+    "T4–T5",
+    "T7–T8",
+    "T10–T11"
+   ],
+   "a": 1,
+   "x": {
+    "r": "الـ sternal angle plane عند T4–T5 بيقسم الـ mediastinum لـ superior و inferior.",
+    "w": [
+     "T1–T2 مش في الملف، الـ plane عند T4–T5.",
+     "",
+     "T7–T8 مش في الملف، الـ plane عند T4–T5.",
+     "T10–T11 مش في الملف، الـ plane عند T4–T5."
+    ],
+    "p": "Mediastinum & Surface Markings"
+   }
+  },
+  {
+   "q": "The right border of the heart is formed by the:",
+   "o": [
+    "right ventricle",
+    "left atrium",
+    "left ventricle",
+    "right atrium"
+   ],
+   "a": 3,
+   "x": {
+    "r": "الـ right border بيتكون من الـ right atrium.",
+    "w": [
+     "الـ right ventricle مع الـ apex بيعملوا الـ inferior border.",
+     "الـ left atrium معظم الـ base من ورا، مش الـ right border.",
+     "الـ left ventricle بيعمل الـ left border.",
+     ""
+    ],
+    "p": "Mediastinum & Surface Markings"
+   }
+  },
+  {
+   "q": "The normal volume of pericardial fluid is:",
+   "o": [
+    "15–50 mL",
+    "100–150 mL",
+    "200–300 mL",
+    "1–5 mL"
+   ],
+   "a": 0,
+   "x": {
+    "r": "الـ pericardial fluid الطبيعي من 15 لـ 50 mL عشان يقلل الـ friction.",
+    "w": [
+     "",
+     "100–150 mL مش في الملف، والزيادة معناها effusion.",
+     "200–300 mL مش في الملف، والزيادة معناها effusion أو tamponade.",
+     "1–5 mL مش في الملف، الطبيعي 15–50 mL."
+    ],
+    "p": "The Pericardium & Pericardial Disease"
+   }
+  },
+  {
+   "q": "All of the following are features of cardiac tamponade EXCEPT:",
+   "o": [
+    "hypotension",
+    "raised JVP (jugular venous pressure)",
+    "pain that eases on leaning forward",
+    "muffled heart sounds"
+   ],
+   "a": 2,
+   "x": {
+    "r": "الألم اللي بيهدى لما يميل لقدام ده الـ pericarditis، مش الـ tamponade.",
+    "w": [
+     "الـ Hypotension من علامات الـ tamponade.",
+     "الـ raised JVP من علامات الـ tamponade.",
+     "",
+     "الـ muffled heart sounds من علامات الـ tamponade."
+    ],
+    "p": "The Pericardium & Pericardial Disease"
+   }
+  },
+  {
+   "q": "The thickest layer of the heart wall is the:",
+   "o": [
+    "epicardium",
+    "myocardium",
+    "endocardium",
+    "fibrous pericardium"
+   ],
+   "a": 1,
+   "x": {
+    "r": "الـ myocardium أتخن طبقة، وهو عضلة القلب نفسها.",
+    "w": [
+     "الـ Epicardium الطبقة الخارجية فيها mesothelium ودهون والـ coronary vessels.",
+     "",
+     "الـ Endocardium الطبقة الداخلية endothelium عشان الدم يعدي بسهولة.",
+     "الـ fibrous pericardium من الكيس اللي حوالين القلب، مش من جدار القلب."
+    ],
+    "p": "Heart Wall & Cardiac Skeleton"
+   }
+  },
+  {
+   "q": "The only structure that crosses the cardiac skeleton from atria to ventricles is the:",
+   "o": [
+    "coronary sinus",
+    "SA (sinoatrial) nodal artery",
+    "great cardiac vein",
+    "AV (atrioventricular) bundle"
+   ],
+   "a": 3,
+   "x": {
+    "r": "الـ cardiac skeleton عازل الـ atria عن الـ ventricles، والوحيد اللي بيعدي هو الـ AV bundle.",
+    "w": [
+     "الـ coronary sinus وريد بيفتح في الـ right atrium.",
+     "الـ SA nodal artery فرع من الـ RCA، مش بيعدي الـ skeleton.",
+     "الـ great cardiac vein ماشي مع الـ LAD ويصب في الـ coronary sinus.",
+     ""
+    ],
+    "p": "Heart Wall & Cardiac Skeleton"
+   }
+  },
+  {
+   "q": "The diaphragmatic surface of the heart is formed mainly by the:",
+   "o": [
+    "left ventricle",
+    "right atrium",
+    "left atrium",
+    "right ventricle"
+   ],
+   "a": 0,
+   "x": {
+    "r": "الـ diaphragmatic surface معظمه left ventricle وقاعد على الـ diaphragm.",
+    "w": [
+     "",
+     "الـ right atrium مع الـ RV في الـ sternocostal surface قدام.",
+     "الـ left atrium معظم الـ base من ورا.",
+     "الـ right ventricle معظم الـ sternocostal (anterior) surface."
+    ],
+    "p": "Surfaces of the Heart"
+   }
+  },
+  {
+   "q": "The anterior interventricular groove contains the:",
+   "o": [
+    "PDA (posterior descending artery) and middle cardiac vein",
+    "LAD (left anterior descending artery) and great cardiac vein",
+    "RCA (right coronary artery) and small cardiac vein",
+    "circumflex and coronary sinus"
+   ],
+   "a": 1,
+   "x": {
+    "r": "الـ anterior interventricular groove فيه الـ LAD والـ great cardiac vein.",
+    "w": [
+     "الـ PDA والـ middle cardiac vein في الـ posterior IV groove.",
+     "",
+     "الـ RCA والـ small cardiac vein في الـ coronary (AV) groove.",
+     "الـ circumflex والـ coronary sinus في الـ coronary (AV) groove."
+    ],
+    "p": "Grooves on the Surface"
+   }
+  },
+  {
+   "q": "The right atrium receives blood from all of the following EXCEPT:",
+   "o": [
+    "SVC (superior vena cava)",
+    "IVC (inferior vena cava)",
+    "pulmonary veins",
+    "coronary sinus"
+   ],
+   "a": 2,
+   "x": {
+    "r": "الـ pulmonary veins بتصب في الـ left atrium، مش الـ right.",
+    "w": [
+     "الـ SVC بتصب في الـ right atrium.",
+     "الـ IVC بتصب في الـ right atrium.",
+     "",
+     "الـ coronary sinus بيصب في الـ right atrium."
+    ],
+    "p": "Chambers of the Heart"
+   }
+  },
+  {
+   "q": "The wall thickness of the left ventricle is:",
+   "o": [
+    "1–2 mm",
+    "3–5 mm",
+    "15–20 mm",
+    "8–12 mm"
+   ],
+   "a": 3,
+   "x": {
+    "r": "جدار الـ left ventricle من 8 لـ 12 mm عشان بيضخ لكل الجسم.",
+    "w": [
+     "1–2 mm مش في الملف، الـ LV من 8 لـ 12 mm.",
+     "3–5 mm ده جدار الـ right ventricle.",
+     "15–20 mm مش في الملف، الـ LV من 8 لـ 12 mm.",
+     ""
+    ],
+    "p": "Right vs Left Ventricle & the Septa"
+   }
+  },
+  {
+   "q": "Peak pressure in the right ventricle is about:",
+   "o": [
+    "25 mmHg",
+    "80 mmHg",
+    "120 mmHg",
+    "200 mmHg"
+   ],
+   "a": 0,
+   "x": {
+    "r": "أقصى ضغط في الـ right ventricle حوالي 25 mmHg.",
+    "w": [
+     "",
+     "80 mmHg مش في الملف، الـ RV حوالي 25 mmHg.",
+     "120 mmHg ده ضغط الـ left ventricle.",
+     "200 mmHg مش في الملف، الـ RV حوالي 25 mmHg."
+    ],
+    "p": "Right vs Left Ventricle & the Septa"
+   }
+  },
+  {
+   "q": "Most ventricular septal defects occur in the:",
+   "o": [
+    "muscular septum",
+    "fossa ovalis",
+    "membranous septum",
+    "interatrial septum"
+   ],
+   "a": 2,
+   "x": {
+    "r": "معظم الـ VSDs في الجزء الـ membranous الصغير جنب الـ aortic valve.",
+    "w": [
+     "الـ muscular هو الجزء التخين من الـ septum، مش مكان معظم الـ VSDs.",
+     "الـ fossa ovalis في الـ interatrial septum.",
+     "",
+     "الـ interatrial septum بيفصل الـ atria، والـ VSD في الـ interventricular."
+    ],
+    "p": "Right vs Left Ventricle & the Septa"
+   }
+  },
+  {
+   "q": "The valve with only two cusps is the:",
+   "o": [
+    "tricuspid",
+    "mitral",
+    "pulmonary",
+    "aortic"
+   ],
+   "a": 1,
+   "x": {
+    "r": "الـ mitral الوحيد اللي فيه 2 cusps.",
+    "w": [
+     "الـ Tricuspid فيه 3 cusps.",
+     "",
+     "الـ Pulmonary فيه 3 cusps.",
+     "الـ Aortic فيه 3 cusps."
+    ],
+    "p": "The Four Heart Valves"
+   }
+  },
+  {
+   "q": "Semilunar valves close mainly by:",
+   "o": [
+    "papillary muscle contraction",
+    "chordae tendineae tension",
+    "atrial contraction",
+    "their pocket-like shape and backpressure"
+   ],
+   "a": 3,
+   "x": {
+    "r": "الـ semilunar valves بتقفل بشكلها الـ pocket والـ backpressure، من غير papillary muscles.",
+    "w": [
+     "الـ papillary muscles دي في الـ AV valves، الـ semilunar مفيهاش.",
+     "الـ chordae tendineae في الـ AV valves، الـ semilunar مفيهاش.",
+     "الـ atrial contraction بتملا الـ ventricle 30%، مش بتقفل الـ valve.",
+     ""
+    ],
+    "p": "Semilunar Valves & Auscultation Areas"
+   }
+  },
+  {
+   "q": "The aortic area of auscultation is at the:",
+   "o": [
+    "2nd right ICS (intercostal space), sternal edge",
+    "2nd left ICS (intercostal space), sternal edge",
+    "left lower sternal edge",
+    "5th left ICS (intercostal space), midclavicular"
+   ],
+   "a": 0,
+   "x": {
+    "r": "الـ aortic area في الـ 2nd right ICS عند الـ sternal edge.",
+    "w": [
+     "",
+     "الـ 2nd left ICS عند الـ sternal edge ده الـ pulmonary area.",
+     "الـ left lower sternal edge ده الـ tricuspid area.",
+     "الـ 5th left ICS على الـ midclavicular ده الـ mitral area."
+    ],
+    "p": "Semilunar Valves & Auscultation Areas"
+   }
+  },
+  {
+   "q": "The vessel most commonly occluded in myocardial infarction is the:",
+   "o": [
+    "RCA (right coronary artery)",
+    "circumflex",
+    "LAD (left anterior descending artery)",
+    "obtuse marginal"
+   ],
+   "a": 2,
+   "x": {
+    "r": "الـ LAD أكتر artery بيتقفل ويعمل myocardial infarction.",
+    "w": [
+     "الـ RCA بيعمل inferior MI، بس مش الأكتر.",
+     "الـ circumflex بيعمل lateral MI، مش الأكتر.",
+     "",
+     "الـ obtuse marginal فرع من الـ circumflex للـ lateral wall."
+    ],
+    "p": "Coronary Artery Branches"
+   }
+  },
+  {
+   "q": "Coronary dominance is defined by the artery that gives the:",
+   "o": [
+    "SA (sinoatrial) nodal branch",
+    "posterior descending artery",
+    "LAD (left anterior descending artery)",
+    "right marginal branch"
+   ],
+   "a": 1,
+   "x": {
+    "r": "الـ dominance بيتحدد بالـ artery اللي بيدي الـ posterior descending artery.",
+    "w": [
+     "الـ SA nodal branch من الـ RCA في حوالي 60%، مش تعريف الـ dominance.",
+     "",
+     "الـ LAD فرع من الـ left coronary للـ anterior wall، مش اللي بيحدد.",
+     "الـ right marginal فرع للـ RV border، مش تعريف الـ dominance."
+    ],
+    "p": "Coronary Dominance & Territories"
+   }
+  },
+  {
+   "q": "Inferior MI (myocardial infarction) may cause heart block because the RCA (right coronary artery) supplies the:",
+   "o": [
+    "SA (sinoatrial) node in all people",
+    "bundle branches",
+    "Purkinje fibres",
+    "AV (atrioventricular) node in about 80%"
+   ],
+   "a": 3,
+   "x": {
+    "r": "الـ RCA بيدي الـ AV nodal branch في حوالي 80%، فالـ inferior MI ممكن يعمل heart block.",
+    "w": [
+     "الـ SA nodal من الـ RCA في حوالي 60% بس، مش في كل الناس.",
+     "الملف مقالش إن الـ RCA بيغذي الـ bundle branches، الصح AV node في 80%.",
+     "الملف مقالش إن الـ RCA بيغذي الـ Purkinje، الصح AV node في 80%.",
+     ""
+    ],
+    "p": "Coronary Dominance & Territories"
+   }
+  },
+  {
+   "q": "The great cardiac vein drains into the:",
+   "o": [
+    "coronary sinus",
+    "left atrium",
+    "SVC (superior vena cava)",
+    "pulmonary trunk"
+   ],
+   "a": 0,
+   "x": {
+    "r": "الـ great cardiac vein بيصب في الـ coronary sinus، وبعدين الـ right atrium.",
+    "w": [
+     "",
+     "الـ left atrium بياخد الـ pulmonary veins، مش الـ cardiac veins.",
+     "الـ cardiac veins بتروح للـ coronary sinus، مش الـ SVC.",
+     "الـ pulmonary trunk خارج من الـ RV، مش بيستقبل veins."
+    ],
+    "p": "Cardiac Veins, Lymphatics & Nerve Supply"
+   }
+  },
+  {
+   "q": "Cardiac pain is referred to the chest, arm and jaw through sympathetic segments:",
+   "o": [
+    "C1–C4",
+    "T5–T9",
+    "T1–T4",
+    "L1–L2"
+   ],
+   "a": 2,
+   "x": {
+    "r": "ألم القلب بيمشي مع الـ sympathetic لـ T1–T4 فيتحس في الصدر والدراع والفك.",
+    "w": [
+     "C1–C4 مش في الملف، الـ segments هي T1–T4.",
+     "T5–T9 مش في الملف، الـ segments هي T1–T4.",
+     "",
+     "L1–L2 مش في الملف، الـ segments هي T1–T4."
+    ],
+    "p": "Cardiac Veins, Lymphatics & Nerve Supply"
+   }
+  },
+  {
+   "q": "According to the doctor, most ventricular filling (≈ 70%) happens by:",
+   "o": [
+    "atrial contraction",
+    "ventricular suction during relaxation",
+    "papillary muscle action",
+    "coronary sinus flow"
+   ],
+   "a": 1,
+   "x": {
+    "r": "حوالي 70% من ملي الـ ventricle بيحصل بالـ suction وهو بيعمل relax.",
+    "w": [
+     "الـ atrial contraction بتملا حوالي 30% بس، عشان كده الـ AF مش life-threatening.",
+     "",
+     "الـ papillary muscles بتقفل الـ AV valves، مش بتملا الـ ventricle.",
+     "الـ coronary sinus بيرجع دم القلب نفسه للـ right atrium."
+    ],
+    "p": "Path of Blood Through the Heart"
+   }
+  },
+  {
+   "q": "Which statement about the pulmonary circuit is correct?",
+   "o": [
+    "it is driven by the left ventricle",
+    "it has high resistance",
+    "peak pressure is ≈ 120 mmHg",
+    "its function is gas exchange"
+   ],
+   "a": 3,
+   "x": {
+    "r": "وظيفة الـ pulmonary circuit هي الـ gas exchange.",
+    "w": [
+     "الـ pulmonary بيشغله الـ right ventricle، والـ LV للـ systemic.",
+     "الـ pulmonary الـ resistance بتاعه low، والـ high للـ systemic.",
+     "120 mmHg ضغط الـ systemic، والـ pulmonary حوالي 25 mmHg.",
+     ""
+    ],
+    "p": "Pulmonary & Systemic Circuits"
+   }
+  },
+  {
+   "q": "The cardiac action potential lasts about:",
+   "o": [
+    "250 ms",
+    "2 ms",
+    "25 ms",
+    "1 s"
+   ],
+   "a": 0,
+   "x": {
+    "r": "الـ action potential في عضلة القلب طويل حوالي 250 ms.",
+    "w": [
+     "",
+     "2 ms ده الـ action potential بتاع الـ skeletal muscle.",
+     "25 ms مش في الملف، القلب حوالي 250 ms.",
+     "ثانية كاملة مش في الملف، القلب حوالي 250 ms."
+    ],
+    "p": "Cardiac vs Skeletal Muscle & Properties"
+   }
+  },
+  {
+   "q": "The intrinsic rate of the AV (atrioventricular) node is:",
+   "o": [
+    "60–100 bpm",
+    "20–40 bpm",
+    "40–60 bpm",
+    "100–150 bpm"
+   ],
+   "a": 2,
+   "x": {
+    "r": "الـ AV node الـ rate بتاعه 40–60 bpm مع delay 0.1 s.",
+    "w": [
+     "60–100 bpm ده الـ SA node، الـ natural pacemaker.",
+     "20–40 bpm ده الـ Purkinje fibres.",
+     "",
+     "100–150 bpm مش في الملف، وفوق 100 يبقى tachycardia."
+    ],
+    "p": "The Conduction System"
+   }
+  },
+  {
+   "q": "On the ECG (electrocardiogram), the T wave represents:",
+   "o": [
+    "atrial depolarisation",
+    "ventricular repolarisation",
+    "ventricular depolarisation",
+    "atrial repolarisation"
+   ],
+   "a": 1,
+   "x": {
+    "r": "الـ T wave هي الـ ventricular repolarisation.",
+    "w": [
+     "الـ atrial depolarisation هي الـ P wave.",
+     "",
+     "الـ ventricular depolarisation هي الـ QRS complex.",
+     "الـ atrial repolarisation مستخبية جوه الـ QRS."
+    ],
+    "p": "The ECG · Basics & Normal Waveform"
+   }
+  },
+  {
+   "q": "Hyperkalaemia on the ECG (electrocardiogram) shows:",
+   "o": [
+    "short QT interval",
+    "flat T and U waves",
+    "long QT interval",
+    "peaked T waves and wide QRS"
+   ],
+   "a": 3,
+   "x": {
+    "r": "الـ potassium العالي بيعمل peaked T و wide QRS وممكن cardiac arrest.",
+    "w": [
+     "الـ short QT ده الـ calcium العالي.",
+     "الـ flat T والـ U waves ده الـ potassium الواطي.",
+     "الـ long QT ده الـ calcium الواطي.",
+     ""
+    ],
+    "p": "Electrolytes and the Heart"
+   }
+  }
+ ],
+ "written": [
+  {
+   "q": "Give the key numbers of the adult heart.",
+   "a": [
+    "Weight: 250–350 g",
+    "Length: ≈ 12 cm base to apex",
+    "Resting CO (cardiac output): ≈ 5 L/min",
+    "Beats: ≈ 100,000 per day"
+   ]
+  },
+  {
+   "q": "Describe the position of the heart in the thorax.",
+   "a": [
+    "lies in the middle mediastinum, behind the sternum",
+    "about 2/3 to the left of the midline",
+    "base faces back and up",
+    "apex points forward, down and left",
+    "apex beat: 5th left ICS (intercostal space), midclavicular line"
+   ]
+  },
+  {
+   "q": "What does a laterally displaced apex beat suggest (doctor's example)?",
+   "a": [
+    "Lateral: right ventricle hypertrophy",
+    "Lateral + downward: left ventricle hypertrophy"
+   ]
+  },
+  {
+   "q": "List the borders of the heart and what forms each.",
+   "a": [
+    "Right: right atrium ( 3rd–6th R costal cartilages)",
+    "Inferior: RV (right ventricle) and apex",
+    "Left: left ventricle",
+    "Superior: atria, great vessels"
+   ]
+  },
+  {
+   "q": "Describe the pericardium.",
+   "a": [
+    "double-walled sac enclosing the heart",
+    "fibrous layer: tough and inelastic",
+    "serous layer: closed sac around the cavity",
+    "15–50 mL of fluid reduces friction"
+   ]
+  },
+  {
+   "q": "Compare pericardial effusion and cardiac tamponade.",
+   "a": [
+    "Effusion: excess fluid in the pericardial cavity",
+    "Tamponade: rapid fluid compresses the heart → hypotension, raised JVP (jugular venous pressure), muffled sounds",
+    "Management: pericardiocentesis by the cardiac surgeon (doctor)"
+   ]
+  },
+  {
+   "q": "Name the layers of the heart wall with one feature of each.",
+   "a": [
+    "Epicardium: outer; mesothelium + fat; coronary vessels",
+    "Myocardium: thickest; spiral muscle bundles",
+    "Endocardium: inner; endothelium continuous with vessels"
+   ]
+  },
+  {
+   "q": "Give the functions of the cardiac skeleton.",
+   "a": [
+    "fibrous rings around the valve orifices",
+    "insulation: separates atrial from ventricular muscle; only the AV (atrioventricular) bundle crosses",
+    "attachment: anchors valve cusps and muscle fibres",
+    "support: prevents over-dilatation of the orifices"
+   ]
+  },
+  {
+   "q": "What runs in the grooves of the heart?",
+   "a": [
+    "Coronary (AV): RCA (right coronary artery), circumflex, small cardiac vein, coronary sinus",
+    "Anterior IV: LAD (left anterior descending artery) + great cardiac vein",
+    "Posterior IV: PDA (posterior descending artery) + middle cardiac vein"
+   ]
+  },
+  {
+   "q": "Compare the right and left ventricles.",
+   "a": [
+    "Wall: RV (right ventricle) 3–5 mm · LV (left ventricle) 8–12 mm",
+    "Shape: crescentic · circular",
+    "Pressure: ≈ 25 · ≈ 120 mmHg",
+    "Valves: tricuspid → pulmonary · mitral → aortic"
+   ]
+  },
+  {
+   "q": "List the four heart valves with their cusps and type.",
+   "a": [
+    "tricuspid: RA (right atrium) → RV (right ventricle), 3 cusps, AV (atrioventricular)",
+    "mitral: LA (left atrium) → LV (left ventricle), 2 cusps, AV (atrioventricular)",
+    "pulmonary: RV (right ventricle) → trunk, 3 cusps, semilunar",
+    "aortic: LV (left ventricle) → aorta, 3 cusps, semilunar"
+   ]
+  },
+  {
+   "q": "How do AV (atrioventricular) and semilunar valves prevent backflow?",
+   "a": [
+    "AV (atrioventricular)",
+    "valves: chordae tendineae + papillary muscles contract with the ventricle → no prolapse",
+    "Semilunar: no papillary muscles; pocket shape, fibrous nodules, backpressure",
+    "Failure: regurgitation, e.g. mitral prolapse"
+   ]
+  },
+  {
+   "q": "Give the auscultation areas of the heart valves.",
+   "a": [
+    "aortic: 2nd right ICS (intercostal space), sternal edge",
+    "pulmonary: 2nd left ICS (intercostal space), sternal edge",
+    "tricuspid: left lower sternal edge",
+    "mitral: 5th left ICS (intercostal space), midclavicular"
+   ]
+  },
+  {
+   "q": "List the branches of the right coronary artery.",
+   "a": [
+    "SA (sinoatrial) nodal branch → SA (sinoatrial) node in ≈ 60%",
+    "right marginal → RV (right ventricle) border",
+    "AV (atrioventricular) nodal branch → AV (atrioventricular) node in ≈ 80%",
+    "posterior descending → inferior wall + septum"
+   ]
+  },
+  {
+   "q": "Give the coronary territories and the result of occlusion.",
+   "a": [
+    "LAD (left anterior descending artery): anterior wall, septum → anterior MI (myocardial infarction)",
+    "Circumflex: lateral wall → lateral MI (myocardial infarction)",
+    "RCA (right coronary artery): inferior wall, RV (right ventricle) → inferior MI (± heart block)"
+   ]
+  },
+  {
+   "q": "Explain why atrial fibrillation is not life-threatening but ventricular fibrillation is (doctor).",
+   "a": [
+    "≈ 70% of ventricular filling by suction, ≈ 30% by atrial contraction",
+    "AF (atrial fibrillation): filling continues → not life- threatening",
+    "VF (ventricular fibrillation): chaotic, no output → death within ≈ 4 min",
+    "needs CPR (cardiopulmonary resuscitation) / defibrillation"
+   ]
+  },
+  {
+   "q": "Compare cardiac and skeletal muscle.",
+   "a": [
+    "Control: involuntary · voluntary",
+    "Nuclei: one central · many peripheral",
+    "AP: ≈ 250 ms · ≈ 2 ms",
+    "Tetany: not possible · possible"
+   ]
+  },
+  {
+   "q": "Describe the conduction system of the heart.",
+   "a": [
+    "SA (sinoatrial) node: 60–100 bpm, natural pacemaker",
+    "AV (atrioventricular) node: 40–60 bpm, delay 0.1 s → ventricular filling",
+    "bundle of His crosses the cardiac skeleton",
+    "right + left bundle branches along the septum",
+    "Purkinje fibres: 20–40 bpm; apex → base"
+   ]
+  },
+  {
+   "q": "Describe the normal ECG (electrocardiogram) waveform and basics.",
+   "a": [
+    "P wave: atrial depolarisation",
+    "QRS: ventricular depolarisation (hides atrial repolarisation)",
+    "T wave: ventricular repolarisation",
+    "paper 25 mm/s ; small box 0.04 s ; 10 mm = 1 mV"
+   ]
+  },
+  {
+   "q": "How is heart rate calculated from the ECG (electrocardiogram), and what are the normal limits?",
+   "a": [
+    "300 ÷ large boxes between R waves",
+    "1500 ÷ small boxes between R waves",
+    "normal sinus rhythm 60–100 bpm",
+    "bradycardia < 60 ; tachycardia > 100"
+   ]
+  }
+ ]
+}

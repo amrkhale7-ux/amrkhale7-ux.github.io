@@ -1,1 +1,789 @@
-{"mcq": [{"q": "Rheumatic fever is best described as a:", "o": ["Primary viral myocarditis", "Post-streptococcal autoimmune collagen disease", "Congenital valve disease", "Degenerative arterial disease"], "a": 1}, {"q": "Rheumatic fever is most common between the ages of:", "o": ["1–3 years", "20–30 years", "After 40 years", "5–15 years"], "a": 3}, {"q": "Rheumatic fever follows upper respiratory infection with:", "o": ["Staphylococcus aureus", "Group A beta hemolytic streptococci", "Streptococcus viridans", "Group B streptococci"], "a": 1}, {"q": "The autoimmune reaction of RF (rheumatic fever) develops how long after the throat infection?", "o": ["2–5 weeks", "1–2 days", "6–12 months", "5–10 years"], "a": 0}, {"q": "Which mechanism mediates rheumatic fever?", "o": ["Direct bacterial invasion", "Toxin-mediated necrosis", "Antigenic similarity (cross reactivity)", "Viral replication"], "a": 2}, {"q": "The chronic phase of rheumatic fever involves:", "o": ["Joints only", "Heart only, particularly valves", "Skin only", "Brain only"], "a": 1}, {"q": "All of the following are complications of rheumatic fever EXCEPT:", "o": ["Gangrene", "Subacute bacterial endocarditis", "Heart failure", "Cardiac damage after recurrent attacks"], "a": 0}, {"q": "Rheumatic heart disease is described as pancarditis because:", "o": ["All heart layers are affected", "Only valves are affected", "Only the pericardium is affected", "Only the left atrium is affected"], "a": 0}, {"q": "The pathognomonic lesion of rheumatic myocarditis is:", "o": ["Foam cell", "Aschoff body", "Vegetation of 1 cm", "Milk spot"], "a": 1}, {"q": "Grossly, Aschoff bodies appear as:", "o": ["Multiple tiny grayish nodules of 1–2 mm", "Yellow streaks", "White plaques of 1–2 cm", "Large red vegetations"], "a": 0}, {"q": "The center of the Aschoff body shows:", "o": ["Caseous necrosis", "Fibrinoid necrosis", "Liquefactive necrosis", "Fat necrosis"], "a": 1}, {"q": "Fibrin deposition between the pericardial layers gives:", "o": ["Milk spots", "MacCallum patch", "Needle shaped clefts", "Bread and butter appearance"], "a": 3}, {"q": "Milk spots in chronic rheumatic pericarditis are due to:", "o": ["Calcification", "Fibrosis", "Fresh fibrin", "Haemorrhage"], "a": 1}, {"q": "MacCallum patch is found on the:", "o": ["Mitral cusps", "Right ventricle", "Aortic intima", "Posterior wall of the left atrium"], "a": 3}, {"q": "Rheumatic vegetations are located at:", "o": ["The base of the cusps", "The chordae only", "The aortic wall", "The line of contact of the cusps"], "a": 3}, {"q": "The size of rheumatic valvular vegetations is:", "o": ["1–2 cm", "5–10 mm", "More than 3 cm", "1–3 mm"], "a": 3}, {"q": "The valves MOST commonly affected in rheumatic endocarditis are:", "o": ["Tricuspid and pulmonary", "Pulmonary only", "Mitral and aortic", "Tricuspid only"], "a": 2}, {"q": "Rheumatic arthritis characteristically:", "o": ["Affects small joints permanently", "Affects large joints and is fleeting", "Causes joint ankylosis", "Affects the spine only"], "a": 1}, {"q": "Rheumatic chorea is due to inflammation in the:", "o": ["Cerebellum", "Basal ganglia", "Spinal cord", "Cerebral cortex"], "a": 1}, {"q": "Atherosclerosis primarily affects the:", "o": ["Adventitia", "Media", "Intima", "Full thickness of arterioles"], "a": 2}, {"q": "Medial calcific sclerosis affects the:", "o": ["Intima", "Small vessels, full thickness", "Media", "Capillaries"], "a": 2}, {"q": "Which lipoprotein has the maximum association with atherosclerosis?", "o": ["HDL (high-density lipoprotein)", "Chylomicrons", "Albumin", "LDL (low-density lipoprotein)"], "a": 3}, {"q": "The lower incidence of IHD (ischemic heart disease) in premenopausal women is probably due to:", "o": ["Low HDL (high-density lipoprotein)", "High LDL (low-density lipoprotein)", "High oestrogen and HDL (high-density lipoprotein)", "Smoking"], "a": 2}, {"q": "Smoking favours atherosclerosis by all EXCEPT:", "o": ["Reducing HDL (high-density lipoprotein)", "Carboxy-haemoglobin", "Raising HDL (high-density lipoprotein)", "Hypoxia in the arterial wall"], "a": 2}, {"q": "Which of the following is a MINOR risk factor?", "o": ["Stress", "Age", "Hypertension", "Smoking"], "a": 0}, {"q": "Atheromatous plaques grossly measure:", "o": ["1–2 cm", "About 1 mm", "5–10 cm", "1–3 mm"], "a": 0}, {"q": "Foam cells are:", "o": ["Smooth muscle cells with calcium", "Plasma cells", "Macrophages engulfing lipids", "Endothelial cells"], "a": 2}, {"q": "Atheromatous ulcer results from:", "o": ["Necrosis of the endothelium covering the plaque", "Calcification of the media", "Fatty streak deposition", "Medial hypertrophy"], "a": 0}, {"q": "Aneurysm in atherosclerosis is due to:", "o": ["Atrophic media and fragmented internal elastic lamina", "Thick media", "Fatty streaks", "Vegetations"], "a": 0}, {"q": "Complete occlusion of the femoral artery leads to:", "o": ["Intermittent claudication", "Arteriosclerotic heart disease", "Chorea", "Gangrene"], "a": 3}], "written": [{"q": "Define rheumatic fever and state its age incidence.", "a": ["A systemic, post-streptococcal, autoimmune collagen disease", "Affects the heart and extracardiac sites", "Most common between 5–15 years , when streptococcal infection is most frequent", "Lowered in developed countries, still high in poor communities"]}, {"q": "Describe the etiology and pathogenesis of rheumatic fever.", "a": ["Follows URTI with group A β-hemolytic streptococci", "Autoimmune disease develops 2–5 weeks after the infection", "Mediated by antigenic similarity (cross reactivity)", "and by altered antigenicity"]}, {"q": "Describe the clinical course of rheumatic fever and list its complications.", "a": ["Acute phase → heart and extracardiac sites", "Chronic phase → heart only, particularly valves", "Recurrent attacks → cardiac damage", "Complications → subacute bacterial endocarditis, heart failure"]}, {"q": "Describe the Aschoff body (site, gross and microscopic picture).", "a": ["Site → interstitium of the myocardium; pathognomonic", "Gross → multiple tiny grayish nodules 1–2 mm", "Micro → para-vascular central fibrinoid necrosis", "surrounded by histiocytes, lymphocytes and Aschoff cells (large mononuclear or multinucleated)", "Chronic → fibrous scarring over years"]}, {"q": "Compare acute and chronic rheumatic pericarditis.", "a": ["Acute → visceral + parietal layers, scattered Aschoff bodies", "Acute → serofibrinous (dry) inflammation, bread and butter appearance", "Chronic → fibrosis: milk spots", "Chronic → adhesions between the layers and with mediastinal structures"]}, {"q": "Describe rheumatic mural endocarditis.", "a": ["Left-sided endocardium commonly affected", "Acute → several Aschoff bodies in the posterior wall of the left atrium", "Chronic → healing forms a white patch: MacCallum patch"]}, {"q": "Describe the acute phase of rheumatic valvular endocarditis.", "a": ["Left-sided valves (mitral & aortic)", "Cusps swollen due to inflammation and oedema", "Vegetations at the line of contact of cusps due to friction", "Multiple small grayish lesions 1–3 mm , firmly adherent"]}, {"q": "What are the results of marked fibrosis of rheumatic valves?", "a": ["Valve stenosis", "Valve incompetence", "Double valve lesion"]}, {"q": "List the extracardiac lesions of rheumatic fever.", "a": ["Rheumatic arthritis", "Rheumatic chorea", "Rheumatic subcutaneous nodules", "Pleurisy and peritonitis", "Rheumatic pneumonitis", "Rheumatic arteritis"]}, {"q": "Describe rheumatic arthritis and rheumatic chorea.", "a": ["Arthritis → large joints, fleeting; painful, tender, red, hot, swollen", "Arthritis micro → congestion, oedema, inflammatory cells", "Chorea → rapid involuntary purposeless movement", "Chorea → inflammation in the basal ganglia; reversible"]}, {"q": "Classify arteriosclerosis.", "a": ["Atherosclerosis → large BV, intima", "Medial calcific sclerosis → media", "Arteriolosclerosis → small vessel, full thickness: hyaline, hyperplastic"]}, {"q": "Define atherosclerosis and name the most commonly affected arteries.", "a": ["Specific form of arteriosclerosis of the intima of large and medium sized muscular arteries", "Formation of fibrofatty plaques or atheromas", "Commonest → aorta, coronary and cerebral arterial systems"]}, {"q": "List the non-modifiable risk factors of atherosclerosis.", "a": ["Age → age-related, 4th decade and beyond", "Sex → more in men", "Genetic factors", "Familial and racial factors"]}, {"q": "Why is ischemic heart disease less common in premenopausal women?", "a": ["High levels of oestrogen", "High levels of HDL", "Both have an anti-atherogenic influence"]}, {"q": "Explain how smoking increases the risk of atherosclerosis.", "a": ["Reduced level of HDL", "Carbon monoxide accumulates in the blood", "Forms carboxy-haemoglobin", "Hypoxia in the arterial wall favours atherosclerosis"]}, {"q": "List the minor risk factors of atherosclerosis.", "a": ["Physical inactivity", "Obesity", "Oral contraceptives", "Lack of exercise", "Stress", "Consumption of alcohol", "High carbohydrate intake", "Postmenopausal estrogen deficiency"]}, {"q": "Describe the gross features of the intimal lesions of atherosclerosis.", "a": ["Fatty streaks → flat yellow dots 1 mm or beaded streaks", "Plaques → firm raised yellowish white 1–2 cm ; may calcify", "Ulcers → irregular, sharp edge; calcification, thrombi", "Media → thin and atrophic"]}, {"q": "Describe the microscopic structure of an atheromatous plaque.", "a": ["Fibrous cap → endothelium, SMCs, dense CT, matrix", "Cellular area → macrophages, foam cells, lymphocytes, few SMCs", "Deep soft core → lipid, cholesterol clefts, fibrin, necrotic debris", "Old lesions → hyalinized collagen, atrophic SMCs, fewer foam cells"]}, {"q": "List the complications of atherosclerosis.", "a": ["Luminal narrowing → ischemia or infarction", "Ulceration → emboli", "Thrombosis", "Hemorrhage", "Aneurysm formation"]}, {"q": "Give the effects of incomplete and complete occlusion in coronary and femoral arteries.", "a": ["Incomplete coronary → arteriosclerotic heart disease", "Incomplete femoral → intermittent claudication", "Complete coronary → myocardial infarction", "Complete femoral → gangrene"]}]}
+{
+ "mcq": [
+  {
+   "q": "Rheumatic fever is best described as a:",
+   "o": [
+    "Primary viral myocarditis",
+    "Post-streptococcal autoimmune collagen disease",
+    "Congenital valve disease",
+    "Degenerative arterial disease"
+   ],
+   "a": 1,
+   "x": {
+    "r": "الـ RF مرض مناعي (autoimmune collagen disease) بيجي بعد التهاب بالـ streptococcus.",
+    "w": [
+     "مش فيروس، الـ RF بيجي بعد التهاب بكتيري بالـ streptococcus.",
+     "",
+     "مش عيب خلقي، ده مرض مناعي بيجي بعد التهاب في الزور.",
+     "ده مش مرض انحلالي في الشرايين، ده مرض مناعي بعد الـ streptococcus."
+    ],
+    "p": "Rheumatic Fever"
+   }
+  },
+  {
+   "q": "Rheumatic fever is most common between the ages of:",
+   "o": [
+    "1–3 years",
+    "20–30 years",
+    "After 40 years",
+    "5–15 years"
+   ],
+   "a": 3,
+   "x": {
+    "r": "أكتر سن للـ RF من 5 لـ 15 سنة، وهو السن اللي التهاب الزور فيه كتير.",
+    "w": [
+     "1–3 سنين مش السن المذكور، الملف قال 5–15 سنة.",
+     "20–30 سنة مش السن ده، الـ RF بيصيب الأطفال 5–15 سنة.",
+     "بعد 40 ده سن الـ atherosclerosis، مش الـ RF.",
+     ""
+    ],
+    "p": "Rheumatic Fever"
+   }
+  },
+  {
+   "q": "Rheumatic fever follows upper respiratory infection with:",
+   "o": [
+    "Staphylococcus aureus",
+    "Group A beta hemolytic streptococci",
+    "Streptococcus viridans",
+    "Group B streptococci"
+   ],
+   "a": 1,
+   "x": {
+    "r": "الـ RF بيجي بعد URTI بالـ group A β-hemolytic streptococci.",
+    "w": [
+     "الـ Staphylococcus aureus مش موجود في الملف، الصح group A β-hemolytic streptococci.",
+     "",
+     "الـ Streptococcus viridans مش مذكور في الملف كسبب للـ RF.",
+     "الملف قال group A مش group B."
+    ],
+    "p": "Etiology & Pathogenesis"
+   }
+  },
+  {
+   "q": "The autoimmune reaction of RF (rheumatic fever) develops how long after the throat infection?",
+   "o": [
+    "2–5 weeks",
+    "1–2 days",
+    "6–12 months",
+    "5–10 years"
+   ],
+   "a": 0,
+   "x": {
+    "r": "الـ autoimmune reaction بتحصل بعد التهاب الزور بـ 2–5 أسابيع.",
+    "w": [
+     "",
+     "1–2 يوم بدري أوي، الملف قال 2–5 أسابيع.",
+     "6–12 شهر مش المدة المذكورة، الصح 2–5 أسابيع.",
+     "5–10 سنين مش المدة، الرد المناعي بييجي بعد 2–5 أسابيع."
+    ],
+    "p": "Etiology & Pathogenesis"
+   }
+  },
+  {
+   "q": "Which mechanism mediates rheumatic fever?",
+   "o": [
+    "Direct bacterial invasion",
+    "Toxin-mediated necrosis",
+    "Antigenic similarity (cross reactivity)",
+    "Viral replication"
+   ],
+   "a": 2,
+   "x": {
+    "r": "الـ RF بيحصل بالـ antigenic similarity (cross reactivity) بين الميكروب وأنسجة القلب.",
+    "w": [
+     "الميكروب مش بيهجم على القلب مباشرة، الجسم هو اللي بيضرب نفسه.",
+     "مفيش toxin في الملف، الآلية مناعية بالـ cross reactivity.",
+     "",
+     "مفيش فيروس أصلاً، ده رد مناعي بعد الـ streptococcus."
+    ],
+    "p": "Etiology & Pathogenesis"
+   }
+  },
+  {
+   "q": "The chronic phase of rheumatic fever involves:",
+   "o": [
+    "Joints only",
+    "Heart only, particularly valves",
+    "Skin only",
+    "Brain only"
+   ],
+   "a": 1,
+   "x": {
+    "r": "الـ chronic phase في القلب بس، وخصوصاً الصمامات.",
+    "w": [
+     "المفاصل دي extracardiac وبتبقى في الـ acute phase، مش الـ chronic.",
+     "",
+     "الجلد extracardiac، والـ chronic phase في القلب بس.",
+     "المخ (chorea) extracardiac، والـ chronic phase في القلب بس."
+    ],
+    "p": "Clinical Course & Complications"
+   }
+  },
+  {
+   "q": "All of the following are complications of rheumatic fever EXCEPT:",
+   "o": [
+    "Gangrene",
+    "Subacute bacterial endocarditis",
+    "Heart failure",
+    "Cardiac damage after recurrent attacks"
+   ],
+   "a": 0,
+   "x": {
+    "r": "الـ gangrene مضاعفة للـ atherosclerosis في الـ femoral، مش للـ RF.",
+    "w": [
+     "",
+     "الـ SBE من مضاعفات الـ RF على الصمامات اللي اتأذت.",
+     "الـ heart failure من مضاعفات الـ RF المذكورة.",
+     "الهجمات المتكررة بتأذي القلب، وده جزء من مسار الـ RF."
+    ],
+    "p": "Clinical Course & Complications"
+   }
+  },
+  {
+   "q": "Rheumatic heart disease is described as pancarditis because:",
+   "o": [
+    "All heart layers are affected",
+    "Only valves are affected",
+    "Only the pericardium is affected",
+    "Only the left atrium is affected"
+   ],
+   "a": 0,
+   "x": {
+    "r": "الـ RHD اسمه pancarditis عشان كل طبقات القلب بتتأذي.",
+    "w": [
+     "",
+     "مش الصمامات بس، الـ myocardium والـ pericardium كمان بيتأذوا.",
+     "مش الـ pericardium بس، كل الطبقات التلاتة بتتأذي.",
+     "مش الأذين الشمال بس، الـ pancarditis يعني كل طبقات القلب."
+    ],
+    "p": "Rheumatic Heart Disease · Pancarditis"
+   }
+  },
+  {
+   "q": "The pathognomonic lesion of rheumatic myocarditis is:",
+   "o": [
+    "Foam cell",
+    "Aschoff body",
+    "Vegetation of 1 cm",
+    "Milk spot"
+   ],
+   "a": 1,
+   "x": {
+    "r": "الـ Aschoff body هي العلامة الـ pathognomonic للـ rheumatic myocarditis.",
+    "w": [
+     "الـ foam cell دي macrophage كالت دهون في الـ atherosclerosis.",
+     "",
+     "الـ vegetations في الصمامات وحجمها 1–3 مم، مش في عضلة القلب.",
+     "الـ milk spots في الـ chronic pericarditis، مش في الـ myocarditis."
+    ],
+    "p": "Rheumatic Myocarditis"
+   }
+  },
+  {
+   "q": "Grossly, Aschoff bodies appear as:",
+   "o": [
+    "Multiple tiny grayish nodules of 1–2 mm",
+    "Yellow streaks",
+    "White plaques of 1–2 cm",
+    "Large red vegetations"
+   ],
+   "a": 0,
+   "x": {
+    "r": "الـ Aschoff bodies بالعين حبيبات رمادي صغيرة كتير حجمها 1–2 مم.",
+    "w": [
+     "",
+     "الـ yellow streaks دي شكل الـ fatty streaks في الـ atherosclerosis.",
+     "الـ white patches في الـ pericardium اسمها milk spots، والـ Aschoff مش 1–2 سم.",
+     "الـ Aschoff مش vegetations كبيرة، دي حبيبات 1–2 مم."
+    ],
+    "p": "Rheumatic Myocarditis"
+   }
+  },
+  {
+   "q": "The center of the Aschoff body shows:",
+   "o": [
+    "Caseous necrosis",
+    "Fibrinoid necrosis",
+    "Liquefactive necrosis",
+    "Fat necrosis"
+   ],
+   "a": 1,
+   "x": {
+    "r": "نص الـ Aschoff body فيه central fibrinoid necrosis.",
+    "w": [
+     "الـ caseous necrosis مش مذكورة في الملف، الصح fibrinoid.",
+     "",
+     "الـ liquefactive necrosis مش مذكورة، النص fibrinoid necrosis.",
+     "الـ fat necrosis مش مذكورة، النص fibrinoid necrosis."
+    ],
+    "p": "Rheumatic Myocarditis"
+   }
+  },
+  {
+   "q": "Fibrin deposition between the pericardial layers gives:",
+   "o": [
+    "Milk spots",
+    "MacCallum patch",
+    "Needle shaped clefts",
+    "Bread and butter appearance"
+   ],
+   "a": 3,
+   "x": {
+    "r": "الـ fibrin بيترسب بين طبقتين الـ pericardium فيدي bread and butter appearance.",
+    "w": [
+     "الـ milk spots بقع بيضا من الـ fibrosis في الـ chronic phase.",
+     "الـ MacCallum patch على الجدار الخلفي للأذين الشمال.",
+     "الـ needle shaped clefts دي كريستالات الكوليسترول في الـ atheroma.",
+     ""
+    ],
+    "p": "Rheumatic Pericarditis"
+   }
+  },
+  {
+   "q": "Milk spots in chronic rheumatic pericarditis are due to:",
+   "o": [
+    "Calcification",
+    "Fibrosis",
+    "Fresh fibrin",
+    "Haemorrhage"
+   ],
+   "a": 1,
+   "x": {
+    "r": "الـ milk spots بقع بيضا على السطح بسبب الـ fibrosis في الـ chronic phase.",
+    "w": [
+     "الـ calcification مش سبب الـ milk spots في الملف، السبب fibrosis.",
+     "",
+     "الـ fresh fibrin ده الـ acute phase (bread and butter).",
+     "النزيف مش مذكور كسبب، الـ milk spots من الـ fibrosis."
+    ],
+    "p": "Rheumatic Pericarditis"
+   }
+  },
+  {
+   "q": "MacCallum patch is found on the:",
+   "o": [
+    "Mitral cusps",
+    "Right ventricle",
+    "Aortic intima",
+    "Posterior wall of the left atrium"
+   ],
+   "a": 3,
+   "x": {
+    "r": "الـ MacCallum patch بقعة بيضا على الجدار الخلفي للأذين الشمال (posterior wall of left atrium).",
+    "w": [
+     "الـ mitral cusps عليها vegetations، مش MacCallum patch.",
+     "الملف قال الجانب الشمال هو اللي بيتأثر، مش البطين اليمين.",
+     "الـ aortic intima مكان الـ atheroma، مش MacCallum patch.",
+     ""
+    ],
+    "p": "Rheumatic Endocarditis · Mural"
+   }
+  },
+  {
+   "q": "Rheumatic vegetations are located at:",
+   "o": [
+    "The base of the cusps",
+    "The chordae only",
+    "The aortic wall",
+    "The line of contact of the cusps"
+   ],
+   "a": 3,
+   "x": {
+    "r": "الـ vegetations بتطلع عند خط القفل (line of contact) بسبب الاحتكاك.",
+    "w": [
+     "مش عند قاعدة الـ cusps، عند خط القفل.",
+     "الـ chordae مش مذكورة، المكان هو line of contact.",
+     "الـ aortic wall مكان الـ atheroma، مش الـ vegetations.",
+     ""
+    ],
+    "p": "Rheumatic Endocarditis · Valvular"
+   }
+  },
+  {
+   "q": "The size of rheumatic valvular vegetations is:",
+   "o": [
+    "1–2 cm",
+    "5–10 mm",
+    "More than 3 cm",
+    "1–3 mm"
+   ],
+   "a": 3,
+   "x": {
+    "r": "الـ vegetations حجمها 1–3 مم وماسكة جامد في الـ cusps.",
+    "w": [
+     "1–2 سم ده حجم الـ atheromatous plaque.",
+     "5–10 مم مش الرقم، الملف قال 1–3 مم.",
+     "أكتر من 3 سم مش مذكور، الصح 1–3 مم.",
+     ""
+    ],
+    "p": "Rheumatic Endocarditis · Valvular"
+   }
+  },
+  {
+   "q": "The valves MOST commonly affected in rheumatic endocarditis are:",
+   "o": [
+    "Tricuspid and pulmonary",
+    "Pulmonary only",
+    "Mitral and aortic",
+    "Tricuspid only"
+   ],
+   "a": 2,
+   "x": {
+    "r": "الصمامات اللي في الشمال (mitral و aortic) هي اللي بتتأذي غالباً.",
+    "w": [
+     "الـ tricuspid والـ pulmonary في اليمين، والملف قال الشمال.",
+     "الـ pulmonary في اليمين، مش الأكثر إصابة.",
+     "",
+     "الـ tricuspid في اليمين، والأكثر mitral و aortic."
+    ],
+    "p": "Rheumatic Endocarditis · Valvular"
+   }
+  },
+  {
+   "q": "Rheumatic arthritis characteristically:",
+   "o": [
+    "Affects small joints permanently",
+    "Affects large joints and is fleeting",
+    "Causes joint ankylosis",
+    "Affects the spine only"
+   ],
+   "a": 1,
+   "x": {
+    "r": "الـ rheumatic arthritis بيصيب المفاصل الكبيرة وبيبقى fleeting يعني بينط من مفصل للتاني.",
+    "w": [
+     "مش المفاصل الصغيرة ومش دايم، الكبيرة وبينط.",
+     "",
+     "الـ ankylosis مش مذكور، الـ arthritis بيروح.",
+     "العمود الفقري مش مذكور، المفاصل الكبيرة."
+    ],
+    "p": "Extracardiac Lesions"
+   }
+  },
+  {
+   "q": "Rheumatic chorea is due to inflammation in the:",
+   "o": [
+    "Cerebellum",
+    "Basal ganglia",
+    "Spinal cord",
+    "Cerebral cortex"
+   ],
+   "a": 1,
+   "x": {
+    "r": "الـ chorea بسبب التهاب في الـ basal ganglia، وبيروح (reversible).",
+    "w": [
+     "الـ cerebellum مش مذكور، الصح basal ganglia.",
+     "",
+     "الـ spinal cord مش مذكور، الالتهاب في الـ basal ganglia.",
+     "الـ cortex مش مذكور، الالتهاب في الـ basal ganglia."
+    ],
+    "p": "Extracardiac Lesions"
+   }
+  },
+  {
+   "q": "Atherosclerosis primarily affects the:",
+   "o": [
+    "Adventitia",
+    "Media",
+    "Intima",
+    "Full thickness of arterioles"
+   ],
+   "a": 2,
+   "x": {
+    "r": "الـ atherosclerosis بيصيب الـ intima بتاعة الشرايين الكبيرة والمتوسطة.",
+    "w": [
+     "الـ adventitia الطبقة اللي بره، ومش هي المكان.",
+     "الـ media مكان الـ medial calcific sclerosis.",
+     "",
+     "كل الجدار في الشرايين الصغيرة ده الـ arteriolosclerosis."
+    ],
+    "p": "Arteriosclerosis · Types"
+   }
+  },
+  {
+   "q": "Medial calcific sclerosis affects the:",
+   "o": [
+    "Intima",
+    "Small vessels, full thickness",
+    "Media",
+    "Capillaries"
+   ],
+   "a": 2,
+   "x": {
+    "r": "الـ medial calcific sclerosis فيه calcification في الـ media من غير ما الـ lumen يضيق.",
+    "w": [
+     "الـ intima مكان الـ atherosclerosis.",
+     "الأوعية الصغيرة كل الجدار ده الـ arteriolosclerosis.",
+     "",
+     "الـ capillaries مش مذكورة في الأنواع."
+    ],
+    "p": "Arteriosclerosis · Types"
+   }
+  },
+  {
+   "q": "Which lipoprotein has the maximum association with atherosclerosis?",
+   "o": [
+    "HDL (high-density lipoprotein)",
+    "Chylomicrons",
+    "Albumin",
+    "LDL (low-density lipoprotein)"
+   ],
+   "a": 3,
+   "x": {
+    "r": "الـ LDL أغنى واحد بالكوليسترول وليه أكبر علاقة بالـ atherosclerosis.",
+    "w": [
+     "الـ HDL هو الكويس وهو anti-atherogenic.",
+     "الـ chylomicrons مش مذكورة في الملف، الصح LDL.",
+     "الـ albumin مش lipoprotein ومش مذكور، الصح LDL.",
+     ""
+    ],
+    "p": "Modifiable Risk Factors"
+   }
+  },
+  {
+   "q": "The lower incidence of IHD (ischemic heart disease) in premenopausal women is probably due to:",
+   "o": [
+    "Low HDL (high-density lipoprotein)",
+    "High LDL (low-density lipoprotein)",
+    "High oestrogen and HDL (high-density lipoprotein)",
+    "Smoking"
+   ],
+   "a": 2,
+   "x": {
+    "r": "الستات قبل سن اليأس عندهم oestrogen و HDL عالي، والاتنين anti-atherogenic.",
+    "w": [
+     "الـ HDL الواطي بيزود الخطورة، والستات عندهم HDL عالي.",
+     "الـ LDL العالي بيزود الخطورة، مش بيحمي.",
+     "",
+     "التدخين بيزود الخطورة، مش سبب الحماية."
+    ],
+    "p": "Non-modifiable Risk Factors"
+   }
+  },
+  {
+   "q": "Smoking favours atherosclerosis by all EXCEPT:",
+   "o": [
+    "Reducing HDL (high-density lipoprotein)",
+    "Carboxy-haemoglobin",
+    "Raising HDL (high-density lipoprotein)",
+    "Hypoxia in the arterial wall"
+   ],
+   "a": 2,
+   "x": {
+    "r": "التدخين بيقلل الـ HDL، مش بيرفعه.",
+    "w": [
+     "تقليل الـ HDL فعلاً من أضرار التدخين.",
+     "الـ carboxy-haemoglobin من أضرار التدخين المذكورة.",
+     "",
+     "الـ hypoxia في جدار الشريان من أضرار التدخين."
+    ],
+    "p": "Modifiable Risk Factors"
+   }
+  },
+  {
+   "q": "Which of the following is a MINOR risk factor?",
+   "o": [
+    "Stress",
+    "Age",
+    "Hypertension",
+    "Smoking"
+   ],
+   "a": 0,
+   "x": {
+    "r": "الـ stress من الـ minor risk factors.",
+    "w": [
+     "",
+     "السن major non-modifiable.",
+     "الـ hypertension major modifiable.",
+     "التدخين major modifiable."
+    ],
+    "p": "Minor Risk Factors"
+   }
+  },
+  {
+   "q": "Atheromatous plaques grossly measure:",
+   "o": [
+    "1–2 cm",
+    "About 1 mm",
+    "5–10 cm",
+    "1–3 mm"
+   ],
+   "a": 0,
+   "x": {
+    "r": "الـ atheromatous plaques حجمها 1–2 سم.",
+    "w": [
+     "",
+     "1 مم ده حجم الـ fatty streak.",
+     "5–10 سم مش مذكور، الصح 1–2 سم.",
+     "1–3 مم ده حجم الـ vegetations في الروماتيزم."
+    ],
+    "p": "Gross Appearance of Intimal Lesions"
+   }
+  },
+  {
+   "q": "Foam cells are:",
+   "o": [
+    "Smooth muscle cells with calcium",
+    "Plasma cells",
+    "Macrophages engulfing lipids",
+    "Endothelial cells"
+   ],
+   "a": 2,
+   "x": {
+    "r": "الـ foam cells هي macrophages كالت دهون.",
+    "w": [
+     "الـ SMCs بتبقى في الـ fibrous cap، مش هي الـ foam cells.",
+     "الـ plasma cells مش مذكورة، الـ foam cells دي macrophages.",
+     "",
+     "الـ endothelial cells بتغطي الـ plaque، مش foam cells."
+    ],
+    "p": "Microscopic Features"
+   }
+  },
+  {
+   "q": "Atheromatous ulcer results from:",
+   "o": [
+    "Necrosis of the endothelium covering the plaque",
+    "Calcification of the media",
+    "Fatty streak deposition",
+    "Medial hypertrophy"
+   ],
+   "a": 0,
+   "x": {
+    "r": "الـ ulcer بيحصل لما الـ endothelium اللي فوق الـ plaque يحصله necrosis.",
+    "w": [
+     "",
+     "الـ calcification في الـ media ده medial calcific sclerosis.",
+     "الـ fatty streak أول مرحلة، مش سبب الـ ulcer.",
+     "الـ media في الـ atherosclerosis بتبقى atrophic، مش hypertrophy."
+    ],
+    "p": "Ulcers & Media Microscopy"
+   }
+  },
+  {
+   "q": "Aneurysm in atherosclerosis is due to:",
+   "o": [
+    "Atrophic media and fragmented internal elastic lamina",
+    "Thick media",
+    "Fatty streaks",
+    "Vegetations"
+   ],
+   "a": 0,
+   "x": {
+    "r": "الـ aneurysm بسبب media ضامرة و internal elastic lamina متقطعة، فالجدار يتمط وما يرجعش.",
+    "w": [
+     "",
+     "الـ media بتبقى رفيعة وضامرة، مش سميكة.",
+     "الـ fatty streaks أول مرحلة ومش سبب الـ aneurysm.",
+     "الـ vegetations في الصمامات في الروماتيزم."
+    ],
+    "p": "Complications of Atherosclerosis"
+   }
+  },
+  {
+   "q": "Complete occlusion of the femoral artery leads to:",
+   "o": [
+    "Intermittent claudication",
+    "Arteriosclerotic heart disease",
+    "Chorea",
+    "Gangrene"
+   ],
+   "a": 3,
+   "x": {
+    "r": "القفل الكامل للـ femoral بيعمل gangrene.",
+    "w": [
+     "الـ claudication ده الضيق غير الكامل في الـ femoral.",
+     "ده الضيق غير الكامل في الـ coronaries.",
+     "الـ chorea من الـ RF في الـ basal ganglia.",
+     ""
+    ],
+    "p": "Ischemia & Embolism"
+   }
+  }
+ ],
+ "written": [
+  {
+   "q": "Define rheumatic fever and state its age incidence.",
+   "a": [
+    "A systemic, post-streptococcal, autoimmune collagen disease",
+    "Affects the heart and extracardiac sites",
+    "Most common between 5–15 years , when streptococcal infection is most frequent",
+    "Lowered in developed countries, still high in poor communities"
+   ]
+  },
+  {
+   "q": "Describe the etiology and pathogenesis of rheumatic fever.",
+   "a": [
+    "Follows URTI with group A β-hemolytic streptococci",
+    "Autoimmune disease develops 2–5 weeks after the infection",
+    "Mediated by antigenic similarity (cross reactivity)",
+    "and by altered antigenicity"
+   ]
+  },
+  {
+   "q": "Describe the clinical course of rheumatic fever and list its complications.",
+   "a": [
+    "Acute phase → heart and extracardiac sites",
+    "Chronic phase → heart only, particularly valves",
+    "Recurrent attacks → cardiac damage",
+    "Complications → subacute bacterial endocarditis, heart failure"
+   ]
+  },
+  {
+   "q": "Describe the Aschoff body (site, gross and microscopic picture).",
+   "a": [
+    "Site → interstitium of the myocardium; pathognomonic",
+    "Gross → multiple tiny grayish nodules 1–2 mm",
+    "Micro → para-vascular central fibrinoid necrosis",
+    "surrounded by histiocytes, lymphocytes and Aschoff cells (large mononuclear or multinucleated)",
+    "Chronic → fibrous scarring over years"
+   ]
+  },
+  {
+   "q": "Compare acute and chronic rheumatic pericarditis.",
+   "a": [
+    "Acute → visceral + parietal layers, scattered Aschoff bodies",
+    "Acute → serofibrinous (dry) inflammation, bread and butter appearance",
+    "Chronic → fibrosis: milk spots",
+    "Chronic → adhesions between the layers and with mediastinal structures"
+   ]
+  },
+  {
+   "q": "Describe rheumatic mural endocarditis.",
+   "a": [
+    "Left-sided endocardium commonly affected",
+    "Acute → several Aschoff bodies in the posterior wall of the left atrium",
+    "Chronic → healing forms a white patch: MacCallum patch"
+   ]
+  },
+  {
+   "q": "Describe the acute phase of rheumatic valvular endocarditis.",
+   "a": [
+    "Left-sided valves (mitral & aortic)",
+    "Cusps swollen due to inflammation and oedema",
+    "Vegetations at the line of contact of cusps due to friction",
+    "Multiple small grayish lesions 1–3 mm , firmly adherent"
+   ]
+  },
+  {
+   "q": "What are the results of marked fibrosis of rheumatic valves?",
+   "a": [
+    "Valve stenosis",
+    "Valve incompetence",
+    "Double valve lesion"
+   ]
+  },
+  {
+   "q": "List the extracardiac lesions of rheumatic fever.",
+   "a": [
+    "Rheumatic arthritis",
+    "Rheumatic chorea",
+    "Rheumatic subcutaneous nodules",
+    "Pleurisy and peritonitis",
+    "Rheumatic pneumonitis",
+    "Rheumatic arteritis"
+   ]
+  },
+  {
+   "q": "Describe rheumatic arthritis and rheumatic chorea.",
+   "a": [
+    "Arthritis → large joints, fleeting; painful, tender, red, hot, swollen",
+    "Arthritis micro → congestion, oedema, inflammatory cells",
+    "Chorea → rapid involuntary purposeless movement",
+    "Chorea → inflammation in the basal ganglia; reversible"
+   ]
+  },
+  {
+   "q": "Classify arteriosclerosis.",
+   "a": [
+    "Atherosclerosis → large BV, intima",
+    "Medial calcific sclerosis → media",
+    "Arteriolosclerosis → small vessel, full thickness: hyaline, hyperplastic"
+   ]
+  },
+  {
+   "q": "Define atherosclerosis and name the most commonly affected arteries.",
+   "a": [
+    "Specific form of arteriosclerosis of the intima of large and medium sized muscular arteries",
+    "Formation of fibrofatty plaques or atheromas",
+    "Commonest → aorta, coronary and cerebral arterial systems"
+   ]
+  },
+  {
+   "q": "List the non-modifiable risk factors of atherosclerosis.",
+   "a": [
+    "Age → age-related, 4th decade and beyond",
+    "Sex → more in men",
+    "Genetic factors",
+    "Familial and racial factors"
+   ]
+  },
+  {
+   "q": "Why is ischemic heart disease less common in premenopausal women?",
+   "a": [
+    "High levels of oestrogen",
+    "High levels of HDL",
+    "Both have an anti-atherogenic influence"
+   ]
+  },
+  {
+   "q": "Explain how smoking increases the risk of atherosclerosis.",
+   "a": [
+    "Reduced level of HDL",
+    "Carbon monoxide accumulates in the blood",
+    "Forms carboxy-haemoglobin",
+    "Hypoxia in the arterial wall favours atherosclerosis"
+   ]
+  },
+  {
+   "q": "List the minor risk factors of atherosclerosis.",
+   "a": [
+    "Physical inactivity",
+    "Obesity",
+    "Oral contraceptives",
+    "Lack of exercise",
+    "Stress",
+    "Consumption of alcohol",
+    "High carbohydrate intake",
+    "Postmenopausal estrogen deficiency"
+   ]
+  },
+  {
+   "q": "Describe the gross features of the intimal lesions of atherosclerosis.",
+   "a": [
+    "Fatty streaks → flat yellow dots 1 mm or beaded streaks",
+    "Plaques → firm raised yellowish white 1–2 cm ; may calcify",
+    "Ulcers → irregular, sharp edge; calcification, thrombi",
+    "Media → thin and atrophic"
+   ]
+  },
+  {
+   "q": "Describe the microscopic structure of an atheromatous plaque.",
+   "a": [
+    "Fibrous cap → endothelium, SMCs, dense CT, matrix",
+    "Cellular area → macrophages, foam cells, lymphocytes, few SMCs",
+    "Deep soft core → lipid, cholesterol clefts, fibrin, necrotic debris",
+    "Old lesions → hyalinized collagen, atrophic SMCs, fewer foam cells"
+   ]
+  },
+  {
+   "q": "List the complications of atherosclerosis.",
+   "a": [
+    "Luminal narrowing → ischemia or infarction",
+    "Ulceration → emboli",
+    "Thrombosis",
+    "Hemorrhage",
+    "Aneurysm formation"
+   ]
+  },
+  {
+   "q": "Give the effects of incomplete and complete occlusion in coronary and femoral arteries.",
+   "a": [
+    "Incomplete coronary → arteriosclerotic heart disease",
+    "Incomplete femoral → intermittent claudication",
+    "Complete coronary → myocardial infarction",
+    "Complete femoral → gangrene"
+   ]
+  }
+ ]
+}

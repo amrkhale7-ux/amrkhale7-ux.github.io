@@ -1,1 +1,806 @@
-{"mcq": [{"q": "According to GOLD (Global Initiative for Chronic Obstructive Lung Disease) 2025, COPD (chronic obstructive pulmonary disease) is described as a disease that is:", "o": ["Rare and curable", "Common, preventable and treatable", "Hereditary and incurable", "Acute and self-limiting"], "a": 1}, {"q": "Chronic bronchitis is defined as productive cough on most days for at least:", "o": ["1 month in 1 year", "3 months in each of 2 successive years", "6 months in 1 year", "2 weeks in each of 3 years"], "a": 1}, {"q": "Emphysema is defined:", "o": ["Clinically", "Radiologically", "Pathologically", "Functionally by FEV1 (forced expiratory volume in 1 second) only"], "a": 2}, {"q": "Emphysema is enlargement of the airspaces distal to the:", "o": ["Trachea", "Main bronchi", "Terminal bronchioles", "Alveolar sacs only"], "a": 2}, {"q": "Worldwide, COPD (chronic obstructive pulmonary disease) affects about what percentage of the general population?", "o": ["1%", "6%", "20%", "40%"], "a": 1}, {"q": "The most common cause of COPD (chronic obstructive pulmonary disease) worldwide is:", "o": ["Occupational dust", "Tobacco smoke", "Alpha-1 antitrypsin deficiency", "Outdoor air pollution"], "a": 1}, {"q": "Which inflammatory cells are increased in COPD (chronic obstructive pulmonary disease)?", "o": ["Eosinophils and CD4+ cells only", "Neutrophils, macrophages and CD8+ T lymphocytes", "Mast cells only", "Basophils and platelets"], "a": 1}, {"q": "Which mediator is released by activated cells in COPD (chronic obstructive pulmonary disease)?", "o": ["Histamine only", "Leukotriene B4", "Insulin", "Erythropoietin"], "a": 1}, {"q": "The most common type of emphysema in smokers is:", "o": ["Panacinar", "Centrilobular", "Paraseptal", "Bullous only"], "a": 1}, {"q": "Panacinar emphysema is characteristic of:", "o": ["Smoking", "Alpha-1 antitrypsin deficiency", "Asthma", "Tuberculosis"], "a": 1}, {"q": "Apical bullae causing spontaneous pneumothorax are seen in:", "o": ["Centrilobular emphysema", "Panacinar emphysema", "Distal acinar (paraseptal) emphysema", "Chronic bronchitis"], "a": 2}, {"q": "All are systemic effects of COPD (chronic obstructive pulmonary disease) EXCEPT:", "o": ["Osteoporosis", "Skeletal muscle dysfunction", "Anemia", "Hypertrophic cardiomyopathy"], "a": 3}, {"q": "The dyspnea of COPD (chronic obstructive pulmonary disease) is typically:", "o": ["Episodic and reversible", "Progressive, persistent and exertional", "Only nocturnal", "Only at rest"], "a": 1}, {"q": "A change in sputum colour to purulent suggests:", "o": ["Remission", "Exacerbation", "Lung transplantation", "Normal course"], "a": 1}, {"q": "Hemoptysis in COPD (chronic obstructive pulmonary disease) can occur during:", "o": ["Stable disease only", "AE-COPD (acute exacerbation of COPD)", "Sleep only", "Exercise testing only"], "a": 1}, {"q": "The spirometric criterion that defines airflow limitation in COPD (chronic obstructive pulmonary disease) is post-bronchodilator FEV1 (forced expiratory volume in 1 second)/FVC (forced vital capacity):", "o": ["> 80%", "< 70%", "= 100%", "> 90%"], "a": 1}, {"q": "A reduced DLco (diffusing capacity for carbon monoxide) in COPD (chronic obstructive pulmonary disease) indicates:", "o": ["Asthma", "Emphysema", "Pleural effusion", "Normal lungs"], "a": 1}, {"q": "GOLD (Global Initiative for Chronic Obstructive Lung Disease) III airflow limitation corresponds to post- bronchodilator FEV1 (forced expiratory volume in 1 second) of:", "o": ["≥ 80%", "50–80%", "30–50%", "< 30%"], "a": 2}, {"q": "Type II respiratory failure on ABG (arterial blood gases) means:", "o": ["PaO2 (arterial oxygen tension) > 80 mmHg", "PaO2 (arterial oxygen tension) < 60 mmHg with or without PaCO2 (arterial carbon dioxide tension) > 50 mmHg", "PaCO2 (arterial carbon dioxide tension) < 30 mmHg only", "Normal gases"], "a": 1}, {"q": "Polycythemia in COPD (chronic obstructive pulmonary disease) is due to:", "o": ["Systemic inflammation", "Chronic hypoxemia", "Steroid therapy", "Bleeding"], "a": 1}, {"q": "A patient with 2 exacerbations last year without admission is GOLD (Global Initiative for Chronic Obstructive Lung Disease) group:", "o": ["A", "B", "E", "None"], "a": 2}, {"q": "Group B differs from group A by:", "o": ["More exacerbations", "More symptoms (mMRC (modified Medical Research Council dyspnea scale) ≥ 2 or CAT (COPD Assessment Test) ≥ 10)", "Lower FEV1 (forced expiratory volume in 1 second) only", "Hospital admission"], "a": 1}, {"q": "The mainstay of pharmacologic treatment of COPD (chronic obstructive pulmonary disease) is:", "o": ["Antibiotics", "Bronchodilators", "Mucolytics", "Diuretics"], "a": 1}, {"q": "Group A patients are treated with:", "o": ["LAMA (long-acting muscarinic antagonist) + LABA (long-acting β2-agonist) + ICS (inhaled corticosteroids)", "SAMA (short-acting muscarinic antagonist) or SABA (short-acting β2-agonist) or both", "Roflumilast alone", "Oral steroids"], "a": 1}, {"q": "Roflumilast is a:", "o": ["Long-acting β2-agonist", "Phosphodiesterase-4 inhibitor", "Mucolytic", "Macrolide"], "a": 1}, {"q": "Long-term oxygen therapy should be given for at least:", "o": ["2 h per day", "8 h per day", "15 h per day", "Only at night"], "a": 2}, {"q": "LTOT (long-term oxygen therapy) is indicated when PaO2 (arterial oxygen tension) is:", "o": ["≤ 55 mmHg", "70–80 mmHg", "> 60 mmHg without complications", "≥ 90 mmHg"], "a": 0}, {"q": "The preferred device for controlled oxygen delivery is the:", "o": ["Non-rebreather mask", "Venturi mask", "Nasal cannula at 15 L", "Face tent"], "a": 1}, {"q": "The target oxygen saturation in AE-COPD (acute exacerbation of COPD) is:", "o": ["70–75%", "88–92%", "95–98%", "100%"], "a": 1}, {"q": "The recommended steroid dose in AE-COPD (acute exacerbation of COPD) is prednisone:", "o": ["5 mg/day for 1 month", "40 mg/day for 5–7 days", "1 g/day for 1 day", "Not recommended"], "a": 1}], "written": [{"q": "Define COPD (chronic obstructive pulmonary disease) according to GOLD (Global Initiative for Chronic Obstructive Lung Disease) 2025.", "a": ["common, preventable and treatable disease", "persistent respiratory symptoms and airflow limitation", "due to airway and/or alveolar abnormalities", "usually caused by significant exposure to noxious particles or gases"]}, {"q": "Define chronic bronchitis and emphysema.", "a": ["Chronic bronchitis → clinical: chronic productive cough on most days ≥ 3 months in each of 2 successive years", "other causes (asthma, bronchiectasis) excluded", "Emphysema → pathological: permanent enlargement of airspaces distal to terminal bronchioles", "with destruction of their walls"]}, {"q": "Give the prevalence of COPD (chronic obstructive pulmonary disease).", "a": ["affects 6% of the general population", "about 3 million deaths each year", "more common in males and age > 40 years", "WHO (World Health Organization): from 12th to 5th most prevalent and 6th to 3rd cause of death"]}, {"q": "List the risk factors of COPD (chronic obstructive pulmonary disease).", "a": ["genes: alpha- 1 antitrypsin, familial risk", "tobacco smoke (most common)", "occupational dusts", "indoor air pollution (biomass fuel, wood)", "outdoor air pollution", "reduced lung growth", "oxidative stress", "respiratory infections: childhood, HIV (human immunodeficiency virus), tuberculous", "asthma and airway hyper-reactivity", "old age, male gender, low socioeconomic status, poor nutrition"]}, {"q": "Mention the inflammatory cells and mediators in COPD (chronic obstructive pulmonary disease).", "a": ["Cells → neutrophils, macrophages, T lymphocytes (especially CD8+)", "eosinophils ↑ in some patients", "Mediators → leukotriene B4, interleukin 8 , tumor necrosis factor-α", "they damage lung structures and sustain neutrophilic inflammation"]}, {"q": "Compare the types of emphysema.", "a": ["Centrilobular → respiratory bronchioles; most common in smokers", "Panacinar → alveolar ducts, sacs and respiratory bronchioles; α1-antitrypsin deficiency", "Paraseptal → apical bullae → simple spontaneous pneumothorax"]}, {"q": "Describe the pathological changes in the pulmonary vasculature.", "a": ["thickening of the vessel wall", "endothelial dysfunction of pulmonary arteries", "emphysematous destruction of the pulmonary capillary bed"]}, {"q": "List the pathophysiological changes of COPD (chronic obstructive pulmonary disease).", "a": ["mucus hypersecretion and ciliary dysfunction", "airflow limitation and pulmonary hyperinflation", "gas exchange abnormalities → respiratory failure", "pulmonary hypertension and cor pulmonale", "systemic effects"]}, {"q": "List the systemic effects of COPD (chronic obstructive pulmonary disease).", "a": ["systemic inflammation", "cachexia and weight loss", "skeletal muscle dysfunction", "osteoporosis", "anemia", "endocrine and erectile dysfunction", "anxiety and depression"]}, {"q": "Describe the clinical manifestations of COPD (chronic obstructive pulmonary disease).", "a": ["family history of COPD (chronic obstructive pulmonary disease)", "history of exposure: smoking, occupational, environmental", "chronic cough and sputum; purulent or ↑ volume → exacerbation", "dyspnea: progressive, persistent, exertional", "wheezing and chest tightness"]}, {"q": "List the complications of COPD (chronic obstructive pulmonary disease).", "a": ["acute exacerbation", "cor pulmonale", "pneumothorax", "pulmonary embolism", "bronchiectasis", "lung cancer"]}, {"q": "What is the role of spirometry in COPD (chronic obstructive pulmonary disease)?", "a": ["necessary for diagnosis, severity and progression", "irreversible or partially reversible obstruction", "post-BD FEV1 (forced expiratory volume in 1 second)/FVC (forced vital capacity) < 70% defines COPD (chronic obstructive pulmonary disease)", "severity by post-BD FEV1 (forced expiratory volume in 1 second): GOLD (Global Initiative for Chronic Obstructive Lung Disease) I ≥ 80% , II 50–80% , III 30–50% , IV < 30%"]}, {"q": "Mention other investigations of COPD (chronic obstructive pulmonary disease).", "a": ["lung volumes: hyperinflation (↑ TLC (total lung capacity)), air trapping", "reduced DLco (diffusing capacity for carbon monoxide) → emphysema", "chest X-ray and CT (computed tomography): exclude ILD (interstitial lung disease), heart disease", "pulse oximetry and ABG (arterial blood gases): PaO2 (arterial oxygen tension) < 60 ± PaCO2 (arterial carbon dioxide tension) > 50 mmHg", "ECG (electrocardiogram), echocardiography", "exercise test, sleep study", "CBC (complete blood count): polycythemia or anemia; α1- antitrypsin level"]}, {"q": "Explain the GOLD (Global Initiative for Chronic Obstructive Lung Disease) ABE assessment tool.", "a": ["confirm diagnosis: post-BD FEV1 (forced expiratory volume in 1 second)/FVC (forced vital capacity) < 0.7", "airflow limitation: GOLD (Global Initiative for Chronic Obstructive Lung Disease) I–IV by FEV1 (forced expiratory volume in 1 second)", "E → ≥ 2 exacerbations or ≥ 1 leading to admission", "A → 0–1 not admitted, mMRC (modified Medical Research Council dyspnea scale) 0–1 , CAT (COPD Assessment Test) < 10", "B → 0–1 not admitted, mMRC (modified Medical Research Council dyspnea scale) ≥ 2 , CAT (COPD Assessment Test) ≥ 10"]}, {"q": "What are the goals of COPD (chronic obstructive pulmonary disease) treatment?", "a": ["Reduce symptoms → relieve symptoms, improve exercise tolerance and health status", "Reduce risk → prevent progression, prevent and treat exacerbations, reduce mortality"]}, {"q": "Outline pharmacologic therapy according to GOLD (Global Initiative for Chronic Obstructive Lung Disease) group.", "a": ["bronchodilators are the mainstay", "Group A → SAMA (short-acting muscarinic antagonist) or SABA (short-acting β2-agonist) or both", "Group B → LAMA (long-acting muscarinic antagonist) or LABA (long-acting β2-agonist) or both", "Group E → ICS (inhaled corticosteroids) + LABA (long-acting β2-agonist) or LAMA (long-acting muscarinic antagonist); roflumilast and low dose theophylline", "others: α1-antitrypsin augmentation, mucolytics, long- term macrolides"]}, {"q": "Describe pulmonary rehabilitation in COPD (chronic obstructive pulmonary disease).", "a": ["physical activity for all patients", "exercise training: upper and lower extremity, respiratory muscle training", "controlled breathing incl. pursed-lip breathing", "nutrition counseling", "patient education", "psychosocial and behavioral intervention"]}, {"q": "Give the benefits and indications of LTOT (long-term oxygen therapy).", "a": ["continuous ≥ 15 h /day, controlled FiO2 (fraction of inspired oxygen) 24–35%", "benefits → ↑ survival, ↓ hematocrit, better neuropsychological state and pulmonary hemodynamics", "PaO2 (arterial oxygen tension) ≤ 55 mmHg ± hypercapnia", "PaO2 (arterial oxygen tension) 55–60 mmHg + pulmonary hypertension, peripheral edema or polycythemia (Hct > 55% )", "aim SaO2 (arterial oxygen saturation) ≥ 90%"]}, {"q": "Define AE-COPD (acute exacerbation of COPD) and give its causes and classification.", "a": ["acute worsening of respiratory symptoms → additional therapy", "causes → mainly viral infection; bacterial, environmental", "Mild → short-acting bronchodilators", "Moderate → SABA (short-acting β2-agonist)/SAMA (short- acting muscarinic antagonist) + antibiotic ± oral steroid", "Severe → hospitalization or emergency visit; acute respiratory failure"]}, {"q": "Describe the treatment of AE-COPD (acute exacerbation of COPD).", "a": ["bronchodilators: ↑ dose and frequency, SABA (short- acting β2-agonist) + SAMA (short-acting muscarinic antagonist), spacers, nebulizers", "prednisone 40 mg /day 5–7 days ; methylprednisolone 60–125 mg 2–4 times daily (severe)", "antibiotics with signs of bacterial infection", "adjuvant: diuretics, prophylactic anticoagulants, fluids, nutrition", "controlled oxygen by Venturi mask, target 88–92%", "non-invasive or invasive ventilation"]}]}
+{
+ "mcq": [
+  {
+   "q": "According to GOLD (Global Initiative for Chronic Obstructive Lung Disease) 2025, COPD (chronic obstructive pulmonary disease) is described as a disease that is:",
+   "o": [
+    "Common, preventable and treatable",
+    "Rare and curable",
+    "Hereditary and incurable",
+    "Acute and self-limiting"
+   ],
+   "a": 0,
+   "x": {
+    "r": "تعريف GOLD 2025 بيقول إن الـ COPD مرض common وpreventable وtreatable.",
+    "w": [
+     "",
+     "الـ COPD شائع جداً، ومش curable لأن الـ destruction حصلت خلاص.",
+     "الـ COPD مرض preventable لو منعنا التدخين، ومش incurable من غير علاج.",
+     "الـ COPD مرض مزمن والأعراض persistent، مش حاجة حادة بتروح لوحدها."
+    ],
+    "p": "Definition of COPD"
+   }
+  },
+  {
+   "q": "Chronic bronchitis is defined as productive cough on most days for at least:",
+   "o": [
+    "1 month in 1 year",
+    "6 months in 1 year",
+    "3 months in each of 2 successive years",
+    "2 weeks in each of 3 years"
+   ],
+   "a": 2,
+   "x": {
+    "r": "الـ Chronic bronchitis كحة ببلغم أغلب الأيام لمدة 3 شهور على الأقل في سنتين ورا بعض.",
+    "w": [
+     "شهر في سنة مش التعريف، لازم 3 شهور في سنتين ورا بعض.",
+     "6 شهور في سنة واحدة مش التعريف، الشرط سنتين ورا بعض.",
+     "",
+     "أسبوعين مش التعريف، لازم 3 شهور في كل سنة من سنتين."
+    ],
+    "p": "Chronic Bronchitis & Emphysema"
+   }
+  },
+  {
+   "q": "Emphysema is defined:",
+   "o": [
+    "Clinically",
+    "Radiologically",
+    "Functionally by FEV1 (forced expiratory volume in 1 second) only",
+    "Pathologically"
+   ],
+   "a": 3,
+   "x": {
+    "r": "الـ Emphysema تعريفها pathological، بنشوفها بالميكروسكوب.",
+    "w": [
+     "اللي تعريفه clinical هو الـ chronic bronchitis، مش الـ emphysema.",
+     "تعريف الـ emphysema مش بالأشعة، تعريفها pathological.",
+     "الـ FEV1 بيقيس شدة الانسداد، مش تعريف الـ emphysema.",
+     ""
+    ],
+    "p": "Chronic Bronchitis & Emphysema"
+   }
+  },
+  {
+   "q": "Emphysema is enlargement of the airspaces distal to the:",
+   "o": [
+    "Terminal bronchioles",
+    "Trachea",
+    "Main bronchi",
+    "Alveolar sacs only"
+   ],
+   "a": 0,
+   "x": {
+    "r": "الـ Emphysema توسع دايم في الـ airspaces اللي بعد الـ terminal bronchioles.",
+    "w": [
+     "",
+     "الـ Trachea بعيدة، التوسع بعد الـ terminal bronchioles.",
+     "الـ Main bronchi بعيدة، التوسع بعد الـ terminal bronchioles.",
+     "مش الأكياس بس، الـ emphysema بتشمل كل اللي بعد الـ terminal bronchioles."
+    ],
+    "p": "Chronic Bronchitis & Emphysema"
+   }
+  },
+  {
+   "q": "Worldwide, COPD (chronic obstructive pulmonary disease) affects about what percentage of the general population?",
+   "o": [
+    "1%",
+    "20%",
+    "6%",
+    "40%"
+   ],
+   "a": 2,
+   "x": {
+    "r": "الـ COPD بيصيب حوالي 6% من الناس في العالم.",
+    "w": [
+     "1% أقل من الرقم، الملف قال 6%.",
+     "20% مش الرقم، الملف قال 6%.",
+     "",
+     "40% ده سن العيانين (أكتر من 40 سنة)، مش النسبة."
+    ],
+    "p": "Prevalence"
+   }
+  },
+  {
+   "q": "The most common cause of COPD (chronic obstructive pulmonary disease) worldwide is:",
+   "o": [
+    "Occupational dust",
+    "Alpha-1 antitrypsin deficiency",
+    "Outdoor air pollution",
+    "Tobacco smoke"
+   ],
+   "a": 3,
+   "x": {
+    "r": "دخان السجاير أشهر سبب للـ COPD في العالم.",
+    "w": [
+     "تراب الشغل (Occupational dust) risk factor، بس مش الأشهر.",
+     "الـ Alpha-1 antitrypsin deficiency سبب جيني نادر بيظهر في سن صغير.",
+     "تلوث الهوا بره risk factor، بس التدخين هو الأشهر.",
+     ""
+    ],
+    "p": "Risk Factors"
+   }
+  },
+  {
+   "q": "Which inflammatory cells are increased in COPD (chronic obstructive pulmonary disease)?",
+   "o": [
+    "Eosinophils and CD4+ cells only",
+    "Mast cells only",
+    "Basophils and platelets",
+    "Neutrophils, macrophages and CD8+ T lymphocytes"
+   ],
+   "a": 3,
+   "x": {
+    "r": "خلايا الـ COPD هي الـ neutrophils والـ macrophages والـ CD8+ T lymphocytes.",
+    "w": [
+     "الـ Eosinophils والـ CD4 دي خلايا الـ asthma، مش الـ COPD.",
+     "الـ Mast cells من خلايا الـ asthma، مش الـ COPD.",
+     "الـ Basophils والصفايح مش من خلايا الـ COPD في الملف.",
+     ""
+    ],
+    "p": "Pathogenesis · Inflammation"
+   }
+  },
+  {
+   "q": "Which mediator is released by activated cells in COPD (chronic obstructive pulmonary disease)?",
+   "o": [
+    "Histamine only",
+    "Leukotriene B4",
+    "Insulin",
+    "Erythropoietin"
+   ],
+   "a": 1,
+   "x": {
+    "r": "من الـ mediators اللي بتطلع في الـ COPD الـ Leukotriene B4 مع IL-8 وTNF-α.",
+    "w": [
+     "الـ Histamine من mediators الـ asthma، مش الـ COPD.",
+     "",
+     "الـ Insulin مش من الـ mediators خالص.",
+     "الـ Erythropoietin بتطلع من الكلية مع الـ hypoxia، مش mediator للالتهاب."
+    ],
+    "p": "Pathogenesis · Inflammation"
+   }
+  },
+  {
+   "q": "The most common type of emphysema in smokers is:",
+   "o": [
+    "Centrilobular",
+    "Panacinar",
+    "Paraseptal",
+    "Bullous only"
+   ],
+   "a": 0,
+   "x": {
+    "r": "الـ Centrilobular أشهر نوع emphysema في المدخنين.",
+    "w": [
+     "",
+     "الـ Panacinar مرتبط بالـ alpha-1 antitrypsin deficiency.",
+     "الـ Paraseptal بيعمل apical bullae وpneumothorax، مش نوع المدخنين.",
+     "الـ Bullous مش نوع منفصل في الجدول، الـ bullae بتيجي من الـ paraseptal."
+    ],
+    "p": "Pathology"
+   }
+  },
+  {
+   "q": "Panacinar emphysema is characteristic of:",
+   "o": [
+    "Smoking",
+    "Asthma",
+    "Tuberculosis",
+    "Alpha-1 antitrypsin deficiency"
+   ],
+   "a": 3,
+   "x": {
+    "r": "الـ Panacinar emphysema مميز للـ alpha-1 antitrypsin deficiency.",
+    "w": [
+     "التدخين بيعمل centrilobular أكتر.",
+     "الـ Asthma مش سبب للـ panacinar في الملف.",
+     "الـ TB مش مربوطة بالـ panacinar في الملف.",
+     ""
+    ],
+    "p": "Pathology"
+   }
+  },
+  {
+   "q": "Apical bullae causing spontaneous pneumothorax are seen in:",
+   "o": [
+    "Distal acinar (paraseptal) emphysema",
+    "Centrilobular emphysema",
+    "Panacinar emphysema",
+    "Chronic bronchitis"
+   ],
+   "a": 0,
+   "x": {
+    "r": "الـ Distal acinar (paraseptal) بيعمل apical bullae ولو فرقعت تعمل pneumothorax.",
+    "w": [
+     "",
+     "الـ Centrilobular في الـ respiratory bronchioles، نوع المدخنين.",
+     "الـ Panacinar مرتبط بالـ alpha-1 antitrypsin deficiency.",
+     "الـ Chronic bronchitis في الـ airways، مش بيعمل bullae."
+    ],
+    "p": "Pathology"
+   }
+  },
+  {
+   "q": "All are systemic effects of COPD (chronic obstructive pulmonary disease) EXCEPT:",
+   "o": [
+    "Hypertrophic cardiomyopathy",
+    "Osteoporosis",
+    "Skeletal muscle dysfunction",
+    "Anemia"
+   ],
+   "a": 0,
+   "x": {
+    "r": "الـ Hypertrophic cardiomyopathy مش من الـ systemic effects، القلب بيتأثر بالـ cor pulmonale.",
+    "w": [
+     "",
+     "هشاشة العضم (Osteoporosis) فعلاً من الـ systemic effects.",
+     "ضعف العضلات فعلاً من الـ systemic effects.",
+     "الأنيميا فعلاً من الـ systemic effects."
+    ],
+    "p": "Pathophysiology"
+   }
+  },
+  {
+   "q": "The dyspnea of COPD (chronic obstructive pulmonary disease) is typically:",
+   "o": [
+    "Episodic and reversible",
+    "Only nocturnal",
+    "Progressive, persistent and exertional",
+    "Only at rest"
+   ],
+   "a": 2,
+   "x": {
+    "r": "النهجان في الـ COPD بيبقى progressive وpersistent وexertional.",
+    "w": [
+     "النهجان اللي بييجي في أتاكات ويرجع ده الـ asthma.",
+     "مش بالليل بس، ده مستمر ومع المجهود.",
+     "",
+     "مش وهو مرتاح بس، ده بيزيد مع المجهود."
+    ],
+    "p": "Clinical Manifestations"
+   }
+  },
+  {
+   "q": "A change in sputum colour to purulent suggests:",
+   "o": [
+    "Remission",
+    "Exacerbation",
+    "Lung transplantation",
+    "Normal course"
+   ],
+   "a": 1,
+   "x": {
+    "r": "تغيّر لون البلغم لـ purulent أو كميته علامة على الـ exacerbation.",
+    "w": [
+     "البلغم الصديدي علامة exacerbation، مش تحسن.",
+     "",
+     "زرع الرئة لمرحلة الـ end-stage، مالوش علاقة بلون البلغم.",
+     "تغيّر لون البلغم مش طبيعي، ده exacerbation."
+    ],
+    "p": "Clinical Manifestations"
+   }
+  },
+  {
+   "q": "Hemoptysis in COPD (chronic obstructive pulmonary disease) can occur during:",
+   "o": [
+    "Stable disease only",
+    "Sleep only",
+    "AE-COPD (acute exacerbation of COPD)",
+    "Exercise testing only"
+   ],
+   "a": 2,
+   "x": {
+    "r": "الـ Hemoptysis ممكن تحصل أثناء الـ AE-COPD.",
+    "w": [
+     "الملف ربطها بالـ AE-COPD، مش بالمرض المستقر.",
+     "النوم مالوش علاقة، الـ hemoptysis بتيجي مع الـ exacerbation.",
+     "",
+     "اختبار المجهود مش مذكور كسبب للـ hemoptysis."
+    ],
+    "p": "Severe Disease & Complications"
+   }
+  },
+  {
+   "q": "The spirometric criterion that defines airflow limitation in COPD (chronic obstructive pulmonary disease) is post-bronchodilator FEV1 (forced expiratory volume in 1 second)/FVC (forced vital capacity):",
+   "o": [
+    "> 80%",
+    "= 100%",
+    "> 90%",
+    "< 70%"
+   ],
+   "a": 3,
+   "x": {
+    "r": "الـ post-bronchodilator FEV1/FVC أقل من 70% بيعرّف الـ airflow limitation والـ COPD.",
+    "w": [
+     "أكتر من 80% مش انسداد، الشرط أقل من 70%.",
+     "100% مش الشرط، الانسداد معناه نسبة أقل من 70%.",
+     "أكتر من 90% مش انسداد، الشرط أقل من 70%.",
+     ""
+    ],
+    "p": "Pulmonary Function Tests"
+   }
+  },
+  {
+   "q": "A reduced DLco (diffusing capacity for carbon monoxide) in COPD (chronic obstructive pulmonary disease) indicates:",
+   "o": [
+    "Asthma",
+    "Pleural effusion",
+    "Emphysema",
+    "Normal lungs"
+   ],
+   "a": 2,
+   "x": {
+    "r": "الـ DLco بيقل لأن الـ alveoli اتدمرت، فده indicator للـ emphysema.",
+    "w": [
+     "في الـ asthma مفيش destruction في الـ alveoli، فالـ DLco مش بيقل.",
+     "الـ Pleural effusion مش مربوط بالـ DLco في الملف.",
+     "",
+     "الـ DLco القليل مش طبيعي، ده بيدل على الـ emphysema."
+    ],
+    "p": "Pulmonary Function Tests"
+   }
+  },
+  {
+   "q": "GOLD (Global Initiative for Chronic Obstructive Lung Disease) III airflow limitation corresponds to post- bronchodilator FEV1 (forced expiratory volume in 1 second) of:",
+   "o": [
+    "≥ 80%",
+    "50–80%",
+    "< 30%",
+    "30–50%"
+   ],
+   "a": 3,
+   "x": {
+    "r": "GOLD III (severe) يعني الـ FEV1 بين 30–50%.",
+    "w": [
+     "80% وأكتر ده GOLD I (mild).",
+     "50–80% ده GOLD II (moderate).",
+     "أقل من 30% ده GOLD IV (very severe).",
+     ""
+    ],
+    "p": "Pulmonary Function Tests"
+   }
+  },
+  {
+   "q": "Type II respiratory failure on ABG (arterial blood gases) means:",
+   "o": [
+    "PaO2 (arterial oxygen tension) > 80 mmHg",
+    "PaCO2 (arterial carbon dioxide tension) < 30 mmHg only",
+    "PaO2 (arterial oxygen tension) < 60 mmHg with or without PaCO2 (arterial carbon dioxide tension) > 50 mmHg",
+    "Normal gases"
+   ],
+   "a": 2,
+   "x": {
+    "r": "الـ Type II respiratory failure يعني PaO2 أقل من 60 mmHg مع أو من غير PaCO2 أكتر من 50 mmHg.",
+    "w": [
+     "PaO2 أكتر من 80 ده مش failure أصلاً.",
+     "الـ PaCO2 بيعلى في الـ type II، مش بيقل.",
+     "",
+     "الغازات الطبيعية معناها مفيش respiratory failure."
+    ],
+    "p": "Other Investigations"
+   }
+  },
+  {
+   "q": "Polycythemia in COPD (chronic obstructive pulmonary disease) is due to:",
+   "o": [
+    "Systemic inflammation",
+    "Steroid therapy",
+    "Bleeding",
+    "Chronic hypoxemia"
+   ],
+   "a": 3,
+   "x": {
+    "r": "الـ Hypoxia المزمنة بتخلي الكلية تطلّع erythropoietin فيزيد عدد الـ RBCs.",
+    "w": [
+     "الأنيميا هي اللي من الـ systemic effects، والـ polycythemia سببها الـ hypoxia.",
+     "الكورتيزون مش السبب في الملف، السبب الـ chronic hypoxia.",
+     "النزيف بيقلل الدم، مش بيزوده.",
+     ""
+    ],
+    "p": "Severe Disease & Complications"
+   }
+  },
+  {
+   "q": "A patient with 2 exacerbations last year without admission is GOLD (Global Initiative for Chronic Obstructive Lung Disease) group:",
+   "o": [
+    "A",
+    "E",
+    "B",
+    "None"
+   ],
+   "a": 1,
+   "x": {
+    "r": "أي عيان عنده 2 exacerbations أو أكتر يبقى group E، حتى من غير دخول مستشفى.",
+    "w": [
+     "الـ A يعني exacerbation واحدة أو صفر وأعراض قليلة.",
+     "",
+     "الـ B يعني exacerbation واحدة أو صفر وأعراض كتير.",
+     "العيان ليه group، والـ 2 exacerbations بتحطه في E."
+    ],
+    "p": "GOLD ABE Assessment Tool"
+   }
+  },
+  {
+   "q": "Group B differs from group A by:",
+   "o": [
+    "More exacerbations",
+    "More symptoms (mMRC (modified Medical Research Council dyspnea scale) ≥ 2 or CAT (COPD Assessment Test) ≥ 10)",
+    "Lower FEV1 (forced expiratory volume in 1 second) only",
+    "Hospital admission"
+   ],
+   "a": 1,
+   "x": {
+    "r": "الـ B زي الـ A في الـ exacerbations، بس الأعراض أكتر (mMRC 2 أو أكتر أو CAT 10 أو أكتر).",
+    "w": [
+     "الاتنين 0 أو 1 exacerbation، والكتير ده group E.",
+     "",
+     "الـ FEV1 بيحدد GOLD I–IV، مش الفرق بين A وB.",
+     "دخول المستشفى بيحط العيان في group E."
+    ],
+    "p": "GOLD ABE Assessment Tool"
+   }
+  },
+  {
+   "q": "The mainstay of pharmacologic treatment of COPD (chronic obstructive pulmonary disease) is:",
+   "o": [
+    "Antibiotics",
+    "Mucolytics",
+    "Diuretics",
+    "Bronchodilators"
+   ],
+   "a": 3,
+   "x": {
+    "r": "الـ Bronchodilators هي الـ mainstay لعلاج الـ COPD.",
+    "w": [
+     "المضادات الحيوية للـ exacerbations، مش الأساس.",
+     "الـ Mucolytics من الأدوية التانية (Others)، مش الأساس.",
+     "الـ Diuretics علاج مساعد في الـ exacerbation، مش الأساس.",
+     ""
+    ],
+    "p": "Pharmacologic Therapy"
+   }
+  },
+  {
+   "q": "Group A patients are treated with:",
+   "o": [
+    "SAMA (short-acting muscarinic antagonist) or SABA (short-acting β2-agonist) or both",
+    "LAMA (long-acting muscarinic antagonist) + LABA (long-acting β2-agonist) + ICS (inhaled corticosteroids)",
+    "Roflumilast alone",
+    "Oral steroids"
+   ],
+   "a": 0,
+   "x": {
+    "r": "group A بياخد short-acting: SAMA أو SABA أو الاتنين.",
+    "w": [
+     "",
+     "الـ triple مع ICS ده لـ group E.",
+     "الـ Roflumilast بيتضاف في group E، مش لوحده لـ A.",
+     "الكورتيزون بالبق مش مذكور لـ group A."
+    ],
+    "p": "Pharmacologic Therapy"
+   }
+  },
+  {
+   "q": "Roflumilast is a:",
+   "o": [
+    "Long-acting β2-agonist",
+    "Phosphodiesterase-4 inhibitor",
+    "Mucolytic",
+    "Macrolide"
+   ],
+   "a": 1,
+   "x": {
+    "r": "الـ Roflumilast من الـ PDE-4 inhibitors.",
+    "w": [
+     "الـ LABA زي الـ formoterol، مش الـ roflumilast.",
+     "",
+     "الـ Mucolytics مجموعة تانية من الـ Others.",
+     "الـ Macrolides زي azithromycin وclarithromycin، مضادات حيوية."
+    ],
+    "p": "Pharmacologic Therapy"
+   }
+  },
+  {
+   "q": "Long-term oxygen therapy should be given for at least:",
+   "o": [
+    "2 h per day",
+    "15 h per day",
+    "8 h per day",
+    "Only at night"
+   ],
+   "a": 1,
+   "x": {
+    "r": "الـ LTOT لازم يبقى continuous، 15 ساعة في اليوم على الأقل.",
+    "w": [
+     "ساعتين قليلين، الشرط 15 ساعة أو أكتر.",
+     "",
+     "8 ساعات قليلة، الشرط 15 ساعة أو أكتر.",
+     "بالليل بس ده للي بيقل وهو نايم، مش الـ LTOT."
+    ],
+    "p": "Long-Term Oxygen Therapy & Other Support"
+   }
+  },
+  {
+   "q": "LTOT (long-term oxygen therapy) is indicated when PaO2 (arterial oxygen tension) is:",
+   "o": [
+    "≤ 55 mmHg",
+    "70–80 mmHg",
+    "> 60 mmHg without complications",
+    "≥ 90 mmHg"
+   ],
+   "a": 0,
+   "x": {
+    "r": "الـ LTOT لازم لو الـ PaO2 من 55 mmHg وأقل.",
+    "w": [
+     "",
+     "70–80 مش محتاج أكسجين، فوق 60 مش محتاج.",
+     "فوق 60 من غير مضاعفات مش محتاج LTOT.",
+     "90 وأكتر طبيعي، مش محتاج أكسجين."
+    ],
+    "p": "Long-Term Oxygen Therapy & Other Support"
+   }
+  },
+  {
+   "q": "The preferred device for controlled oxygen delivery is the:",
+   "o": [
+    "Non-rebreather mask",
+    "Nasal cannula at 15 L",
+    "Venturi mask",
+    "Face tent"
+   ],
+   "a": 2,
+   "x": {
+    "r": "الـ Venturi mask هو المفضّل عشان يدي oxygen controlled.",
+    "w": [
+     "الـ Non-rebreather مش مذكور، والمفضّل Venturi.",
+     "الـ nasal cannula ممكن، بس 15 لتر مش في الملف والمفضّل Venturi.",
+     "",
+     "الـ Face tent مش مذكور في الملف، المفضّل Venturi."
+    ],
+    "p": "Long-Term Oxygen Therapy & Other Support"
+   }
+  },
+  {
+   "q": "The target oxygen saturation in AE-COPD (acute exacerbation of COPD) is:",
+   "o": [
+    "70–75%",
+    "88–92%",
+    "95–98%",
+    "100%"
+   ],
+   "a": 1,
+   "x": {
+    "r": "الـ target saturation في الـ AE-COPD من 88–92%، مش أقل ومش أكتر.",
+    "w": [
+     "70–75% أقل بكتير، الـ target من 88–92%.",
+     "",
+     "95–98% أعلى من الـ target في الـ COPD.",
+     "100% أعلى من الـ target، الـ target من 88–92%."
+    ],
+    "p": "Treatment of AE-COPD"
+   }
+  },
+  {
+   "q": "The recommended steroid dose in AE-COPD (acute exacerbation of COPD) is prednisone:",
+   "o": [
+    "5 mg/day for 1 month",
+    "1 g/day for 1 day",
+    "40 mg/day for 5–7 days",
+    "Not recommended"
+   ],
+   "a": 2,
+   "x": {
+    "r": "في الـ AE-COPD الجرعة prednisone 40 mg في اليوم لمدة 5–7 أيام.",
+    "w": [
+     "5 mg لمدة شهر مش الجرعة، الجرعة 40 mg لمدة 5–7 أيام.",
+     "1 g في يوم مش الجرعة، الجرعة 40 mg لمدة 5–7 أيام.",
+     "",
+     "الكورتيزون موصى بيه في الـ exacerbation."
+    ],
+    "p": "Treatment of AE-COPD"
+   }
+  }
+ ],
+ "written": [
+  {
+   "q": "Define COPD (chronic obstructive pulmonary disease) according to GOLD (Global Initiative for Chronic Obstructive Lung Disease) 2025.",
+   "a": [
+    "common, preventable and treatable disease",
+    "persistent respiratory symptoms and airflow limitation",
+    "due to airway and/or alveolar abnormalities",
+    "usually caused by significant exposure to noxious particles or gases"
+   ]
+  },
+  {
+   "q": "Define chronic bronchitis and emphysema.",
+   "a": [
+    "Chronic bronchitis → clinical: chronic productive cough on most days ≥ 3 months in each of 2 successive years",
+    "other causes (asthma, bronchiectasis) excluded",
+    "Emphysema → pathological: permanent enlargement of airspaces distal to terminal bronchioles",
+    "with destruction of their walls"
+   ]
+  },
+  {
+   "q": "Give the prevalence of COPD (chronic obstructive pulmonary disease).",
+   "a": [
+    "affects 6% of the general population",
+    "about 3 million deaths each year",
+    "more common in males and age > 40 years",
+    "WHO (World Health Organization): from 12th to 5th most prevalent and 6th to 3rd cause of death"
+   ]
+  },
+  {
+   "q": "List the risk factors of COPD (chronic obstructive pulmonary disease).",
+   "a": [
+    "genes: alpha- 1 antitrypsin, familial risk",
+    "tobacco smoke (most common)",
+    "occupational dusts",
+    "indoor air pollution (biomass fuel, wood)",
+    "outdoor air pollution",
+    "reduced lung growth",
+    "oxidative stress",
+    "respiratory infections: childhood, HIV (human immunodeficiency virus), tuberculous",
+    "asthma and airway hyper-reactivity",
+    "old age, male gender, low socioeconomic status, poor nutrition"
+   ]
+  },
+  {
+   "q": "Mention the inflammatory cells and mediators in COPD (chronic obstructive pulmonary disease).",
+   "a": [
+    "Cells → neutrophils, macrophages, T lymphocytes (especially CD8+)",
+    "eosinophils ↑ in some patients",
+    "Mediators → leukotriene B4, interleukin 8 , tumor necrosis factor-α",
+    "they damage lung structures and sustain neutrophilic inflammation"
+   ]
+  },
+  {
+   "q": "Compare the types of emphysema.",
+   "a": [
+    "Centrilobular → respiratory bronchioles; most common in smokers",
+    "Panacinar → alveolar ducts, sacs and respiratory bronchioles; α1-antitrypsin deficiency",
+    "Paraseptal → apical bullae → simple spontaneous pneumothorax"
+   ]
+  },
+  {
+   "q": "Describe the pathological changes in the pulmonary vasculature.",
+   "a": [
+    "thickening of the vessel wall",
+    "endothelial dysfunction of pulmonary arteries",
+    "emphysematous destruction of the pulmonary capillary bed"
+   ]
+  },
+  {
+   "q": "List the pathophysiological changes of COPD (chronic obstructive pulmonary disease).",
+   "a": [
+    "mucus hypersecretion and ciliary dysfunction",
+    "airflow limitation and pulmonary hyperinflation",
+    "gas exchange abnormalities → respiratory failure",
+    "pulmonary hypertension and cor pulmonale",
+    "systemic effects"
+   ]
+  },
+  {
+   "q": "List the systemic effects of COPD (chronic obstructive pulmonary disease).",
+   "a": [
+    "systemic inflammation",
+    "cachexia and weight loss",
+    "skeletal muscle dysfunction",
+    "osteoporosis",
+    "anemia",
+    "endocrine and erectile dysfunction",
+    "anxiety and depression"
+   ]
+  },
+  {
+   "q": "Describe the clinical manifestations of COPD (chronic obstructive pulmonary disease).",
+   "a": [
+    "family history of COPD (chronic obstructive pulmonary disease)",
+    "history of exposure: smoking, occupational, environmental",
+    "chronic cough and sputum; purulent or ↑ volume → exacerbation",
+    "dyspnea: progressive, persistent, exertional",
+    "wheezing and chest tightness"
+   ]
+  },
+  {
+   "q": "List the complications of COPD (chronic obstructive pulmonary disease).",
+   "a": [
+    "acute exacerbation",
+    "cor pulmonale",
+    "pneumothorax",
+    "pulmonary embolism",
+    "bronchiectasis",
+    "lung cancer"
+   ]
+  },
+  {
+   "q": "What is the role of spirometry in COPD (chronic obstructive pulmonary disease)?",
+   "a": [
+    "necessary for diagnosis, severity and progression",
+    "irreversible or partially reversible obstruction",
+    "post-BD FEV1 (forced expiratory volume in 1 second)/FVC (forced vital capacity) < 70% defines COPD (chronic obstructive pulmonary disease)",
+    "severity by post-BD FEV1 (forced expiratory volume in 1 second): GOLD (Global Initiative for Chronic Obstructive Lung Disease) I ≥ 80% , II 50–80% , III 30–50% , IV < 30%"
+   ]
+  },
+  {
+   "q": "Mention other investigations of COPD (chronic obstructive pulmonary disease).",
+   "a": [
+    "lung volumes: hyperinflation (↑ TLC (total lung capacity)), air trapping",
+    "reduced DLco (diffusing capacity for carbon monoxide) → emphysema",
+    "chest X-ray and CT (computed tomography): exclude ILD (interstitial lung disease), heart disease",
+    "pulse oximetry and ABG (arterial blood gases): PaO2 (arterial oxygen tension) < 60 ± PaCO2 (arterial carbon dioxide tension) > 50 mmHg",
+    "ECG (electrocardiogram), echocardiography",
+    "exercise test, sleep study",
+    "CBC (complete blood count): polycythemia or anemia; α1- antitrypsin level"
+   ]
+  },
+  {
+   "q": "Explain the GOLD (Global Initiative for Chronic Obstructive Lung Disease) ABE assessment tool.",
+   "a": [
+    "confirm diagnosis: post-BD FEV1 (forced expiratory volume in 1 second)/FVC (forced vital capacity) < 0.7",
+    "airflow limitation: GOLD (Global Initiative for Chronic Obstructive Lung Disease) I–IV by FEV1 (forced expiratory volume in 1 second)",
+    "E → ≥ 2 exacerbations or ≥ 1 leading to admission",
+    "A → 0–1 not admitted, mMRC (modified Medical Research Council dyspnea scale) 0–1 , CAT (COPD Assessment Test) < 10",
+    "B → 0–1 not admitted, mMRC (modified Medical Research Council dyspnea scale) ≥ 2 , CAT (COPD Assessment Test) ≥ 10"
+   ]
+  },
+  {
+   "q": "What are the goals of COPD (chronic obstructive pulmonary disease) treatment?",
+   "a": [
+    "Reduce symptoms → relieve symptoms, improve exercise tolerance and health status",
+    "Reduce risk → prevent progression, prevent and treat exacerbations, reduce mortality"
+   ]
+  },
+  {
+   "q": "Outline pharmacologic therapy according to GOLD (Global Initiative for Chronic Obstructive Lung Disease) group.",
+   "a": [
+    "bronchodilators are the mainstay",
+    "Group A → SAMA (short-acting muscarinic antagonist) or SABA (short-acting β2-agonist) or both",
+    "Group B → LAMA (long-acting muscarinic antagonist) or LABA (long-acting β2-agonist) or both",
+    "Group E → ICS (inhaled corticosteroids) + LABA (long-acting β2-agonist) or LAMA (long-acting muscarinic antagonist); roflumilast and low dose theophylline",
+    "others: α1-antitrypsin augmentation, mucolytics, long- term macrolides"
+   ]
+  },
+  {
+   "q": "Describe pulmonary rehabilitation in COPD (chronic obstructive pulmonary disease).",
+   "a": [
+    "physical activity for all patients",
+    "exercise training: upper and lower extremity, respiratory muscle training",
+    "controlled breathing incl. pursed-lip breathing",
+    "nutrition counseling",
+    "patient education",
+    "psychosocial and behavioral intervention"
+   ]
+  },
+  {
+   "q": "Give the benefits and indications of LTOT (long-term oxygen therapy).",
+   "a": [
+    "continuous ≥ 15 h /day, controlled FiO2 (fraction of inspired oxygen) 24–35%",
+    "benefits → ↑ survival, ↓ hematocrit, better neuropsychological state and pulmonary hemodynamics",
+    "PaO2 (arterial oxygen tension) ≤ 55 mmHg ± hypercapnia",
+    "PaO2 (arterial oxygen tension) 55–60 mmHg + pulmonary hypertension, peripheral edema or polycythemia (Hct > 55% )",
+    "aim SaO2 (arterial oxygen saturation) ≥ 90%"
+   ]
+  },
+  {
+   "q": "Define AE-COPD (acute exacerbation of COPD) and give its causes and classification.",
+   "a": [
+    "acute worsening of respiratory symptoms → additional therapy",
+    "causes → mainly viral infection; bacterial, environmental",
+    "Mild → short-acting bronchodilators",
+    "Moderate → SABA (short-acting β2-agonist)/SAMA (short- acting muscarinic antagonist) + antibiotic ± oral steroid",
+    "Severe → hospitalization or emergency visit; acute respiratory failure"
+   ]
+  },
+  {
+   "q": "Describe the treatment of AE-COPD (acute exacerbation of COPD).",
+   "a": [
+    "bronchodilators: ↑ dose and frequency, SABA (short- acting β2-agonist) + SAMA (short-acting muscarinic antagonist), spacers, nebulizers",
+    "prednisone 40 mg /day 5–7 days ; methylprednisolone 60–125 mg 2–4 times daily (severe)",
+    "antibiotics with signs of bacterial infection",
+    "adjuvant: diuretics, prophylactic anticoagulants, fluids, nutrition",
+    "controlled oxygen by Venturi mask, target 88–92%",
+    "non-invasive or invasive ventilation"
+   ]
+  }
+ ]
+}

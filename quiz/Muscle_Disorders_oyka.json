@@ -1,1 +1,790 @@
-{"mcq": [{"q": "Each skeletal muscle fiber contains myofibrils made of:", "o": ["Collagen and elastin", "Keratin", "Actin and myosin", "Dystrophin only"], "a": 2}, {"q": "The term muscular dystrophy means:", "o": ["Inflammation of muscle", "Any muscle disease", "Tumor of muscle", "Degeneration of muscle"], "a": 3}, {"q": "Which of the following is an ACQUIRED myopathy?", "o": ["Duchenne dystrophy", "Polymyositis", "Becker dystrophy", "McArdle disease"], "a": 1}, {"q": "MELAS (mitochondrial encephalopathy, lactic acidosis and strokelike syndrome) belongs to which group of myopathies?", "o": ["Mitochondrial", "Metabolic", "Inflammatory", "Endocrine"], "a": 0}, {"q": "Diabetic muscle infarction is classified as:", "o": ["Endocrine myopathy", "Hereditary", "Congenital", "Drug-induced"], "a": 0}, {"q": "Muscular dystrophies result from mutations of:", "o": ["Enzymes of glycogen", "Acetylcholine receptors", "Thyroid hormone", "Structural proteins of the muscle fiber"], "a": 3}, {"q": "The gene responsible for DMD (Duchenne muscular dystrophy) is located on:", "o": ["Chromosome 21", "The Y chromosome", "Mitochondrial DNA", "The X chromosome"], "a": 3}, {"q": "DMD (Duchenne muscular dystrophy) is inherited as:", "o": ["X-linked recessive", "Autosomal dominant", "Autosomal recessive", "X-linked dominant"], "a": 0}, {"q": "Dystrophin normally connects myocytes to the:", "o": ["Nucleus", "Mitochondria", "Extracellular matrix", "Nerve terminal"], "a": 2}, {"q": "In DMD (Duchenne muscular dystrophy), membrane tears allow which ion to flow into muscle cells?", "o": ["Calcium", "Potassium", "Chloride", "Magnesium"], "a": 0}, {"q": "Pseudohypertrophy of muscles in DMD (Duchenne muscular dystrophy) is due to:", "o": ["Replacement by fibroblasts and adipocytes", "True muscle hypertrophy", "Glycogen accumulation", "Oedema"], "a": 0}, {"q": "Symptoms of DMD (Duchenne muscular dystrophy) usually appear at the age of:", "o": ["Birth", "3 to 4 years", "15 years", "30 years"], "a": 1}, {"q": "Weakness in DMD (Duchenne muscular dystrophy) begins in the:", "o": ["Shoulder girdle", "Pelvic girdle", "Hands", "Face"], "a": 1}, {"q": "Gowers sign indicates weakness of:", "o": ["Distal hand muscles", "Eye muscles", "Proximal muscles of hips and thighs", "Respiratory muscles"], "a": 2}, {"q": "The mean age of wheelchair dependence in DMD (Duchenne muscular dystrophy) is around:", "o": ["4 years", "9 years", "20 years", "40 years"], "a": 1}, {"q": "The mean age of death in DMD (Duchenne muscular dystrophy) is:", "o": ["5–10 years", "50–60 years", "25–30 years", "70 years"], "a": 2}, {"q": "Toe walking in DMD (Duchenne muscular dystrophy) at 4– 5 years is due to:", "o": ["Foot fractures", "Hip dislocation", "Heel contractures", "Spasticity"], "a": 2}, {"q": "Definitive diagnosis of DMD (Duchenne muscular dystrophy) is by:", "o": ["X-ray", "Dystrophin deficiency in muscle biopsy", "ECG", "Urine analysis"], "a": 1}, {"q": "Becker muscular dystrophy is due to:", "o": ["Partial dystrophin deficiency", "A different gene on chromosome 5", "Absent acetylcholine receptors", "Glycogen accumulation"], "a": 0}, {"q": "BMD (Becker muscular dystrophy) is approximately how many times less frequent than DMD (Duchenne muscular dystrophy)?", "o": ["2", "50", "10", "100"], "a": 2}, {"q": "Which statement about BMD (Becker muscular dystrophy) is correct?", "o": ["Wheelchair by age 5", "Death in the first decade", "Never affects the heart", "Patients walk beyond age 15"], "a": 3}, {"q": "McArdle disease presents with all EXCEPT:", "o": ["Exercise intolerance", "Heliotrope rash", "Cramps", "Myoglobinuria"], "a": 1}, {"q": "Inflammatory myopathies affect:", "o": ["Women more than men", "Men more than women", "Children only", "Equally both sexes"], "a": 0}, {"q": "The pathogenesis of polymyositis is:", "o": ["Immune complex vasculopathy", "Dystrophin absence", "Enzyme deficiency", "Autoimmune T-cell– mediated injury"], "a": 3}, {"q": "Polymyositis differs from dermatomyositis by the absence of:", "o": ["Proximal weakness", "Inflammation", "Cutaneous features", "Muscle necrosis"], "a": 2}, {"q": "Gottron papules appear on the:", "o": ["Eyelids", "Dorsum of the fingers", "Soles", "Trunk"], "a": 1}, {"q": "In dermatomyositis, malignancy screening is recommended within:", "o": ["5 years", "1 month", "20 years", "It is not needed"], "a": 0}, {"q": "Myasthenia gravis is a disease of the:", "o": ["Muscle fiber", "Spinal cord", "Peripheral nerve", "Neuromuscular junction"], "a": 3}, {"q": "In myasthenia gravis, autoantibodies destroy:", "o": ["Dystrophin", "Acetylcholine receptors", "Myosin", "Glycogen enzymes"], "a": 1}, {"q": "Weakness in myasthenia gravis is MOST typically:", "o": ["Constant all day", "Worst on waking", "Limited to the legs", "Increased by exertion and improved with rest"], "a": 3}], "written": [{"q": "Describe the normal structure of skeletal muscle and what proper contraction depends on.", "a": ["Muscle fibers, connective tissue, blood vessels and nerves", "Each fiber: myofibrils made of actin and myosin filaments", "Contraction depends on → intact fibers", "→ neural input", "→ metabolic support"]}, {"q": "Define myopathy, myositis and muscular dystrophy.", "a": ["Myopathy → all types of muscle disease", "Myositis → inflammation in the muscle", "Muscular dystrophy → degeneration of the muscle"]}, {"q": "Classify myopathies with examples.", "a": ["A. Hereditary: dystrophies (Duchenne, Becker(; congenital )core, centronuclear(; metabolic )glycogen storage); mitochondrial (MELAS)", "B. Acquired: inflammatory (polymyositis, dermatomyositis); endocrine (thyroid & parathyroid, adrenal, diabetic infarction); systemic illness; drug-induced / toxic"]}, {"q": "List the endocrine causes of myopathy.", "a": ["Thyroid and parathyroid dysfunction (hyperthyroidism, hyperparathyroidism)", "Adrenal gland dysfunction", "Diabetic muscle infarction"]}, {"q": "Give an overview of muscular dystrophies.", "a": ["Group of inherited disorders", "Progressive muscle weakness and degeneration", "Wide variation in age of onset, gender and site of maximal affection", "Result from mutations of structural proteins of the muscle fiber"]}, {"q": "Describe the cause, incidence and inheritance of DMD (Duchenne muscular dystrophy).", "a": ["Genetic alterations in the dystrophin gene on the X chromosome", "Chronic muscle injury → replacement by adipose and fibrous tissue", "Most common and serious muscular dystrophy", "X-linked recessive → nearly all patients male", "Female heterozygotes → occasionally very mild symptoms"]}, {"q": "Explain the role of dystrophin and the effect of its defect.", "a": ["Very large intracellular protein at the inner surface of the plasma membrane", "Essential for a transmembrane complex linking myocytes to the ECM", "Defect → defective links between myocytes and the ECM"]}, {"q": "Explain the pathogenesis of pseudohypertrophy in DMD (Duchenne muscular dystrophy).", "a": ["Contraction on abnormal connections → repeated microtrauma", "Minute plasma membrane tears", "Extracellular calcium flows into damaged cells", "Hypercontraction → necrosis of myocytes", "Replacement by fibroblasts and adipocytes → enlarged doughy muscles"]}, {"q": "Describe the early clinical presentation of DMD (Duchenne muscular dystrophy).", "a": ["Normal at birth; rarely symptoms before 3–4 years", "Delayed walking, frequent falls, difficulty running or climbing", "Weakness: pelvic girdle → shoulder girdle", "Calf enlargement with weakness (pseudohypertrophy)", "4–5 years → wide-based gait, toe walking (heel contractures)"]}, {"q": "What is Gowers sign?", "a": ["Weakness greatest in proximal muscles of hips, thighs and pelvis", "Child places hands on the knees", "and climbs up the thighs to stand"]}, {"q": "Describe the late course and causes of death in DMD (Duchenne muscular dystrophy).", "a": ["Wheelchair dependence ≈ 9 years", "Worse respiratory reserve; sleep hypoventilation (kyphoscoliosis, weak respiratory muscles)", "Cardiomyopathy and arrhythmias; CNS → may cause mental retardation", "Death 25–30 years → respiratory failure, pulmonary infections or heart failure"]}, {"q": "Describe the microscopic picture and definitive diagnosis of DMD (Duchenne muscular dystrophy).", "a": ["Fibers of varying size", "Small groups of necrotic and regenerating fibers", "Connective tissue and fat replace lost fibers", "Diagnosis → dystrophin deficiency in muscle biopsy", "or mutation analysis on peripheral blood leukocytes"]}, {"q": "Compare Duchenne and Becker muscular dystrophies.", "a": ["DMD → dystrophin absent · BMD → partial deficiency", "DMD → most common · BMD → ≈ 10 × less frequent", "DMD → onset 3–4 y · BMD → 5–15 y", "DMD → wheelchair by 12 · BMD → walk beyond 15", "DMD → death 25–30 y · BMD → 4th–5th decade"]}, {"q": "Describe metabolic myopathies with an example.", "a": ["Enzyme deficiencies affecting energy metabolism", "Example → McArdle disease (glycogen storage)", "Pathogenesis → glycogen accumulation in fibers", "Clinically → exercise intolerance, cramps, myoglobinuria"]}, {"q": "Give the common features of inflammatory myopathies.", "a": ["Muscle inflammation, weakness and damage", "Include polymyositis and dermatomyositis", "Women more than men", "Proximal weakness, pelvic more than shoulder girdle"]}, {"q": "Describe polymyositis.", "a": ["Adult-onset; myalgia and weakness without cutaneous features", "Symmetric proximal involvement; difficulty rising or climbing", "Lung & heart involvement, dysphagia", "Autoimmune T-cell–mediated fiber injury", "Micro → inflammation with necrotic and regenerating fibers"]}, {"q": "Describe the clinical features of dermatomyositis.", "a": ["Heliotrope rash on eyelids", "Gottron papules on the dorsum of fingers", "Proximal weakness", "Interstitial lung disease and GI vasculitis", "Malignancy screening within 5 years : breast, ovarian, lung, prostate"]}, {"q": "Compare polymyositis and dermatomyositis.", "a": ["Poly → T-cell–mediated · Dermato → immune complex vasculopathy", "Poly → muscle only · Dermato → skin + muscle", "Poly → no skin features · Dermato → heliotrope, Gottron papules", "Dermato → malignancy screening"]}, {"q": "Explain the pathogenesis of myasthenia gravis.", "a": ["Commonest neuromuscular junction disease; any age", "Immune-mediated NMJ disorder", "Autoantibodies destroy acetylcholine receptors", "Impaired transmission → fluctuating weakness, easy fatigability", "Thymus gland gives instructions to immune cells"]}, {"q": "Describe the clinical picture of myasthenia gravis.", "a": ["Fluctuating weakness ↑ with exertion, during the day; improves with rest", "Upper limbs more than lower", "Intercostal weakness → hypoventilation → CO₂ retention", "Ptosis; blurred vision, diplopia", "Drooping jaw and weak voice"]}]}
+{
+ "mcq": [
+  {
+   "q": "Each skeletal muscle fiber contains myofibrils made of:",
+   "o": [
+    "Collagen and elastin",
+    "Keratin",
+    "Actin and myosin",
+    "Dystrophin only"
+   ],
+   "a": 2,
+   "x": {
+    "r": "كل fiber جواها myofibrils معمولة من actin و myosin filaments.",
+    "w": [
+     "الـ collagen والـ elastin مش مذكورين كمكون للـ myofibrils.",
+     "الـ keratin مش موجود في الملف، الصح actin و myosin.",
+     "",
+     "الـ dystrophin بروتين على غشا الخلية، مش مكون الـ myofibrils."
+    ],
+    "p": "Normal Muscle & Key Terms"
+   }
+  },
+  {
+   "q": "The term muscular dystrophy means:",
+   "o": [
+    "Inflammation of muscle",
+    "Any muscle disease",
+    "Tumor of muscle",
+    "Degeneration of muscle"
+   ],
+   "a": 3,
+   "x": {
+    "r": "الـ dystrophy معناها degeneration of the muscle.",
+    "w": [
+     "التهاب العضلة اسمه myositis.",
+     "أي مرض في العضلة اسمه myopathy.",
+     "الأورام مش مذكورة في المصطلحات، الـ dystrophy يعني degeneration.",
+     ""
+    ],
+    "p": "Normal Muscle & Key Terms"
+   }
+  },
+  {
+   "q": "Which of the following is an ACQUIRED myopathy?",
+   "o": [
+    "Duchenne dystrophy",
+    "Polymyositis",
+    "Becker dystrophy",
+    "McArdle disease"
+   ],
+   "a": 1,
+   "x": {
+    "r": "الـ polymyositis من الـ inflammatory myopathies وده نوع acquired.",
+    "w": [
+     "الدوشني muscular dystrophy وده hereditary.",
+     "",
+     "البيكر muscular dystrophy وده hereditary.",
+     "الـ McArdle من الـ metabolic وده hereditary."
+    ],
+    "p": "Classification of Myopathies"
+   }
+  },
+  {
+   "q": "MELAS (mitochondrial encephalopathy, lactic acidosis and strokelike syndrome) belongs to which group of myopathies?",
+   "o": [
+    "Mitochondrial",
+    "Metabolic",
+    "Inflammatory",
+    "Endocrine"
+   ],
+   "a": 0,
+   "x": {
+    "r": "الـ MELAS مثال الـ mitochondrial myopathies في الـ hereditary.",
+    "w": [
+     "",
+     "الـ metabolic مثالها glycogen storage disease (McArdle).",
+     "الـ inflammatory هي polymyositis و dermatomyositis.",
+     "الـ endocrine فيها thyroid و parathyroid و adrenal و diabetic infarction."
+    ],
+    "p": "Classification of Myopathies"
+   }
+  },
+  {
+   "q": "Diabetic muscle infarction is classified as:",
+   "o": [
+    "Endocrine myopathy",
+    "Hereditary",
+    "Congenital",
+    "Drug-induced"
+   ],
+   "a": 0,
+   "x": {
+    "r": "الـ diabetic muscle infarction من الـ endocrine myopathies (acquired).",
+    "w": [
+     "",
+     "الـ hereditary فيها dystrophies و congenital و metabolic و mitochondrial، مش الـ diabetic.",
+     "الـ congenital هي core و centronuclear myopathies.",
+     "الـ drug-induced نوع لوحده، والـ diabetic infarction تحت الـ endocrine."
+    ],
+    "p": "Classification of Myopathies"
+   }
+  },
+  {
+   "q": "Muscular dystrophies result from mutations of:",
+   "o": [
+    "Enzymes of glycogen",
+    "Acetylcholine receptors",
+    "Thyroid hormone",
+    "Structural proteins of the muscle fiber"
+   ],
+   "a": 3,
+   "x": {
+    "r": "الـ muscular dystrophies بتيجي من mutations في الـ structural proteins بتاعة الـ muscle fiber.",
+    "w": [
+     "إنزيمات الجلايكوجين دي الـ metabolic myopathies زي McArdle.",
+     "الـ acetylcholine receptors مشكلة الـ myasthenia gravis.",
+     "هرمون الغدة من الـ endocrine myopathies.",
+     ""
+    ],
+    "p": "Muscular Dystrophies · Duchenne"
+   }
+  },
+  {
+   "q": "The gene responsible for DMD (Duchenne muscular dystrophy) is located on:",
+   "o": [
+    "Chromosome 21",
+    "The Y chromosome",
+    "Mitochondrial DNA",
+    "The X chromosome"
+   ],
+   "a": 3,
+   "x": {
+    "r": "جين الـ dystrophin على الـ X chromosome.",
+    "w": [
+     "كروموسوم 21 مش مذكور في الملف، الصح X.",
+     "مش Y، المرض X-linked.",
+     "الـ mitochondrial DNA ده الـ MELAS.",
+     ""
+    ],
+    "p": "Muscular Dystrophies · Duchenne"
+   }
+  },
+  {
+   "q": "DMD (Duchenne muscular dystrophy) is inherited as:",
+   "o": [
+    "X-linked recessive",
+    "Autosomal dominant",
+    "Autosomal recessive",
+    "X-linked dominant"
+   ],
+   "a": 0,
+   "x": {
+    "r": "الدوشني X-linked recessive، فتقريباً كل العيانين ذكور.",
+    "w": [
+     "",
+     "مش autosomal، الجين على الـ X.",
+     "مش autosomal، الجين على الـ X و recessive.",
+     "مش dominant، الست الـ carrier عندها X تاني سليم فبتبقى سليمة."
+    ],
+    "p": "DMD · Inheritance"
+   }
+  },
+  {
+   "q": "Dystrophin normally connects myocytes to the:",
+   "o": [
+    "Nucleus",
+    "Mitochondria",
+    "Extracellular matrix",
+    "Nerve terminal"
+   ],
+   "a": 2,
+   "x": {
+    "r": "الـ dystrophin بيربط الـ myocytes بالـ extracellular matrix.",
+    "w": [
+     "الـ dystrophin على الغشا من جوه، مش بيربط بالنواة.",
+     "الـ mitochondria مش مذكورة في دوره.",
+     "",
+     "الـ nerve terminal ده مكان الـ neuromuscular junction في الـ MG."
+    ],
+    "p": "DMD · Pathogenesis"
+   }
+  },
+  {
+   "q": "In DMD (Duchenne muscular dystrophy), membrane tears allow which ion to flow into muscle cells?",
+   "o": [
+    "Calcium",
+    "Potassium",
+    "Chloride",
+    "Magnesium"
+   ],
+   "a": 0,
+   "x": {
+    "r": "الـ tears في الغشا بتدخل الكالسيوم من بره لجوه فيحصل hypercontraction و necrosis.",
+    "w": [
+     "",
+     "البوتاسيوم مش مذكور، الكالسيوم هو اللي بيدخل.",
+     "الكلورايد مش مذكور، الصح calcium.",
+     "الماغنسيوم مش مذكور، الصح calcium."
+    ],
+    "p": "DMD · Pathogenesis"
+   }
+  },
+  {
+   "q": "Pseudohypertrophy of muscles in DMD (Duchenne muscular dystrophy) is due to:",
+   "o": [
+    "Replacement by fibroblasts and adipocytes",
+    "True muscle hypertrophy",
+    "Glycogen accumulation",
+    "Oedema"
+   ],
+   "a": 0,
+   "x": {
+    "r": "الـ fibroblasts والـ adipocytes بيعوضوا العضلة فتبان تخينة (pseudohypertrophy) بس زي العجينة.",
+    "w": [
+     "",
+     "مش hypertrophy حقيقي، العضلة اتعوضت بدهون و fibrosis.",
+     "تراكم الجلايكوجين ده الـ McArdle.",
+     "الـ oedema مش سبب الـ pseudohypertrophy في الملف."
+    ],
+    "p": "DMD · Pathogenesis"
+   }
+  },
+  {
+   "q": "Symptoms of DMD (Duchenne muscular dystrophy) usually appear at the age of:",
+   "o": [
+    "Birth",
+    "3 to 4 years",
+    "15 years",
+    "30 years"
+   ],
+   "a": 1,
+   "x": {
+    "r": "أعراض الدوشني نادراً تبان قبل 3–4 سنين: مشي متأخر ووقوع كتير.",
+    "w": [
+     "الطفل بيتولد طبيعي.",
+     "",
+     "15 سنة ده سن البيكر مش الدوشني.",
+     "30 سنة قريب من سن الوفاة في الدوشني (25–30)."
+    ],
+    "p": "DMD · Clinical Presentation"
+   }
+  },
+  {
+   "q": "Weakness in DMD (Duchenne muscular dystrophy) begins in the:",
+   "o": [
+    "Shoulder girdle",
+    "Pelvic girdle",
+    "Hands",
+    "Face"
+   ],
+   "a": 1,
+   "x": {
+    "r": "الضعف في الدوشني بيبدأ في الـ pelvic girdle وبعدين يروح للـ shoulder girdle.",
+    "w": [
+     "الـ shoulder girdle بييجي بعد الـ pelvic.",
+     "",
+     "الإيد مش البداية، وعضلات الإيد أقوى (Gowers sign).",
+     "الوش مش البداية، الضعف proximal في الـ pelvic girdle."
+    ],
+    "p": "DMD · Clinical Presentation"
+   }
+  },
+  {
+   "q": "Gowers sign indicates weakness of:",
+   "o": [
+    "Distal hand muscles",
+    "Eye muscles",
+    "Proximal muscles of hips and thighs",
+    "Respiratory muscles"
+   ],
+   "a": 2,
+   "x": {
+    "r": "الـ Gowers sign معناه ضعف الـ proximal muscles بتاعة الحوض والفخد فيطلع بإيده على رجله.",
+    "w": [
+     "الإيد أقوى، وده سبب إنه بيسند بيها.",
+     "عضلات العين ده الـ ptosis في الـ myasthenia.",
+     "",
+     "عضلات التنفس بتتأثر متأخر، مش معنى الـ Gowers sign."
+    ],
+    "p": "DMD · Gowers Sign & Diagnosis"
+   }
+  },
+  {
+   "q": "The mean age of wheelchair dependence in DMD (Duchenne muscular dystrophy) is around:",
+   "o": [
+    "4 years",
+    "9 years",
+    "20 years",
+    "40 years"
+   ],
+   "a": 1,
+   "x": {
+    "r": "متوسط سن الكرسي في الدوشني حوالي 9 سنين.",
+    "w": [
+     "4 سنين ده سن بداية الأعراض والمشي على الصوابع.",
+     "",
+     "20 سنة مش المذكور، الكرسي على 9 سنين.",
+     "40 سنة قريب من عمر عيان البيكر."
+    ],
+    "p": "DMD · Clinical Presentation"
+   }
+  },
+  {
+   "q": "The mean age of death in DMD (Duchenne muscular dystrophy) is:",
+   "o": [
+    "5–10 years",
+    "50–60 years",
+    "25–30 years",
+    "70 years"
+   ],
+   "a": 2,
+   "x": {
+    "r": "متوسط سن الوفاة في الدوشني 25–30 سنة على حسب السلايد.",
+    "w": [
+     "5–10 سنين ده سن الكرسي تقريباً، مش الوفاة.",
+     "50–60 سنة مش مذكور في الملف.",
+     "",
+     "70 سنة مش مذكور في الملف."
+    ],
+    "p": "DMD · Clinical Presentation"
+   }
+  },
+  {
+   "q": "Toe walking in DMD (Duchenne muscular dystrophy) at 4– 5 years is due to:",
+   "o": [
+    "Foot fractures",
+    "Hip dislocation",
+    "Heel contractures",
+    "Spasticity"
+   ],
+   "a": 2,
+   "x": {
+    "r": "المشي على الصوابع على 4–5 سنين بسبب الـ heel contractures.",
+    "w": [
+     "الكسور مش مذكورة كسبب.",
+     "خلع الحوض مش مذكور في الملف.",
+     "",
+     "الـ spasticity مش مذكورة، الصح heel contractures."
+    ],
+    "p": "DMD · Clinical Presentation"
+   }
+  },
+  {
+   "q": "Definitive diagnosis of DMD (Duchenne muscular dystrophy) is by:",
+   "o": [
+    "X-ray",
+    "Dystrophin deficiency in muscle biopsy",
+    "ECG",
+    "Urine analysis"
+   ],
+   "a": 1,
+   "x": {
+    "r": "التشخيص الأكيد بالـ muscle biopsy اللي بتبين dystrophin deficiency.",
+    "w": [
+     "الأشعة مش مذكورة في التشخيص.",
+     "",
+     "الـ ECG مش مذكور في التشخيص.",
+     "تحليل البول مش مذكور، الـ myoglobinuria دي في McArdle."
+    ],
+    "p": "DMD · Gowers Sign & Diagnosis"
+   }
+  },
+  {
+   "q": "Becker muscular dystrophy is due to:",
+   "o": [
+    "Partial dystrophin deficiency",
+    "A different gene on chromosome 5",
+    "Absent acetylcholine receptors",
+    "Glycogen accumulation"
+   ],
+   "a": 0,
+   "x": {
+    "r": "البيكر نفس الجين بس الـ dystrophin ناقص جزئياً (partial deficiency).",
+    "w": [
+     "",
+     "مش جين تاني، البيكر نفس جين الـ dystrophin على الـ X.",
+     "الـ acetylcholine receptors مشكلة الـ myasthenia.",
+     "الجلايكوجين ده الـ McArdle."
+    ],
+    "p": "Becker Muscular Dystrophy"
+   }
+  },
+  {
+   "q": "BMD (Becker muscular dystrophy) is approximately how many times less frequent than DMD (Duchenne muscular dystrophy)?",
+   "o": [
+    "2",
+    "50",
+    "10",
+    "100"
+   ],
+   "a": 2,
+   "x": {
+    "r": "البيكر أقل من الدوشني بحوالي 10 مرات.",
+    "w": [
+     "مش 2، الملف قال 10 مرات.",
+     "مش 50، الملف قال 10 مرات.",
+     "",
+     "مش 100، الملف قال 10 مرات."
+    ],
+    "p": "Becker Muscular Dystrophy"
+   }
+  },
+  {
+   "q": "Which statement about BMD (Becker muscular dystrophy) is correct?",
+   "o": [
+    "Wheelchair by age 5",
+    "Death in the first decade",
+    "Never affects the heart",
+    "Patients walk beyond age 15"
+   ],
+   "a": 3,
+   "x": {
+    "r": "عيان البيكر بيفضل يمشي بعد سن 15.",
+    "w": [
+     "الكرسي بدري ده الدوشني، والبيكر بيمشي بعد 15.",
+     "الوفاة بدري مش في البيكر، معظمهم بيعيشوا للأربعينات والخمسينات.",
+     "البيكر بيصيب القلب وبيعمل heart failure.",
+     ""
+    ],
+    "p": "Becker Muscular Dystrophy"
+   }
+  },
+  {
+   "q": "McArdle disease presents with all EXCEPT:",
+   "o": [
+    "Exercise intolerance",
+    "Heliotrope rash",
+    "Cramps",
+    "Myoglobinuria"
+   ],
+   "a": 1,
+   "x": {
+    "r": "الـ heliotrope rash من علامات الـ dermatomyositis، مش الـ McArdle.",
+    "w": [
+     "الـ exercise intolerance من أعراض McArdle.",
+     "",
+     "التقلصات (cramps) من أعراض McArdle.",
+     "الـ myoglobinuria من أعراض McArdle."
+    ],
+    "p": "Metabolic Myopathies"
+   }
+  },
+  {
+   "q": "Inflammatory myopathies affect:",
+   "o": [
+    "Women more than men",
+    "Men more than women",
+    "Children only",
+    "Equally both sexes"
+   ],
+   "a": 0,
+   "x": {
+    "r": "الـ inflammatory myopathies بتصيب الستات أكتر من الرجالة.",
+    "w": [
+     "",
+     "العكس، الستات أكتر زي أي autoimmune disease.",
+     "مش أطفال بس، الـ polymyositis مثلاً adult-onset.",
+     "مش بالتساوي، الستات أكتر."
+    ],
+    "p": "Inflammatory Myopathies · Overview"
+   }
+  },
+  {
+   "q": "The pathogenesis of polymyositis is:",
+   "o": [
+    "Immune complex vasculopathy",
+    "Dystrophin absence",
+    "Enzyme deficiency",
+    "Autoimmune T-cell– mediated injury"
+   ],
+   "a": 3,
+   "x": {
+    "r": "الـ polymyositis سببه autoimmune T-cell–mediated injury للـ muscle fibers.",
+    "w": [
+     "الـ immune complex vasculopathy ده الـ dermatomyositis.",
+     "غياب الـ dystrophin ده الدوشني.",
+     "نقص الإنزيمات ده الـ metabolic زي McArdle.",
+     ""
+    ],
+    "p": "Polymyositis"
+   }
+  },
+  {
+   "q": "Polymyositis differs from dermatomyositis by the absence of:",
+   "o": [
+    "Proximal weakness",
+    "Inflammation",
+    "Cutaneous features",
+    "Muscle necrosis"
+   ],
+   "a": 2,
+   "x": {
+    "r": "الـ polymyositis مفيهوش cutaneous features، والـ dermatomyositis فيه.",
+    "w": [
+     "الضعف الـ proximal موجود في الاتنين.",
+     "الالتهاب موجود في الاتنين.",
+     "",
+     "الـ necrosis موجود في الـ polymyositis كمان."
+    ],
+    "p": "Polymyositis"
+   }
+  },
+  {
+   "q": "Gottron papules appear on the:",
+   "o": [
+    "Eyelids",
+    "Dorsum of the fingers",
+    "Soles",
+    "Trunk"
+   ],
+   "a": 1,
+   "x": {
+    "r": "الـ Gottron papules راش أحمر scaly على ظهر الصوابع.",
+    "w": [
+     "الجفون مكان الـ heliotrope rash.",
+     "",
+     "القدم مش مذكورة في الملف.",
+     "الجذع مش مذكور، المكان ظهر الصوابع."
+    ],
+    "p": "Dermatomyositis"
+   }
+  },
+  {
+   "q": "In dermatomyositis, malignancy screening is recommended within:",
+   "o": [
+    "5 years",
+    "1 month",
+    "20 years",
+    "It is not needed"
+   ],
+   "a": 0,
+   "x": {
+    "r": "الـ malignancy screening لازم خلال 5 سنين من التشخيص.",
+    "w": [
+     "",
+     "شهر مش المذكور، الملف قال 5 سنين.",
+     "20 سنة مش مذكورة، الصح 5 سنين.",
+     "لازم يتعمل، الكانسر مرتبط بالـ dermatomyositis."
+    ],
+    "p": "Dermatomyositis"
+   }
+  },
+  {
+   "q": "Myasthenia gravis is a disease of the:",
+   "o": [
+    "Muscle fiber",
+    "Spinal cord",
+    "Peripheral nerve",
+    "Neuromuscular junction"
+   ],
+   "a": 3,
+   "x": {
+    "r": "الـ MG مرض في الـ neuromuscular junction، مش في العضلة ولا النيرف.",
+    "w": [
+     "العضلة نفسها مكان الـ dystrophies والـ myositis.",
+     "الـ spinal cord مش مذكور في الـ MG.",
+     "الدكتور قال المشكلة مش في النيرف، في المنطقة اللي بينه وبين العضلة.",
+     ""
+    ],
+    "p": "Myasthenia Gravis"
+   }
+  },
+  {
+   "q": "In myasthenia gravis, autoantibodies destroy:",
+   "o": [
+    "Dystrophin",
+    "Acetylcholine receptors",
+    "Myosin",
+    "Glycogen enzymes"
+   ],
+   "a": 1,
+   "x": {
+    "r": "الـ autoantibodies بتدمر الـ acetylcholine receptors.",
+    "w": [
+     "الـ dystrophin ده الدوشني.",
+     "",
+     "الـ myosin جزء من الـ myofibrils، مش هدف الـ antibodies.",
+     "إنزيمات الجلايكوجين دي الـ McArdle."
+    ],
+    "p": "Myasthenia Gravis"
+   }
+  },
+  {
+   "q": "Weakness in myasthenia gravis is MOST typically:",
+   "o": [
+    "Constant all day",
+    "Worst on waking",
+    "Limited to the legs",
+    "Increased by exertion and improved with rest"
+   ],
+   "a": 3,
+   "x": {
+    "r": "ضعف الـ MG بيزيد مع المجهود وآخر اليوم وبيتحسن بالراحة.",
+    "w": [
+     "مش ثابت، الضعف fluctuating.",
+     "العكس، الصبح أحسن وآخر اليوم أسوأ.",
+     "مش الرجلين بس، الأطراف العليا أكتر.",
+     ""
+    ],
+    "p": "Myasthenia Gravis · Clinical Picture"
+   }
+  }
+ ],
+ "written": [
+  {
+   "q": "Describe the normal structure of skeletal muscle and what proper contraction depends on.",
+   "a": [
+    "Muscle fibers, connective tissue, blood vessels and nerves",
+    "Each fiber: myofibrils made of actin and myosin filaments",
+    "Contraction depends on → intact fibers",
+    "→ neural input",
+    "→ metabolic support"
+   ]
+  },
+  {
+   "q": "Define myopathy, myositis and muscular dystrophy.",
+   "a": [
+    "Myopathy → all types of muscle disease",
+    "Myositis → inflammation in the muscle",
+    "Muscular dystrophy → degeneration of the muscle"
+   ]
+  },
+  {
+   "q": "Classify myopathies with examples.",
+   "a": [
+    "A. Hereditary: dystrophies (Duchenne, Becker(; congenital )core, centronuclear(; metabolic )glycogen storage); mitochondrial (MELAS)",
+    "B. Acquired: inflammatory (polymyositis, dermatomyositis); endocrine (thyroid & parathyroid, adrenal, diabetic infarction); systemic illness; drug-induced / toxic"
+   ]
+  },
+  {
+   "q": "List the endocrine causes of myopathy.",
+   "a": [
+    "Thyroid and parathyroid dysfunction (hyperthyroidism, hyperparathyroidism)",
+    "Adrenal gland dysfunction",
+    "Diabetic muscle infarction"
+   ]
+  },
+  {
+   "q": "Give an overview of muscular dystrophies.",
+   "a": [
+    "Group of inherited disorders",
+    "Progressive muscle weakness and degeneration",
+    "Wide variation in age of onset, gender and site of maximal affection",
+    "Result from mutations of structural proteins of the muscle fiber"
+   ]
+  },
+  {
+   "q": "Describe the cause, incidence and inheritance of DMD (Duchenne muscular dystrophy).",
+   "a": [
+    "Genetic alterations in the dystrophin gene on the X chromosome",
+    "Chronic muscle injury → replacement by adipose and fibrous tissue",
+    "Most common and serious muscular dystrophy",
+    "X-linked recessive → nearly all patients male",
+    "Female heterozygotes → occasionally very mild symptoms"
+   ]
+  },
+  {
+   "q": "Explain the role of dystrophin and the effect of its defect.",
+   "a": [
+    "Very large intracellular protein at the inner surface of the plasma membrane",
+    "Essential for a transmembrane complex linking myocytes to the ECM",
+    "Defect → defective links between myocytes and the ECM"
+   ]
+  },
+  {
+   "q": "Explain the pathogenesis of pseudohypertrophy in DMD (Duchenne muscular dystrophy).",
+   "a": [
+    "Contraction on abnormal connections → repeated microtrauma",
+    "Minute plasma membrane tears",
+    "Extracellular calcium flows into damaged cells",
+    "Hypercontraction → necrosis of myocytes",
+    "Replacement by fibroblasts and adipocytes → enlarged doughy muscles"
+   ]
+  },
+  {
+   "q": "Describe the early clinical presentation of DMD (Duchenne muscular dystrophy).",
+   "a": [
+    "Normal at birth; rarely symptoms before 3–4 years",
+    "Delayed walking, frequent falls, difficulty running or climbing",
+    "Weakness: pelvic girdle → shoulder girdle",
+    "Calf enlargement with weakness (pseudohypertrophy)",
+    "4–5 years → wide-based gait, toe walking (heel contractures)"
+   ]
+  },
+  {
+   "q": "What is Gowers sign?",
+   "a": [
+    "Weakness greatest in proximal muscles of hips, thighs and pelvis",
+    "Child places hands on the knees",
+    "and climbs up the thighs to stand"
+   ]
+  },
+  {
+   "q": "Describe the late course and causes of death in DMD (Duchenne muscular dystrophy).",
+   "a": [
+    "Wheelchair dependence ≈ 9 years",
+    "Worse respiratory reserve; sleep hypoventilation (kyphoscoliosis, weak respiratory muscles)",
+    "Cardiomyopathy and arrhythmias; CNS → may cause mental retardation",
+    "Death 25–30 years → respiratory failure, pulmonary infections or heart failure"
+   ]
+  },
+  {
+   "q": "Describe the microscopic picture and definitive diagnosis of DMD (Duchenne muscular dystrophy).",
+   "a": [
+    "Fibers of varying size",
+    "Small groups of necrotic and regenerating fibers",
+    "Connective tissue and fat replace lost fibers",
+    "Diagnosis → dystrophin deficiency in muscle biopsy",
+    "or mutation analysis on peripheral blood leukocytes"
+   ]
+  },
+  {
+   "q": "Compare Duchenne and Becker muscular dystrophies.",
+   "a": [
+    "DMD → dystrophin absent · BMD → partial deficiency",
+    "DMD → most common · BMD → ≈ 10 × less frequent",
+    "DMD → onset 3–4 y · BMD → 5–15 y",
+    "DMD → wheelchair by 12 · BMD → walk beyond 15",
+    "DMD → death 25–30 y · BMD → 4th–5th decade"
+   ]
+  },
+  {
+   "q": "Describe metabolic myopathies with an example.",
+   "a": [
+    "Enzyme deficiencies affecting energy metabolism",
+    "Example → McArdle disease (glycogen storage)",
+    "Pathogenesis → glycogen accumulation in fibers",
+    "Clinically → exercise intolerance, cramps, myoglobinuria"
+   ]
+  },
+  {
+   "q": "Give the common features of inflammatory myopathies.",
+   "a": [
+    "Muscle inflammation, weakness and damage",
+    "Include polymyositis and dermatomyositis",
+    "Women more than men",
+    "Proximal weakness, pelvic more than shoulder girdle"
+   ]
+  },
+  {
+   "q": "Describe polymyositis.",
+   "a": [
+    "Adult-onset; myalgia and weakness without cutaneous features",
+    "Symmetric proximal involvement; difficulty rising or climbing",
+    "Lung & heart involvement, dysphagia",
+    "Autoimmune T-cell–mediated fiber injury",
+    "Micro → inflammation with necrotic and regenerating fibers"
+   ]
+  },
+  {
+   "q": "Describe the clinical features of dermatomyositis.",
+   "a": [
+    "Heliotrope rash on eyelids",
+    "Gottron papules on the dorsum of fingers",
+    "Proximal weakness",
+    "Interstitial lung disease and GI vasculitis",
+    "Malignancy screening within 5 years : breast, ovarian, lung, prostate"
+   ]
+  },
+  {
+   "q": "Compare polymyositis and dermatomyositis.",
+   "a": [
+    "Poly → T-cell–mediated · Dermato → immune complex vasculopathy",
+    "Poly → muscle only · Dermato → skin + muscle",
+    "Poly → no skin features · Dermato → heliotrope, Gottron papules",
+    "Dermato → malignancy screening"
+   ]
+  },
+  {
+   "q": "Explain the pathogenesis of myasthenia gravis.",
+   "a": [
+    "Commonest neuromuscular junction disease; any age",
+    "Immune-mediated NMJ disorder",
+    "Autoantibodies destroy acetylcholine receptors",
+    "Impaired transmission → fluctuating weakness, easy fatigability",
+    "Thymus gland gives instructions to immune cells"
+   ]
+  },
+  {
+   "q": "Describe the clinical picture of myasthenia gravis.",
+   "a": [
+    "Fluctuating weakness ↑ with exertion, during the day; improves with rest",
+    "Upper limbs more than lower",
+    "Intercostal weakness → hypoventilation → CO₂ retention",
+    "Ptosis; blurred vision, diplopia",
+    "Drooping jaw and weak voice"
+   ]
+  }
+ ]
+}

@@ -1,1 +1,775 @@
-{"mcq": [{"q": "Obesity in males is defined as body fat above ideal weight by more than:", "o": ["15%", "20%", "25%", "30%"], "a": 2}, {"q": "The feeding center is located in the:", "o": ["medial hypothalamus", "lateral hypothalamus", "pituitary gland", "medulla"], "a": 1}, {"q": "Inhibition of the feeding center leads to:", "o": ["hyperphagia", "anorexia", "obesity", "polydipsia"], "a": 1}, {"q": "Leptin is released from:", "o": ["the stomach", "the pancreas", "adipose tissue", "the liver"], "a": 2}, {"q": "Leptin belongs to which theory of food intake?", "o": ["glucostatic", "lipostatic", "thermostatic", "psychological"], "a": 1}, {"q": "Cold weather:", "o": ["stimulates the feeding center", "inhibits the feeding center", "stimulates the satiety center", "has no effect"], "a": 0}, {"q": "Which is a short-term factor of food intake?", "o": ["glucostatic theory", "leptin", "temperature", "stomach fullness"], "a": 3}, {"q": "Food in the intestine inhibits feeding through secretion of:", "o": ["insulin and ghrelin", "CCK and glucagon", "leptin and cortisol", "gastrin and secretin"], "a": 1}, {"q": "Fat-cell multiplication is called:", "o": ["hypertrophy", "hyperplasia", "atrophy", "metaplasia"], "a": 1}, {"q": "Prader-Willi syndrome involves chromosome:", "o": ["13", "15", "16", "21"], "a": 1}, {"q": "Which hormonal disease causes obesity?", "o": ["hyperthyroidism", "hypothyroidism", "Addison’s disease", "diabetes insipidus"], "a": 1}, {"q": "All of these drugs can cause obesity EXCEPT:", "o": ["corticosteroids", "oral contraceptives", "valproate", "orlistat"], "a": 3}, {"q": "Which is NOT one of the five steps of evaluating obesity?", "o": ["focused history", "fitness level", "readiness for change", "CT of the brain"], "a": 3}, {"q": "BMI is calculated as:", "o": ["weight (kg) × height (m)", "weight (kg) ÷ height (m)²", "height ÷ weight", "waist ÷ hip"], "a": 1}, {"q": "A BMI of 27 is classified as:", "o": ["normal", "overweight", "obesity class I", "obesity class II"], "a": 1}, {"q": "Obesity class II has a BMI of:", "o": ["25–29.9", "30–34.9", "35–39.9", "≥ 40"], "a": 2}, {"q": "A main limitation of BMI is that it:", "o": ["ignores height", "overestimates fat in muscular people", "is only for children", "needs CT"], "a": 1}, {"q": "In the Deurenberg equation, sex equals:", "o": ["1 for females", "1 for males", "0 for males", "2 for males"], "a": 1}, {"q": "High-risk waist circumference in women is more than:", "o": ["80 cm", "88 cm", "94 cm", "102 cm"], "a": 1}, {"q": "Apple-shaped obesity is characterized by fat:", "o": ["below the waist line", "above the waist line", "only in the thighs", "in the arms"], "a": 1}, {"q": "A high waist with fasting TG < 177 mg/dL means:", "o": ["visceral fat", "subcutaneous fat", "diabetes", "metabolic syndrome"], "a": 1}, {"q": "Normal waist-hip ratio in men is less than:", "o": ["0.7", "0.8", "0.9", "1.2"], "a": 2}, {"q": "Which is NOT a site for skin-fold measurement?", "o": ["triceps", "subscapular", "supra-iliac", "calf"], "a": 3}, {"q": "Abdominal CT for fat is done at the level of:", "o": ["T12–L1", "L2–L3", "L4–L5", "S1–S2"], "a": 2}, {"q": "Per Endocrine Society, bariatric surgery is considered at BMI:", "o": ["≥ 25", "≥ 27", "≥ 35 with comorbidity", "≥ 30 alone"], "a": 2}, {"q": "The activity factor for moderate exercise (3–5 days/week) is:", "o": ["1.2", "1.375", "1.55", "1.725"], "a": 2}, {"q": "Reducing intake by 500–1000 kcal/day causes a weekly loss of:", "o": ["0.1–0.2 kg", "0.5–1.0 kg", "2–4 kg", "5 kg"], "a": 1}, {"q": "A low-fat diet keeps fat below:", "o": ["10%", "20%", "30%", "50%"], "a": 1}, {"q": "Orlistat acts as a:", "o": ["feeding-center inhibitor", "lipase inhibitor", "leptin analog", "insulin secretagogue"], "a": 1}, {"q": "All are contraindications to obesity treatment EXCEPT:", "o": ["active cancer", "pregnancy", "bulimia", "hypertension"], "a": 3}], "written": [{"q": "Define obesity.", "a": ["abnormal accumulation of body fat over the ideal body weight", "> 25% in males, > 30% in females", "energy imbalance: energy in (food) ≠ energy out (exercise, body functions)"]}, {"q": "List the causes of obesity.", "a": ["lifestyle and diet", "environmental factors", "genetic factors", "certain hormonal diseases", "medications"]}, {"q": "What happens in the body with energy imbalance?", "a": ["excess energy stored in fat cells", "cells enlarge (hypertrophy) or multiply (hyperplasia)", "with time → obesity"]}, {"q": "Compare the feeding and satiety centers.", "a": ["feeding → lateral nuclei of hypothalamus; activation → hyperphagia, inhibition → anorexia", "satiety → medial nuclei; activation → inhibition of the feeding center"]}, {"q": "Give an account on the long-term factors of food intake.", "a": ["glucostatic: rise in glucose ↑ satiety; drop → opposite", "lipostatic: leptin from adipose tissue → activates satiety, inhibits feeding", "temperature: cold stimulates, hot depresses the feeding center"]}, {"q": "Give an account on the short-term factors of food intake.", "a": ["psychological: may ↑ or ↓ feeding-center activation", "taste receptors → inhibit feeding center", "stomach fullness → inhibits feeding center", "food in intestine → CCK and glucagon → inhibit feeding center"]}, {"q": "Mention the genetic causes of obesity.", "a": ["77% of childhood obesity inherited from obese parents", "Prader-Willi: 7 genes on chromosome 15 missing or unexpressed", "Bardet-Biedl: defect in chromosome 16"]}, {"q": "List the hormonal diseases and medications that cause obesity.", "a": ["hypothyroidism · Cushing’s syndrome · recent smoking cessation", "anti-convulsants (carbamazepine, valproate)", "anti-diabetics (sulfonylureas, TZDs) · certain antidepressants", "oral contraceptives · corticosteroids · antihistamines"]}, {"q": "List the medical complications of obesity.", "a": ["stroke, coronary heart disease", "type 2 diabetes, hypertension", "pulmonary disease, sleep apnea", "fatty liver, gallbladder disease", "cancers (breast, colon, uterus)", "osteoarthritis and gout"]}, {"q": "What are the five steps in evaluating obesity?", "a": ["focused obesity-related history", "physical examination: degree and type of obesity", "assessment of comorbid conditions", "determination of fitness level", "readiness to adopt lifestyle changes"]}, {"q": "Classify obesity according to BMI.", "a": ["< 18.5 underweight · 18.5–24.9 normal · 25–29.9 overweight", "30–34.9 class I · 35–39.9 class II · ≥ 40 class III", "degree: > 40 severe · 40–49.9 morbid · > 50 super"]}, {"q": "What is the limitation of BMI, and how is body fat measured?", "a": ["BMI overestimates fat in muscular athletes (muscle, not fat)", "direct: bioelectrical impedance", "indirect: Deurenberg % = 1.2 BMI + 0.23 age − 10.8 sex − 5.4"]}, {"q": "Compare apple- and pear-shaped obesity.", "a": ["apple → fat above waist line · visceral · higher risk · more in males", "pear → fat below waist line · subcutaneous · lower risk · more in females"]}, {"q": "Give the waist circumference cut-offs and how to differentiate abdominal fat.", "a": ["men > 102 cm · women > 88 cm → high risk", "TG > 177 mg/dL → visceral fat → CVD, T2DM", "TG < 177 mg/dL → subcutaneous fat"]}, {"q": "How is waist-hip ratio measured and what are its normal values?", "a": ["measure waist; measure widest part of hips; divide waist by hip", "normal: men < 0.9 , women < 0.7", "differentiates central from peripheral obesity"]}, {"q": "Mention the types of skin fold and imaging used in obesity.", "a": ["triceps · biceps · subscapular · supra-iliac (male > 40 mm , female > 50 mm )", "DXA · abdominal CT at L4–L5 · MRI · bioelectrical impedance"]}, {"q": "State the Endocrine Society guidelines for obesity treatment.", "a": ["BMI ≥ 25 → lifestyle (diet, exercise, behavior) in all approaches", "BMI ≥ 27 with comorbidity or > 30 → pharmacotherapy", "BMI ≥ 35 with comorbidity or > 40 → bariatric surgery"]}, {"q": "Describe the steps of diet planning for weight reduction.", "a": ["calculate BMR (gender formulae)", "multiply by activity factor ( 1.2 / 1.375 / 1.55 / 1.725 )", "reduce intake by 500–1000 kcal /day → 0.5–1 kg /week"]}, {"q": "List the side effects of calorie restriction.", "a": ["gallstones", "nausea", "fatigue", "headaches", "constipation", "muscle loss"]}, {"q": "Discuss drug and surgical treatment of obesity.", "a": ["drugs: BMI ≥ 30 + failure for 6 months ; amphetamine, sibutramine, orlistat (lipase inhibitor)", "orlistat side effects: flatulence, urgency, incontinence, steatorrhea, ↓ ADEK", "surgery: BMI ≥ 40 or ≥ 35 + risk or no response; banded gastroplasty, Roux-en-Y bypass"]}]}
+{
+ "mcq": [
+  {
+   "q": "Obesity in males is defined as body fat above ideal weight by more than:",
+   "o": [
+    "15%",
+    "20%",
+    "25%",
+    "30%"
+   ],
+   "a": 2,
+   "x": {
+    "r": "السمنة في الراجل يعني الدهون زادت عن الـ ideal body weight بأكتر من 25%.",
+    "w": [
+     "15% مش موجودة في الملف، الراجل أكتر من 25%.",
+     "20% مش موجودة في الملف، الراجل أكتر من 25%.",
+     "",
+     "30% دي نسبة الست، مش الراجل."
+    ],
+    "p": "Definition"
+   }
+  },
+  {
+   "q": "The feeding center is located in the:",
+   "o": [
+    "medial hypothalamus",
+    "lateral hypothalamus",
+    "pituitary gland",
+    "medulla"
+   ],
+   "a": 1,
+   "x": {
+    "r": "الـ Feeding center في الـ lateral nuclei بتاعة الـ hypothalamus.",
+    "w": [
+     "الـ medial hypothalamus ده مكان الـ Satiety center، مش الـ Feeding.",
+     "",
+     "الـ pituitary مش مذكورة في الملف، المركز في الـ hypothalamus.",
+     "الـ medulla مش مذكورة في الملف، المركز في الـ lateral hypothalamus."
+    ],
+    "p": "Feeding & satiety centers · hypothalamus"
+   }
+  },
+  {
+   "q": "Inhibition of the feeding center leads to:",
+   "o": [
+    "hyperphagia",
+    "anorexia",
+    "obesity",
+    "polydipsia"
+   ],
+   "a": 1,
+   "x": {
+    "r": "لو الـ Feeding center اتثبّط يحصل anorexia يعني فقدان شهية.",
+    "w": [
+     "الـ hyperphagia بتحصل لما الـ Feeding center يتنشّط، مش يتثبّط.",
+     "",
+     "التثبيط بيقلل الأكل، فمش هيعمل سمنة.",
+     "الـ polydipsia مش مذكورة في الملف أصلاً."
+    ],
+    "p": "Feeding & satiety centers · hypothalamus"
+   }
+  },
+  {
+   "q": "Leptin is released from:",
+   "o": [
+    "the stomach",
+    "the pancreas",
+    "adipose tissue",
+    "the liver"
+   ],
+   "a": 2,
+   "x": {
+    "r": "الـ leptin بيطلع من الـ adipose tissue ويقول للمخ حجم الدهون المتخزنة.",
+    "w": [
+     "المعدة بتأثر بالامتلاء (Stomach fullness)، مش هي اللي بتطلّع الـ leptin.",
+     "البنكرياس مش مذكور في الملف كمصدر للـ leptin.",
+     "",
+     "الكبد مش مذكور في الملف كمصدر للـ leptin."
+    ],
+    "p": "Food intake: long-term factors"
+   }
+  },
+  {
+   "q": "Leptin belongs to which theory of food intake?",
+   "o": [
+    "glucostatic",
+    "lipostatic",
+    "thermostatic",
+    "psychological"
+   ],
+   "a": 1,
+   "x": {
+    "r": "الـ leptin هو أساس الـ Lipostatic theory: الدهون بتطلعه فيشغّل الـ satiety.",
+    "w": [
+     "الـ Glucostatic مرتبطة بسكر الدم، مش بالـ leptin.",
+     "",
+     "الحرارة (Temperature) عامل لوحده بيأثر على الـ feeding center، مش الـ leptin.",
+     "الـ Psychological من الـ short-term factors، مالوش علاقة بالـ leptin."
+    ],
+    "p": "Food intake: long-term factors"
+   }
+  },
+  {
+   "q": "Cold weather:",
+   "o": [
+    "stimulates the feeding center",
+    "inhibits the feeding center",
+    "stimulates the satiety center",
+    "has no effect"
+   ],
+   "a": 0,
+   "x": {
+    "r": "الجو البارد بينبّه الـ Feeding center، والحر بيثبّطه.",
+    "w": [
+     "",
+     "اللي بيثبّط الـ Feeding center هو الجو الحر، مش البارد.",
+     "البرد بينبّه الـ Feeding center نفسه، مش الـ Satiety.",
+     "غلط، الملف قال الحرارة بتأثر: البرد بيفتح النفس والحر بيقللها."
+    ],
+    "p": "Food intake: long-term factors"
+   }
+  },
+  {
+   "q": "Which is a short-term factor of food intake?",
+   "o": [
+    "glucostatic theory",
+    "leptin",
+    "temperature",
+    "stomach fullness"
+   ],
+   "a": 3,
+   "x": {
+    "r": "امتلاء المعدة (Stomach fullness) من الـ short-term factors وبيثبّط الـ Feeding center.",
+    "w": [
+     "الـ Glucostatic theory من الـ long-term factors.",
+     "الـ leptin (Lipostatic) من الـ long-term factors.",
+     "الحرارة من الـ long-term factors.",
+     ""
+    ],
+    "p": "Short-term factors"
+   }
+  },
+  {
+   "q": "Food in the intestine inhibits feeding through secretion of:",
+   "o": [
+    "insulin and ghrelin",
+    "CCK and glucagon",
+    "leptin and cortisol",
+    "gastrin and secretin"
+   ],
+   "a": 1,
+   "x": {
+    "r": "الأكل في الأمعاء بيطلّع CCK (Cholecystokinin) وglucagon فيثبّطوا الـ Feeding center.",
+    "w": [
+     "الـ insulin والـ ghrelin مش مذكورين في الملف هنا.",
+     "",
+     "الـ leptin بيطلع من الدهون (long-term)، والـ cortisol مرتبط بالـ Cushing.",
+     "الـ gastrin والـ secretin مش مذكورين في الملف."
+    ],
+    "p": "Short-term factors"
+   }
+  },
+  {
+   "q": "Fat-cell multiplication is called:",
+   "o": [
+    "hypertrophy",
+    "hyperplasia",
+    "atrophy",
+    "metaplasia"
+   ],
+   "a": 1,
+   "x": {
+    "r": "زيادة عدد الخلايا الدهنية اسمها hyperplasia.",
+    "w": [
+     "الـ hypertrophy معناها الخلية تكبر في الحجم، مش في العدد.",
+     "",
+     "الـ atrophy مش مذكورة في الملف.",
+     "الـ metaplasia مش مذكورة في الملف."
+    ],
+    "p": "Energy imbalance: effects in the body"
+   }
+  },
+  {
+   "q": "Prader-Willi syndrome involves chromosome:",
+   "o": [
+    "13",
+    "15",
+    "16",
+    "21"
+   ],
+   "a": 1,
+   "x": {
+    "r": "الـ Prader-Willi فيه 7 genes على chromosome 15 ناقصة أو مش شغالة.",
+    "w": [
+     "chromosome 13 مش مذكور في الملف، الـ Prader-Willi على 15.",
+     "",
+     "chromosome 16 ده الـ Bardet-Biedl، مش الـ Prader-Willi.",
+     "chromosome 21 مش مذكور في الملف، الصح 15."
+    ],
+    "p": "Genetic factors"
+   }
+  },
+  {
+   "q": "Which hormonal disease causes obesity?",
+   "o": [
+    "hyperthyroidism",
+    "hypothyroidism",
+    "Addison’s disease",
+    "diabetes insipidus"
+   ],
+   "a": 1,
+   "x": {
+    "r": "الـ hypothyroidism من الأمراض الهرمونية اللي بتسبب سمنة مع الـ Cushing.",
+    "w": [
+     "الملف ذكر الـ hypothyroidism (قلة الدرقية)، مش الـ hyperthyroidism.",
+     "",
+     "الـ Addison مش مذكور في الملف، المذكور الـ Cushing's syndrome.",
+     "الـ diabetes insipidus مش مذكور في الملف."
+    ],
+    "p": "Hormonal diseases and medications"
+   }
+  },
+  {
+   "q": "All of these drugs can cause obesity EXCEPT:",
+   "o": [
+    "corticosteroids",
+    "oral contraceptives",
+    "valproate",
+    "orlistat"
+   ],
+   "a": 3,
+   "x": {
+    "r": "الـ orlistat دوا لعلاج السمنة (Lipase inhibitor)، مش بيسببها.",
+    "w": [
+     "الـ corticosteroids من الأدوية اللي بتسبب سمنة في الملف.",
+     "حبوب منع الحمل من الأدوية اللي بتسبب سمنة في الملف.",
+     "الـ valproate من الـ anti-convulsants اللي بتسبب سمنة.",
+     ""
+    ],
+    "p": "Hormonal diseases and medications"
+   }
+  },
+  {
+   "q": "Which is NOT one of the five steps of evaluating obesity?",
+   "o": [
+    "focused history",
+    "fitness level",
+    "readiness for change",
+    "CT of the brain"
+   ],
+   "a": 3,
+   "x": {
+    "r": "خطوات التقييم الخمسة مفيهاش CT على المخ.",
+    "w": [
+     "الـ focused history هي الخطوة الأولى في التقييم.",
+     "تحديد الـ fitness level هي الخطوة الرابعة.",
+     "الاستعداد لتغيير الـ lifestyle هي الخطوة الخامسة.",
+     ""
+    ],
+    "p": "Five steps in evaluating obesity"
+   }
+  },
+  {
+   "q": "BMI is calculated as:",
+   "o": [
+    "weight (kg) × height (m)",
+    "weight (kg) ÷ height (m)²",
+    "height ÷ weight",
+    "waist ÷ hip"
+   ],
+   "a": 1,
+   "x": {
+    "r": "الـ BMI = الوزن بالكيلو ÷ مربع الطول بالمتر.",
+    "w": [
+     "مش ضرب، الوزن بيتقسم على مربع الطول.",
+     "",
+     "ده مقلوب، الوزن هو اللي بيتقسم على الطول تربيع.",
+     "الوسط ÷ الورك ده الـ Waist-hip ratio، مش الـ BMI."
+    ],
+    "p": "BMI"
+   }
+  },
+  {
+   "q": "A BMI of 27 is classified as:",
+   "o": [
+    "normal",
+    "overweight",
+    "obesity class I",
+    "obesity class II"
+   ],
+   "a": 1,
+   "x": {
+    "r": "BMI بين 25 و29.9 يبقى overweight، و27 جواه.",
+    "w": [
+     "الطبيعي من 18.5 لـ 24.9، و27 أعلى منه.",
+     "",
+     "الـ obesity class I من 30 لـ 34.9.",
+     "الـ obesity class II من 35 لـ 39.9."
+    ],
+    "p": "BMI classification (kg/m2)"
+   }
+  },
+  {
+   "q": "Obesity class II has a BMI of:",
+   "o": [
+    "25–29.9",
+    "30–34.9",
+    "35–39.9",
+    "≥ 40"
+   ],
+   "a": 2,
+   "x": {
+    "r": "الـ Obesity class II الـ BMI بتاعها من 35 لـ 39.9.",
+    "w": [
+     "25–29.9 ده الـ overweight.",
+     "30–34.9 ده الـ obesity class I.",
+     "",
+     "40 أو أكتر ده الـ obesity class III."
+    ],
+    "p": "BMI classification (kg/m2)"
+   }
+  },
+  {
+   "q": "A main limitation of BMI is that it:",
+   "o": [
+    "ignores height",
+    "overestimates fat in muscular people",
+    "is only for children",
+    "needs CT"
+   ],
+   "a": 1,
+   "x": {
+    "r": "الـ BMI ممكن يكبّر الدهون في الرياضي لأن الوزن العالي جاي من العضل مش الدهون.",
+    "w": [
+     "غلط، الطول داخل في معادلة الـ BMI.",
+     "",
+     "مش للأطفال بس، والأطفال ليهم BMI-for-age percentiles.",
+     "الـ BMI محتاج وزن وطول بس، مش CT."
+    ],
+    "p": "A limitation of BMI"
+   }
+  },
+  {
+   "q": "In the Deurenberg equation, sex equals:",
+   "o": [
+    "1 for females",
+    "1 for males",
+    "0 for males",
+    "2 for males"
+   ],
+   "a": 1,
+   "x": {
+    "r": "في معادلة Deurenberg الـ sex بيبقى 1 للراجل و0 للست.",
+    "w": [
+     "غلط، الست قيمتها 0 مش 1.",
+     "",
+     "ده مقلوب، الـ 0 للست والراجل 1.",
+     "2 مش موجودة في الملف، الراجل 1."
+    ],
+    "p": "Diagnosis: body-fat percentage"
+   }
+  },
+  {
+   "q": "High-risk waist circumference in women is more than:",
+   "o": [
+    "80 cm",
+    "88 cm",
+    "94 cm",
+    "102 cm"
+   ],
+   "a": 1,
+   "x": {
+    "r": "الـ waist في الست فوق 88 cm يبقى high risk.",
+    "w": [
+     "80 cm مش موجودة في الملف، الست فوق 88.",
+     "",
+     "94 cm مش موجودة في الملف، الست فوق 88.",
+     "102 cm ده حد الراجل، مش الست."
+    ],
+    "p": "Waist circumference"
+   }
+  },
+  {
+   "q": "Apple-shaped obesity is characterized by fat:",
+   "o": [
+    "below the waist line",
+    "above the waist line",
+    "only in the thighs",
+    "in the arms"
+   ],
+   "a": 1,
+   "x": {
+    "r": "الـ Apple-shaped الدهون فيها فوق خط الوسط وهي visceral.",
+    "w": [
+     "الدهون تحت الوسط دي الـ Pear-shaped.",
+     "",
+     "الفخاد مرتبطة بالـ Pear، والـ Apple دهونه فوق الوسط.",
+     "الدراعات مش مذكورة في الملف، الـ Apple فوق الوسط."
+    ],
+    "p": "Apple- vs pear-shaped obesity"
+   }
+  },
+  {
+   "q": "A high waist with fasting TG < 177 mg/dL means:",
+   "o": [
+    "visceral fat",
+    "subcutaneous fat",
+    "diabetes",
+    "metabolic syndrome"
+   ],
+   "a": 1,
+   "x": {
+    "r": "وسط عالي مع TG أقل من 177 يبقى subcutaneous fat ومش في نفس الخطر.",
+    "w": [
+     "الـ visceral fat لما الـ TG أكتر من 177، مش أقل.",
+     "",
+     "خطر الـ T2DM مع الـ visceral (TG > 177)، مش هنا.",
+     "الـ metabolic syndrome مرتبط بالـ visceral (Apple)، مش بالـ TG الواطي."
+    ],
+    "p": "Differentiating abdominal fat"
+   }
+  },
+  {
+   "q": "Normal waist-hip ratio in men is less than:",
+   "o": [
+    "0.7",
+    "0.8",
+    "0.9",
+    "1.2"
+   ],
+   "a": 2,
+   "x": {
+    "r": "الـ WHR الطبيعي في الراجل أقل من 0.9.",
+    "w": [
+     "0.7 ده رقم الست، مش الراجل.",
+     "0.8 مش موجودة في الملف، الراجل أقل من 0.9.",
+     "",
+     "1.2 مش موجودة في الملف، الراجل أقل من 0.9."
+    ],
+    "p": "Waist-hip ratio (WHR)"
+   }
+  },
+  {
+   "q": "Which is NOT a site for skin-fold measurement?",
+   "o": [
+    "triceps",
+    "subscapular",
+    "supra-iliac",
+    "calf"
+   ],
+   "a": 3,
+   "x": {
+    "r": "أماكن الـ skin fold 4: triceps وbiceps وsubscapular وsupra-iliac، والـ calf مش منهم.",
+    "w": [
+     "الـ triceps من أماكن الـ skin fold فعلاً.",
+     "الـ subscapular من أماكن الـ skin fold فعلاً.",
+     "الـ supra-iliac من أماكن الـ skin fold فعلاً.",
+     ""
+    ],
+    "p": "Skin-fold thickness"
+   }
+  },
+  {
+   "q": "Abdominal CT for fat is done at the level of:",
+   "o": [
+    "T12–L1",
+    "L2–L3",
+    "L4–L5",
+    "S1–S2"
+   ],
+   "a": 2,
+   "x": {
+    "r": "الـ abdominal CT بيتعمل عند مستوى L4–L5.",
+    "w": [
+     "T12–L1 مش موجود في الملف، الصح L4–L5.",
+     "L2–L3 مش موجود في الملف، الصح L4–L5.",
+     "",
+     "S1–S2 مش موجود في الملف، الصح L4–L5."
+    ],
+    "p": "Diagnosis: imaging and instruments"
+   }
+  },
+  {
+   "q": "Per Endocrine Society, bariatric surgery is considered at BMI:",
+   "o": [
+    "≥ 25",
+    "≥ 27",
+    "≥ 35 with comorbidity",
+    "≥ 30 alone"
+   ],
+   "a": 2,
+   "x": {
+    "r": "الـ Bariatric surgery من BMI 35 مع comorbidity أو أكتر من 40.",
+    "w": [
+     "25 أو أكتر ده الـ Lifestyle بس.",
+     "27 أو أكتر (مع comorbidity) ده الـ Pharmacotherapy.",
+     "",
+     "أكتر من 30 لوحده ده حد الأدوية، الجراحة لوحدها من فوق 40."
+    ],
+    "p": "Endocrine Society guidelines"
+   }
+  },
+  {
+   "q": "The activity factor for moderate exercise (3–5 days/week) is:",
+   "o": [
+    "1.2",
+    "1.375",
+    "1.55",
+    "1.725"
+   ],
+   "a": 2,
+   "x": {
+    "r": "التمرين المتوسط 3–5 أيام في الأسبوع معامله 1.55.",
+    "w": [
+     "1.2 ده لقليل أو مفيش تمرين.",
+     "1.375 ده للتمرين الخفيف (light).",
+     "",
+     "1.725 ده للـ very active (6–7 أيام)."
+    ],
+    "p": "Step 2: activity factor (Harris-Benedict)"
+   }
+  },
+  {
+   "q": "Reducing intake by 500–1000 kcal/day causes a weekly loss of:",
+   "o": [
+    "0.1–0.2 kg",
+    "0.5–1.0 kg",
+    "2–4 kg",
+    "5 kg"
+   ],
+   "a": 1,
+   "x": {
+    "r": "تقليل 500–1000 kcal في اليوم بيخسّس 0.5–1 kg في الأسبوع.",
+    "w": [
+     "0.1–0.2 kg مش موجودة في الملف، الصح 0.5–1 kg.",
+     "",
+     "2–4 kg دي في الشهر، مش في الأسبوع.",
+     "5 kg مش موجودة في الملف، الصح 0.5–1 kg."
+    ],
+    "p": "Diet planning"
+   }
+  },
+  {
+   "q": "A low-fat diet keeps fat below:",
+   "o": [
+    "10%",
+    "20%",
+    "30%",
+    "50%"
+   ],
+   "a": 1,
+   "x": {
+    "r": "الـ Low-fat diet الدهون فيه تحت 20%.",
+    "w": [
+     "10% مش موجودة في الملف، الصح تحت 20%.",
+     "",
+     "30% ده متوسط الدهون الطبيعي، مش الـ low-fat.",
+     "50% دي حد الكارب في الـ low-carb، مش الدهون."
+    ],
+    "p": "Types of diet for weight reduction"
+   }
+  },
+  {
+   "q": "Orlistat acts as a:",
+   "o": [
+    "feeding-center inhibitor",
+    "lipase inhibitor",
+    "leptin analog",
+    "insulin secretagogue"
+   ],
+   "a": 1,
+   "x": {
+    "r": "الـ orlistat بيمنع الـ lipase فجزء كبير من الدهون ينزل مع البراز.",
+    "w": [
+     "اللي بيثبّط الـ Feeding center هو الـ amphetamine.",
+     "",
+     "مش مذكور في الملف، الـ orlistat شغله lipase inhibitor.",
+     "مش مذكور في الملف، الـ orlistat lipase inhibitor."
+    ],
+    "p": "Pharmacological treatment"
+   }
+  },
+  {
+   "q": "All are contraindications to obesity treatment EXCEPT:",
+   "o": [
+    "active cancer",
+    "pregnancy",
+    "bulimia",
+    "hypertension"
+   ],
+   "a": 3,
+   "x": {
+    "r": "موانع العلاج 4: active cancer وeating disorders والحمل والمرض الشديد، والضغط مش منهم.",
+    "w": [
+     "الـ active cancer من موانع العلاج فعلاً.",
+     "الحمل من الموانع فعلاً، تستنى لحد ما تولد.",
+     "الـ bulimia من الـ eating disorders، وده من الموانع.",
+     ""
+    ],
+    "p": "Contraindications to treatment"
+   }
+  }
+ ],
+ "written": [
+  {
+   "q": "Define obesity.",
+   "a": [
+    "abnormal accumulation of body fat over the ideal body weight",
+    "> 25% in males, > 30% in females",
+    "energy imbalance: energy in (food) ≠ energy out (exercise, body functions)"
+   ]
+  },
+  {
+   "q": "List the causes of obesity.",
+   "a": [
+    "lifestyle and diet",
+    "environmental factors",
+    "genetic factors",
+    "certain hormonal diseases",
+    "medications"
+   ]
+  },
+  {
+   "q": "What happens in the body with energy imbalance?",
+   "a": [
+    "excess energy stored in fat cells",
+    "cells enlarge (hypertrophy) or multiply (hyperplasia)",
+    "with time → obesity"
+   ]
+  },
+  {
+   "q": "Compare the feeding and satiety centers.",
+   "a": [
+    "feeding → lateral nuclei of hypothalamus; activation → hyperphagia, inhibition → anorexia",
+    "satiety → medial nuclei; activation → inhibition of the feeding center"
+   ]
+  },
+  {
+   "q": "Give an account on the long-term factors of food intake.",
+   "a": [
+    "glucostatic: rise in glucose ↑ satiety; drop → opposite",
+    "lipostatic: leptin from adipose tissue → activates satiety, inhibits feeding",
+    "temperature: cold stimulates, hot depresses the feeding center"
+   ]
+  },
+  {
+   "q": "Give an account on the short-term factors of food intake.",
+   "a": [
+    "psychological: may ↑ or ↓ feeding-center activation",
+    "taste receptors → inhibit feeding center",
+    "stomach fullness → inhibits feeding center",
+    "food in intestine → CCK and glucagon → inhibit feeding center"
+   ]
+  },
+  {
+   "q": "Mention the genetic causes of obesity.",
+   "a": [
+    "77% of childhood obesity inherited from obese parents",
+    "Prader-Willi: 7 genes on chromosome 15 missing or unexpressed",
+    "Bardet-Biedl: defect in chromosome 16"
+   ]
+  },
+  {
+   "q": "List the hormonal diseases and medications that cause obesity.",
+   "a": [
+    "hypothyroidism · Cushing’s syndrome · recent smoking cessation",
+    "anti-convulsants (carbamazepine, valproate)",
+    "anti-diabetics (sulfonylureas, TZDs) · certain antidepressants",
+    "oral contraceptives · corticosteroids · antihistamines"
+   ]
+  },
+  {
+   "q": "List the medical complications of obesity.",
+   "a": [
+    "stroke, coronary heart disease",
+    "type 2 diabetes, hypertension",
+    "pulmonary disease, sleep apnea",
+    "fatty liver, gallbladder disease",
+    "cancers (breast, colon, uterus)",
+    "osteoarthritis and gout"
+   ]
+  },
+  {
+   "q": "What are the five steps in evaluating obesity?",
+   "a": [
+    "focused obesity-related history",
+    "physical examination: degree and type of obesity",
+    "assessment of comorbid conditions",
+    "determination of fitness level",
+    "readiness to adopt lifestyle changes"
+   ]
+  },
+  {
+   "q": "Classify obesity according to BMI.",
+   "a": [
+    "< 18.5 underweight · 18.5–24.9 normal · 25–29.9 overweight",
+    "30–34.9 class I · 35–39.9 class II · ≥ 40 class III",
+    "degree: > 40 severe · 40–49.9 morbid · > 50 super"
+   ]
+  },
+  {
+   "q": "What is the limitation of BMI, and how is body fat measured?",
+   "a": [
+    "BMI overestimates fat in muscular athletes (muscle, not fat)",
+    "direct: bioelectrical impedance",
+    "indirect: Deurenberg % = 1.2 BMI + 0.23 age − 10.8 sex − 5.4"
+   ]
+  },
+  {
+   "q": "Compare apple- and pear-shaped obesity.",
+   "a": [
+    "apple → fat above waist line · visceral · higher risk · more in males",
+    "pear → fat below waist line · subcutaneous · lower risk · more in females"
+   ]
+  },
+  {
+   "q": "Give the waist circumference cut-offs and how to differentiate abdominal fat.",
+   "a": [
+    "men > 102 cm · women > 88 cm → high risk",
+    "TG > 177 mg/dL → visceral fat → CVD, T2DM",
+    "TG < 177 mg/dL → subcutaneous fat"
+   ]
+  },
+  {
+   "q": "How is waist-hip ratio measured and what are its normal values?",
+   "a": [
+    "measure waist; measure widest part of hips; divide waist by hip",
+    "normal: men < 0.9 , women < 0.7",
+    "differentiates central from peripheral obesity"
+   ]
+  },
+  {
+   "q": "Mention the types of skin fold and imaging used in obesity.",
+   "a": [
+    "triceps · biceps · subscapular · supra-iliac (male > 40 mm , female > 50 mm )",
+    "DXA · abdominal CT at L4–L5 · MRI · bioelectrical impedance"
+   ]
+  },
+  {
+   "q": "State the Endocrine Society guidelines for obesity treatment.",
+   "a": [
+    "BMI ≥ 25 → lifestyle (diet, exercise, behavior) in all approaches",
+    "BMI ≥ 27 with comorbidity or > 30 → pharmacotherapy",
+    "BMI ≥ 35 with comorbidity or > 40 → bariatric surgery"
+   ]
+  },
+  {
+   "q": "Describe the steps of diet planning for weight reduction.",
+   "a": [
+    "calculate BMR (gender formulae)",
+    "multiply by activity factor ( 1.2 / 1.375 / 1.55 / 1.725 )",
+    "reduce intake by 500–1000 kcal /day → 0.5–1 kg /week"
+   ]
+  },
+  {
+   "q": "List the side effects of calorie restriction.",
+   "a": [
+    "gallstones",
+    "nausea",
+    "fatigue",
+    "headaches",
+    "constipation",
+    "muscle loss"
+   ]
+  },
+  {
+   "q": "Discuss drug and surgical treatment of obesity.",
+   "a": [
+    "drugs: BMI ≥ 30 + failure for 6 months ; amphetamine, sibutramine, orlistat (lipase inhibitor)",
+    "orlistat side effects: flatulence, urgency, incontinence, steatorrhea, ↓ ADEK",
+    "surgery: BMI ≥ 40 or ≥ 35 + risk or no response; banded gastroplasty, Roux-en-Y bypass"
+   ]
+  }
+ ]
+}

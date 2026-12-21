@@ -1,1 +1,801 @@
-{"mcq": [{"q": "Peripheral vascular assessment is vital in all of the following EXCEPT:", "o": ["Compartment syndrome", "Diabetic neurovasculopathy", "Trauma", "Simple myopia"], "a": 3}, {"q": "The deep veins of the legs carry what percentage of venous return?", "o": ["50%", "70%", "90%", "30%"], "a": 2}, {"q": "Which lymph nodes are palpable?", "o": ["Mesenteric nodes", "Cervical, supraclavicular, axillary, arm and leg nodes", "Para-aortic nodes", "Hilar nodes"], "a": 1}, {"q": "A pale limb on inspection may refer to:", "o": ["Ischemia", "Cellulitis", "Venous eczema", "Lymphedema"], "a": 0}, {"q": "Shiny skin on inspection can indicate:", "o": ["DVT (deep vein thrombosis)", "PAD (peripheral arterial disease)", "Cirrhosis", "Cellulitis"], "a": 1}, {"q": "Unilateral non-pitting edema may indicate:", "o": ["CHF (congestive heart failure)", "Renal failure", "DVT (deep vein thrombosis)", "Cirrhosis"], "a": 2}, {"q": "Classically, bilateral pitting edema is caused by:", "o": ["CHF (congestive heart failure)", "DVT (deep vein thrombosis)", "Compartment syndrome", "Arterial embolus"], "a": 0}, {"q": "The usual site of a venous ulcer is:", "o": ["Tips of the toes", "Leg below the knee and above the ankle", "Head of the first metatarsal", "The heel only"], "a": 1}, {"q": "Neuropathic ulcers most commonly result from:", "o": ["Diabetes", "Venous hypertension", "Lymphedema", "Cellulitis"], "a": 0}, {"q": "All are pressure areas to inspect EXCEPT:", "o": ["Heel", "Both malleoli", "Head of first metatarsal", "Anterior thigh"], "a": 3}, {"q": "Which is NOT one of the 5 Ps of ischemia?", "o": ["Pallor", "Poikilothermia", "Paresthesia", "Pruritus"], "a": 3}, {"q": "Normal capillary refill time is:", "o": ["1–2 s", "5–7 s", "8–10 s", "More than 10 s"], "a": 0}, {"q": "A pulse graded 2+ means:", "o": ["Absent", "Diminished", "Normal", "Bounding"], "a": 2}, {"q": "A bounding pulse is graded:", "o": ["1+", "2+", "3+", "4+"], "a": 3}, {"q": "The brachial pulse is palpated:", "o": ["Lateral to the biceps tendon", "Medial to the biceps tendon at the antecubital crease", "Over the olecranon", "Behind the medial epicondyle only"], "a": 1}, {"q": "The carotid artery lies at the level of the:", "o": ["Hyoid bone", "Thyroid cartilage", "Clavicle", "Mandible angle only"], "a": 1}, {"q": "The femoral pulse is felt below the inguinal ligament midway between the symphysis pubis and the:", "o": ["Umbilicus", "ASIS (anterior superior iliac spine)", "Greater trochanter", "Pubic tubercle"], "a": 1}, {"q": "The posterior tibial pulse is felt just posterior to the:", "o": ["Lateral malleolus", "Medial malleolus", "Navicular", "Fibular head"], "a": 1}, {"q": "The dorsalis pedis artery is congenitally absent in about:", "o": ["1% of people", "10% of people", "30% of people", "50% of people"], "a": 1}, {"q": "When using a Doppler, the probe is held at:", "o": ["30° to the skin", "45° to the skin", "60° to the skin", "90° to the skin"], "a": 2}, {"q": "A palpable vibration over a loud bruit is called a:", "o": ["Murmur", "Thrill", "Rub", "Click"], "a": 1}, {"q": "In Buerger’s test, an ischemic leg shows pallor at:", "o": ["90°", "15–30° within 30–60 s", "60–75°", "45° after 5 minutes"], "a": 1}, {"q": "A vascular angle below 20° in Buerger’s test indicates:", "o": ["Normal circulation", "Mild ischemia", "Severe ischemia", "Venous insufficiency"], "a": 2}, {"q": "An ABI (ankle-brachial index) below 0.4 indicates:", "o": ["Normal", "Mild PAD (peripheral arterial disease)", "Critical ischemia", "DVT (deep vein thrombosis)"], "a": 2}, {"q": "First-line investigation in acute limb ischemia is:", "o": ["CTA (CT angiography)", "Plain X-ray", "ECG", "Echocardiography"], "a": 0}, {"q": "Which is NOT a factor that helps venous return?", "o": ["Respiration", "Vein valves", "Calf muscle pump", "Arterial vasoconstriction"], "a": 3}, {"q": "Dark red-brown staining of the leg from venous hypertension is:", "o": ["Atrophie blanche", "Hemosiderin deposition", "Lipodermatosclerosis", "Gangrene"], "a": 1}, {"q": "The percussion (Schwartz) test assesses the competence of the:", "o": ["Great saphenous vein", "Femoral artery", "Popliteal artery", "Lymphatics"], "a": 0}, {"q": "In Trendelenburg’s test, Phase I negative and Phase II positive means:", "o": ["Normal", "Incompetent SPF (saphenofemoral) valve", "Incompetent perforating vein", "Arterial occlusion"], "a": 1}, {"q": "In the cuff pressure test, a patient with DVT (deep vein thrombosis) cannot tolerate more than:", "o": ["20 mmHg", "40 mmHg", "80 mmHg", "120 mmHg"], "a": 1}], "written": [{"q": "Mention the conditions in which peripheral vascular assessment is vital.", "a": ["PAD (peripheral arterial disease) and its complications", "DVT (deep vein thrombosis) / superficial thrombophlebitis", "diabetic neurovasculopathy", "compartment syndrome", "undifferentiated shock (multiple risk factors)", "trauma"]}, {"q": "Write a short note on the components of the vascular system.", "a": ["Arteries → carry oxygenated blood from the heart", "Veins → deep veins of the legs carry 90% of venous return", "Superficial veins → great saphenous, small saphenous, communicating veins", "Lymphatics → immunity; only cervical, supraclavicular, axillary, arm and leg nodes are palpable"]}, {"q": "List the common arteries to examine.", "a": ["superficial temporal", "external maxillary", "carotid", "brachial", "ulnar", "radial", "femoral", "popliteal", "posterior tibial", "dorsalis pedis"]}, {"q": "Describe the skin appearance findings on arterial inspection.", "a": ["Gangrene → missing toes or blackening", "Pale limb → ischemia", "Shiny skin → PAD (peripheral arterial disease)", "Erythema → cellulitis, inflammation, rashes", "Peripheral cyanosis → blue fingertips"]}, {"q": "List the pressure areas to look at in the foot.", "a": ["lateral side of the foot", "head of first metatarsal", "heel", "both malleoli", "tips of the toes", "between each of the toes"]}, {"q": "Differentiate unilateral from bilateral edema.", "a": ["Unilateral → non-pitting; may indicate DVT (may also pit); can be painless", "Bilateral → pitting; classically CHF (congestive heart failure)", "Bilateral → also cirrhosis, renal failure, venous insufficiency"]}, {"q": "Compare venous and neuropathic ulcers.", "a": ["Venous → cause: poor venous flow", "Venous → site: lateral, medial, posterior leg below knee, above ankle; often painful", "Neuropathic → cause: neurovascular changes, mostly diabetes", "Neuropathic → starts with casual trauma; poor healing, may become infected"]}, {"q": "What is the clinical value of skin temperature?", "a": ["cool or warm → clue to poor circulation", "shock, acute limb ischemia, compartment syndrome", "compare with the contralateral limb → local vs systemic cause"]}, {"q": "List the 5 Ps of ischemia.", "a": ["pain", "paresthesia", "pallor", "pulselessness", "poikilothermia"]}, {"q": "Describe the capillary refill time test.", "a": ["tests circulation and perfusion", "press the nailbed until it turns white, then release", "time the return of colour", "Normal → 1–2 s", "Prolonged → poor perfusion"]}, {"q": "Give the grading of pulse amplitude.", "a": ["0 → absent, unable to palpate", "1 + → diminished", "2 + → normal", "3 + → increased", "4 + → bounding"]}, {"q": "Describe how to examine the femoral pulse.", "a": ["cover genitalia, slightly abduct the thigh", "press deeply below inguinal ligament, midway between symphysis pubis and ASIS (anterior superior iliac spine)", "note volume and repeat on the other side", "compare timing with radial pulse", "Normal → same as radial, simultaneous"]}, {"q": "Describe the location and technique of the dorsalis pedis and posterior tibial pulses.", "a": ["Dorsalis pedis → fingertips on dorsum of forefoot, lateral to extensor hallucis tendon", "Dorsalis pedis → congenitally absent in about 10%", "Posterior tibial → just posterior to the medial malleolus", "Posterior tibial → fingers between malleolus and Achilles tendon; obesity or edema may hide it"]}, {"q": "How is the Doppler used for hard-to-find pulses?", "a": ["Doppler locates the pulse, then palpate for strength", "compare with the contralateral limb", "probe at 60 ° toward blood flow", "avoid pressing on the probe; extra gel helps"]}, {"q": "Describe auscultation in arterial examination.", "a": ["listen for bruits at aorta, iliac, femoral, subclavian, carotid", "light to moderate diaphragm pressure after palpation", "thrill → palpable vibration over a loud bruit; record it"]}, {"q": "List the special tests of arterial examination.", "a": ["Buerger’s test", "capillary refill time", "immersion test", "temperature gradient test", "Allen’s test", "ankle-brachial index"]}, {"q": "Describe Buerger’s test and its interpretation.", "a": ["Purpose → arterial sufficiency", "Vascular angle → angle at which raised leg turns pale", "Normal → pink even at 90 °", "Ischemic → pallor at 15–30 ° within 30–60 s", "Below 20 ° → severe ischemia"]}, {"q": "Define the ankle-brachial index and interpret it.", "a": ["ABI (ankle-brachial index) = ankle systolic ÷ brachial systolic pressure", "cuff on ankle, pedal pulse by Doppler, inflate, release slowly", "< 0.9 → PAD (peripheral arterial disease) or arterial occlusion", "< 0.4 → critical ischemia"]}, {"q": "Describe Trendelenburg’s test and its interpretation.", "a": ["supine, leg raised 45 ° for 15 s , tourniquet above knee, stand", "Normal → fills slowly from below over ~30 s", "Immediate filling with tourniquet → incompetent deep and communicating veins", "Sudden filling after release → incompetent great saphenous valves", "Phase I +ve → perforating vein; Phase II +ve → SPF (saphenofemoral) valve"]}, {"q": "List the tests for deep venous thrombosis with their abnormal findings.", "a": ["Calf tender test → pain on slight pressure on calf against tibia", "Homan’s test → great pain on squeezing gastrocnemius with sudden dorsiflexion", "Cuff pressure test → cannot tolerate more than 40 mmHg (normal up to 120 mmHg and 50 more)"]}]}
+{
+ "mcq": [
+  {
+   "q": "Peripheral vascular assessment is vital in all of the following EXCEPT:",
+   "o": [
+    "Compartment syndrome",
+    "Diabetic neurovasculopathy",
+    "Trauma",
+    "Simple myopia"
+   ],
+   "a": 3,
+   "x": {
+    "r": "قصر النظر (Myopia) مشكلة في العين ومالهاش علاقة بالأوعية، والملف عدّ 6 حالات مش منها.",
+    "w": [
+     "الـ Compartment syndrome من الـ 6 حالات اللي الفحص فيها مهم.",
+     "الـ Diabetic neurovasculopathy من الحالات اللي الفحص فيها مهم.",
+     "الـ Trauma من الـ 6 حالات اللي الملف ذكرها.",
+     ""
+    ],
+    "p": "Why Vascular Assessment Matters"
+   }
+  },
+  {
+   "q": "The deep veins of the legs carry what percentage of venous return?",
+   "o": [
+    "50%",
+    "70%",
+    "90%",
+    "30%"
+   ],
+   "a": 2,
+   "x": {
+    "r": "الـ Deep veins في الرجل بتشيل 90% من الـ Venous return.",
+    "w": [
+     "50% رقم مش في الملف، الصح 90%.",
+     "70% رقم مش في الملف، الصح 90%.",
+     "",
+     "30% رقم مش في الملف، الصح 90%."
+    ],
+    "p": "Vascular System Components"
+   }
+  },
+  {
+   "q": "Which lymph nodes are palpable?",
+   "o": [
+    "Mesenteric nodes",
+    "Cervical, supraclavicular, axillary, arm and leg nodes",
+    "Para-aortic nodes",
+    "Hilar nodes"
+   ],
+   "a": 1,
+   "x": {
+    "r": "الغدد اللي بتتحس بس هي الـ Cervical والـ Supraclavicular والـ Axillary والدراع والرجل.",
+    "w": [
+     "الـ Mesenteric nodes مش موجودة في الملف، والمحسوس بس العنق والإبط والأطراف.",
+     "",
+     "الـ Para-aortic nodes مش موجودة في الملف، والمحسوس بس العنق والإبط والأطراف.",
+     "الـ Hilar nodes مش موجودة في الملف، والمحسوس بس العنق والإبط والأطراف."
+    ],
+    "p": "Vascular System Components"
+   }
+  },
+  {
+   "q": "A pale limb on inspection may refer to:",
+   "o": [
+    "Ischemia",
+    "Cellulitis",
+    "Venous eczema",
+    "Lymphedema"
+   ],
+   "a": 0,
+   "x": {
+    "r": "الطرف الباهت (Pale limb) ممكن يشاور على Ischemia.",
+    "w": [
+     "",
+     "الـ Cellulitis بيعمل احمرار (Erythema)، مش شحوب.",
+     "الـ Venous eczema احمرار وجفاف في الساق، مش شحوب.",
+     "الـ Lymphedema مش مذكور في الملف كسبب للشحوب."
+    ],
+    "p": "Arterial Examination · Inspection"
+   }
+  },
+  {
+   "q": "Shiny skin on inspection can indicate:",
+   "o": [
+    "DVT (deep vein thrombosis)",
+    "PAD (peripheral arterial disease)",
+    "Cirrhosis",
+    "Cellulitis"
+   ],
+   "a": 1,
+   "x": {
+    "r": "الجلد اللامع (Shiny skin) ممكن يدل على PAD.",
+    "w": [
+     "الـ DVT بيعمل ورم في ناحية واحدة، مش جلد لامع.",
+     "",
+     "الـ Cirrhosis من أسباب الورم في الناحيتين، مش الجلد اللامع.",
+     "الـ Cellulitis بيعمل احمرار (Erythema)، مش جلد لامع."
+    ],
+    "p": "Arterial Examination · Inspection"
+   }
+  },
+  {
+   "q": "Unilateral non-pitting edema may indicate:",
+   "o": [
+    "CHF (congestive heart failure)",
+    "Renal failure",
+    "DVT (deep vein thrombosis)",
+    "Cirrhosis"
+   ],
+   "a": 2,
+   "x": {
+    "r": "الورم في ناحية واحدة non-pitting ممكن يكون DVT، لأن السبب موضعي (Local).",
+    "w": [
+     "الـ CHF بيعمل ورم في الناحيتين pitting، لأنه سبب Systemic.",
+     "الـ Renal failure بيعمل ورم في الناحيتين pitting.",
+     "",
+     "الـ Cirrhosis بيعمل ورم في الناحيتين pitting."
+    ],
+    "p": "Pressure Areas, Edema & Scars"
+   }
+  },
+  {
+   "q": "Classically, bilateral pitting edema is caused by:",
+   "o": [
+    "CHF (congestive heart failure)",
+    "DVT (deep vein thrombosis)",
+    "Compartment syndrome",
+    "Arterial embolus"
+   ],
+   "a": 0,
+   "x": {
+    "r": "الورم الـ Bilateral pitting سببه الكلاسيكي الـ CHF، وكمان Cirrhosis وRenal failure.",
+    "w": [
+     "",
+     "الـ DVT بيعمل ورم في ناحية واحدة، مش الناحيتين.",
+     "الـ Compartment syndrome مش من أسباب الورم في الناحيتين في الملف.",
+     "الـ Arterial embolus بيعمل Ischemia، مش ورم في الناحيتين."
+    ],
+    "p": "Pressure Areas, Edema & Scars"
+   }
+  },
+  {
+   "q": "The usual site of a venous ulcer is:",
+   "o": [
+    "Tips of the toes",
+    "Leg below the knee and above the ankle",
+    "Head of the first metatarsal",
+    "The heel only"
+   ],
+   "a": 1,
+   "x": {
+    "r": "الـ Venous ulcer مكانها في الساق تحت الركبة وفوق الكاحل.",
+    "w": [
+     "أطراف الصوابع من أماكن الضغط (Pressure areas)، مش مكان الـ Venous ulcer.",
+     "",
+     "رأس الـ First metatarsal من أماكن الضغط، مش مكان الـ Venous ulcer.",
+     "الكعب من أماكن الضغط، والـ Venous ulcer مكانها في الساق فوق الكاحل."
+    ],
+    "p": "Venous vs Neuropathic Ulcers"
+   }
+  },
+  {
+   "q": "Neuropathic ulcers most commonly result from:",
+   "o": [
+    "Diabetes",
+    "Venous hypertension",
+    "Lymphedema",
+    "Cellulitis"
+   ],
+   "a": 0,
+   "x": {
+    "r": "الـ Neuropathic ulcer سببها Neurovascular changes وأشهرها من السكر.",
+    "w": [
+     "",
+     "الـ Venous hypertension بيعمل Venous ulcer مش Neuropathic.",
+     "الـ Lymphedema مش مذكور في الملف كسبب للقرحة.",
+     "الـ Cellulitis التهاب جلد، مش سبب الـ Neuropathic ulcer."
+    ],
+    "p": "Venous vs Neuropathic Ulcers"
+   }
+  },
+  {
+   "q": "All are pressure areas to inspect EXCEPT:",
+   "o": [
+    "Heel",
+    "Both malleoli",
+    "Head of first metatarsal",
+    "Anterior thigh"
+   ],
+   "a": 3,
+   "x": {
+    "r": "الفخذ من قدام مش من أماكن الضغط، الأماكن كلها في القدم والكاحل.",
+    "w": [
+     "الكعب (Heel) من أماكن الضغط اللي بنبص عليها.",
+     "الـ Malleoli الاتنين من أماكن الضغط.",
+     "رأس الـ First metatarsal من أماكن الضغط.",
+     ""
+    ],
+    "p": "Pressure Areas, Edema & Scars"
+   }
+  },
+  {
+   "q": "Which is NOT one of the 5 Ps of ischemia?",
+   "o": [
+    "Pallor",
+    "Poikilothermia",
+    "Paresthesia",
+    "Pruritus"
+   ],
+   "a": 3,
+   "x": {
+    "r": "الـ Pruritus (الهرش) مش من الـ 5 Ps، الخامسة هي Pulselessness.",
+    "w": [
+     "الـ Pallor من الـ 5 Ps.",
+     "الـ Poikilothermia (الطرف بارد) من الـ 5 Ps.",
+     "الـ Paresthesia من الـ 5 Ps.",
+     ""
+    ],
+    "p": "Signs of Ischemia & Capillary Refill"
+   }
+  },
+  {
+   "q": "Normal capillary refill time is:",
+   "o": [
+    "1–2 s",
+    "5–7 s",
+    "8–10 s",
+    "More than 10 s"
+   ],
+   "a": 0,
+   "x": {
+    "r": "الـ Capillary refill الطبيعي من 1 لـ 2 ثانية.",
+    "w": [
+     "",
+     "5–7 ثواني ده Prolonged ومعناه Poor perfusion.",
+     "8–10 ثواني Prolonged جدًا، مش طبيعي.",
+     "أكتر من 10 ثواني Prolonged، يعني Poor perfusion."
+    ],
+    "p": "Signs of Ischemia & Capillary Refill"
+   }
+  },
+  {
+   "q": "A pulse graded 2+ means:",
+   "o": [
+    "Absent",
+    "Diminished",
+    "Normal",
+    "Bounding"
+   ],
+   "a": 2,
+   "x": {
+    "r": "درجة 2+ في الـ Pulse grading معناها نبض طبيعي.",
+    "w": [
+     "الـ Absent ده درجة 0.",
+     "الـ Diminished ده درجة 1+.",
+     "",
+     "الـ Bounding ده درجة 4+."
+    ],
+    "p": "Peripheral Pulses & Grading"
+   }
+  },
+  {
+   "q": "A bounding pulse is graded:",
+   "o": [
+    "1+",
+    "2+",
+    "3+",
+    "4+"
+   ],
+   "a": 3,
+   "x": {
+    "r": "النبض الـ Bounding درجته 4+.",
+    "w": [
+     "1+ ده نبض ضعيف (Diminished).",
+     "2+ ده نبض طبيعي.",
+     "3+ ده نبض زايد (Increased) لكن مش Bounding.",
+     ""
+    ],
+    "p": "Peripheral Pulses & Grading"
+   }
+  },
+  {
+   "q": "The brachial pulse is palpated:",
+   "o": [
+    "Lateral to the biceps tendon",
+    "Medial to the biceps tendon at the antecubital crease",
+    "Over the olecranon",
+    "Behind the medial epicondyle only"
+   ],
+   "a": 1,
+   "x": {
+    "r": "الـ Brachial بنحسه بالصباع medial للـ Biceps tendon عند الـ Antecubital crease.",
+    "w": [
+     "Lateral للـ Biceps غلط، الملف قال Medial.",
+     "",
+     "الـ Olecranon مش مكان الـ Brachial pulse في الملف.",
+     "ورا الـ Medial epicondyle مش مذكور في الملف كمكان الـ Brachial."
+    ],
+    "p": "Radial, Brachial & Carotid Pulses"
+   }
+  },
+  {
+   "q": "The carotid artery lies at the level of the:",
+   "o": [
+    "Hyoid bone",
+    "Thyroid cartilage",
+    "Clavicle",
+    "Mandible angle only"
+   ],
+   "a": 1,
+   "x": {
+    "r": "الـ Carotid على مستوى الـ Thyroid cartilage قصاد الثلث الأوسط من الـ Sternomastoid.",
+    "w": [
+     "الـ Hyoid bone مش مذكور في الملف، الصح Thyroid cartilage.",
+     "",
+     "الـ Clavicle مش مستوى الـ Carotid في الملف.",
+     "زاوية الفك مش مذكورة في الملف، الصح Thyroid cartilage."
+    ],
+    "p": "Radial, Brachial & Carotid Pulses"
+   }
+  },
+  {
+   "q": "The femoral pulse is felt below the inguinal ligament midway between the symphysis pubis and the:",
+   "o": [
+    "Umbilicus",
+    "ASIS (anterior superior iliac spine)",
+    "Greater trochanter",
+    "Pubic tubercle"
+   ],
+   "a": 1,
+   "x": {
+    "r": "الـ Femoral pulse تحت الـ Inguinal ligament في النص بين الـ Symphysis pubis والـ ASIS.",
+    "w": [
+     "الصُرّة بنقارن بيها نبض الـ Aorta، مش علامة مكان الـ Femoral.",
+     "",
+     "الـ Greater trochanter مش مذكور في الملف.",
+     "الـ Pubic tubercle مش مذكور في الملف، الصح ASIS."
+    ],
+    "p": "Abdominal Aorta & Femoral Pulse"
+   }
+  },
+  {
+   "q": "The posterior tibial pulse is felt just posterior to the:",
+   "o": [
+    "Lateral malleolus",
+    "Medial malleolus",
+    "Navicular",
+    "Fibular head"
+   ],
+   "a": 1,
+   "x": {
+    "r": "الـ Posterior tibial بنحسه ورا الـ Medial malleolus على طول.",
+    "w": [
+     "الـ Lateral malleolus غلط، الملف قال Medial malleolus.",
+     "",
+     "الـ Navicular مش مذكور في الملف.",
+     "الـ Fibular head مش مكان الـ Posterior tibial."
+    ],
+    "p": "Foot Pulses & the Doppler"
+   }
+  },
+  {
+   "q": "The dorsalis pedis artery is congenitally absent in about:",
+   "o": [
+    "1% of people",
+    "10% of people",
+    "30% of people",
+    "50% of people"
+   ],
+   "a": 1,
+   "x": {
+    "r": "الـ Dorsalis pedis مش موجود خلقيًا في حوالي 10% من الناس.",
+    "w": [
+     "1% رقم مش في الملف، الصح 10%.",
+     "",
+     "30% رقم مش في الملف، الصح 10%.",
+     "50% رقم مش في الملف، الصح 10%."
+    ],
+    "p": "Foot Pulses & the Doppler"
+   }
+  },
+  {
+   "q": "When using a Doppler, the probe is held at:",
+   "o": [
+    "30° to the skin",
+    "45° to the skin",
+    "60° to the skin",
+    "90° to the skin"
+   ],
+   "a": 2,
+   "x": {
+    "r": "الـ Doppler probe بيتمسك بزاوية 60° على الجلد ناحية اتجاه الدم.",
+    "w": [
+     "30° مش الزاوية اللي في الملف، الصح 60°.",
+     "45° دي زاوية رفع الرجل في Trendelenburg، مش الـ Doppler.",
+     "",
+     "90° مش الزاوية اللي في الملف، الصح 60°."
+    ],
+    "p": "Foot Pulses & the Doppler"
+   }
+  },
+  {
+   "q": "A palpable vibration over a loud bruit is called a:",
+   "o": [
+    "Murmur",
+    "Thrill",
+    "Rub",
+    "Click"
+   ],
+   "a": 1,
+   "x": {
+    "r": "الـ Thrill هو اهتزاز بيتحس باليد فوق Bruit عالي.",
+    "w": [
+     "الـ Murmur بيتسمع على القلب، مش بيتحس باليد.",
+     "",
+     "الـ Rub مش مذكور في الملف.",
+     "الـ Click مش مذكور في الملف."
+    ],
+    "p": "Auscultation: LISTEN"
+   }
+  },
+  {
+   "q": "In Buerger’s test, an ischemic leg shows pallor at:",
+   "o": [
+    "90°",
+    "15–30° within 30–60 s",
+    "60–75°",
+    "45° after 5 minutes"
+   ],
+   "a": 1,
+   "x": {
+    "r": "في Buerger’s test الرجل الـ Ischemic بتبهت عند 15–30° خلال 30–60 ثانية.",
+    "w": [
+     "عند 90° الرجل الطبيعية بتفضل Pink.",
+     "",
+     "60–75° مش مذكورة في الملف.",
+     "45° بعد 5 دقايق مش في الملف، الصح 15–30°."
+    ],
+    "p": "Special Tests & Buerger’s Test"
+   }
+  },
+  {
+   "q": "A vascular angle below 20° in Buerger’s test indicates:",
+   "o": [
+    "Normal circulation",
+    "Mild ischemia",
+    "Severe ischemia",
+    "Venous insufficiency"
+   ],
+   "a": 2,
+   "x": {
+    "r": "الـ Vascular angle أقل من 20° معناه Severe ischemia.",
+    "w": [
+     "الطبيعي الرجل بتفضل Pink حتى عند 90°.",
+     "الـ Ischemia العادي بيبهت عند 15–30°، لكن أقل من 20° Severe.",
+     "",
+     "الـ Venous insufficiency مالهوش علاقة بالـ Buerger’s test."
+    ],
+    "p": "Special Tests & Buerger’s Test"
+   }
+  },
+  {
+   "q": "An ABI (ankle-brachial index) below 0.4 indicates:",
+   "o": [
+    "Normal",
+    "Mild PAD (peripheral arterial disease)",
+    "Critical ischemia",
+    "DVT (deep vein thrombosis)"
+   ],
+   "a": 2,
+   "x": {
+    "r": "الـ ABI أقل من 0.4 معناه Critical ischemia.",
+    "w": [
+     "الـ ABI الطبيعي مش بيكون أقل من 0.9.",
+     "أقل من 0.9 ده PAD، لكن أقل من 0.4 Critical.",
+     "",
+     "الـ DVT بيتشخص بالـ Doppler US، مش بالـ ABI."
+    ],
+    "p": "Ankle-Brachial Index & Investigations"
+   }
+  },
+  {
+   "q": "First-line investigation in acute limb ischemia is:",
+   "o": [
+    "CTA (CT angiography)",
+    "Plain X-ray",
+    "ECG",
+    "Echocardiography"
+   ],
+   "a": 0,
+   "x": {
+    "r": "الـ CTA هو First-line في الـ Acute limb ischemia، بيشخص ويحدد السبب ويخطط للجراحة.",
+    "w": [
+     "",
+     "الـ Plain X-ray مش مذكور في الملف كفحص للـ Ischemia.",
+     "الـ ECG مش من فحوصات الأوعية في الملف.",
+     "الـ Echocardiography مش مذكور في الملف."
+    ],
+    "p": "Ankle-Brachial Index & Investigations"
+   }
+  },
+  {
+   "q": "Which is NOT a factor that helps venous return?",
+   "o": [
+    "Respiration",
+    "Vein valves",
+    "Calf muscle pump",
+    "Arterial vasoconstriction"
+   ],
+   "a": 3,
+   "x": {
+    "r": "الـ Arterial vasoconstriction مش من التلات عوامل اللي بتساعد الـ Venous return.",
+    "w": [
+     "التنفس (Respiration) بيعمل Negative pressure بيساعد الرجوع.",
+     "الـ Vein valves بتقفل وتمنع الـ Reflux.",
+     "الـ Calf muscle pump بيزق الدم لفوق.",
+     ""
+    ],
+    "p": "Venous System: Anatomy & Function"
+   }
+  },
+  {
+   "q": "Dark red-brown staining of the leg from venous hypertension is:",
+   "o": [
+    "Atrophie blanche",
+    "Hemosiderin deposition",
+    "Lipodermatosclerosis",
+    "Gangrene"
+   ],
+   "a": 1,
+   "x": {
+    "r": "الـ Hemosiderin هو التلوين الأحمر البني الغامق من الـ Venous hypertension.",
+    "w": [
+     "الـ Atrophie blanche ندبة بيضا حوالين قرحة بتلم.",
+     "",
+     "الـ Lipodermatosclerosis تخانة وتليف في الجلد من الالتهاب.",
+     "الـ Gangrene سواد وصوابع ناقصة، مش تلوين أحمر بني."
+    ],
+    "p": "Chronic Venous Skin Changes"
+   }
+  },
+  {
+   "q": "The percussion (Schwartz) test assesses the competence of the:",
+   "o": [
+    "Great saphenous vein",
+    "Femoral artery",
+    "Popliteal artery",
+    "Lymphatics"
+   ],
+   "a": 0,
+   "x": {
+    "r": "الـ Schwartz test بيقيس كفاءة الـ Great saphenous vein بإحساس الـ Fluid wave.",
+    "w": [
+     "",
+     "الـ Femoral artery شريان، والاختبار ده للوريد.",
+     "الـ Popliteal artery شريان، والاختبار ده للوريد.",
+     "الـ Lymphatics مالهاش علاقة بالاختبار ده."
+    ],
+    "p": "Percussion (Schwartz) & Trendelenburg’s Tests"
+   }
+  },
+  {
+   "q": "In Trendelenburg’s test, Phase I negative and Phase II positive means:",
+   "o": [
+    "Normal",
+    "Incompetent SPF (saphenofemoral) valve",
+    "Incompetent perforating vein",
+    "Arterial occlusion"
+   ],
+   "a": 1,
+   "x": {
+    "r": "Phase I سالب وPhase II موجب معناه Incompetent SPF valve.",
+    "w": [
+     "الطبيعي يكون الاتنين سالب.",
+     "",
+     "الـ Perforating vein بيكون Phase I موجب وPhase II سالب.",
+     "الـ Arterial occlusion مالهوش علاقة باختبار Trendelenburg."
+    ],
+    "p": "Trendelenburg · Findings & Interpretation"
+   }
+  },
+  {
+   "q": "In the cuff pressure test, a patient with DVT (deep vein thrombosis) cannot tolerate more than:",
+   "o": [
+    "20 mmHg",
+    "40 mmHg",
+    "80 mmHg",
+    "120 mmHg"
+   ],
+   "a": 1,
+   "x": {
+    "r": "مريض الـ DVT مش بيستحمل الـ Cuff أكتر من 40 mmHg.",
+    "w": [
+     "20 mmHg رقم مش في الملف، الصح 40 mmHg.",
+     "",
+     "80 mmHg رقم مش في الملف، الصح 40 mmHg.",
+     "120 mmHg ده اللي الشخص الطبيعي بيستحمله."
+    ],
+    "p": "Homan’s Test & Cuff Pressure Test"
+   }
+  }
+ ],
+ "written": [
+  {
+   "q": "Mention the conditions in which peripheral vascular assessment is vital.",
+   "a": [
+    "PAD (peripheral arterial disease) and its complications",
+    "DVT (deep vein thrombosis) / superficial thrombophlebitis",
+    "diabetic neurovasculopathy",
+    "compartment syndrome",
+    "undifferentiated shock (multiple risk factors)",
+    "trauma"
+   ]
+  },
+  {
+   "q": "Write a short note on the components of the vascular system.",
+   "a": [
+    "Arteries → carry oxygenated blood from the heart",
+    "Veins → deep veins of the legs carry 90% of venous return",
+    "Superficial veins → great saphenous, small saphenous, communicating veins",
+    "Lymphatics → immunity; only cervical, supraclavicular, axillary, arm and leg nodes are palpable"
+   ]
+  },
+  {
+   "q": "List the common arteries to examine.",
+   "a": [
+    "superficial temporal",
+    "external maxillary",
+    "carotid",
+    "brachial",
+    "ulnar",
+    "radial",
+    "femoral",
+    "popliteal",
+    "posterior tibial",
+    "dorsalis pedis"
+   ]
+  },
+  {
+   "q": "Describe the skin appearance findings on arterial inspection.",
+   "a": [
+    "Gangrene → missing toes or blackening",
+    "Pale limb → ischemia",
+    "Shiny skin → PAD (peripheral arterial disease)",
+    "Erythema → cellulitis, inflammation, rashes",
+    "Peripheral cyanosis → blue fingertips"
+   ]
+  },
+  {
+   "q": "List the pressure areas to look at in the foot.",
+   "a": [
+    "lateral side of the foot",
+    "head of first metatarsal",
+    "heel",
+    "both malleoli",
+    "tips of the toes",
+    "between each of the toes"
+   ]
+  },
+  {
+   "q": "Differentiate unilateral from bilateral edema.",
+   "a": [
+    "Unilateral → non-pitting; may indicate DVT (may also pit); can be painless",
+    "Bilateral → pitting; classically CHF (congestive heart failure)",
+    "Bilateral → also cirrhosis, renal failure, venous insufficiency"
+   ]
+  },
+  {
+   "q": "Compare venous and neuropathic ulcers.",
+   "a": [
+    "Venous → cause: poor venous flow",
+    "Venous → site: lateral, medial, posterior leg below knee, above ankle; often painful",
+    "Neuropathic → cause: neurovascular changes, mostly diabetes",
+    "Neuropathic → starts with casual trauma; poor healing, may become infected"
+   ]
+  },
+  {
+   "q": "What is the clinical value of skin temperature?",
+   "a": [
+    "cool or warm → clue to poor circulation",
+    "shock, acute limb ischemia, compartment syndrome",
+    "compare with the contralateral limb → local vs systemic cause"
+   ]
+  },
+  {
+   "q": "List the 5 Ps of ischemia.",
+   "a": [
+    "pain",
+    "paresthesia",
+    "pallor",
+    "pulselessness",
+    "poikilothermia"
+   ]
+  },
+  {
+   "q": "Describe the capillary refill time test.",
+   "a": [
+    "tests circulation and perfusion",
+    "press the nailbed until it turns white, then release",
+    "time the return of colour",
+    "Normal → 1–2 s",
+    "Prolonged → poor perfusion"
+   ]
+  },
+  {
+   "q": "Give the grading of pulse amplitude.",
+   "a": [
+    "0 → absent, unable to palpate",
+    "1 + → diminished",
+    "2 + → normal",
+    "3 + → increased",
+    "4 + → bounding"
+   ]
+  },
+  {
+   "q": "Describe how to examine the femoral pulse.",
+   "a": [
+    "cover genitalia, slightly abduct the thigh",
+    "press deeply below inguinal ligament, midway between symphysis pubis and ASIS (anterior superior iliac spine)",
+    "note volume and repeat on the other side",
+    "compare timing with radial pulse",
+    "Normal → same as radial, simultaneous"
+   ]
+  },
+  {
+   "q": "Describe the location and technique of the dorsalis pedis and posterior tibial pulses.",
+   "a": [
+    "Dorsalis pedis → fingertips on dorsum of forefoot, lateral to extensor hallucis tendon",
+    "Dorsalis pedis → congenitally absent in about 10%",
+    "Posterior tibial → just posterior to the medial malleolus",
+    "Posterior tibial → fingers between malleolus and Achilles tendon; obesity or edema may hide it"
+   ]
+  },
+  {
+   "q": "How is the Doppler used for hard-to-find pulses?",
+   "a": [
+    "Doppler locates the pulse, then palpate for strength",
+    "compare with the contralateral limb",
+    "probe at 60 ° toward blood flow",
+    "avoid pressing on the probe; extra gel helps"
+   ]
+  },
+  {
+   "q": "Describe auscultation in arterial examination.",
+   "a": [
+    "listen for bruits at aorta, iliac, femoral, subclavian, carotid",
+    "light to moderate diaphragm pressure after palpation",
+    "thrill → palpable vibration over a loud bruit; record it"
+   ]
+  },
+  {
+   "q": "List the special tests of arterial examination.",
+   "a": [
+    "Buerger’s test",
+    "capillary refill time",
+    "immersion test",
+    "temperature gradient test",
+    "Allen’s test",
+    "ankle-brachial index"
+   ]
+  },
+  {
+   "q": "Describe Buerger’s test and its interpretation.",
+   "a": [
+    "Purpose → arterial sufficiency",
+    "Vascular angle → angle at which raised leg turns pale",
+    "Normal → pink even at 90 °",
+    "Ischemic → pallor at 15–30 ° within 30–60 s",
+    "Below 20 ° → severe ischemia"
+   ]
+  },
+  {
+   "q": "Define the ankle-brachial index and interpret it.",
+   "a": [
+    "ABI (ankle-brachial index) = ankle systolic ÷ brachial systolic pressure",
+    "cuff on ankle, pedal pulse by Doppler, inflate, release slowly",
+    "< 0.9 → PAD (peripheral arterial disease) or arterial occlusion",
+    "< 0.4 → critical ischemia"
+   ]
+  },
+  {
+   "q": "Describe Trendelenburg’s test and its interpretation.",
+   "a": [
+    "supine, leg raised 45 ° for 15 s , tourniquet above knee, stand",
+    "Normal → fills slowly from below over ~30 s",
+    "Immediate filling with tourniquet → incompetent deep and communicating veins",
+    "Sudden filling after release → incompetent great saphenous valves",
+    "Phase I +ve → perforating vein; Phase II +ve → SPF (saphenofemoral) valve"
+   ]
+  },
+  {
+   "q": "List the tests for deep venous thrombosis with their abnormal findings.",
+   "a": [
+    "Calf tender test → pain on slight pressure on calf against tibia",
+    "Homan’s test → great pain on squeezing gastrocnemius with sudden dorsiflexion",
+    "Cuff pressure test → cannot tolerate more than 40 mmHg (normal up to 120 mmHg and 50 more)"
+   ]
+  }
+ ]
+}

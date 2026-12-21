@@ -1,1 +1,789 @@
-{"mcq": [{"q": "The term “Mellitus” comes from Latin and means:", "o": ["to pass through", "sweet", "siphon", "sugar in blood"], "a": 1}, {"q": "Insulin was first purified (Banting, Best & Collip) in:", "o": ["1889", "1922", "1952", "250 BC"], "a": 1}, {"q": "Diabetes is defined as a chronic metabolic syndrome characterized by:", "o": ["hypoglycemia", "hyperglycemia", "hypertension", "hyperlipidemia"], "a": 1}, {"q": "About what percentage of people with diabetes have type 2?", "o": ["10%", "45%", "75%", "90%"], "a": 3}, {"q": "Type 1 DM onset peaks at the ages of:", "o": ["4–6 and 10–14", "20–30", "30–45", "after 45"], "a": 0}, {"q": "Type 1 diabetes is mainly due to:", "o": ["insulin resistance", "defective insulin secretion", "excess glucagon", "excess cortisol"], "a": 1}, {"q": "LADA is best described as:", "o": ["type 2 in the young", "type 1 appearing in adults", "diabetes of pregnancy", "steroid-induced diabetes"], "a": 1}, {"q": "MODY stands for:", "o": ["mature-onset diabetes of youth", "maturity-onset diabetes of the young", "mixed-onset diabetes of youth", "metabolic onset diabetes of the young"], "a": 1}, {"q": "Glucagon is secreted by:", "o": ["beta cells", "alpha cells", "delta cells", "acinar cells"], "a": 1}, {"q": "In type 1 diabetes, the insulin deficiency is:", "o": ["relative", "functional", "absolute", "absent"], "a": 2}, {"q": "Type 2 diabetes is mainly linked to:", "o": ["autoimmune destruction", "obesity and aging with insulin resistance", "viral infection", "iron deposits"], "a": 1}, {"q": "According to the doctor, the virus most linked to type 1 DM is:", "o": ["influenza virus", "Coxsackie virus", "hepatitis B virus", "measles virus"], "a": 1}, {"q": "Which hormone is NOT listed as a cause of gestational diabetes?", "o": ["progesterone", "prolactin", "human placental lactogen", "insulin"], "a": 3}, {"q": "Iron deposits that destroy beta cells occur in:", "o": ["acromegaly", "glucagonoma", "idiopathic hemochromatosis", "Cushing syndrome"], "a": 2}, {"q": "All of the following are modifiable risk factors EXCEPT:", "o": ["obesity", "smoking", "family history", "PCOS"], "a": 2}, {"q": "T2DM risk increases after the age of:", "o": ["25", "35", "45", "65"], "a": 2}, {"q": "Excessive thirst is called:", "o": ["polyuria", "polyphagia", "polydipsia", "polycythemia"], "a": 2}, {"q": "Fruity-smelling breath in type 1 DM is due to:", "o": ["glucose", "ketones", "urea", "lactate"], "a": 1}, {"q": "Dark, velvety skin patches in type 2 DM are called:", "o": ["vitiligo", "acanthosis nigricans", "psoriasis", "eczema"], "a": 1}, {"q": "Which feature is more typical of type 2 than type 1?", "o": ["rapid onset", "DKA at diagnosis", "often overweight or obese", "insulin needed immediately"], "a": 2}, {"q": "A fasting blood glucose of 126 mg/dL or more indicates:", "o": ["normal", "prediabetes", "diabetes", "hypoglycemia"], "a": 2}, {"q": "The OGTT uses how much glucose?", "o": ["25 g", "50 g", "75 g", "100 g"], "a": 2}, {"q": "A 2-hour OGTT value of 160 mg/dL means:", "o": ["normal", "prediabetes", "diabetes", "hypoglycemia"], "a": 1}, {"q": "HbA1c reflects the average glucose of the last:", "o": ["2–3 days", "2–3 weeks", "2–3 months", "1 year"], "a": 2}, {"q": "An HbA1c of 6.5% or more indicates:", "o": ["normal", "prediabetes", "diabetes", "anemia"], "a": 2}, {"q": "In the lipid profile of a diabetic, HDL cholesterol is usually:", "o": ["high", "low", "normal", "absent"], "a": 1}, {"q": "Which is an acute complication of diabetes?", "o": ["retinopathy", "nephropathy", "diabetic ketoacidosis", "angina"], "a": 2}, {"q": "Which is a macrovascular complication?", "o": ["neuropathy", "retinopathy", "nephropathy", "myocardial infarction"], "a": 3}, {"q": "Diabetic foot is a result of all of the following EXCEPT:", "o": ["neuropathy", "poor circulation", "infection", "hyperthyroidism"], "a": 3}, {"q": "Hypoglycemia can be caused by all EXCEPT:", "o": ["too much insulin", "too little food", "more activity", "missing an insulin dose"], "a": 3}], "written": [{"q": "Define diabetes mellitus and explain the origin of its name.", "a": ["chronic metabolic syndrome characterized by elevated blood glucose (hyperglycemia)", "Diabetes (Greek) = “siphon” – to pass through", "Mellitus (Latin) = “sweet”"]}, {"q": "List the six types of diabetes.", "a": ["type 1 (T1DM)", "type 2 (T2DM)", "MODY (maturity-onset diabetes of the young)", "LADA (latent autoimmune diabetes of adults)", "gestational", "secondary"]}, {"q": "Compare the functions of beta and alpha cells of the islets.", "a": ["β-cells → synthesize, store and release insulin → ↓ blood glucose", "α-cells → secrete glucagon → ↑ blood glucose", "no balance → glucose levels inappropriately skewed"]}, {"q": "Explain the mechanism of type 1 diabetes.", "a": ["autoimmune process", "beta cells are destroyed", "insulin is extremely low", "→ absolute insulin deficiency"]}, {"q": "Explain the mechanism of type 2 diabetes.", "a": ["obesity and aging", "→ insulin resistance", "→ imbalance of insulin level vs sensitivity", "→ insidious onset → functional deficit of insulin"]}, {"q": "What are the proposed mechanisms of gestational diabetes?", "a": ["excess proinsulin → β-cell stress", "high hormones: progesterone, cortisol, prolactin, human placental lactogen, estrogen", "→ affect β-cell function and insulin sensitivity"]}, {"q": "List the secondary causes of diabetes.", "a": ["acromegaly", "Cushing syndrome", "glucagonoma", "hyperthyroidism", "hyperaldosteronism", "idiopathic hemochromatosis", "steroid use"]}, {"q": "List the modifiable risk factors of diabetes.", "a": ["obesity & overweight", "sedentary lifestyle", "unhealthy diet", "smoking & alcohol", "past gestational diabetes", "PCOS (polycystic ovary syndrome)"]}, {"q": "List the non-modifiable risk factors of diabetes.", "a": ["family history", "age (T2DM risk ↑ after 45 years)", "ethnicity: African, Hispanic, Native American, South Asian", "genetics (gene mutations)"]}, {"q": "List the main signs and symptoms of diabetes.", "a": ["polydipsia", "polyphagia", "polyuria", "weight loss", "fatigue", "blurred vision", "fast heart rate"]}, {"q": "Mention the features more common in type 1 DM.", "a": ["rapid unexplained weight loss", "fruity-smelling breath (ketones)", "nausea, vomiting, abdominal pain", "DKA – often how it is diagnosed", "mood changes or irritability in kids"]}, {"q": "Mention the features more typical in type 2 DM.", "a": ["mild or no symptoms for years", "tingling / numbness in hands and feet", "recurring infections (yeast, UTIs)", "acanthosis nigricans", "obesity, metabolic syndrome"]}, {"q": "Compare type 1 and type 2 diabetes.", "a": ["onset → T1 rapid · T2 slow", "age → T1 younger · T2 older", "body weight → T1 normal / thin · T2 overweight / obese", "first signs → T1 DKA, weight loss · T2 fatigue, blurry vision", "insulin → T1 needed immediately · T2 may not be needed at first"]}, {"q": "What are the items of case history and physical examination in diagnosing diabetes?", "a": ["history: symptoms (polydipsia, polyphagia, polyuria), age, family history", "examination: vital signs, funduscopic, vascular & neurologic, foot assessment"]}, {"q": "Give the normal, prediabetes and diabetes values of fasting blood glucose.", "a": ["normal: 70–100 mg/dL", "prediabetes: 100–125 mg/dL", "diabetes: ≥ 126 mg/dL (confirm with a 2nd test)", "fasting ≥ 8 h"]}, {"q": "Give the values of OGTT and HbA1c in diagnosis.", "a": ["OGTT ( 75 g , 2 h ): normal < 140 · pre 140–199 · DM ≥ 200", "HbA1c ( 2–3 months ): normal < 5.7% · pre 5.7–6.4% · DM ≥ 6.5%", "random ≥ 200 + symptoms"]}, {"q": "Describe the lipid profile in diabetes.", "a": ["total cholesterol: commonly elevated", "triglycerides: elevated", "HDL: low", "LDL: may or may not be elevated"]}, {"q": "List the acute complications of diabetes and their causes.", "a": ["hypoglycemia: too much insulin or oral drugs, too little food, more activity", "diabetic ketoacidosis: not enough insulin → liver breaks down fat → ketone acids", "diabetic coma: hyperglycemic or hypoglycemic"]}, {"q": "Classify the chronic complications of diabetes.", "a": ["microvascular: neuropathy, retinopathy, nephropathy", "macrovascular: cardiovascular disease (angina, myocardial infarction)"]}, {"q": "What is diabetic foot a result of, and what can it lead to?", "a": ["result of: neuropathy, poor circulation (PAD), infection", "leads to: poor wound healing, ulcers, infections, amputation", "prevention: control glucose, blood pressure and cholesterol"]}]}
+{
+ "mcq": [
+  {
+   "q": "The term “Mellitus” comes from Latin and means:",
+   "o": [
+    "to pass through",
+    "sweet",
+    "siphon",
+    "sugar in blood"
+   ],
+   "a": 1,
+   "x": {
+    "r": "كلمة Mellitus لاتيني ومعناها سكري أو حلو (Sweet).",
+    "w": [
+     "الـ To pass through ده معنى كلمة Diabetes اليوناني، مش Mellitus.",
+     "",
+     "الـ Siphon ده معنى Diabetes اليوناني، مش Mellitus.",
+     "السكر في الدم ده الـ Hyperglycemia، مش معنى الكلمة."
+    ],
+    "p": "Name & History"
+   }
+  },
+  {
+   "q": "Insulin was first purified (Banting, Best & Collip) in:",
+   "o": [
+    "1889",
+    "1922",
+    "1952",
+    "250 BC"
+   ],
+   "a": 1,
+   "x": {
+    "r": "Banting وBest وCollip نقّوا الإنسولين من بنكرياس البقرة سنة 1922.",
+    "w": [
+     "سنة 1889 Mering وMinkowski اكتشفوا دور البنكرياس، مش الإنسولين.",
+     "",
+     "سنة 1952 مش موجودة في الملف، الصح 1922.",
+     "250 قبل الميلاد Apollonius استخدم كلمة Diabetes لأول مرة."
+    ],
+    "p": "Name & History"
+   }
+  },
+  {
+   "q": "Diabetes is defined as a chronic metabolic syndrome characterized by:",
+   "o": [
+    "hypoglycemia",
+    "hyperglycemia",
+    "hypertension",
+    "hyperlipidemia"
+   ],
+   "a": 1,
+   "x": {
+    "r": "السكر مرض Chronic metabolic syndrome بيتميز بارتفاع السكر في الدم (Hyperglycemia).",
+    "w": [
+     "الـ Hypoglycemia هبوط السكر، وده من المضاعفات الحادة مش التعريف.",
+     "",
+     "الـ Hypertension ضغط عالي، مش تعريف السكر.",
+     "الـ Hyperlipidemia بتظهر في الـ Lipid profile، مش التعريف."
+    ],
+    "p": "Definition of diabetes"
+   }
+  },
+  {
+   "q": "About what percentage of people with diabetes have type 2?",
+   "o": [
+    "10%",
+    "45%",
+    "75%",
+    "90%"
+   ],
+   "a": 3,
+   "x": {
+    "r": "90% من مرضى السكر عندهم النوع التاني (T2DM).",
+    "w": [
+     "10% رقم مش لنسبة النوع التاني، الصح 90%.",
+     "45% دي نسبة النوع الأول اللي بيظهر قبل سن 10.",
+     "75% رقم مش في الملف، الصح 90%.",
+     ""
+    ],
+    "p": "How common is diabetes"
+   }
+  },
+  {
+   "q": "Type 1 DM onset peaks at the ages of:",
+   "o": [
+    "4–6 and 10–14",
+    "20–30",
+    "30–45",
+    "after 45"
+   ],
+   "a": 0,
+   "x": {
+    "r": "الـ T1DM بيظهر أكتر في سن 4–6 و10–14.",
+    "w": [
+     "",
+     "20–30 مش سن الذروة، الدكتور قال النوع الأول عمومًا تحت 30.",
+     "30–45 ده سن النوع التاني (فوق 30).",
+     "بعد 45 ده Risk factor للنوع التاني."
+    ],
+    "p": "How common is diabetes"
+   }
+  },
+  {
+   "q": "Type 1 diabetes is mainly due to:",
+   "o": [
+    "insulin resistance",
+    "defective insulin secretion",
+    "excess glucagon",
+    "excess cortisol"
+   ],
+   "a": 1,
+   "x": {
+    "r": "النوع الأول سببه Defective insulin secretion لأن الـ β-cells بتتدمر.",
+    "w": [
+     "الـ Insulin resistance ده النوع التاني.",
+     "",
+     "زيادة الـ Glucagon مش السبب الأساسي في النوع الأول.",
+     "زيادة الـ Cortisol (Cushing) من الأسباب الـ Secondary."
+    ],
+    "p": "Types of Diabetes"
+   }
+  },
+  {
+   "q": "LADA is best described as:",
+   "o": [
+    "type 2 in the young",
+    "type 1 appearing in adults",
+    "diabetes of pregnancy",
+    "steroid-induced diabetes"
+   ],
+   "a": 1,
+   "x": {
+    "r": "الـ LADA هو النوع الأول لما يظهر في الكبار (Latent autoimmune diabetes of adults).",
+    "w": [
+     "النوع التاني في الصغيرين ده الـ MODY.",
+     "",
+     "سكر الحمل اسمه Gestational diabetes.",
+     "السكر من الكورتيزون من الأسباب الـ Secondary."
+    ],
+    "p": "Types of Diabetes"
+   }
+  },
+  {
+   "q": "MODY stands for:",
+   "o": [
+    "mature-onset diabetes of youth",
+    "maturity-onset diabetes of the young",
+    "mixed-onset diabetes of youth",
+    "metabolic onset diabetes of the young"
+   ],
+   "a": 1,
+   "x": {
+    "r": "الـ MODY اختصار Maturity-onset diabetes of the young.",
+    "w": [
+     "الكلمة Maturity مش Mature، والآخر Young مش Youth.",
+     "",
+     "كلمة Mixed مش موجودة في الاختصار.",
+     "كلمة Metabolic مش موجودة في الاختصار، الصح Maturity."
+    ],
+    "p": "Types of Diabetes"
+   }
+  },
+  {
+   "q": "Glucagon is secreted by:",
+   "o": [
+    "beta cells",
+    "alpha cells",
+    "delta cells",
+    "acinar cells"
+   ],
+   "a": 1,
+   "x": {
+    "r": "الـ Alpha cells بتفرز الـ Glucagon اللي بيرفع السكر.",
+    "w": [
+     "الـ Beta cells بتفرز الإنسولين اللي بينزّل السكر.",
+     "",
+     "الـ Delta cells مش مذكورة في الملف.",
+     "الـ Acinar cells مش مذكورة في الملف."
+    ],
+    "p": "Etiology · Islets of Langerhans"
+   }
+  },
+  {
+   "q": "In type 1 diabetes, the insulin deficiency is:",
+   "o": [
+    "relative",
+    "functional",
+    "absolute",
+    "absent"
+   ],
+   "a": 2,
+   "x": {
+    "r": "في النوع الأول الـ β-cells بتتدمر فيبقى نقص الإنسولين Absolute.",
+    "w": [
+     "النقص الـ Relative مش التوصيف في الملف، ده أقرب للنوع التاني.",
+     "الـ Functional deficit ده النوع التاني (Insulin resistance).",
+     "",
+     "الإنسولين قليل جدًا، لكن الملف قال Absolute deficiency مش غايب."
+    ],
+    "p": "Type 1 vs Type 2 · Mechanism"
+   }
+  },
+  {
+   "q": "Type 2 diabetes is mainly linked to:",
+   "o": [
+    "autoimmune destruction",
+    "obesity and aging with insulin resistance",
+    "viral infection",
+    "iron deposits"
+   ],
+   "a": 1,
+   "x": {
+    "r": "النوع التاني مرتبط بالسمنة والسن مع Insulin resistance.",
+    "w": [
+     "الـ Autoimmune destruction ده النوع الأول.",
+     "",
+     "العدوى الفيروسية (Coxsackie) مرتبطة بالنوع الأول.",
+     "ترسيب الحديد ده Hemochromatosis، سبب Secondary."
+    ],
+    "p": "Type 1 vs Type 2 · Mechanism"
+   }
+  },
+  {
+   "q": "According to the doctor, the virus most linked to type 1 DM is:",
+   "o": [
+    "influenza virus",
+    "Coxsackie virus",
+    "hepatitis B virus",
+    "measles virus"
+   ],
+   "a": 1,
+   "x": {
+    "r": "الدكتور قال أشهر فيروس هو Coxsackie لأن الأحماض الأمينية بتاعته شبه الـ β-cells.",
+    "w": [
+     "الـ Influenza مش مذكور في الملف.",
+     "",
+     "الـ Hepatitis B مش مذكور في الملف.",
+     "الـ Measles مش مذكور في الملف."
+    ],
+    "p": "Type 1 vs Type 2 · Mechanism"
+   }
+  },
+  {
+   "q": "Which hormone is NOT listed as a cause of gestational diabetes?",
+   "o": [
+    "progesterone",
+    "prolactin",
+    "human placental lactogen",
+    "insulin"
+   ],
+   "a": 3,
+   "x": {
+    "r": "الإنسولين مش من هرمونات الحمل اللي بتعمل Gestational diabetes.",
+    "w": [
+     "الـ Progesterone من الهرمونات اللي بتأثر على الـ β-cells في الحمل.",
+     "الـ Prolactin من هرمونات الحمل المذكورة.",
+     "الـ Human placental lactogen من هرمونات الحمل المذكورة.",
+     ""
+    ],
+    "p": "Genetics · Gestational · Secondary"
+   }
+  },
+  {
+   "q": "Iron deposits that destroy beta cells occur in:",
+   "o": [
+    "acromegaly",
+    "glucagonoma",
+    "idiopathic hemochromatosis",
+    "Cushing syndrome"
+   ],
+   "a": 2,
+   "x": {
+    "r": "في الـ Idiopathic hemochromatosis الحديد بيترسب ويدمر الـ β-cells.",
+    "w": [
+     "الـ Acromegaly سبب Secondary، لكن مش بترسيب حديد.",
+     "الـ Glucagonoma ورم بيفرز Glucagon، مش حديد.",
+     "",
+     "الـ Cushing syndrome سببه Cortisol زيادة، مش حديد."
+    ],
+    "p": "Genetics · Gestational · Secondary"
+   }
+  },
+  {
+   "q": "All of the following are modifiable risk factors EXCEPT:",
+   "o": [
+    "obesity",
+    "smoking",
+    "family history",
+    "PCOS"
+   ],
+   "a": 2,
+   "x": {
+    "r": "الـ Family history عامل مش بيتغير (Non-modifiable).",
+    "w": [
+     "السمنة Modifiable وبتزود الـ Insulin resistance.",
+     "التدخين Modifiable.",
+     "",
+     "الـ PCOS من الـ Modifiable في الملف."
+    ],
+    "p": "Risk Factors"
+   }
+  },
+  {
+   "q": "T2DM risk increases after the age of:",
+   "o": [
+    "25",
+    "35",
+    "45",
+    "65"
+   ],
+   "a": 2,
+   "x": {
+    "r": "خطر النوع التاني بيزيد بعد سن 45.",
+    "w": [
+     "25 مش السن اللي في الملف، الصح 45.",
+     "35 مش السن اللي في الملف، الصح 45.",
+     "",
+     "65 مش السن اللي في الملف، الصح 45."
+    ],
+    "p": "Risk Factors"
+   }
+  },
+  {
+   "q": "Excessive thirst is called:",
+   "o": [
+    "polyuria",
+    "polyphagia",
+    "polydipsia",
+    "polycythemia"
+   ],
+   "a": 2,
+   "x": {
+    "r": "العطش الزيادة اسمه Polydipsia، لأن فقد المية بينبه مركز العطش.",
+    "w": [
+     "الـ Polyuria كترة التبول.",
+     "الـ Polyphagia الجوع الزيادة.",
+     "",
+     "الـ Polycythemia مش من أعراض السكر في الملف."
+    ],
+    "p": "Signs & Symptoms"
+   }
+  },
+  {
+   "q": "Fruity-smelling breath in type 1 DM is due to:",
+   "o": [
+    "glucose",
+    "ketones",
+    "urea",
+    "lactate"
+   ],
+   "a": 1,
+   "x": {
+    "r": "ريحة النفس الفاكهية في النوع الأول سببها الـ Ketones.",
+    "w": [
+     "الجلوكوز مش هو السبب، الريحة من الـ Ketones.",
+     "",
+     "الـ Urea مش مذكورة في الملف.",
+     "الـ Lactate مش مذكور في الملف."
+    ],
+    "p": "Features of Type 1 & Type 2"
+   }
+  },
+  {
+   "q": "Dark, velvety skin patches in type 2 DM are called:",
+   "o": [
+    "vitiligo",
+    "acanthosis nigricans",
+    "psoriasis",
+    "eczema"
+   ],
+   "a": 1,
+   "x": {
+    "r": "البقع الغامقة المخملية في النوع التاني اسمها Acanthosis nigricans.",
+    "w": [
+     "الـ Vitiligo مش مذكور في الملف.",
+     "",
+     "الـ Psoriasis مش مذكور في الملف.",
+     "الـ Eczema مش مذكور في الملف."
+    ],
+    "p": "Features of Type 1 & Type 2"
+   }
+  },
+  {
+   "q": "Which feature is more typical of type 2 than type 1?",
+   "o": [
+    "rapid onset",
+    "DKA at diagnosis",
+    "often overweight or obese",
+    "insulin needed immediately"
+   ],
+   "a": 2,
+   "x": {
+    "r": "النوع التاني غالبًا العيان بيبقى Overweight أو Obese.",
+    "w": [
+     "البداية السريعة دي في النوع الأول، التاني بطيء.",
+     "الـ DKA عند التشخيص ده النوع الأول.",
+     "",
+     "الإنسولين فورًا ده النوع الأول، التاني ممكن ميحتاجوش في الأول."
+    ],
+    "p": "Type 1 versus Type 2"
+   }
+  },
+  {
+   "q": "A fasting blood glucose of 126 mg/dL or more indicates:",
+   "o": [
+    "normal",
+    "prediabetes",
+    "diabetes",
+    "hypoglycemia"
+   ],
+   "a": 2,
+   "x": {
+    "r": "الصايم 126 mg/dL أو أكتر معناه سكر (Diabetes).",
+    "w": [
+     "الطبيعي في الصايم 70–100.",
+     "الـ Prediabetes في الصايم 100–125.",
+     "",
+     "الـ Hypoglycemia هبوط، مش ارتفاع زي 126."
+    ],
+    "p": "Laboratory Tests"
+   }
+  },
+  {
+   "q": "The OGTT uses how much glucose?",
+   "o": [
+    "25 g",
+    "50 g",
+    "75 g",
+    "100 g"
+   ],
+   "a": 2,
+   "x": {
+    "r": "الـ OGTT بيستخدم 75 g جلوكوز ونقيس بعد ساعتين.",
+    "w": [
+     "25 g رقم مش في الملف، الصح 75 g.",
+     "50 g رقم مش في الملف، الصح 75 g.",
+     "",
+     "100 g رقم مش في الملف، الصح 75 g."
+    ],
+    "p": "Laboratory Tests"
+   }
+  },
+  {
+   "q": "A 2-hour OGTT value of 160 mg/dL means:",
+   "o": [
+    "normal",
+    "prediabetes",
+    "diabetes",
+    "hypoglycemia"
+   ],
+   "a": 1,
+   "x": {
+    "r": "الـ OGTT بعد ساعتين من 140 لـ 199 يعني Prediabetes، و160 جوه المدى ده.",
+    "w": [
+     "الطبيعي أقل من 140.",
+     "",
+     "الـ Diabetes يبدأ من 200 أو أكتر.",
+     "الـ Hypoglycemia هبوط، مش 160."
+    ],
+    "p": "Laboratory Tests"
+   }
+  },
+  {
+   "q": "HbA1c reflects the average glucose of the last:",
+   "o": [
+    "2–3 days",
+    "2–3 weeks",
+    "2–3 months",
+    "1 year"
+   ],
+   "a": 2,
+   "x": {
+    "r": "الـ HbA1c بيعكس متوسط السكر في آخر 2–3 شهور.",
+    "w": [
+     "2–3 أيام مش في الملف، الصح 2–3 شهور.",
+     "2–3 أسابيع مش في الملف، الصح 2–3 شهور.",
+     "",
+     "سنة مش في الملف، الصح 2–3 شهور."
+    ],
+    "p": "Laboratory Tests"
+   }
+  },
+  {
+   "q": "An HbA1c of 6.5% or more indicates:",
+   "o": [
+    "normal",
+    "prediabetes",
+    "diabetes",
+    "anemia"
+   ],
+   "a": 2,
+   "x": {
+    "r": "الـ HbA1c من 6.5% أو أكتر معناه Diabetes.",
+    "w": [
+     "الطبيعي أقل من 5.7%.",
+     "الـ Prediabetes من 5.7 لـ 6.4%.",
+     "",
+     "الأنيميا مش من تفسير الـ HbA1c في الملف."
+    ],
+    "p": "Laboratory Tests"
+   }
+  },
+  {
+   "q": "In the lipid profile of a diabetic, HDL cholesterol is usually:",
+   "o": [
+    "high",
+    "low",
+    "normal",
+    "absent"
+   ],
+   "a": 1,
+   "x": {
+    "r": "في الـ Lipid profile للسكري الـ HDL بيبقى Low.",
+    "w": [
+     "الـ High ده حال الـ Total cholesterol والـ Triglycerides، مش الـ HDL.",
+     "",
+     "الـ Normal مش كلام الملف، الـ HDL بيقل.",
+     "الـ HDL مش بيختفي، هو بيقل بس."
+    ],
+    "p": "Other tests: lipid profile"
+   }
+  },
+  {
+   "q": "Which is an acute complication of diabetes?",
+   "o": [
+    "retinopathy",
+    "nephropathy",
+    "diabetic ketoacidosis",
+    "angina"
+   ],
+   "a": 2,
+   "x": {
+    "r": "الـ DKA من المضاعفات الحادة (Acute) زي الـ Hypoglycemia والـ Coma.",
+    "w": [
+     "الـ Retinopathy مضاعفة مزمنة Microvascular.",
+     "الـ Nephropathy مضاعفة مزمنة Microvascular.",
+     "",
+     "الـ Angina مضاعفة مزمنة Macrovascular."
+    ],
+    "p": "Acute Complications"
+   }
+  },
+  {
+   "q": "Which is a macrovascular complication?",
+   "o": [
+    "neuropathy",
+    "retinopathy",
+    "nephropathy",
+    "myocardial infarction"
+   ],
+   "a": 3,
+   "x": {
+    "r": "الـ Myocardial infarction مضاعفة Macrovascular في الأوعية الكبيرة.",
+    "w": [
+     "الـ Neuropathy مضاعفة Microvascular.",
+     "الـ Retinopathy مضاعفة Microvascular.",
+     "الـ Nephropathy مضاعفة Microvascular.",
+     ""
+    ],
+    "p": "Chronic Complications"
+   }
+  },
+  {
+   "q": "Diabetic foot is a result of all of the following EXCEPT:",
+   "o": [
+    "neuropathy",
+    "poor circulation",
+    "infection",
+    "hyperthyroidism"
+   ],
+   "a": 3,
+   "x": {
+    "r": "الـ Hyperthyroidism مش من أسباب الـ Diabetic foot، الأسباب Neuropathy وضعف الدورة والعدوى.",
+    "w": [
+     "الـ Neuropathy من أسباب الـ Diabetic foot.",
+     "ضعف الدورة الدموية (PAD) من أسباب الـ Diabetic foot.",
+     "العدوى (Infection) من أسباب الـ Diabetic foot.",
+     ""
+    ],
+    "p": "Diabetic Foot"
+   }
+  },
+  {
+   "q": "Hypoglycemia can be caused by all EXCEPT:",
+   "o": [
+    "too much insulin",
+    "too little food",
+    "more activity",
+    "missing an insulin dose"
+   ],
+   "a": 3,
+   "x": {
+    "r": "نسيان جرعة الإنسولين بيرفع السكر ويعمل DKA، مش Hypoglycemia.",
+    "w": [
+     "الإنسولين الزيادة من أسباب الـ Hypoglycemia.",
+     "الأكل القليل من أسباب الـ Hypoglycemia.",
+     "المجهود الزيادة من أسباب الـ Hypoglycemia.",
+     ""
+    ],
+    "p": "Acute Complications"
+   }
+  }
+ ],
+ "written": [
+  {
+   "q": "Define diabetes mellitus and explain the origin of its name.",
+   "a": [
+    "chronic metabolic syndrome characterized by elevated blood glucose (hyperglycemia)",
+    "Diabetes (Greek) = “siphon” – to pass through",
+    "Mellitus (Latin) = “sweet”"
+   ]
+  },
+  {
+   "q": "List the six types of diabetes.",
+   "a": [
+    "type 1 (T1DM)",
+    "type 2 (T2DM)",
+    "MODY (maturity-onset diabetes of the young)",
+    "LADA (latent autoimmune diabetes of adults)",
+    "gestational",
+    "secondary"
+   ]
+  },
+  {
+   "q": "Compare the functions of beta and alpha cells of the islets.",
+   "a": [
+    "β-cells → synthesize, store and release insulin → ↓ blood glucose",
+    "α-cells → secrete glucagon → ↑ blood glucose",
+    "no balance → glucose levels inappropriately skewed"
+   ]
+  },
+  {
+   "q": "Explain the mechanism of type 1 diabetes.",
+   "a": [
+    "autoimmune process",
+    "beta cells are destroyed",
+    "insulin is extremely low",
+    "→ absolute insulin deficiency"
+   ]
+  },
+  {
+   "q": "Explain the mechanism of type 2 diabetes.",
+   "a": [
+    "obesity and aging",
+    "→ insulin resistance",
+    "→ imbalance of insulin level vs sensitivity",
+    "→ insidious onset → functional deficit of insulin"
+   ]
+  },
+  {
+   "q": "What are the proposed mechanisms of gestational diabetes?",
+   "a": [
+    "excess proinsulin → β-cell stress",
+    "high hormones: progesterone, cortisol, prolactin, human placental lactogen, estrogen",
+    "→ affect β-cell function and insulin sensitivity"
+   ]
+  },
+  {
+   "q": "List the secondary causes of diabetes.",
+   "a": [
+    "acromegaly",
+    "Cushing syndrome",
+    "glucagonoma",
+    "hyperthyroidism",
+    "hyperaldosteronism",
+    "idiopathic hemochromatosis",
+    "steroid use"
+   ]
+  },
+  {
+   "q": "List the modifiable risk factors of diabetes.",
+   "a": [
+    "obesity & overweight",
+    "sedentary lifestyle",
+    "unhealthy diet",
+    "smoking & alcohol",
+    "past gestational diabetes",
+    "PCOS (polycystic ovary syndrome)"
+   ]
+  },
+  {
+   "q": "List the non-modifiable risk factors of diabetes.",
+   "a": [
+    "family history",
+    "age (T2DM risk ↑ after 45 years)",
+    "ethnicity: African, Hispanic, Native American, South Asian",
+    "genetics (gene mutations)"
+   ]
+  },
+  {
+   "q": "List the main signs and symptoms of diabetes.",
+   "a": [
+    "polydipsia",
+    "polyphagia",
+    "polyuria",
+    "weight loss",
+    "fatigue",
+    "blurred vision",
+    "fast heart rate"
+   ]
+  },
+  {
+   "q": "Mention the features more common in type 1 DM.",
+   "a": [
+    "rapid unexplained weight loss",
+    "fruity-smelling breath (ketones)",
+    "nausea, vomiting, abdominal pain",
+    "DKA – often how it is diagnosed",
+    "mood changes or irritability in kids"
+   ]
+  },
+  {
+   "q": "Mention the features more typical in type 2 DM.",
+   "a": [
+    "mild or no symptoms for years",
+    "tingling / numbness in hands and feet",
+    "recurring infections (yeast, UTIs)",
+    "acanthosis nigricans",
+    "obesity, metabolic syndrome"
+   ]
+  },
+  {
+   "q": "Compare type 1 and type 2 diabetes.",
+   "a": [
+    "onset → T1 rapid · T2 slow",
+    "age → T1 younger · T2 older",
+    "body weight → T1 normal / thin · T2 overweight / obese",
+    "first signs → T1 DKA, weight loss · T2 fatigue, blurry vision",
+    "insulin → T1 needed immediately · T2 may not be needed at first"
+   ]
+  },
+  {
+   "q": "What are the items of case history and physical examination in diagnosing diabetes?",
+   "a": [
+    "history: symptoms (polydipsia, polyphagia, polyuria), age, family history",
+    "examination: vital signs, funduscopic, vascular & neurologic, foot assessment"
+   ]
+  },
+  {
+   "q": "Give the normal, prediabetes and diabetes values of fasting blood glucose.",
+   "a": [
+    "normal: 70–100 mg/dL",
+    "prediabetes: 100–125 mg/dL",
+    "diabetes: ≥ 126 mg/dL (confirm with a 2nd test)",
+    "fasting ≥ 8 h"
+   ]
+  },
+  {
+   "q": "Give the values of OGTT and HbA1c in diagnosis.",
+   "a": [
+    "OGTT ( 75 g , 2 h ): normal < 140 · pre 140–199 · DM ≥ 200",
+    "HbA1c ( 2–3 months ): normal < 5.7% · pre 5.7–6.4% · DM ≥ 6.5%",
+    "random ≥ 200 + symptoms"
+   ]
+  },
+  {
+   "q": "Describe the lipid profile in diabetes.",
+   "a": [
+    "total cholesterol: commonly elevated",
+    "triglycerides: elevated",
+    "HDL: low",
+    "LDL: may or may not be elevated"
+   ]
+  },
+  {
+   "q": "List the acute complications of diabetes and their causes.",
+   "a": [
+    "hypoglycemia: too much insulin or oral drugs, too little food, more activity",
+    "diabetic ketoacidosis: not enough insulin → liver breaks down fat → ketone acids",
+    "diabetic coma: hyperglycemic or hypoglycemic"
+   ]
+  },
+  {
+   "q": "Classify the chronic complications of diabetes.",
+   "a": [
+    "microvascular: neuropathy, retinopathy, nephropathy",
+    "macrovascular: cardiovascular disease (angina, myocardial infarction)"
+   ]
+  },
+  {
+   "q": "What is diabetic foot a result of, and what can it lead to?",
+   "a": [
+    "result of: neuropathy, poor circulation (PAD), infection",
+    "leads to: poor wound healing, ulcers, infections, amputation",
+    "prevention: control glucose, blood pressure and cholesterol"
+   ]
+  }
+ ]
+}
