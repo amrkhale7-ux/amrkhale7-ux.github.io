@@ -683,6 +683,12 @@ function start(){
   new MutationObserver(sync).observe(root,{attributes:true,attributeFilter:['class']});
   new MutationObserver(sync).observe(document.body,{childList:true});
   sync();
+  /* iPhone: on the first open the original can miss that it is on screen (it only started after switching to light and back),
+     so shortly after the page opens it is hidden for a moment and shown again, which is exactly what that switch does */
+  const kick=()=>{if(!shown)return;box.style.display='none';setTimeout(()=>{if(shown)box.style.display=''},90)};
+  [400,1500].forEach(d=>setTimeout(kick,d));
+  addEventListener('pageshow',e=>{if(e.persisted)kick()});
+  document.addEventListener('visibilitychange',()=>{if(!document.hidden)setTimeout(kick,60)});
 }
 if(document.getElementById('home'))start();else document.addEventListener('oyka:built',()=>setTimeout(start,0),{once:true});
 })();
