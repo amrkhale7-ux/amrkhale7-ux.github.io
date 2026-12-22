@@ -1,6 +1,6 @@
-/* oyka as an app: the logo that grows with the scroll, the full-screen name screen, and the new file cards.
- * The growing logo is Scroll Expand from React Bits by David Haz (https://reactbits.dev/animations/scroll-expand,
- * Copyright (c) 2026 David Haz, MIT + Commons Clause), in plain JavaScript, opening from an app icon in pixels instead of a picture in percent.
+/* oyka as an app: the logo screen, the full-screen name screen, and the new file cards.
+ * The logo screen started from Scroll Expand of React Bits by David Haz (https://reactbits.dev/animations/scroll-expand,
+ * Copyright (c) 2026 David Haz, MIT + Commons Clause), in plain JavaScript; since Dec 22 it opens big and only shrinks.
  * Styles: <style id="app-ui"> in index.html. */
 (function(){'use strict';
 const root=document.documentElement,$=id=>document.getElementById(id);
@@ -8,48 +8,50 @@ const RM=matchMedia('(prefers-reduced-motion: reduce)'),esc=s=>String(s??'').rep
 const get=k=>{try{return localStorage.getItem(k)}catch(e){return null}},set=(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}};
 const jget=(k,d)=>{try{return JSON.parse(get(k))||d}catch(e){return d}};
 
-/* ---------- 1 · the logo grows as you scroll (home, once each time the site is opened) ---------- */
-/* It grows, holds a moment, then shrinks with the scroll into a thin header that stays on top. */
+/* ---------- 1 · the logo screen: big when the site opens, shrinks with the scroll, then stays small until a refresh ---------- */
 (function(){const st=$('stage');if(!st)return;
-  const q=s=>st.querySelector(s),stage=q('.se-stage'),fr=q('.se-frame'),lg=q('.se-logo'),ti=q('.se-title'),hi=q('.se-hint'),ov=q('.se-over'),cL=q('.se-c.l'),cR=q('.se-c.r'),ln=q('.se-line'),rg=q('.se-ring'),mk=q('.se-mark'),intro=document.querySelector('.intro'),hg=st.querySelectorAll('.hang');
+  const q=s=>st.querySelector(s),stage=q('.se-stage'),lg=q('.se-logo'),ti=q('.se-title'),hi=q('.se-hint'),ov=q('.se-over'),cL=q('.se-c.l'),cR=q('.se-c.r'),ln=q('.se-line'),mk=q('.se-mark'),intro=document.querySelector('.intro'),hg=st.querySelectorAll('.hang');
   const cl=(v,a,b)=>v<a?a:v>b?b:v,ss=(a,b,x)=>{const t=cl((x-a)/(b-a),0,1);return t*t*(3-2*t)},mix=(a,b,t)=>a+(b-a)*t;
-  let W=0,HH=0,BAR=0,N=215,mw=300,mh=48,S0=172,UP=0,cur=0,goal=0,raf=0,on=root.classList.contains('stg');
-  function measure(){W=stage.clientWidth;HH=stage.clientHeight;N=innerWidth>760?215:112;mw=ov.offsetWidth||300;mh=ov.offsetHeight||48;
-    /* the small card and the greeting under it always end above «انزل لتحت», however short the screen is */
-    const tH=ti.offsetHeight||42,top=hi.offsetTop||HH,room=top-tH-22-16;S0=Math.max(84,Math.min(188,W*.44,room-20));UP=Math.max(HH*.06,HH/2-(room-S0/2));BAR=parseFloat(getComputedStyle(root).getPropertyValue('--sb'))||0}
-  /* p: how far it has grown, 0..1. h: how tall the logo screen still is (all of it until it starts to shrink) */
-  function paint(p,h){const e=ss(0,1,p),s0=S0,w=mix(s0,W,e),t=mix(s0,HH,e),up=(1-e)*UP,x=(W-w)/2,y=(HH-t)/2-up,out=cl((HH-h)/Math.max(1,HH-BAR),0,1);
-    fr.style.clipPath=`inset(${y.toFixed(1)}px ${x.toFixed(1)}px ${(HH-t-y).toFixed(1)}px round ${(s0*.235*(1-e)).toFixed(1)}px)`;
-    const rd=s0*.235*(1-e);rg.style.width=w.toFixed(1)+'px';rg.style.height=t.toFixed(1)+'px';rg.style.borderRadius=rd.toFixed(1)+'px';rg.style.transform=`translate(${x.toFixed(1)}px,${y.toFixed(1)}px)`;rg.style.opacity=1-ss(.75,1,e);
+  let W=0,HH=0,BAR=0,N=215,mh=48,big=300,lh=100,K0=1,MID=0,raf=0,on=root.classList.contains('stg'),small=false,fingers=0,rest=0,gliding=false;
+  function measure(){W=stage.clientWidth;HH=stage.clientHeight;N=innerWidth>760?215:112;mh=ov.offsetHeight||48;BAR=parseFloat(getComputedStyle(root).getPropertyValue('--sb'))||0;
+    big=Math.min(W*(W<600?.86:.74),860);lh=big*.331;
+    /* logo, ornament and greeting are one group, always between the top edge and «انزل لتحت», however short the screen is; a wide logo also stays under the two hanging medals */
+    const tH=ti.offsetHeight||42,top=hi.offsetTop||HH,all=lh+24+mh,far=W-2*(N>200?240:106),low=N>200?192:78;let gt=12;
+    for(K0=1;K0>.2;K0-=.02){const g=all*K0+26+tH;gt=(top-g)/2;if(big*K0>far)gt=Math.max(gt,low-lh*K0*.22);if(gt>=12&&gt+g<=top-14)break}
+    MID=Math.max(12,gt)+all*K0/2;
+    ti.style.transform=`translateY(${(MID+all*K0/2+26).toFixed(1)}px)`}
+  /* h: how tall the logo screen still is, from the whole screen down to the thin header */
+  function paint(h){const out=cl((HH-h)/Math.max(1,HH-BAR),0,1);
     /* the page under the logo comes in once it is clear of the bottom bar, not cut in half behind it */
     if(intro)intro.style.opacity=on?ss(70,190,HH-h):'';
     stage.style.clipPath=`inset(0 0 ${(HH-h).toFixed(1)}px 0)`;
-    const big=Math.min(W*.74,860),lh=big*.331,m1=1-ss(.56,.72,out),gap=mix(.05*s0,24,e),m0=mix(s0*.66/mw,1,e);
-    let k=mix(s0*.66/big,1,e);const room=lh+(24+mh)*m1;if(out)k=Math.min(1,h*mix(.7,.6,out)/room);
-    const ms=out?k:m0,L=lh*k,g=out?gap*k:gap,all=L+(g+mh*ms)*m1,mid=out?h/2:HH/2-up,cy=mid-all/2+L/2+(1-e)*s0*.05;
+    const m1=1-ss(.56,.72,out),room=lh+(24+mh)*m1,k=Math.min(K0,h*mix(.7,.6,out)/room),L=lh*k,g=24*k,all=L+(g+mh*k)*m1,mid=h/2+(MID-HH/2)*(1-ss(0,.35,out)),cy=mid-all/2+L/2;
     const mv=mk.firstElementChild?ss(.74,.9,out):0,mr=mv?+mk.querySelector('[data-r]').dataset.r:1,mh2=Math.min(h-9,W*.86/mr);lg.style.opacity=1-ss(.62,.77,mk.firstElementChild?out:0);mk.style.visibility=mv?'visible':'hidden';mk.style.opacity=mv;if(mv){mk.style.height=mh2.toFixed(1)+'px';mk.style.width=(mh2*mr).toFixed(1)+'px';mk.style.transform=`translate(-50%,-50%) translateY(${((h-3)/2).toFixed(1)}px)`}
     lg.style.width=big+'px';lg.style.transform=`translate(-50%,-50%) translateY(${(cy-HH/2).toFixed(1)}px) scale(${k.toFixed(4)})`;
-    ov.style.opacity=m1;ov.style.transform=`translate(-50%,-50%) translateY(${(cy+L/2+g+mh*ms/2-HH/2).toFixed(1)}px) scale(${ms.toFixed(4)})`;
-    const c=out?Math.min(1,h*1.35/N):mix(s0*.42/N,1,e);
-    cL.style.transform=`translate(${x.toFixed(1)}px,${y.toFixed(1)}px) scale(${c.toFixed(4)})`;cR.style.transform=`translate(${(-x).toFixed(1)}px,${y.toFixed(1)}px) scale(${c.toFixed(4)})`;
-    const ho=ss(.5,.85,e)*(1-mv);hg.forEach(n=>n.style.opacity=ho);
+    ov.style.opacity=m1;ov.style.transform=`translate(-50%,-50%) translateY(${(cy+L/2+g+mh*k/2-HH/2).toFixed(1)}px) scale(${k.toFixed(4)})`;
+    const c=Math.min(1,h*1.35/N).toFixed(4);cL.style.transform=cR.style.transform=`scale(${c})`;hg.forEach(n=>n.style.opacity=1-mv);
     ln.style.opacity=ss(0,.1,out);ln.style.transform=`translateY(${(h-3).toFixed(1)}px)`;
-    const o=ss(.02,.2,p);ti.style.opacity=1-o;ti.style.transform=`translateY(${(s0/2-up+22+(HH/2-s0/2)*e*.6).toFixed(1)}px)`;
-    const gone=ss(0,.16,p);hi.style.opacity=1-gone;hi.style.visibility=gone>=1?'hidden':''}
-  const read=()=>cl(-st.getBoundingClientRect().top/Math.max(1,HH*.7),0,1),tall=()=>cl(st.getBoundingClientRect().bottom,BAR,HH);
-  function tick(){raf=0;cur+=(goal-cur)*.17;if(Math.abs(goal-cur)<.0006)cur=goal;paint(cur,tall());if(cur!==goal)raf=requestAnimationFrame(tick)}
-  let was=-1;const onScroll=()=>{if(!on)return;goal=read();const h=tall();if(!raf&&(goal!==cur||h!==was))raf=requestAnimationFrame(tick);was=h};
-  const onSize=()=>{measure();if(on){cur=goal=read();paint(cur,tall())}else paint(1,BAR)};
-  const name=()=>{const n=get('oyka_name');ti.querySelector('b').textContent=n?'أهلاً يا '+(/^\s*(دكتور|دكتوره|دكتورة|د\s*[./]|dr\.?\s)/i.test(n)?'':'دكتور ')+n:'أهلاً بيك في oyka'};
-  name();root.classList.add('se-b');onSize();addEventListener('scroll',onScroll,{passive:true});addEventListener('resize',onSize);
+    const gone=ss(0,.16,out);ti.style.opacity=hi.style.opacity=1-gone;ti.style.visibility=hi.style.visibility=gone>=1?'hidden':''}
+  const tall=()=>cl(st.getBoundingClientRect().bottom,BAR,HH);
+  /* Once it has shrunk it is over for this visit. Its empty space is taken out only when the scroll has come to rest and no finger is down, so the page never jumps;
+     stopping halfway finishes the shrink by itself. If the scroll turns back up before that, it stays small and the space goes at once. */
+  function settle(){rest=0;if(!on||fingers||document.body.style.overflow==='hidden')return;gliding=false;if(small){drop();return}if(scrollY>24){gliding=true;scrollTo({top:end(),behavior:'smooth'})}}
+  const wait=()=>{clearTimeout(rest);rest=setTimeout(settle,170)};
+  function frame(){raf=0;if(!on)return;const h=tall();if(small&&h>BAR+2){drop();return}if(h<=BAR+.5)small=true;paint(small?BAR:h)}
+  addEventListener('scroll',()=>{if(!on)return;if(!raf)raf=requestAnimationFrame(frame);wait()},{passive:true});
+  addEventListener('touchstart',e=>{fingers=e.touches.length;if(on&&gliding){gliding=false;scrollTo(0,scrollY)}},{passive:true});
+  ['touchend','touchcancel'].forEach(n=>addEventListener(n,e=>{fingers=e.touches.length;if(on)wait()},{passive:true}));
+  const onSize=()=>{measure();paint(on&&!small?tall():BAR)};
+  const name=()=>{const n=get('oyka_name');ti.querySelector('b').textContent=n?'أهلاً يا '+(/^\s*(دكتور|دكتوره|دكتورة|د\s*[./]|dr\.?\s)/i.test(n)?'':'دكتور ')+n:'أهلاً بيك في oyka';if(HH)onSize()};
+  name();root.classList.add('se-b');onSize();addEventListener('resize',onSize);
   const hid=()=>root.classList.toggle('tabhid',document.hidden);document.addEventListener('visibilitychange',hid);hid();
   /* past the logo: where the subjects start */
-  const end=()=>Math.round(st.getBoundingClientRect().bottom+scrollY)-BAR;
+  function end(){return Math.round(st.getBoundingClientRect().bottom+scrollY)-BAR}
   const skip=()=>scrollTo({top:end(),behavior:'smooth'});
   q('.se-skip').onclick=skip;
-  /* leaving for a subject takes the logo screen away for this visit, so coming back home is straight to the subjects (the thin header stays). The page must not jump, so the place moves with it */
-  function drop(){if(!on)return;const a=document.querySelector('.intro')||document.querySelector('main'),y0=a.getBoundingClientRect().top;on=false;cancelAnimationFrame(raf);raf=0;
-    root.classList.remove('stg');paint(1,BAR);const d=a.getBoundingClientRect().top-y0,at=Math.max(0,scrollY+d);const S=window.__oykaScr;if(S&&S['']!=null)S['']=Math.max(0,S['']+d);scrollTo(0,at)}
+  /* takes the logo screen away and leaves the thin header (also when leaving for a subject). The page must not jump, so the place moves with it */
+  function drop(){if(!on)return;const a=document.querySelector('.intro')||document.querySelector('main'),y0=a.getBoundingClientRect().top;on=false;small=true;clearTimeout(rest);cancelAnimationFrame(raf);raf=0;
+    root.classList.remove('stg');paint(BAR);const d=a.getBoundingClientRect().top-y0,at=Math.max(0,scrollY+d);const S=window.__oykaScr;if(S&&S['']!=null)S['']=Math.max(0,S['']+d);scrollTo(0,at)}
   /* laptop and tablet: the search box isn't sticky there, so when results shorten the page make sure the box is not left behind the header */
   const qi=$('q'),sp=$('strip');let qt=0;if(qi&&sp)qi.addEventListener('input',()=>{clearTimeout(qt);if(innerWidth<761)return;qt=setTimeout(()=>{const y=sp.getBoundingClientRect().top;if(y<BAR)scrollTo({top:Math.max(0,scrollY+y-BAR-8),behavior:'smooth'})},380)});
   window.oykaStage={end,skip,drop,name,get bar(){return BAR},get on(){return on},get past(){return !on||scrollY>=end()-4}};
@@ -59,7 +61,7 @@ const jget=(k,d)=>{try{return JSON.parse(get(k))||d}catch(e){return d}};
 function askOn(d){if(d.__ui)return;d.__ui=1;const mouse=matchMedia('(hover: hover) and (pointer: fine)').matches;let off=null;
   if(mouse&&!RM.matches){const c=document.createElement('canvas');c.className='ask-c';c.setAttribute('aria-hidden','true');d.insertBefore(c,d.firstChild);
     const go=()=>{if(d.isConnected&&window.oykaSwarm)off=window.oykaSwarm(d,c)};
-    if(window.oykaSwarm)go();else{const s=document.createElement('script');s.src='fx/swarm.js?v=202612221930';s.onload=go;document.head.appendChild(s)}}
+    if(window.oykaSwarm)go();else{const s=document.createElement('script');s.src='fx/swarm.js?v=202612222000';s.onload=go;document.head.appendChild(s)}}
   d.addEventListener('pointerdown',e=>{if(e.pointerType!=='mouse'&&window.oykaSpark)window.oykaSpark(e.clientX,e.clientY,{radius:42,size:16})});
   new MutationObserver((m,o)=>{if(d.isConnected)return;o.disconnect();if(off)off();if(window.oykaStage)window.oykaStage.name()}).observe(document.body,{childList:true})}
 document.querySelectorAll('.nm-back.ask').forEach(askOn);
