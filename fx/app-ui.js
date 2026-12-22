@@ -11,18 +11,23 @@ const jget=(k,d)=>{try{return JSON.parse(get(k))||d}catch(e){return d}};
 /* ---------- 1 · the logo grows as you scroll (home, once each time the site is opened) ---------- */
 /* It grows, holds a moment, then shrinks with the scroll into a thin header that stays on top. */
 (function(){const st=$('stage');if(!st)return;
-  const q=s=>st.querySelector(s),stage=q('.se-stage'),fr=q('.se-frame'),lg=q('.se-logo'),ti=q('.se-title'),hi=q('.se-hint'),ov=q('.se-over'),cL=q('.se-c.l'),cR=q('.se-c.r'),ln=q('.se-line'),dk=q('.se-dk'),mk=q('.se-mark'),hg=st.querySelectorAll('.hang');
+  const q=s=>st.querySelector(s),stage=q('.se-stage'),fr=q('.se-frame'),lg=q('.se-logo'),ti=q('.se-title'),hi=q('.se-hint'),ov=q('.se-over'),cL=q('.se-c.l'),cR=q('.se-c.r'),ln=q('.se-line'),rg=q('.se-ring'),mk=q('.se-mark'),intro=document.querySelector('.intro'),hg=st.querySelectorAll('.hang');
   const cl=(v,a,b)=>v<a?a:v>b?b:v,ss=(a,b,x)=>{const t=cl((x-a)/(b-a),0,1);return t*t*(3-2*t)},mix=(a,b,t)=>a+(b-a)*t;
-  let W=0,HH=0,BAR=0,N=215,mw=300,mh=48,cur=0,goal=0,raf=0,on=root.classList.contains('stg');
-  function measure(){W=stage.clientWidth;HH=stage.clientHeight;N=innerWidth>760?215:112;mw=ov.offsetWidth||300;mh=ov.offsetHeight||48;BAR=parseFloat(getComputedStyle(root).getPropertyValue('--sb'))||0}
+  let W=0,HH=0,BAR=0,N=215,mw=300,mh=48,S0=172,UP=0,cur=0,goal=0,raf=0,on=root.classList.contains('stg');
+  function measure(){W=stage.clientWidth;HH=stage.clientHeight;N=innerWidth>760?215:112;mw=ov.offsetWidth||300;mh=ov.offsetHeight||48;
+    /* the small card and the greeting under it always end above «انزل لتحت», however short the screen is */
+    const tH=ti.offsetHeight||42,top=hi.offsetTop||HH,room=top-tH-22-16;S0=Math.max(84,Math.min(188,W*.44,room-20));UP=Math.max(HH*.06,HH/2-(room-S0/2));BAR=parseFloat(getComputedStyle(root).getPropertyValue('--sb'))||0}
   /* p: how far it has grown, 0..1. h: how tall the logo screen still is (all of it until it starts to shrink) */
-  function paint(p,h){const e=ss(0,1,p),s0=Math.min(188,W*.44),w=mix(s0,W,e),t=mix(s0,HH,e),up=(1-e)*HH*.06,x=(W-w)/2,y=(HH-t)/2-up,out=cl((HH-h)/Math.max(1,HH-BAR),0,1);
+  function paint(p,h){const e=ss(0,1,p),s0=S0,w=mix(s0,W,e),t=mix(s0,HH,e),up=(1-e)*UP,x=(W-w)/2,y=(HH-t)/2-up,out=cl((HH-h)/Math.max(1,HH-BAR),0,1);
     fr.style.clipPath=`inset(${y.toFixed(1)}px ${x.toFixed(1)}px ${(HH-t-y).toFixed(1)}px round ${(s0*.235*(1-e)).toFixed(1)}px)`;
+    const rd=s0*.235*(1-e);rg.style.width=w.toFixed(1)+'px';rg.style.height=t.toFixed(1)+'px';rg.style.borderRadius=rd.toFixed(1)+'px';rg.style.transform=`translate(${x.toFixed(1)}px,${y.toFixed(1)}px)`;rg.style.opacity=1-ss(.75,1,e);
+    /* the page under the logo comes in once it is clear of the bottom bar, not cut in half behind it */
+    if(intro)intro.style.opacity=on?ss(70,190,HH-h):'';
     stage.style.clipPath=`inset(0 0 ${(HH-h).toFixed(1)}px 0)`;
-    const big=Math.min(W*.74,860),lh=big*.331,m1=1-ss(.62,.8,out),gap=mix(.05*s0,24,e),m0=mix(s0*.66/mw,1,e);
+    const big=Math.min(W*.74,860),lh=big*.331,m1=1-ss(.56,.72,out),gap=mix(.05*s0,24,e),m0=mix(s0*.66/mw,1,e);
     let k=mix(s0*.66/big,1,e);const room=lh+(24+mh)*m1;if(out)k=Math.min(1,h*mix(.7,.6,out)/room);
     const ms=out?k:m0,L=lh*k,g=out?gap*k:gap,all=L+(g+mh*ms)*m1,mid=out?h/2:HH/2-up,cy=mid-all/2+L/2+(1-e)*s0*.05;
-    const mv=mk.firstElementChild?ss(.72,.94,out):0,mr=mv?+mk.querySelector('svg').dataset.r:1,mh2=Math.min(h-9,W*.86/mr);dk.style.opacity=mv;lg.style.opacity=1-ss(.66,.84,mk.firstElementChild?out:0);mk.style.visibility=mv?'visible':'hidden';mk.style.opacity=mv;if(mv){mk.style.height=mh2.toFixed(1)+'px';mk.style.width=(mh2*mr).toFixed(1)+'px';mk.style.transform=`translate(-50%,-50%) translateY(${((h-3)/2).toFixed(1)}px)`}
+    const mv=mk.firstElementChild?ss(.74,.9,out):0,mr=mv?+mk.querySelector('[data-r]').dataset.r:1,mh2=Math.min(h-9,W*.86/mr);lg.style.opacity=1-ss(.62,.77,mk.firstElementChild?out:0);mk.style.visibility=mv?'visible':'hidden';mk.style.opacity=mv;if(mv){mk.style.height=mh2.toFixed(1)+'px';mk.style.width=(mh2*mr).toFixed(1)+'px';mk.style.transform=`translate(-50%,-50%) translateY(${((h-3)/2).toFixed(1)}px)`}
     lg.style.width=big+'px';lg.style.transform=`translate(-50%,-50%) translateY(${(cy-HH/2).toFixed(1)}px) scale(${k.toFixed(4)})`;
     ov.style.opacity=m1;ov.style.transform=`translate(-50%,-50%) translateY(${(cy+L/2+g+mh*ms/2-HH/2).toFixed(1)}px) scale(${ms.toFixed(4)})`;
     const c=out?Math.min(1,h*1.35/N):mix(s0*.42/N,1,e);
@@ -37,6 +42,7 @@ const jget=(k,d)=>{try{return JSON.parse(get(k))||d}catch(e){return d}};
   const onSize=()=>{measure();if(on){cur=goal=read();paint(cur,tall())}else paint(1,BAR)};
   const name=()=>{const n=get('oyka_name');ti.querySelector('b').textContent=n?'أهلاً يا '+(/^\s*(دكتور|دكتوره|دكتورة|د\s*[./]|dr\.?\s)/i.test(n)?'':'دكتور ')+n:'أهلاً بيك في oyka'};
   name();root.classList.add('se-b');onSize();addEventListener('scroll',onScroll,{passive:true});addEventListener('resize',onSize);
+  const hid=()=>root.classList.toggle('tabhid',document.hidden);document.addEventListener('visibilitychange',hid);hid();
   /* past the logo: where the subjects start */
   const end=()=>Math.round(st.getBoundingClientRect().bottom+scrollY)-BAR;
   const skip=()=>scrollTo({top:end(),behavior:'smooth'});
@@ -51,7 +57,7 @@ const jget=(k,d)=>{try{return JSON.parse(get(k))||d}catch(e){return d}};
 function askOn(d){if(d.__ui)return;d.__ui=1;const mouse=matchMedia('(hover: hover) and (pointer: fine)').matches;let off=null;
   if(mouse&&!RM.matches){const c=document.createElement('canvas');c.className='ask-c';c.setAttribute('aria-hidden','true');d.insertBefore(c,d.firstChild);
     const go=()=>{if(d.isConnected&&window.oykaSwarm)off=window.oykaSwarm(d,c)};
-    if(window.oykaSwarm)go();else{const s=document.createElement('script');s.src='fx/swarm.js?v=202612221900';s.onload=go;document.head.appendChild(s)}}
+    if(window.oykaSwarm)go();else{const s=document.createElement('script');s.src='fx/swarm.js?v=202612221930';s.onload=go;document.head.appendChild(s)}}
   d.addEventListener('pointerdown',e=>{if(e.pointerType!=='mouse'&&window.oykaSpark)window.oykaSpark(e.clientX,e.clientY,{radius:42,size:16})});
   new MutationObserver((m,o)=>{if(d.isConnected)return;o.disconnect();if(off)off();if(window.oykaStage)window.oykaStage.name()}).observe(document.body,{childList:true})}
 document.querySelectorAll('.nm-back.ask').forEach(askOn);

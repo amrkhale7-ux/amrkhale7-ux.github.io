@@ -20,8 +20,8 @@
 <!--meta:end-->
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <meta name="theme-color" content="#7a1f35">
-<link rel="manifest" href="/manifest.webmanifest?v=2">
-<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2">
+<link rel="manifest" href="/manifest.webmanifest?v=3">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3">
 <meta name="apple-mobile-web-app-title" content="oyka">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -560,7 +560,7 @@ if(!/^#s\d/.test(location.hash)&&!matchMedia('(prefers-reduced-motion: reduce)')
 </script>
 <script>
 /* if this copy of the page is older than the published one, fetch the new one once */
-(function(V){try{fetch('/version.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{if(!j||!j.v||j.v===V)return;const k='oyka_rl_'+j.v;if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1');fetch(location.pathname,{cache:'reload'}).then(()=>location.reload(),()=>{})}).catch(()=>{})}catch(e){}})('202612221900');
+(function(V){try{fetch('/version.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{if(!j||!j.v||j.v===V)return;const k='oyka_rl_'+j.v;if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1');fetch(location.pathname,{cache:'reload'}).then(()=>location.reload(),()=>{})}).catch(()=>{})}catch(e){}})('202612221930');
 </script>
 <style>
 /* بنك الغلطات وامتحان شامل: كروت زي الخمسة اللي فوق، وزرار ابدأ ظاهر على الكارت دايماً */
@@ -616,13 +616,13 @@ html.navfwd #home:not([hidden]),html.navfwd #list section[data-si]:not([hidden])
 <div class="ann" id="ann" role="status" hidden></div>
 <section class="se" id="stage" aria-label="oyka">
  <div class="se-stage">
-  <div class="se-frame"><span class="se-sun"></span><i class="se-dk"></i>
+  <div class="se-frame">
    <div class="se-c l" aria-hidden="true"><div class="rib l" aria-hidden="true"><svg viewBox="0 0 512 512"><use href="#g-eye"/></svg><svg viewBox="0 0 512 512"><use href="#g-ankh"/></svg><svg viewBox="0 0 512 512"><use href="#g-lotus"/></svg><svg viewBox="0 0 512 512"><use href="#g-scarab"/></svg><svg viewBox="0 0 512 512"><use href="#g-eye"/></svg></div><div class="hang l" aria-hidden="true"><b></b><i></i><b class="s"></b><span><svg viewBox="0 0 512 512"><use href="#g-horus"/></svg></span></div></div>
    <div class="se-c r" aria-hidden="true"><div class="rib r" aria-hidden="true"><svg viewBox="0 0 512 512"><use href="#g-palm"/></svg><svg viewBox="0 0 512 512"><use href="#g-sabres"/></svg><svg viewBox="0 0 512 512"><use href="#g-palm"/></svg><svg viewBox="0 0 512 512"><use href="#g-sabres"/></svg><svg viewBox="0 0 512 512"><use href="#g-palm"/></svg></div><div class="hang r" aria-hidden="true"><b></b><i></i><b class="s"></b><span><svg viewBox="0 0 512 512"><use href="#g-sabres"/></svg></span></div></div>
    <span class="se-logo"><svg viewBox="0 0 870 288" role="img" aria-label="oyka"><use href="#logo"/></svg></span>
    <div class="se-over motif" aria-hidden="true"><b></b><i></i><svg class="sw" viewBox="0 0 512 512"><use href="#g-sabres"/></svg><span class="fal"><svg viewBox="0 0 512 512"><use href="#g-horus"/></svg></span><svg class="sw" viewBox="0 0 512 512"><use href="#g-sabres"/></svg><i></i><b></b></div>
   </div>
-  <div class="se-mark"></div>
+  <i class="se-ring"></i><div class="se-mark"><div class="bz a"><svg viewBox="0 0 260 112" aria-hidden="true"><g fill="none" stroke-linejoin="round" stroke-linecap="round"><path d="M130.0 56.0L115.6 55.1L105.8 51.3L88.1 51.5L71.2 48.1L61.2 51.2L42.3 40.3L28.3 47.4L19.7 31.6L4.0 37.8M88.1 51.5L79.1 46.2L73.4 44.7L63.8 34.7L56.6 28.6M61.2 51.2L51.5 56.5L45.4 66.7L39.1 70.3L29.7 72.8M28.3 47.4L21.6 57.4L10.3 54.1L7.2 63.0L-3.2 70.7M130.0 56.0L143.8 61.4L159.5 54.8L167.6 61.5L184.0 72.0L201.7 70.8L214.5 74.5L224.8 73.1L239.0 84.1L256.0 79.4M167.6 61.5L174.0 57.1L181.4 54.5L189.7 44.5L199.1 39.3M201.7 70.8L207.8 74.2L219.2 84.2L224.2 88.6L233.2 96.7M224.8 73.1L230.6 69.3L243.0 59.8L250.2 55.0L256.3 53.6M130.0 56.0L120.8 53.6L117.7 50.7L106.2 33.8L98.8 27.9L97.1 20.5L88.3 16.2L79.2 14.3L77.0 11.7L67.0 4.0M106.2 33.8L100.8 23.2L99.1 21.6L95.0 12.8L90.4 7.7M97.1 20.5L92.8 25.1L89.5 29.4L86.8 37.2L81.4 36.6M79.2 14.3L75.4 17.6L70.2 27.7L64.9 35.4L63.4 42.5" stroke="#7f8cff" stroke-width="5" opacity=".2"/><path d="M130.0 56.0L115.6 55.1L105.8 51.3L88.1 51.5L71.2 48.1L61.2 51.2L42.3 40.3L28.3 47.4L19.7 31.6L4.0 37.8M88.1 51.5L79.1 46.2L73.4 44.7L63.8 34.7L56.6 28.6M61.2 51.2L51.5 56.5L45.4 66.7L39.1 70.3L29.7 72.8M28.3 47.4L21.6 57.4L10.3 54.1L7.2 63.0L-3.2 70.7M130.0 56.0L143.8 61.4L159.5 54.8L167.6 61.5L184.0 72.0L201.7 70.8L214.5 74.5L224.8 73.1L239.0 84.1L256.0 79.4M167.6 61.5L174.0 57.1L181.4 54.5L189.7 44.5L199.1 39.3M201.7 70.8L207.8 74.2L219.2 84.2L224.2 88.6L233.2 96.7M224.8 73.1L230.6 69.3L243.0 59.8L250.2 55.0L256.3 53.6M130.0 56.0L120.8 53.6L117.7 50.7L106.2 33.8L98.8 27.9L97.1 20.5L88.3 16.2L79.2 14.3L77.0 11.7L67.0 4.0M106.2 33.8L100.8 23.2L99.1 21.6L95.0 12.8L90.4 7.7M97.1 20.5L92.8 25.1L89.5 29.4L86.8 37.2L81.4 36.6M79.2 14.3L75.4 17.6L70.2 27.7L64.9 35.4L63.4 42.5" stroke="#a9b4ff" stroke-width="2.2" opacity=".34"/><path d="M130.0 56.0L115.6 55.1L105.8 51.3L88.1 51.5L71.2 48.1L61.2 51.2L42.3 40.3L28.3 47.4L19.7 31.6L4.0 37.8M88.1 51.5L79.1 46.2L73.4 44.7L63.8 34.7L56.6 28.6M61.2 51.2L51.5 56.5L45.4 66.7L39.1 70.3L29.7 72.8M28.3 47.4L21.6 57.4L10.3 54.1L7.2 63.0L-3.2 70.7M130.0 56.0L143.8 61.4L159.5 54.8L167.6 61.5L184.0 72.0L201.7 70.8L214.5 74.5L224.8 73.1L239.0 84.1L256.0 79.4M167.6 61.5L174.0 57.1L181.4 54.5L189.7 44.5L199.1 39.3M201.7 70.8L207.8 74.2L219.2 84.2L224.2 88.6L233.2 96.7M224.8 73.1L230.6 69.3L243.0 59.8L250.2 55.0L256.3 53.6M130.0 56.0L120.8 53.6L117.7 50.7L106.2 33.8L98.8 27.9L97.1 20.5L88.3 16.2L79.2 14.3L77.0 11.7L67.0 4.0M106.2 33.8L100.8 23.2L99.1 21.6L95.0 12.8L90.4 7.7M97.1 20.5L92.8 25.1L89.5 29.4L86.8 37.2L81.4 36.6M79.2 14.3L75.4 17.6L70.2 27.7L64.9 35.4L63.4 42.5" stroke="#eef0ff" stroke-width=".9" opacity=".66"/></g></svg></div><div class="bz b"><svg viewBox="0 0 260 112" aria-hidden="true"><g fill="none" stroke-linejoin="round" stroke-linecap="round"><path d="M130.0 56.0L116.4 55.5L105.1 56.8L88.1 60.1L73.2 73.8L56.4 66.6L43.5 67.2L36.5 69.1L19.0 73.0L4.0 76.8M88.1 60.1L77.8 63.2L73.5 73.6L66.4 79.9L56.6 80.2M56.4 66.6L47.5 74.2L38.5 79.2L31.6 81.7L24.9 85.9M36.5 69.1L28.0 75.9L21.9 78.2L11.2 79.4L5.0 89.2M130.0 56.0L144.4 50.5L153.8 55.3L169.4 46.4L185.1 51.6L204.4 46.6L218.4 54.5L225.7 36.2L238.9 48.3L256.0 40.4M169.4 46.4L177.6 41.8L182.7 36.1L193.7 26.8L200.9 18.2M204.4 46.6L210.5 38.5L217.7 35.1L228.1 28.7L235.9 25.3M225.7 36.2L231.3 35.3L239.4 24.0L247.2 16.5L257.2 16.0M130.0 56.0L133.3 43.2L144.4 47.8L149.8 31.7L158.4 37.5L165.3 31.4L177.7 14.8L184.2 14.6L190.8 18.7L199.3 4.0M149.8 31.7L156.0 38.1L159.6 41.4L162.2 47.4L167.2 51.6M165.3 31.4L168.7 32.8L176.2 40.5L176.8 51.3L182.7 52.5M184.2 14.6L189.8 17.3L191.6 23.1L196.7 30.6L201.5 36.0" stroke="#7f8cff" stroke-width="5" opacity=".2"/><path d="M130.0 56.0L116.4 55.5L105.1 56.8L88.1 60.1L73.2 73.8L56.4 66.6L43.5 67.2L36.5 69.1L19.0 73.0L4.0 76.8M88.1 60.1L77.8 63.2L73.5 73.6L66.4 79.9L56.6 80.2M56.4 66.6L47.5 74.2L38.5 79.2L31.6 81.7L24.9 85.9M36.5 69.1L28.0 75.9L21.9 78.2L11.2 79.4L5.0 89.2M130.0 56.0L144.4 50.5L153.8 55.3L169.4 46.4L185.1 51.6L204.4 46.6L218.4 54.5L225.7 36.2L238.9 48.3L256.0 40.4M169.4 46.4L177.6 41.8L182.7 36.1L193.7 26.8L200.9 18.2M204.4 46.6L210.5 38.5L217.7 35.1L228.1 28.7L235.9 25.3M225.7 36.2L231.3 35.3L239.4 24.0L247.2 16.5L257.2 16.0M130.0 56.0L133.3 43.2L144.4 47.8L149.8 31.7L158.4 37.5L165.3 31.4L177.7 14.8L184.2 14.6L190.8 18.7L199.3 4.0M149.8 31.7L156.0 38.1L159.6 41.4L162.2 47.4L167.2 51.6M165.3 31.4L168.7 32.8L176.2 40.5L176.8 51.3L182.7 52.5M184.2 14.6L189.8 17.3L191.6 23.1L196.7 30.6L201.5 36.0" stroke="#a9b4ff" stroke-width="2.2" opacity=".34"/><path d="M130.0 56.0L116.4 55.5L105.1 56.8L88.1 60.1L73.2 73.8L56.4 66.6L43.5 67.2L36.5 69.1L19.0 73.0L4.0 76.8M88.1 60.1L77.8 63.2L73.5 73.6L66.4 79.9L56.6 80.2M56.4 66.6L47.5 74.2L38.5 79.2L31.6 81.7L24.9 85.9M36.5 69.1L28.0 75.9L21.9 78.2L11.2 79.4L5.0 89.2M130.0 56.0L144.4 50.5L153.8 55.3L169.4 46.4L185.1 51.6L204.4 46.6L218.4 54.5L225.7 36.2L238.9 48.3L256.0 40.4M169.4 46.4L177.6 41.8L182.7 36.1L193.7 26.8L200.9 18.2M204.4 46.6L210.5 38.5L217.7 35.1L228.1 28.7L235.9 25.3M225.7 36.2L231.3 35.3L239.4 24.0L247.2 16.5L257.2 16.0M130.0 56.0L133.3 43.2L144.4 47.8L149.8 31.7L158.4 37.5L165.3 31.4L177.7 14.8L184.2 14.6L190.8 18.7L199.3 4.0M149.8 31.7L156.0 38.1L159.6 41.4L162.2 47.4L167.2 51.6M165.3 31.4L168.7 32.8L176.2 40.5L176.8 51.3L182.7 52.5M184.2 14.6L189.8 17.3L191.6 23.1L196.7 30.6L201.5 36.0" stroke="#eef0ff" stroke-width=".9" opacity=".66"/></g></svg></div><svg data-r="2.3214" viewBox="0 0 260 112" role="img" aria-label="oyka"><defs><linearGradient id="bl1" x1="0" x2="1" y1="1" y2="0"><stop offset="0" stop-color="#c79a3a"/><stop offset=".55" stop-color="#f0d692"/><stop offset="1" stop-color="#fff3cf"/></linearGradient><g id="sb1"><path d="M60 95C120 92 176 62 205 6C190 74 132 108 66 105Z" fill="url(#bl1)"/><path d="M53 85L71 114" stroke="#e2c06e" stroke-width="6" stroke-linecap="round"/><path d="M58 101L36 109" stroke="#e2c06e" stroke-width="8" stroke-linecap="round"/><circle cx="33" cy="110" r="5.6" fill="#e2c06e"/></g></defs><g transform="translate(130 54) scale(1.02) translate(-120 -60)"><use href="#sb1"/><use href="#sb1" transform="matrix(-1 0 0 1 240 0)"/></g><g transform="translate(130 55) scale(0.205) translate(-250 -262)"><path d="M277.624 38.408c-7.81-.103-15.53.265-23.12 1.088C146.945 51.153 88.41 120.082 55.96 193.286c-32.45 73.206-37.25 151.473-35.46 172.5l9.14 107.174h83.052c2.987-20.775 8.425-44.826 14.432-66.658c6.773-24.616 13.672-45.437 19.188-56.08c3.55-6.85 9.925-11.152 17.18-14.154c7.253-3.002 15.78-4.843 25.404-6.012c19.247-2.338 42.932-1.864 67.83.342c41.348 3.664 85.415 12.046 116.613 21.74c-3.103-9.512-6.747-18.227-15.826-27.18l-6.86-6.767l7.216-6.382c41.488-36.703 55.892-68.598 60.574-101.785a35 35 0 0 1-3.75 2.34c-5.243 2.81-12.72 4.038-19.382 1.064c-3.91-1.744-6.676-5.02-8.305-8.437a418 418 0 0 0-1.982 4.213c-4.96 10.71-9.424 21.096-13.99 29.642c-4.565 8.546-8.3 16.154-17.554 19.418l-5.99-16.974c-.75.264 3.682-3.465 7.667-10.925c3.986-7.46 8.454-17.75 13.536-28.725c7.072-15.275 15.12-32.093 26.317-45.343c8.35-15.976 21.708-32.293 40.418-43.366c-46.955-50.933-104.408-73.816-157.8-74.522z" fill="#0b0a0c" stroke="#0b0a0c" stroke-width="44" stroke-linejoin="round"/><path d="M40 300L330 330L340 400L300 482L20 482Z" fill="#0b0a0c" stroke="#0b0a0c" stroke-width="30" stroke-linejoin="round"/><path d="M277.624 38.408c-7.81-.103-15.53.265-23.12 1.088C146.945 51.153 88.41 120.082 55.96 193.286c-32.45 73.206-37.25 151.473-35.46 172.5l9.14 107.174h83.052c2.987-20.775 8.425-44.826 14.432-66.658c6.773-24.616 13.672-45.437 19.188-56.08c3.55-6.85 9.925-11.152 17.18-14.154c7.253-3.002 15.78-4.843 25.404-6.012c19.247-2.338 42.932-1.864 67.83.342c41.348 3.664 85.415 12.046 116.613 21.74c-3.103-9.512-6.747-18.227-15.826-27.18l-6.86-6.767l7.216-6.382c41.488-36.703 55.892-68.598 60.574-101.785a35 35 0 0 1-3.75 2.34c-5.243 2.81-12.72 4.038-19.382 1.064c-3.91-1.744-6.676-5.02-8.305-8.437a418 418 0 0 0-1.982 4.213c-4.96 10.71-9.424 21.096-13.99 29.642c-4.565 8.546-8.3 16.154-17.554 19.418l-5.99-16.974c-.75.264 3.682-3.465 7.667-10.925c3.986-7.46 8.454-17.75 13.536-28.725c7.072-15.275 15.12-32.093 26.317-45.343c8.35-15.976 21.708-32.293 40.418-43.366c-46.955-50.933-104.408-73.816-157.8-74.522zm-1.973 16.767c34.993.315 59.796 11.808 87.982 22.827c-41.173-4.475-50.934 10.716-56.666 27.875c-5.742 17.188-8.66 56.935 56.238 73.34c-66.237 32.508-78.25-41.584-102.46-36.774c-65.627 13.04-22.852 87.197 52.146 150.477c-85.838-22.04-135.18-59-143.645-127.668c-11.355-92.11 33.67-102.256 81.276-108.485c7.69-1.006 14.896-1.508 21.713-1.588q1.726-.02 3.418-.005zm80.455 34.262c18.118 0 33 14.88 33 33s-14.882 33-33 33c-18.12 0-33-14.88-33-33s14.88-33 33-33M147.02 104.7c1.827 78.895-5.86 176.468 170.354 205.132c-35.884 7.95-163.52-14.975-186.05 24.732c-21 37.013-27.095 81.05-34.323 118.063H46.227c-5.9-31.87-6.893-67.81-5.057-102.018c5.815-108.383 49.044-195.796 105.85-245.91zm209.085 2.737c-8.39 0-15 6.61-15 15s6.61 15 15 15s15-6.61 15-15s-6.61-15-15-15m95.265 17.467c-20.89 9.8-35.54 28.292-42.982 45c-3.784 8.495-5.637 16.516-5.793 21.834c-.078 2.66.305 4.597.603 5.38c.006.017-.002 0 .004.015c.837.296 1.337.248 2.985-.635c2.018-1.082 4.982-3.68 7.98-6.908s6.048-6.978 9.416-10.348s7.016-7.4 14.176-7.596c4.878-.134 7.48 1.684 10.155 3.365c2.677 1.683 5.25 3.72 7.96 5.996c5.425 4.55 11.326 10.074 17.01 14.832c5.686 4.757 11.365 8.648 14.513 9.855c1.132.434 1.2.36 1.343.38c3.358-6.057 3.95-14.14 1.892-23.6c-2.093-9.62-6.883-20.22-12.758-29.624s-12.868-17.66-18.687-22.745c-2.91-2.542-5.56-4.264-7.127-4.97c-.51-.227-.543-.2-.69-.23zM209.872 346.636c-6.783.18-13.112.597-18.808 1.29c-8.58 1.042-15.737 2.725-20.692 4.775c-4.954 2.05-7.314 4.328-8.08 5.806a48 48 0 0 0-1.012 2.115c5.434 40.466 11.302 79.708 29.27 112.99h49.246c-17.794-39.21-30.354-80.875-29.924-126.974z" fill="#fdf6ec" stroke="#fdf6ec" stroke-width="7"/></g></svg></div>
   <i class="se-line"></i>
   <div class="se-title"><b></b></div>
   <div class="se-hint"><span>انزل لتحت<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></span><button type="button" class="se-skip">على المواد على طول</button></div>
@@ -1578,7 +1578,7 @@ const iosSafari=ios&&!/CriOS|FxiOS|EdgiOS|OPiOS|GSA\/|Instagram|FBAN|FBAV|Line\/
 const touch=matchMedia('(pointer:coarse)').matches,where=touch?'موبايلك':'جهازك';
 const XK='oyka_inst_x',snoozed=()=>Date.now()-(+lsg(XK)||0)<14*864e5;
 let evt=null,shown=false;
-const head=(h,p)=>`<div class="hd"><span class="ic"><img src="/icon-192.png?v=2" alt=""></span><div><h3>${h}</h3><p>${p}</p></div></div>`;
+const head=(h,p)=>`<div class="hd"><span class="ic"><img src="/icon-192.png?v=3" alt=""></span><div><h3>${h}</h3><p>${p}</p></div></div>`;
 function close(){const s=document.querySelector('.inst');if(s)s.remove()}
 function show(){close();const d=document.createElement('div');d.className='inst';d.setAttribute('role','dialog');d.setAttribute('aria-label','ثبّت oyka');
  if(evt){d.innerHTML=head('ثبّت oyka على '+where,'هيبقى أيقونة على الشاشة الرئيسية ويفتح كأنه أبلكيشن، من غير متصفح.')+`<div class="row"><button type="button" class="go">ثبّته</button><button type="button" class="alt">مش دلوقتي</button></div>`;
@@ -3261,27 +3261,28 @@ html.se-b .se-stage{position:fixed;inset:0 0 auto;z-index:6}
 html.se-b:not(.stg) :is(.se-title,.se-hint){display:none}
 html.se-b .strip{top:var(--sb)}
 .se-c{position:absolute;top:0;width:0;height:0;will-change:transform}.se-c.l{left:0}.se-c.r{right:0}
-.se-stage{--bur:#54101f;--olive:#5b6b32;--gold:#c79a3a;--cream:#f5ecdd;--ivory:#faf7f0;--burt:#7a1f35;--olt:#5b6b32}
-html.dark .se-stage{--bur:#7a1f35}
-html.dark .se-frame{background:#1b0b11}html.dark .se-sun{background:radial-gradient(60% 60% at 50% 44%,#43121f 0,rgba(67,18,31,0) 100%)}
-html.dark .se-c.r .hang span{background:#26262a;color:#e2c06e}
+.se-stage{--bur:#7a1f35;--olive:#5b6b32;--gold:#c79a3a;--cream:#f5ecdd;--ivory:#faf7f0;--burt:#7a1f35;--olt:#5b6b32}
+.se-c.l .hang span{background:#7a1f35!important;color:#fdf6ec!important}.se-c.r .hang span{background:#26262a;color:#e2c06e}
 /* the fixed header has its own dark logo: falcon, two sabres and a faint lightning behind them, in both themes */
-.se-dk{position:absolute;inset:0;background:#12070b;opacity:0}
-.se-mark{position:absolute;left:50%;top:0;opacity:0;visibility:hidden}
-.se-mark>svg{display:block;width:100%;height:100%}
-@media (prefers-reduced-motion:no-preference){.se-mark .bz{animation:se-bz 9s linear infinite}}
-@keyframes se-bz{0%,90%,100%{opacity:.8}91%{opacity:1.25}92.5%{opacity:.45}94%{opacity:1.1}97%{opacity:.7}}
+.se-ring{position:absolute;left:0;top:0;box-sizing:border-box;border:1.5px solid #c79a3a;will-change:transform}
+.se-mark{will-change:transform;position:absolute;left:50%;top:0;opacity:0;visibility:hidden}
+.se-mark svg{display:block;position:absolute;inset:0;width:100%;height:100%}
+.se-mark .bz{position:absolute;inset:0;opacity:.8}
+/* the lightning trembles all the time: two sets on uneven clocks, about one soft glow a second each (never near three flashes a second), opacity and a hair of movement only */
+@media (prefers-reduced-motion:no-preference){.se-mark .bz{will-change:opacity,transform;animation:se-bz 5.3s linear infinite}.se-mark .bz.b{animation:se-bz2 7.1s linear infinite}html.tabhid .se-mark .bz{animation-play-state:paused}}
+@keyframes se-bz{0%,100%{opacity:.62;transform:none}9%{opacity:.95;transform:translate(.7px,-.4px)}21%{opacity:.6;transform:translate(-.5px,.3px)}33%{opacity:.84;transform:translate(.3px,.6px)}47%{opacity:.52;transform:translate(-.7px,-.3px)}58%{opacity:1;transform:translate(.5px,-.6px)}71%{opacity:.66;transform:translate(-.3px,.5px)}84%{opacity:.88;transform:translate(.6px,.2px)}}
+@keyframes se-bz2{0%,100%{opacity:.9;transform:translate(-.4px,.3px)}11%{opacity:.55;transform:translate(.6px,-.3px)}19%{opacity:.8;transform:none}34%{opacity:.5;transform:translate(-.6px,.5px)}43%{opacity:.98;transform:translate(.4px,.4px)}59%{opacity:.64;transform:translate(-.3px,-.6px)}68%{opacity:.86;transform:translate(.7px,.1px)}86%{opacity:.56;transform:translate(-.5px,-.2px)}}
 .se-line{position:absolute;inset-inline:0;top:0;height:3px;background:var(--gold);opacity:0}
 .se-stage{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;direction:ltr;background:var(--hm-paper)}
-.se-frame{position:absolute;inset:0;background:#7a1f35;clip-path:inset(calc(50% - 86px) calc(50% - 86px) round 40px);will-change:clip-path}
-.se-sun{position:absolute;inset:0;background:radial-gradient(60% 60% at 50% 44%,#96304a 0,rgba(150,48,74,0) 100%)}
+.se-frame{position:absolute;inset:0;background:#0b0a0c;clip-path:inset(calc(50% - 86px) calc(50% - 86px) round 40px);will-change:clip-path}
 .se-logo{position:absolute;left:50%;top:50%;width:118px;transform:translate(-50%,-50%);color:#fdf6ec;will-change:transform}
 .se-logo svg{display:block;width:100%;height:auto}
 .se-title{position:absolute;inset-inline:0;top:50%;padding:0 24px;text-align:center;direction:rtl}
 .se-title b{font:700 clamp(1.375rem,3.4vw,1.875rem)/1.4 var(--hm-body);color:var(--hm-ink)}
-.se-over{position:absolute;left:50%;top:50%;margin:0;opacity:0;color:#e2c06e}
+/* its own layer: without one the iPhone leaves thin gold crumbs behind it as it moves */
+.se-over{will-change:transform;position:absolute;left:50%;top:50%;margin:0;opacity:0;color:#e2c06e}
 .se-over .sw{fill:#e2c06e}
-html:not(.dark) .se-over .fal{background:#fdf6ec!important;color:#7a1f35!important}
+.se-over .fal{background:#7a1f35!important;color:#fdf6ec!important}
 .se-hint{position:absolute;inset-inline:0;bottom:36px;display:grid;justify-items:center;gap:14px;direction:rtl;font:600 .9375rem/1.4 var(--hm-body);color:var(--hm-ink-2)}
 .se-hint span{display:grid;justify-items:center;gap:2px}
 .se-hint svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;animation:se-n 1.8s ease-in-out infinite}
@@ -3433,17 +3434,17 @@ html.dark .icr .ti{background:#2c2c30;box-shadow:inset 0 0 0 1px rgba(255,255,25
 .qs h2.arh{font-family:var(--hm-body)!important}
 @media (prefers-reduced-motion:reduce){.se-hint svg,.ofb.just .ck path{animation:none;stroke-dashoffset:0}.icr .ti{transition:none}}
 </style>
-<script defer src="fx/spark.js?v=202612221900"></script>
-<script defer src="fx/flip.js?v=202612221900"></script>
-<script defer src="fx/refine.js?v=202612221900"></script>
-<script defer src="fx/study.js?v=202612221900"></script>
-<script defer src="fx/keep-subject.js?v=202612221900"></script>
-<script defer src="fx/app-ui.js?v=202612221900"></script>
+<script defer src="fx/spark.js?v=202612221930"></script>
+<script defer src="fx/flip.js?v=202612221930"></script>
+<script defer src="fx/refine.js?v=202612221930"></script>
+<script defer src="fx/study.js?v=202612221930"></script>
+<script defer src="fx/keep-subject.js?v=202612221930"></script>
+<script defer src="fx/app-ui.js?v=202612221930"></script>
 <script defer src="vendor/gsap.min.js?v=3.15.1"></script>
 <script defer src="vendor/lenis.min.js?v=1.3.32"></script>
-<script defer src="fx/glass.js?v=202612221900"></script>
-<script defer src="fx/liquid-nav.js?v=202612221900"></script>
-<script defer src="fx/flow.js?v=202612221900"></script>
+<script defer src="fx/glass.js?v=202612221930"></script>
+<script defer src="fx/liquid-nav.js?v=202612221930"></script>
+<script defer src="fx/flow.js?v=202612221930"></script>
 <script defer src="fx/micro.js?v=202612210425"></script>
 <script defer src="fx/pull.js?v=202612210425"></script>
 </body>
