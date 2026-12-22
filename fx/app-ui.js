@@ -9,16 +9,16 @@ const get=k=>{try{return localStorage.getItem(k)}catch(e){return null}},set=(k,v
 const jget=(k,d)=>{try{return JSON.parse(get(k))||d}catch(e){return d}};
 
 /* ---------- 1 · the logo grows as you scroll (home, once each time the site is opened) ---------- */
-/* Two endings: 'a' the logo grows and holds, big and still, then the page moves on. 'b' it grows, then shrinks with the scroll into a thin header that stays on top. */
-(function(){const st=$('stage');if(!st)return;let B=root.dataset.stage==='b';
+/* It grows, holds a moment, then shrinks with the scroll into a thin header that stays on top. */
+(function(){const st=$('stage');if(!st)return;
   const q=s=>st.querySelector(s),stage=q('.se-stage'),fr=q('.se-frame'),lg=q('.se-logo'),ti=q('.se-title'),hi=q('.se-hint'),ov=q('.se-over'),cL=q('.se-c.l'),cR=q('.se-c.r'),ln=q('.se-line'),hg=st.querySelectorAll('.hang');
   const cl=(v,a,b)=>v<a?a:v>b?b:v,ss=(a,b,x)=>{const t=cl((x-a)/(b-a),0,1);return t*t*(3-2*t)},mix=(a,b,t)=>a+(b-a)*t;
   let W=0,HH=0,BAR=0,N=215,mw=300,mh=48,cur=0,goal=0,raf=0,on=root.classList.contains('stg');
-  function measure(){W=stage.clientWidth;HH=stage.clientHeight;N=innerWidth>760?215:112;mw=ov.offsetWidth||300;mh=ov.offsetHeight||48;BAR=B?parseFloat(getComputedStyle(root).getPropertyValue('--sb'))||0:0}
-  /* p: how far it has grown, 0..1. h: how tall the logo screen still is (all of it until 'b' starts to shrink) */
-  function paint(p,h){const e=ss(0,1,p),s0=Math.min(188,W*.44),w=mix(s0,W,e),t=mix(s0,HH,e),up=(1-e)*HH*.06,x=(W-w)/2,y=(HH-t)/2-up,out=B?cl((HH-h)/Math.max(1,HH-BAR),0,1):0;
+  function measure(){W=stage.clientWidth;HH=stage.clientHeight;N=innerWidth>760?215:112;mw=ov.offsetWidth||300;mh=ov.offsetHeight||48;BAR=parseFloat(getComputedStyle(root).getPropertyValue('--sb'))||0}
+  /* p: how far it has grown, 0..1. h: how tall the logo screen still is (all of it until it starts to shrink) */
+  function paint(p,h){const e=ss(0,1,p),s0=Math.min(188,W*.44),w=mix(s0,W,e),t=mix(s0,HH,e),up=(1-e)*HH*.06,x=(W-w)/2,y=(HH-t)/2-up,out=cl((HH-h)/Math.max(1,HH-BAR),0,1);
     fr.style.clipPath=`inset(${y.toFixed(1)}px ${x.toFixed(1)}px ${(HH-t-y).toFixed(1)}px round ${(s0*.235*(1-e)).toFixed(1)}px)`;
-    stage.style.clipPath=B?`inset(0 0 ${(HH-h).toFixed(1)}px 0)`:'';
+    stage.style.clipPath=`inset(0 0 ${(HH-h).toFixed(1)}px 0)`;
     const big=Math.min(W*.74,860),lh=big*.331,m1=1-ss(.62,.8,out),gap=mix(.05*s0,24,e),m0=mix(s0*.66/mw,1,e);
     let k=mix(s0*.66/big,1,e);const room=lh+(24+mh)*m1;if(out)k=Math.min(1,h*mix(.7,.6,out)/room);
     const ms=out?k:m0,L=lh*k,g=out?gap*k:gap,all=L+(g+mh*ms)*m1,mid=out?h/2:HH/2-up,cy=mid-all/2+L/2+(1-e)*s0*.05;
@@ -30,19 +30,19 @@ const jget=(k,d)=>{try{return JSON.parse(get(k))||d}catch(e){return d}};
     ln.style.opacity=ss(0,.1,out);ln.style.transform=`translateY(${(h-3).toFixed(1)}px)`;
     const o=ss(.02,.2,p);ti.style.opacity=1-o;ti.style.transform=`translateY(${(s0/2-up+22+(HH/2-s0/2)*e*.6).toFixed(1)}px)`;
     const gone=ss(0,.16,p);hi.style.opacity=1-gone;hi.style.visibility=gone>=1?'hidden':''}
-  const read=()=>cl(-st.getBoundingClientRect().top/Math.max(1,HH*.7),0,1),tall=()=>B?cl(st.getBoundingClientRect().bottom,BAR,HH):HH;
+  const read=()=>cl(-st.getBoundingClientRect().top/Math.max(1,HH*.7),0,1),tall=()=>cl(st.getBoundingClientRect().bottom,BAR,HH);
   function tick(){raf=0;cur+=(goal-cur)*.17;if(Math.abs(goal-cur)<.0006)cur=goal;paint(cur,tall());if(cur!==goal)raf=requestAnimationFrame(tick)}
   let was=-1;const onScroll=()=>{if(!on)return;goal=read();const h=tall();if(!raf&&(goal!==cur||h!==was))raf=requestAnimationFrame(tick);was=h};
-  const onSize=()=>{if(!on&&!B)return;measure();if(on){cur=goal=read();paint(cur,tall())}else paint(1,BAR)};
+  const onSize=()=>{measure();if(on){cur=goal=read();paint(cur,tall())}else paint(1,BAR)};
   const name=()=>{const n=get('oyka_name');ti.querySelector('b').textContent=n?'أهلاً يا '+(/^\s*(دكتور|دكتوره|دكتورة|د\s*[./]|dr\.?\s)/i.test(n)?'':'دكتور ')+n:'أهلاً بيك في oyka'};
-  name();root.classList.toggle('se-b',B);onSize();addEventListener('scroll',onScroll,{passive:true});addEventListener('resize',onSize);
+  name();root.classList.add('se-b');onSize();addEventListener('scroll',onScroll,{passive:true});addEventListener('resize',onSize);
   /* past the logo: where the subjects start */
   const end=()=>Math.round(st.getBoundingClientRect().bottom+scrollY)-BAR;
   const skip=()=>scrollTo({top:end(),behavior:'smooth'});
   q('.se-skip').onclick=skip;
-  /* leaving for a subject takes the logo screen away for this visit, so coming back home is straight to the subjects ('b' keeps its thin header). The page must not jump, so the place moves with it */
+  /* leaving for a subject takes the logo screen away for this visit, so coming back home is straight to the subjects (the thin header stays). The page must not jump, so the place moves with it */
   function drop(){if(!on)return;const a=document.querySelector('.intro')||document.querySelector('main'),y0=a.getBoundingClientRect().top;on=false;cancelAnimationFrame(raf);raf=0;
-    root.classList.remove('stg');if(B)paint(1,BAR);const d=a.getBoundingClientRect().top-y0,at=Math.max(0,scrollY+d);const S=window.__oykaScr;if(S&&S['']!=null)S['']=Math.max(0,S['']+d);scrollTo(0,at)}
+    root.classList.remove('stg');paint(1,BAR);const d=a.getBoundingClientRect().top-y0,at=Math.max(0,scrollY+d);const S=window.__oykaScr;if(S&&S['']!=null)S['']=Math.max(0,S['']+d);scrollTo(0,at)}
   window.oykaStage={end,skip,drop,name,get bar(){return BAR},get on(){return on},get past(){return !on||scrollY>=end()-4}};
 })();
 
@@ -50,7 +50,7 @@ const jget=(k,d)=>{try{return JSON.parse(get(k))||d}catch(e){return d}};
 function askOn(d){if(d.__ui)return;d.__ui=1;const mouse=matchMedia('(hover: hover) and (pointer: fine)').matches;let off=null;
   if(mouse&&!RM.matches){const c=document.createElement('canvas');c.className='ask-c';c.setAttribute('aria-hidden','true');d.insertBefore(c,d.firstChild);
     const go=()=>{if(d.isConnected&&window.oykaSwarm)off=window.oykaSwarm(d,c)};
-    if(window.oykaSwarm)go();else{const s=document.createElement('script');s.src='fx/swarm.js?v=202612221730';s.onload=go;document.head.appendChild(s)}}
+    if(window.oykaSwarm)go();else{const s=document.createElement('script');s.src='fx/swarm.js?v=202612221800';s.onload=go;document.head.appendChild(s)}}
   d.addEventListener('pointerdown',e=>{if(e.pointerType!=='mouse'&&window.oykaSpark)window.oykaSpark(e.clientX,e.clientY,{radius:42,size:16})});
   new MutationObserver((m,o)=>{if(d.isConnected)return;o.disconnect();if(off)off();if(window.oykaStage)window.oykaStage.name()}).observe(document.body,{childList:true})}
 document.querySelectorAll('.nm-back.ask').forEach(askOn);
