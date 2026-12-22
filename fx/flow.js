@@ -15,16 +15,25 @@ if(window.Lenis&&!reduce){
     /* every page jump the site makes goes through Lenis, so a jump is never pulled back by a wheel scroll still gliding */
     const native=window.scrollTo.bind(window);
     window.scrollTo=function(a,b){
-      if(!lenis)return native(a,b);
+      /* one argument in, one argument out: browsers read scrollTo({top:300},undefined) as scrollTo(0,0), which threw every wheel step back to the top */
+      const plain=()=>b===undefined?native(a):native(a,b);
+      if(!lenis)return plain();
       if(typeof a==='number'||typeof b==='number'){lenis.scrollTo(typeof b==='number'?b:window.scrollY,{immediate:true,force:true});return}
       if(a&&typeof a==='object'&&a.behavior==='smooth'&&typeof a.top==='number'){lenis.scrollTo(a.top,{force:true,duration:.9});return}
-      return native(a,b)};
+      return plain()};
     /* while a sheet or a file is open, the page behind it stays still */
     const hold=()=>{const locked=document.body.style.overflow==='hidden'||!!document.querySelector('.vw');if(locked&&!lenis.isStopped)lenis.stop();else if(!locked&&lenis.isStopped)lenis.start()};
     new MutationObserver(hold).observe(document.body,{attributes:true,attributeFilter:['style'],childList:true});
     window.oykaLenis=lenis;
   }catch(e){lenis=null}
 }
+
+/* ---------- laptop keyboard: arrows, Space and Page Down move the sheet or the file that just opened, not the page behind it ---------- */
+if(matchMedia('(hover: hover) and (pointer: fine)').matches)
+  new MutationObserver(ms=>{for(const m of ms)for(const n of m.addedNodes){if(n.nodeType!==1)continue;
+    const box=n.matches('.vw')?n.querySelector('.vw-sc'):n.matches('.nm-back')&&n.querySelector('.x')?n.querySelector('.nm'):null; /* the name box looks after its own field */
+    if(box)setTimeout(()=>{if(!box.isConnected||n.contains(document.activeElement))return;if(!box.hasAttribute('tabindex'))box.tabIndex=-1;box.style.outline='none';box.focus({preventScroll:true})},60)}
+  }).observe(document.body,{childList:true});
 
 /* ---------- GSAP: the first time the page opens, the logo, title, subjects and bar come in one after another ---------- */
 const g=window.gsap;
