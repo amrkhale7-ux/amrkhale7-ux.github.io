@@ -1353,6 +1353,7 @@ document.addEventListener('click',e=>{const a=e.target.closest('a.btn.dl');if(!a
  const href=a.getAttribute('href'),name=decodeURIComponent(href.split('?')[0].split('/').pop()||'oyka.pdf');
  const ac=window.AbortController?new AbortController():null,job={ac,t:0};jobs.set(a,job);
  a.setAttribute('aria-busy','true');a.setAttribute('aria-label','بيتحمّل، دوس تاني عشان توقّفه');pct(a,0);shrink(a);say('التحميل بدأ');
+ if(window.oykaKeepFile)window.oykaKeepFile(href);
  fetch(href,ac?{signal:ac.signal,headers:{'X-Oyka-Keep':'1'}}:{headers:{'X-Oyka-Keep':'1'}}).then(async r=>{if(!r.ok)throw 0;const n=+r.headers.get('content-length')||0;
   if(!n||!r.body||!r.body.getReader){a.classList.add('dl-spin');pct(a,.28);return r.blob()}
   const rd=r.body.getReader(),parts=[];let got=0;
@@ -1386,6 +1387,7 @@ async function open(url,title){if(cur)close();
  const c=cur={el,zoom:1};history.pushState(Object.assign({},history.state,{oykaView:1}),'');
  el.querySelector('.vx').onclick=()=>close();
  const sc=el.querySelector('.vw-sc'),vn=el.querySelector('.vn');
+ if(window.oykaKeepFile)window.oykaKeepFile(url);
  try{const m=await pdfjs();const doc=await m.getDocument({url,disableRange:true,httpHeaders:{'X-Oyka-Keep':'1'}}).promise;if(cur!==c){doc.destroy();return}c.doc=doc;
   const p1=await doc.getPage(1),v1=p1.getViewport({scale:1}),ratio=v1.height/v1.width;
   sc.innerHTML=Array.from({length:doc.numPages},(_,k)=>`<div class="vw-pg" data-n="${k+1}"><i>${k+1}</i></div>`).join('');
@@ -1490,10 +1492,10 @@ paint();
 /* add oyka to the home screen: Android install button, iPhone steps */
 (function(){
 const lsg=k=>{try{return localStorage.getItem(k)}catch(e){return null}},lss=(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}};
-if('serviceWorker' in navigator)addEventListener('load',()=>{navigator.serviceWorker.register('/offline-test/sw.js',{updateViaCache:'none',scope:'/offline-test/'}).catch(()=>{});
+if('serviceWorker' in navigator){navigator.serviceWorker.register('/offline-test/sw.js',{updateViaCache:'none',scope:'/offline-test/'}).catch(()=>{});addEventListener('load',()=>{
  /* offline: hand the worker what this visit already loaded, so the site opens next time with no internet */
- navigator.serviceWorker.ready.then(reg=>{const w=reg.active;if(!w)return;const o=location.origin,list=['/offline-test/'];
-  for(const x of performance.getEntriesByType('resource'))if(x.name.startsWith(o+'/'))list.push(x.name.slice(o.length));w.postMessage({oykaWarm:list})}).catch(()=>{})});
+ navigator.serviceWorker.ready.then(reg=>{const w=reg.active;if(!w)return;const o=location.origin,list=['/offline-test/','/pdfjs/legacy/pdf.min.mjs','/pdfjs/legacy/pdf.worker.min.mjs'];
+  for(const x of performance.getEntriesByType('resource'))if(x.name.startsWith(o+'/'))list.push(x.name.slice(o.length));w.postMessage({oykaWarm:list})}).catch(()=>{})});}
 if(matchMedia('(display-mode: standalone)').matches||navigator.standalone)return;
 const ua=navigator.userAgent,ios=/iphone|ipad|ipod/i.test(ua)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
 const iosSafari=ios&&!/CriOS|FxiOS|EdgiOS|OPiOS|GSA\/|Instagram|FBAN|FBAV|Line\/|Snapchat|TikTok|musical_ly/i.test(ua);
@@ -3048,6 +3050,8 @@ const soon=()=>{if(!q)q=requestAnimationFrame(mark)};
 function load(){if(!('caches' in window))return;caches.has(F).then(ok=>ok?caches.open(F).then(c=>c.keys()):[]).then(ks=>{have=new Set(ks.map(k=>norm(new URL(k.url).pathname)));soon()}).catch(()=>{})}
 let mo;const start=()=>{load();const l=document.getElementById('list');if(!mo&&l&&window.MutationObserver){mo=new MutationObserver(soon);mo.observe(l,{childList:true,subtree:true})}};
 document.addEventListener('oyka:built',start);if(window.oykaRender)start();
+/* also ask the worker straight out to keep an opened file: this covers a file opened before the worker was in charge of the page */
+window.oykaKeepFile=u=>{try{if('serviceWorker' in navigator)navigator.serviceWorker.ready.then(r=>r.active&&r.active.postMessage({oykaKeep:u})).catch(()=>{})}catch(e){}};
 let asked=false;
 if('serviceWorker' in navigator)navigator.serviceWorker.addEventListener('message',e=>{const k=e.data&&e.data.oykaSaved;if(!k)return;have.add(norm(k));soon();
  /* ask the browser to keep the saved files (no prompt on phones; Firefox would ask, so skip it there) */
@@ -3067,5 +3071,21 @@ if(navigator.onLine===false)addEventListener('load',()=>setTimeout(off,900));
 <script defer src="/fx/flow.js?v=202612210425"></script>
 <script defer src="/fx/micro.js?v=202612210425"></script>
 <script defer src="/fx/pull.js?v=202612210425"></script>
+<script id="offline-test-pill">
+(function(){const b=document.createElement('div');b.setAttribute('role','status');
+b.style.cssText='position:fixed;top:10px;left:10px;z-index:9999;background:#111;color:#fff;font:600 13px/1.5 Cairo,system-ui,sans-serif;padding:8px 12px;border-radius:12px;max-width:72vw;direction:rtl;box-shadow:0 6px 18px rgba(0,0,0,.35)';
+const add=()=>document.body&&!b.isConnected&&document.body.appendChild(b);add();document.addEventListener('DOMContentLoaded',add);
+const set=t=>{b.textContent='تجربة الأوف لاين: '+t};
+if(!('serviceWorker' in navigator)||!('caches' in window)){set('المتصفح ده مش بيدعم الأوف لاين. انسخ الرابط وافتحه في تطبيق Safari نفسه.');return}
+const t0=Date.now();set('بيجهز، استنى والنت شغال');
+async function chk(){let ok=false,home=false,n=0;try{const c=navigator.serviceWorker.controller;ok=!!c&&c.scriptURL.indexOf('/offline-test/')>-1;
+ if(await caches.has('oyka-test-app-v2'))home=!!(await (await caches.open('oyka-test-app-v2')).match('/offline-test/'));
+ if(await caches.has('oyka-test-files-v1'))n=(await (await caches.open('oyka-test-files-v1')).keys()).length}catch(e){}
+ if(ok&&home)set('جاهز ✓ تقدر تقفل النت دلوقتي. ملفات محفوظة: '+n);
+ else if(Date.now()-t0>20000)set('لسه مجهزش. لو فاتح الرابط من جوه تطبيق، انسخه وافتحه في Safari نفسه.');
+ else set('بيجهز، استنى والنت شغال')}
+chk();setInterval(chk,1500);navigator.serviceWorker.addEventListener('controllerchange',chk);
+})();
+</script>
 </body>
 </html>
