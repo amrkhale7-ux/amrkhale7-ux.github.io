@@ -30,7 +30,7 @@ const jget=(k,d)=>{try{return JSON.parse(get(k))||d}catch(e){return d}};
     ln.style.opacity=ss(0,.1,out);ln.style.transform=`translateY(${(h-3).toFixed(1)}px)`;
     const o=ss(.02,.2,p);ti.style.opacity=1-o;ti.style.transform=`translateY(${(s0/2-up+22+(HH/2-s0/2)*e*.6).toFixed(1)}px)`;
     const gone=ss(0,.16,p);hi.style.opacity=1-gone;hi.style.visibility=gone>=1?'hidden':''}
-  const read=()=>cl(-st.getBoundingClientRect().top/(HH*.7),0,1),tall=()=>B?cl(st.getBoundingClientRect().bottom,BAR,HH):HH;
+  const read=()=>cl(-st.getBoundingClientRect().top/Math.max(1,HH*.7),0,1),tall=()=>B?cl(st.getBoundingClientRect().bottom,BAR,HH):HH;
   function tick(){raf=0;cur+=(goal-cur)*.17;if(Math.abs(goal-cur)<.0006)cur=goal;paint(cur,tall());if(cur!==goal)raf=requestAnimationFrame(tick)}
   let was=-1;const onScroll=()=>{if(!on)return;goal=read();const h=tall();if(!raf&&(goal!==cur||h!==was))raf=requestAnimationFrame(tick);was=h};
   const onSize=()=>{if(!on&&!B)return;measure();if(on){cur=goal=read();paint(cur,tall())}else paint(1,BAR)};
