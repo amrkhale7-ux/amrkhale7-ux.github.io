@@ -1,0 +1,802 @@
+{
+ "mcq": [
+  {
+   "q": "Cardiac rehabilitation is best defined as:",
+   "o": [
+    "An exercise-only program after surgery",
+    "A medically supervised program by a multidisciplinary team",
+    "A home program without supervision",
+    "A drug program by the cardiologist"
+   ],
+   "a": 1,
+   "x": {
+    "r": "الـ cardiac rehab برنامج medically supervised بيعمله multidisciplinary team عشان المريض يتعافى بعد مشكلة في القلب أو عملية.",
+    "w": [
+     "مش exercise بس ومش بعد العمليات بس، ده برنامج كامل بفريق.",
+     "",
+     "البرنامج supervised، مش home program من غير متابعة.",
+     "مش برنامج أدوية، والكارديولوجيست واحد بس من الفريق."
+    ],
+    "p": "Definition & Team"
+   }
+  },
+  {
+   "q": "Returning the patient to work and daily life is which goal of cardiac rehab?",
+   "o": [
+    "Physical",
+    "Medical",
+    "Preventive",
+    "Social"
+   ],
+   "a": 3,
+   "x": {
+    "r": "رجوع المريض لشغله وحياته اليومية هو الـ social goal.",
+    "w": [
+     "الـ physical goal هو تحسين الـ exercise capacity.",
+     "الـ medical goal هو الـ control على الـ risk factors.",
+     "الـ preventive goal هو منع cardiac event جديد.",
+     ""
+    ],
+    "p": "Goals of Cardiac Rehab"
+   }
+  },
+  {
+   "q": "All of the following are benefits of cardiac rehab EXCEPT:",
+   "o": [
+    "Higher hospital readmission",
+    "Higher functional capacity",
+    "Lower cardiovascular mortality",
+    "Better quality of life"
+   ],
+   "a": 0,
+   "x": {
+    "r": "البرنامج بيقلل الـ hospital readmissions، مش بيزوّدها، فدي الاستثناء.",
+    "w": [
+     "",
+     "الـ functional capacity (METs) بتزيد فعلاً، دي من الفوايد.",
+     "الـ cardiovascular mortality بتقل، بنسبة 25% في المحاضرة.",
+     "الـ quality of life بتتحسن، دي من الفوايد."
+    ],
+    "p": "Benefits"
+   }
+  },
+  {
+   "q": "In 2019, what percentage of deaths internationally was due to CVD?",
+   "o": [
+    "11%",
+    "25%",
+    "32%",
+    "39%"
+   ],
+   "a": 2,
+   "x": {
+    "r": "الـ CVD كانت 32% من الوفيات على مستوى العالم في 2019 (حوالي 17.9 مليون).",
+    "w": [
+     "الـ 11% دي نسبة الـ cancer من الوفيات في إحصائية مصر.",
+     "الـ 25% دي نسبة نقص الـ mortality بالبرنامج، مش نسبة الوفيات.",
+     "",
+     "الـ 39% دي نسبة الـ cardiovascular في إحصائية مصر، مش العالم."
+    ],
+    "p": "Significance"
+   }
+  },
+  {
+   "q": "Which patient should be referred to cardiac rehab?",
+   "o": [
+    "Unstable angina",
+    "Stable angina pectoris",
+    "Acute aortic dissection",
+    "Acute myocarditis"
+   ],
+   "a": 1,
+   "x": {
+    "r": "الـ stable angina pectoris من الـ indications في مجموعة الـ coronary disease.",
+    "w": [
+     "الـ unstable angina دي absolute contraindication، مش indication.",
+     "",
+     "الـ acute aortic dissection من الـ absolute contraindications.",
+     "الـ acute myocarditis من الـ absolute contraindications."
+    ],
+    "p": "Indications"
+   }
+  },
+  {
+   "q": "Which of the following is an indication in the “other conditions” group?",
+   "o": [
+    "Recent MI",
+    "Valve replacement",
+    "After PCI",
+    "Peripheral artery disease"
+   ],
+   "a": 3,
+   "x": {
+    "r": "الـ peripheral artery disease من مجموعة الـ other conditions مع الـ transplantation والـ VAD.",
+    "w": [
+     "الـ recent MI في مجموعة الـ coronary disease.",
+     "الـ valve replacement في مجموعة الـ heart failure والـ valves.",
+     "بعد الـ PCI في مجموعة الـ coronary disease.",
+     ""
+    ],
+    "p": "Indications"
+   }
+  },
+  {
+   "q": "In a VAD, blood is carried from the pump to the aorta by the:",
+   "o": [
+    "Percutaneous lead",
+    "Control unit",
+    "Outflow conduit",
+    "Battery pack"
+   ],
+   "a": 2,
+   "x": {
+    "r": "الـ outflow conduit هو اللي بيوصّل الدم من الـ pump للـ aorta.",
+    "w": [
+     "الـ percutaneous lead بيوصّل الـ pump بالـ control unit.",
+     "الـ control unit بيبقى على الوسط، مش بيوصّل دم.",
+     "",
+     "الـ battery pack برّه الجسم للطاقة، مش بيوصّل دم."
+    ],
+    "p": "Indications"
+   }
+  },
+  {
+   "q": "Acute MI is an absolute contraindication to exercise in the first:",
+   "o": [
+    "2 days",
+    "5 days",
+    "7 days",
+    "14 days"
+   ],
+   "a": 0,
+   "x": {
+    "r": "الـ acute MI absolute contraindication في أول يومين بس.",
+    "w": [
+     "",
+     "الـ 5 أيام مش موجودة في الملف، الصح أول يومين.",
+     "الـ 7 أيام مش موجودة في الملف، الصح أول يومين.",
+     "الـ 14 يوم ده برنامج Wenger الكلاسيك، مش الـ MI."
+    ],
+    "p": "Absolute Contraindications"
+   }
+  },
+  {
+   "q": "Which of the following is a RELATIVE contraindication?",
+   "o": [
+    "Acute pulmonary embolism",
+    "Symptomatic severe aortic stenosis",
+    "Acute pericarditis",
+    "Left main coronary stenosis"
+   ],
+   "a": 3,
+   "x": {
+    "r": "الـ left main coronary stenosis من الـ relative contraindications.",
+    "w": [
+     "الـ acute pulmonary embolism دي absolute contraindication.",
+     "الـ symptomatic severe aortic stenosis دي absolute، الـ relative هي moderate stenosis.",
+     "الـ acute pericarditis دي absolute contraindication.",
+     ""
+    ],
+    "p": "Relative Contraindications"
+   }
+  },
+  {
+   "q": "Exercise is relatively contraindicated when the resting BP is above:",
+   "o": [
+    "140 systolic or 90 diastolic",
+    "200 systolic or 110 diastolic",
+    "160 systolic or 100 diastolic",
+    "180 systolic or 100 diastolic"
+   ],
+   "a": 1,
+   "x": {
+    "r": "الـ resting BP أعلى من 200 systolic أو 110 diastolic يبقى relative contraindication.",
+    "w": [
+     "الـ 140/90 مش هو الحد اللي في الملف، الصح 200/110.",
+     "",
+     "الـ 160/100 مش هو الحد اللي في الملف، الصح 200/110.",
+     "الـ 180/100 مش هو الحد اللي في الملف، الصح 200/110."
+    ],
+    "p": "Relative Contraindications"
+   }
+  },
+  {
+   "q": "A patient walking on the treadmill starts to break up his speech. This means that:",
+   "o": [
+    "The exercise is very light",
+    "His RPE is 11",
+    "The workload is too high for him",
+    "He is ready for more load"
+   ],
+   "a": 2,
+   "x": {
+    "r": "لما كلامه يبدأ يتقطع (RPE 14–16) يبقى الـ workload عالي عليه ولازم يقف.",
+    "w": [
+     "الـ light exercise هو لما يقدر يغني وهو ماشي، RPE 11.",
+     "الـ RPE 11 يعني بيغني عادي، مش كلامه بيتقطع.",
+     "",
+     "الكلام المتقطع علامة إن الحمل زايد، مش إنه جاهز لحمل أكتر."
+    ],
+    "p": "When to Stop Exercise"
+   }
+  },
+  {
+   "q": "Phase II of cardiac rehab lasts:",
+   "o": [
+    "6–12 weeks",
+    "3–7 days",
+    "3–6 months",
+    "Lifelong"
+   ],
+   "a": 0,
+   "x": {
+    "r": "الـ Phase II في supervised center ومدتها 6–12 أسبوع.",
+    "w": [
+     "",
+     "الـ 3–7 أيام دي مدة Phase I في المستشفى.",
+     "الـ 3–6 شهور دي مدة Phase III.",
+     "الـ lifelong دي Phase IV."
+    ],
+    "p": "The Four Phases"
+   }
+  },
+  {
+   "q": "The classic Wenger program took the patient from bed rest to climbing:",
+   "o": [
+    "One flight in 3 days",
+    "2 flights in 14 days",
+    "2 flights in 7 days",
+    "4 flights in 14 days"
+   ],
+   "a": 1,
+   "x": {
+    "r": "برنامج Wenger الكلاسيك كان بياخد المريض من الـ bed rest لـ 2 flights في 14 يوم.",
+    "w": [
+     "الـ one flight ده هدف نهاية Phase I دلوقتي، مش برنامج Wenger.",
+     "",
+     "Wenger كان 14 يوم، مش 7.",
+     "Wenger كان 2 flights، مش 4."
+    ],
+    "p": "Phase I: Definition & Setting"
+   }
+  },
+  {
+   "q": "Phase I intensity is:",
+   "o": [
+    "3–5.9 METs",
+    "More than 6 METs",
+    "6–8 METs",
+    "1–2.9 METs"
+   ],
+   "a": 3,
+   "x": {
+    "r": "الـ intensity في Phase I low، من 1 لـ 2.9 METs.",
+    "w": [
+     "الـ 3–5.9 METs دي moderate intensity.",
+     "الـ أكتر من 6 METs دي high intensity.",
+     "الـ 6–8 METs دي high، مش Phase I.",
+     ""
+    ],
+    "p": "Phase I: Definition & Setting"
+   }
+  },
+  {
+   "q": "Phase I often starts, in a stable patient, after admission by:",
+   "o": [
+    "1–2 hours",
+    "6–12 hours",
+    "24–48 hours",
+    "5–7 days"
+   ],
+   "a": 2,
+   "x": {
+    "r": "الـ Phase I بتبدأ لما المريض يبقى stable، غالباً بعد 24–48 ساعة من دخول المستشفى.",
+    "w": [
+     "ساعة أو اتنين بدري جداً، المريض لسه مش stable.",
+     "الـ 6–12 ساعة مش موجودة في الملف، الصح 24–48 ساعة.",
+     "",
+     "الـ 5–7 أيام قريبة من مدة Phase I كلها، مش بدايتها."
+    ],
+    "p": "Phase I: Definition & Setting"
+   }
+  },
+  {
+   "q": "Which exercise progression is correct?",
+   "o": [
+    "Proximal to distal joints",
+    "Trunk to extremities",
+    "Stairs up, then stairs down",
+    "Passive to active to resistive"
+   ],
+   "a": 3,
+   "x": {
+    "r": "التدرج الصح passive ثم active ثم resistive.",
+    "w": [
+     "التدرج من الـ distal للـ proximal، مش العكس.",
+     "التدرج من الـ extremities للـ trunk، مش العكس.",
+     "السلم بيبدأ نزول الأول وبعدين طلوع.",
+     ""
+    ],
+    "p": "Exercise Progression"
+   }
+  },
+  {
+   "q": "When progressing the exercise, you should increase:",
+   "o": [
+    "Duration first, then intensity",
+    "Intensity first, then duration",
+    "Both together",
+    "Neither of them"
+   ],
+   "a": 0,
+   "x": {
+    "r": "بنزوّد الـ duration الأول وبعدين الـ intensity، عشان الاتنين مع بعض cardiac overload.",
+    "w": [
+     "",
+     "الـ intensity بتيجي بعد الـ duration، مش قبلها.",
+     "الاتنين مع بعض بيعملوا cardiac overload على القلب.",
+     "لازم يحصل progression، بس الـ duration الأول."
+    ],
+    "p": "Exercise Progression"
+   }
+  },
+  {
+   "q": "Compared with MI patients, post-surgical patients:",
+   "o": [
+    "Start walking after one week",
+    "Progress faster at slightly higher intensity",
+    "Avoid all upper extremity movement",
+    "Need lower intensity"
+   ],
+   "a": 1,
+   "x": {
+    "r": "مريض العملية الـ activity progression عنده أسرع وبـ intensity أعلى شوية من الـ MI.",
+    "w": [
+     "الـ ambulation عنده بتبدأ من أول يوم، مش بعد أسبوع.",
+     "",
+     "بالعكس، فيه emphasis على الـ upper extremity ROM.",
+     "الـ intensity عنده أعلى شوية، مش أقل."
+    ],
+    "p": "Post-Surgical Patients"
+   }
+  },
+  {
+   "q": "During phase I activity, HR is expected to rise above the standing resting HR by:",
+   "o": [
+    "0–5 beat/min",
+    "30–40 beat/min",
+    "10 or 20 beat/min",
+    "50 beat/min"
+   ],
+   "a": 2,
+   "x": {
+    "r": "الـ HR بيزيد فوق الـ standing resting HR بـ 10 أو 20 beat/min في Phase I.",
+    "w": [
+     "الـ 0–5 قليلة ومش هي الرقم اللي في الملف.",
+     "الـ 30–40 أعلى من المسموح في Phase I.",
+     "",
+     "الـ 50 beat/min كتير جداً ومش في الملف."
+    ],
+    "p": "Monitoring 1: Heart Rate"
+   }
+  },
+  {
+   "q": "HR is NOT a reliable guide to exercise response in a patient taking:",
+   "o": [
+    "Beta-blockers",
+    "Lipid-lowering drugs",
+    "Anti-platelet drugs",
+    "Anticoagulants"
+   ],
+   "a": 0,
+   "x": {
+    "r": "الـ beta-blocker بيهدي الـ HR، فالـ HR مش الحقيقي ونستخدم الـ RPE بداله.",
+    "w": [
+     "",
+     "الـ lipid-lowering drugs الملف ماقالش إنها بتأثر على الـ HR.",
+     "الـ anti-platelet الملف ماقالش إنها بتأثر على الـ HR.",
+     "الـ anticoagulant الملف ماقالش إنه بيأثر على الـ HR."
+    ],
+    "p": "Monitoring 1: Heart Rate"
+   }
+  },
+  {
+   "q": "RPP is calculated as:",
+   "o": [
+    "HR × DBP",
+    "SBP − DBP",
+    "HR + SBP",
+    "HR × SBP"
+   ],
+   "a": 3,
+   "x": {
+    "r": "الـ RPP = HR × SBP، وده index للـ myocardial O₂ consumption.",
+    "w": [
+     "الـ DBP مش داخل في المعادلة، الـ SBP هو اللي بيتضرب.",
+     "ده الفرق بين الـ SBP والـ DBP، مش الـ RPP.",
+     "المعادلة ضرب مش جمع.",
+     ""
+    ],
+    "p": "Monitoring 2: Rate Pressure Product"
+   }
+  },
+  {
+   "q": "An RPP of 22,000 is classified as:",
+   "o": [
+    "Low",
+    "Intermediate",
+    "High intermediate",
+    "High"
+   ],
+   "a": 1,
+   "x": {
+    "r": "الـ 22,000 بين 20,000 و24,999 يبقى intermediate.",
+    "w": [
+     "الـ low من 10,000 لـ 14,999.",
+     "",
+     "الـ high intermediate من 25,000 لـ 29,999.",
+     "الـ high أكتر من 30,000."
+    ],
+    "p": "Monitoring 2: Rate Pressure Product"
+   }
+  },
+  {
+   "q": "A progressive fall of SBP of about 15 or 20 mmHg during exercise may indicate:",
+   "o": [
+    "Normal response",
+    "Anxiety",
+    "Shock",
+    "Good recovery"
+   ],
+   "a": 2,
+   "x": {
+    "r": "الـ progressive fall في الـ SBP حوالي 15 أو 20 mmHg ممكن يدل على shock.",
+    "w": [
+     "الطبيعي إن الـ SBP يزيد linear مع المجهود، مش يقع.",
+     "الملف مابيقولش إن الـ anxiety سبب وقوع الضغط.",
+     "",
+     "وقوع الضغط علامة خطر، مش recovery كويس."
+    ],
+    "p": "Monitoring 2: Rate Pressure Product"
+   }
+  },
+  {
+   "q": "During ECG monitoring, exercise should be stopped if:",
+   "o": [
+    "ST depression is 1 mm or more",
+    "HR rises 10 bpm after MI",
+    "HR rises 20 bpm after surgery",
+    "The rhythm is unchanged"
+   ],
+   "a": 0,
+   "x": {
+    "r": "الـ ST depression من 1 mm أو أكتر يبقى نوقف الـ exercise.",
+    "w": [
+     "",
+     "زيادة 10 bpm بعد الـ MI جوه الحد المسموح (≤ 20).",
+     "زيادة 20 bpm بعد العملية جوه الحد المسموح (≤ 30).",
+     "الـ rhythm اللي ماتغيرش ده طبيعي، مش سبب للوقف."
+    ],
+    "p": "Monitoring 3: ECG"
+   }
+  },
+  {
+   "q": "How many PVCs in one minute can be accepted if they are not frequent?",
+   "o": [
+    "10–15",
+    "20",
+    "30",
+    "4 or 5"
+   ],
+   "a": 3,
+   "x": {
+    "r": "الـ 4 أو 5 PVCs في الدقيقة مقبولة لو مش frequent.",
+    "w": [
+     "الـ 10–15 في الدقيقة كتير ومش هو الرقم اللي في الملف.",
+     "الـ 20 في الدقيقة كتير ومش في الملف.",
+     "الـ 30 في الدقيقة كتير ومش في الملف.",
+     ""
+    ],
+    "p": "Points to Consider"
+   }
+  },
+  {
+   "q": "Physical therapy is contraindicated if the clotting time is greater than normal by:",
+   "o": [
+    "1.5 times",
+    "2.5 times",
+    "1.2 times",
+    "1.1 times"
+   ],
+   "a": 1,
+   "x": {
+    "r": "لو الـ clotting time أكبر من الطبيعي 2.5 مرة يبقى physical therapy contraindicated.",
+    "w": [
+     "الـ 1.5 مرة مش هو الرقم اللي في الملف، الصح 2.5.",
+     "",
+     "الـ 1.2 مرة مش هو الرقم اللي في الملف، الصح 2.5.",
+     "الـ 1.1 مرة مش هو الرقم اللي في الملف، الصح 2.5."
+    ],
+    "p": "Points to Consider"
+   }
+  },
+  {
+   "q": "Which finding is within the safe exercise criteria of phase I?",
+   "o": [
+    "Resting HR 130 bpm",
+    "RPE 15",
+    "RPE 12",
+    "SBP fall of 15 mmHg"
+   ],
+   "a": 2,
+   "x": {
+    "r": "الـ RPE 12 جوه الـ safe zone لأن الحد 13 أو أقل.",
+    "w": [
+     "الـ resting HR لازم يبقى أقل من 120 bpm.",
+     "الـ RPE 15 في الـ 14–16 يعني كلامه بيتقطع، برّه الـ safe zone.",
+     "",
+     "أي fall في الـ SBP بـ 10 mmHg أو أكتر برّه الـ safe zone."
+    ],
+    "p": "Safe Exercise Criteria"
+   }
+  },
+  {
+   "q": "After median sternotomy, the patient should AVOID:",
+   "o": [
+    "Pushing up with the arms from the chair",
+    "Walking with upright posture",
+    "Deep breathing exercises",
+    "Sleeping on the back"
+   ],
+   "a": 0,
+   "x": {
+    "r": "بعد الـ median sternotomy يتجنب إنه يزق نفسه بإيديه من الكرسي أو السرير، ويقوم بالـ quadriceps.",
+    "w": [
+     "",
+     "المشي بـ upright posture ده من الحاجات الـ safe.",
+     "الـ deep breathing exercises safe ومهمة ضد الـ atelectasis.",
+     "النوم على الضهر من الحاجات الـ safe."
+    ],
+    "p": "Movement: Avoid vs Safe"
+   }
+  },
+  {
+   "q": "Which of the following is a sternal red flag that must be reported?",
+   "o": [
+    "Mild fatigue after walking",
+    "Using a pillow during coughing",
+    "Sleeping on the back",
+    "Clicking or movement of the sternum"
+   ],
+   "a": 3,
+   "x": {
+    "r": "الـ clicking أو movement في الـ sternum من الـ red flags اللي لازم تتبلغ.",
+    "w": [
+     "التعب البسيط بعد المشي مش من الـ red flags.",
+     "الـ pillow وهو بيكح ده safe technique، مش red flag.",
+     "النوم على الضهر safe، مش red flag.",
+     ""
+    ],
+    "p": "Safe Techniques & Red Flags"
+   }
+  },
+  {
+   "q": "If HDL is below 40 mg/dl, the advice is:",
+   "o": [
+    "Statins only",
+    "Exercises and smoking cessation",
+    "Anticoagulant",
+    "Bed rest"
+   ],
+   "a": 1,
+   "x": {
+    "r": "لو الـ HDL أقل من 40 mg/dl النصيحة exercises و smoking cessation.",
+    "w": [
+     "الـ statins للـ LDL لما يبقى أعلى من 100.",
+     "",
+     "الـ anticoagulant مش هو علاج الـ HDL الواطي.",
+     "الـ bed rest عكس اللي محتاجه، المطلوب exercises."
+    ],
+    "p": "Risk Factor Management"
+   }
+  }
+ ],
+ "written": [
+  {
+   "q": "Define cardiac rehabilitation.",
+   "a": [
+    "What: a medically supervised program by a multidisciplinary team",
+    "Aim: helps patients recover after a heart problem or heart surgery",
+    "Also: lowers the risk of future heart issues"
+   ]
+  },
+  {
+   "q": "List the members of the multidisciplinary team.",
+   "a": [
+    "Physician / Cardiologist",
+    "Physical therapist",
+    "Dietitian / Nutritionist",
+    "Cardiac nurse",
+    "Psychologist",
+    "Pharmacist",
+    "Occupational therapist",
+    "Social worker"
+   ]
+  },
+  {
+   "q": "What are the goals of cardiac rehab?",
+   "a": [
+    "Physical → improve exercise capacity",
+    "Medical → control risk factors",
+    "Psychological → reduce anxiety and depression",
+    "Social → return to work and daily life",
+    "Preventive → prevent a new cardiac event"
+   ]
+  },
+  {
+   "q": "Enumerate the indications of cardiac rehab in coronary disease, heart failure and valves.",
+   "a": [
+    "Recent MI",
+    "Stable angina pectoris",
+    "After PCI",
+    "After CABG",
+    "Chronic stable heart failure",
+    "Valve repair or replacement",
+    "Stable cardiomyopathy"
+   ]
+  },
+  {
+   "q": "List the absolute contraindications.",
+   "a": [
+    "Unstable angina",
+    "Acute MI in the first 2 days",
+    "Uncontrolled symptomatic arrhythmia",
+    "Uncontrolled symptomatic heart failure",
+    "Symptomatic severe aortic stenosis",
+    "Acute pulmonary embolism",
+    "Acute myocarditis or pericarditis",
+    "Acute aortic dissection"
+   ]
+  },
+  {
+   "q": "Are these contraindications permanent? Explain.",
+   "a": [
+    "No, they are not for life",
+    "Once the condition is controlled, the patient can enter the program",
+    "Example: unstable angina that becomes stable"
+   ]
+  },
+  {
+   "q": "When should you stop the exercise?",
+   "a": [
+    "Chest pain or severe dyspnea",
+    "Dizziness, pallor or confusion",
+    "Drop in SBP during effort more than 10 mmHg",
+    "New arrhythmia or ST changes",
+    "Patient asks to stop"
+   ]
+  },
+  {
+   "q": "Compare the four phases of cardiac rehab: setting and duration.",
+   "a": [
+    "Phase I → hospital (inpatient), 3–7 days",
+    "Phase II → supervised center, 6–12 weeks",
+    "Phase III → supervised / home, 3–6 months",
+    "Phase IV → community / home, lifelong"
+   ]
+  },
+  {
+   "q": "What are the components of Phase I?",
+   "a": [
+    "Early, progressive mobilization",
+    "Breathing exercises and active limb exercises",
+    "Patient and family education",
+    "Risk factor counseling",
+    "Discharge planning"
+   ]
+  },
+  {
+   "q": "Describe the exercise progressions within the Phase I program.",
+   "a": [
+    "Passive → active → resistive",
+    "Distal → intermediate → proximal joints",
+    "Extremities → trunk",
+    "Supine → sitting → standing",
+    "↑ ambulation distance → stairs down → stairs up",
+    "Low intensity, short duration, high frequency → vice versa when improved"
+   ]
+  },
+  {
+   "q": "Give the reason: duration and intensity are not increased together.",
+   "a": [
+    "Increasing both puts extra workload on the heart",
+    "It causes cardiac overload",
+    "So increase the duration first, then the intensity"
+   ]
+  },
+  {
+   "q": "According to the HR response, when should exercise be terminated in Phase I?",
+   "a": [
+    "HR exceeds the standing resting HR + 10 or 20 beat/min",
+    "HR decreases as the intensity increases",
+    "HR fails to increase as the intensity increases"
+   ]
+  },
+  {
+   "q": "What is RPP? How do SBP and DBP respond to exercise?",
+   "a": [
+    "RPP: = HR × SBP; index of myocardial O₂ consumption",
+    "When: before, during and immediately after exercise, within the first 15 seconds",
+    "SBP → linear increase with work intensity",
+    "DBP → changes very little"
+   ]
+  },
+  {
+   "q": "Compare low, low intermediate and high RPP.",
+   "a": [
+    "Low → 10,000–14,999, minimal workload",
+    "Low intermediate → 15,000–19,999, mild workload, early rehab",
+    "High → > 30,000, very high O₂ demand, danger sign"
+   ]
+  },
+  {
+   "q": "What do you watch on the ECG during early mobilization?",
+   "a": [
+    "HR rise: ≤ 20 bpm post-MI, ≤ 30 bpm post-surgery",
+    "ST segment: depression or elevation",
+    "Rhythm: PVCs, VT, AF with fast rate, AV block",
+    "Symptoms matching ECG changes"
+   ]
+  },
+  {
+   "q": "Mention the normal blood values to consider during cardiac rehab.",
+   "a": [
+    "Prothrombin time: 11–15 seconds",
+    "Platelets: 150,000–450,000",
+    "Hematocrit: 40.7–50%",
+    "WBCs: 4,500–10,000 cells/mcL"
+   ]
+  },
+  {
+   "q": "List the criteria for termination of inpatient exercise programs.",
+   "a": [
+    "Excessive fatigue",
+    "New chest pain and new arrhythmia",
+    "Peripheral circulatory insufficiency: pallor, cyanosis, exertional dyspnea, confusion, nausea, lightheadedness",
+    "Inappropriate bradycardia or tachycardia",
+    "Hypertensive response to exercise",
+    "Drop in SBP more than 10 mmHg"
+   ]
+  },
+  {
+   "q": "Why are sternal precautions important, and for how long?",
+   "a": [
+    "Prevent sternal instability and opening",
+    "Reduce risk of wound infection and mediastinitis",
+    "Limit pain and allow normal bone healing",
+    "Safe early mobilization and independence",
+    "Duration: 6–8 weeks, up to 12 in some protocols"
+   ]
+  },
+  {
+   "q": "Explain how shallow breathing after surgery leads to basal atelectasis.",
+   "a": [
+    "The patient is afraid of the sutures",
+    "He takes shallow breaths",
+    "Air doesn't reach the segments at the base",
+    "They collapse → basal atelectasis",
+    "Prevention: deep breathing exercises; cough with a pillow splint"
+   ]
+  },
+  {
+   "q": "What are the lipid goals, and what do you do if LDL is above 100 mg/dl?",
+   "a": [
+    "LDL: < 100 mg/dl (< 70 is desirable)",
+    "HDL: > 40 mg/dl",
+    "TC: < 200 mg/dl",
+    "TG: < 150 mg/dl",
+    "LDL > 100 → nutritional counselling, weight reduction, statins"
+   ]
+  }
+ ]
+}
