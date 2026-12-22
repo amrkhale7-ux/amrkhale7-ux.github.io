@@ -553,7 +553,10 @@ html.dark .tw .tg.t{background:#3a1513;color:#ff6961}
 @media(hover:none){.tile:hover,.pt:hover{border-color:var(--cline)}.tile:hover{border-inline-start-color:var(--sc,var(--bur))}.pt:hover{border-top-color:var(--bur)}.pt.s:hover{border-top-color:var(--olive)}.btn:hover{filter:none}}
 </style>
 <script>
-try{if(localStorage.getItem('oyka_theme')==='dark')document.documentElement.classList.add('dark')}catch(e){}
+/* dark is what everyone starts with; only someone who pressed the switch to light keeps light */
+(function(d){var t=null;try{t=localStorage.getItem('oyka_theme')}catch(e){}if(t!=='light')d.classList.add('dark');
+/* the logo that grows with the scroll shows on the home screen only, not on a link straight to a subject */
+if(!/^#s\d/.test(location.hash)&&!matchMedia('(prefers-reduced-motion: reduce)').matches)d.classList.add('stg')})(document.documentElement);
 </script>
 <script>
 /* if this copy of the page is older than the published one, fetch the new one once */
@@ -611,6 +614,15 @@ html.navfwd #home:not([hidden]),html.navfwd #list section[data-si]:not([hidden])
  <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></symbol>
 </svg>
 <div class="ann" id="ann" role="status" hidden></div>
+<section class="se" id="stage" aria-label="oyka">
+ <div class="se-stage">
+  <div class="se-frame"><span class="se-sun"></span></div>
+  <span class="se-logo"><svg viewBox="0 0 870 288" role="img" aria-label="oyka"><use href="#logo"/></svg></span>
+  <div class="se-over motif" aria-hidden="true"><b></b><i></i><svg class="sw" viewBox="0 0 512 512"><use href="#g-sabres"/></svg><span class="fal"><svg viewBox="0 0 512 512"><use href="#g-horus"/></svg></span><svg class="sw" viewBox="0 0 512 512"><use href="#g-sabres"/></svg><i></i><b></b></div>
+  <div class="se-title"><b></b></div>
+  <div class="se-hint"><span>انزل لتحت<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></span><button type="button" class="se-skip">على المواد على طول</button></div>
+ </div>
+</section>
 <header class="cover">
  <div class="rib l" aria-hidden="true"><svg viewBox="0 0 512 512"><use href="#g-eye"/></svg><svg viewBox="0 0 512 512"><use href="#g-ankh"/></svg><svg viewBox="0 0 512 512"><use href="#g-lotus"/></svg><svg viewBox="0 0 512 512"><use href="#g-scarab"/></svg><svg viewBox="0 0 512 512"><use href="#g-eye"/></svg></div>
  <div class="hang l" aria-hidden="true"><b></b><i></i><b class="s"></b><span><svg viewBox="0 0 512 512"><use href="#g-horus"/></svg></span></div>
@@ -673,6 +685,9 @@ const SMAP=[[/pt.*cardio/i,'heart-beats','#7a1f35','#7a1f35'],[/cardio/i,'heart-
 const sico=k=>`<svg viewBox="0 0 512 512" aria-hidden="true"><path fill="currentColor" d="${SICO[k]}"/></svg>`;
 function smeta(name,i){const n=String(name||'');return SMAP.find(m=>m[0].test(n))||SMAP[i%SMAP.length]}
 const PARTS=[['lectures','Lectures'],['sections','Sections'],['important','Important points']];
+/* one line icon for each kind card */
+const KIC={explain:'<path d="M12 6.500C10.300 5 8 4.500 4 4.500v13c4 0 6.300.5 8 2 1.700-1.500 4-2 8-2v-13c-4 0-6.300.5-8 2z"/><path d="M12 6.500v13"/>',summary:'<path d="M9 6h11M9 12h11M9 18h11"/><circle cx="4.500" cy="6" r="1"/><circle cx="4.500" cy="12" r="1"/><circle cx="4.500" cy="18" r="1"/>',mcq:'<rect x="4" y="3.500" width="16" height="17" rx="3"/><path d="m8 9 1.400 1.400L12 7.800M8 15.200l1.400 1.400 2.600-2.600M14.800 9.500H17M14.800 15.500H17"/>',written:'<path d="M4 20l1-4.200L15.800 5a2 2 0 0 1 2.800 0l.4.4a2 2 0 0 1 0 2.800L8.200 19z"/><path d="M13 20h7"/>',flashcards:'<rect x="3" y="7" width="13" height="13" rx="3"/><path d="M8 4h10a3 3 0 0 1 3 3v9"/>',mistakes:'<circle cx="12" cy="12" r="8.500"/><path d="m9.200 9.200 5.600 5.600M14.800 9.200l-5.600 5.600"/>',mixed:'<path d="M12 3.500 2.500 8.500l9.500 5 9.500-5z"/><path d="M6.500 11v5c1.500 1.700 3.300 2.500 5.500 2.500s4-.8 5.500-2.500v-5M21.500 8.500V14"/>'};
+const kic=k=>`<span class="kic" aria-hidden="true"><svg viewBox="0 0 24 24">${KIC[k]||''}</svg></span>`;
 const FIVE=['explain','summary','mcq','written','flashcards'];
 /* خريطة كلمات عربي → إنجليزي للبحث: مفيش أي خدمة خارجية، الكلمات هنا وخلاص */
 const AR2EN=[['ضغط','pressure'],['قلب','heart|cardio|cardiac'],['تنفس','respir|breath'],['فشل','failure'],['عضل','muscle'],['عصب','nerve|neuro'],['عظام','bone|ortho'],['عضم','bone|ortho'],['صدر','chest|thorac'],['دم','blood|hemato'],['مناع','immun'],['هضم','gastro|digest'],['كبد','liver|hepato'],['كلى','renal|kidney'],['جلد','skin|derm'],['عين','eye|visio|ophthal'],['سمع','ear|hearing|audio'],['توازن','balance'],['مشي','gait'],['تمرين','exercise'],['تمارين','exercise'],['احصاء','statistic'],['إحصاء','statistic'],['صحة','health'],['اسعاف','first aid'],['إسعاف','first aid'],['تأهيل','rehab'],['كهرب','electro'],['اطفال','pediatric'],['أطفال','pediatric'],['نسا','gyneco'],['جراح','surg'],['دوا','pharma|drug'],['تغذية','nutrition'],['حرارة','temperature|thermo'],['الم','pain'],['ألم','pain'],['ورم','tumor|cancer'],['كسر','fracture'],['مفصل','joint'],['عمود','spine|vertebr'],['حوض','pelv'],['رقبة','neck|cervic'],['بطن','abdomen|abdom'],['مخ','brain|cerebr'],['اعصاب','nerve'],['أعصاب','nerve'],['امتحان','exam'],['ملف','file'],['سكشن','section'],['محاضرة','lecture']];
@@ -718,8 +733,8 @@ function card(f){
  return `<article class="card${cover?'':' nc'}" data-sec="${esc(f._si)}" data-kind="${esc(f._k)}" data-k="${esc(key)}">
  <div class="cv">${cover?`<img loading="lazy" src="${esc(cover)}" alt="${esc(f.title_ar||f.title_en)}">`:`<div class="ph">${EMB}<span>${esc(f.title_en||f.title_ar)}</span></div>`}</div>
  <div class="bd"><h3>${esc(f.title_en)}</h3><p>${esc(f.title_ar)}</p>
- <div class="meta">${f.pages?`<i>${esc(f.pages)} ${esc(T.pages_word||'صفحة')}</i>`:''}<i class="sz" data-f="${esc(file)}" hidden></i>${subs.map(s=>`<i>${esc(s)}</i>`).join('')}${isNew(f.added)?`<i class="new">${esc(T.new_word||'جديد')}</i>`:''}<span class="soc"><button type="button" class="cb" data-f="${esc(file)}" aria-label="${esc(T.comments_word||'التعليقات')}"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/></svg><span>0</span></button><button type="button" class="lk" data-f="${esc(file)}" aria-pressed="false" aria-label="لاف"><svg viewBox="0 0 24 24"><path d="M12 20.5s-7.5-4.6-9.3-9.1C1.5 8.3 3.4 5 6.7 5c2 0 3.5 1.1 4.3 2.6h2C13.8 6.1 15.3 5 17.3 5c3.3 0 5.2 3.3 4 6.4-1.8 4.5-9.3 9.1-9.3 9.1z"/></svg><span>0</span></button></span></div>
- <div class="acts"><a class="btn" href="${esc(file)}" data-view="${esc(file)}">${ico('open')}${esc(T.open||'افتح')}</a><a class="btn dl" href="${esc(file)}" download>${ico('down')}${esc(T.download||'تحميل')}</a></div><div class="qz" data-f="${esc(file)}" hidden></div><button type="button" class="dn" data-f="${esc(file)}" aria-pressed="false"><i class="bl" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></i><span><b><em>علّم إنك </em>خلصته<em class="q">؟</em></b></span></button></div></article>`;
+ <div class="meta">${f.pages?`<i>${esc(f.pages)} ${esc(T.pages_word||'صفحة')}</i>`:''}<i class="sz" data-f="${esc(file)}" hidden></i>${subs.map(s=>`<i>${esc(s)}</i>`).join('')}${isNew(f.added)?`<i class="new">${esc(T.new_word||'جديد')}</i>`:''}</div>
+ <div class="acts"><a class="btn" href="${esc(file)}" data-view="${esc(file)}">${ico('open')}${esc(T.open||'افتح')}</a><a class="btn dl" href="${esc(file)}" download>${ico('down')}${esc(T.download||'تحميل')}</a></div><div class="qz" data-f="${esc(file)}" hidden></div><div class="icr"><button type="button" class="cb" data-f="${esc(file)}" aria-label="${esc(T.comments_word||'التعليقات')}"><i class="ti"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 4h11A3.5 3.5 0 0 1 21 7.5v6a3.5 3.5 0 0 1-3.5 3.5H12l-4.6 3.6V17h-.9A3.5 3.5 0 0 1 3 13.500v-6A3.5 3.5 0 0 1 6.500 4z"/><path d="M8 9h8M8 12.600h5"/></svg></i><span>0</span></button><button type="button" class="shr1" data-f="${esc(file)}" aria-label="شارك الملف"><i class="ti"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5.500" r="2.700"/><circle cx="6" cy="12" r="2.700"/><circle cx="18" cy="18.500" r="2.700"/><path d="m8.400 10.700 7.200-3.900M8.400 13.300l7.200 3.900"/></svg></i></button><button type="button" class="lk" data-f="${esc(file)}" aria-pressed="false" aria-label="لاف"><i class="ti"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.3s-7.8-4.7-9.4-9.5C1.5 7.4 3.7 4.5 6.9 4.5c2.1 0 3.9 1.1 5.1 3 1.2-1.9 3-3 5.1-3 3.2 0 5.4 2.9 4.3 6.3-1.6 4.8-9.4 9.5-9.4 9.5z"/></svg></i><span>0</span></button><button type="button" class="bkm" data-f="${esc(file)}" aria-pressed="false" aria-label="احفظ الملف في ملفي"><i class="ti"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3.500h10a1.500 1.500 0 0 1 1.500 1.500v15.500L12 16l-6.500 4.500V5A1.500 1.500 0 0 1 7 3.500z"/></svg></i></button></div><div class="lst"><button type="button" class="ofb" data-f="${esc(file)}" hidden></button><button type="button" class="dn" data-f="${esc(file)}" aria-pressed="false"><i class="bl" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></i><span><b><em>علّم إنك </em>خلصته<em class="q">؟</em></b></span></button></div></div></article>`;
 }
 /* first page of the PDF as its cover, when no cover image was uploaded */
 const PDFJS='/pdfjs/';
@@ -856,7 +871,7 @@ window.__oykaScr=window.__oykaScr||{};
  addEventListener('hashchange',function(){seen=hs()});
  /* رجوع من غير ما الشاشة تتغير (قفلت ملف أو قايمة): رجّع نفس المكان */
  addEventListener('popstate',function(){var h=hs();if(h===seen){var v=window.__oykaScr[h];if(v!=null)setTimeout(function(){scrollTo(0,v)},0)}seen=h})})();
-function go(k,top,p,kd){if($('q').value)$('q').value=''; /* leaving for a screen ends the search */const back=Date.now()-(window.__oykaBack||0)<300;document.documentElement.classList.toggle('navfwd',!back);ft=k;fp=k==='all'?'':(p||'');fk=fp&&fp!=='important'&&FIVE.includes(kd)?kd:'all';press($('types'),ft);press($('kinds'),fk);
+function go(k,top,p,kd){if(k!=='all'&&window.oykaStage)window.oykaStage.drop();if($('q').value)$('q').value=''; /* leaving for a screen ends the search */const back=Date.now()-(window.__oykaBack||0)<300;document.documentElement.classList.toggle('navfwd',!back);ft=k;fp=k==='all'?'':(p||'');fk=fp&&fp!=='important'&&FIVE.includes(kd)?kd:'all';press($('types'),ft);press($('kinds'),fk);
  const h=ft==='all'?'':'#s'+(+ft+1)+(fp?fp[0]:'')+(fk!=='all'?'-'+fk:'');if(location.hash!==h)window.oykaNav(h);
  /* الشريط مش بيتحرك لما شاشة تتفتح، فبنقرا مكانه قبل ما نغيّر الـ DOM: قراية واحدة على layout نضيف بدل ما نجبر المتصفح يعمل layout كامل بعد التغيير */
  const y=top!==false?$('strip').getBoundingClientRect().top+scrollY:0;
@@ -891,8 +906,8 @@ function build(){
    (fl.length?`<div class="parts">${PARTS.map(([p,pl])=>{const c=fl.filter(f=>f._p===p).length;return `<button type="button" class="pt${p==='sections'?' s':p==='important'?' i':''}" data-part="${p}" data-si="${si}"><b>${esc(pl)}</b><small>${c?c+' '+fw:`<em>${soon}</em>`}</small></button>`}).join('')}</div>`:`<div class="es">${sico('sands-of-time')}<h3>الملفات جاية قريب</h3><p>لسه بنجهز ملفات المادة دي. أول ما تنزل هتلاقيها هنا، وهيطلعلك شريط فوق يقولك.</p>${fs?`<a href="#" data-go="${fs[0]}">ذاكر ${esc(fs[1])} لحد ما تنزل ←</a>`:''}</div>`)+
    PARTS.map(([p])=>{const pf=fl.filter(f=>f._p===p);
    if(p==='important')return `<div class="pv" data-part="${p}" hidden><div class="kb" data-kind="imp">${pf.length?`<div class="grid">${pf.map(card).join('')}</div>`:`<div class="es">${sico('sands-of-time')}<h3>لسه مفيش ملفات هنا</h3><p>الـ Important points بتاعة المادة دي هتنزل هنا قريب.</p></div>`}</div></div>`;
-   return `<div class="pv" data-part="${p}" hidden><div class="parts kcs">${FIVE.map(k=>{const c=pf.filter(f=>f._k===k).length;return `<button type="button" class="pt kc" data-kind="${k}" data-part="${p}" data-si="${si}"><b>${esc(KL[k])}</b><small data-n="${c}">${c?c+' '+fw:`<em>${soon}</em>`}</small></button>`}).join('')+
-   `<button type="button" class="pt kc xc" data-x="mistakes" data-n="${si}" data-si="${si}"><b>${esc(KL.mistakes)}</b><small>لسه مفيش غلطات</small><span class="go">ابدأ</span></button><button type="button" class="pt kc xc" data-x="mixed" data-n="${si}" data-si="${si}"><b>${esc(KL.mixed)}</b><small>…</small><span class="go">ابدأ</span></button>`}</div>`+
+   return `<div class="pv" data-part="${p}" hidden><div class="parts kcs">${FIVE.map(k=>{const c=pf.filter(f=>f._k===k).length;return `<button type="button" class="pt kc" data-kind="${k}" data-part="${p}" data-si="${si}">${kic(k)}<b>${esc(KL[k])}</b><small data-n="${c}">${c?c+' '+fw:`<em>${soon}</em>`}</small></button>`}).join('')+
+   `<button type="button" class="pt kc xc" data-x="mistakes" data-n="${si}" data-si="${si}">${kic('mistakes')}<b>${esc(KL.mistakes)}</b><small>لسه مفيش غلطات</small><span class="go">ابدأ</span></button><button type="button" class="pt kc xc" data-x="mixed" data-n="${si}" data-si="${si}">${kic('mixed')}<b>${esc(KL.mixed)}</b><small>…</small><span class="go">ابدأ</span></button>`}</div>`+
    KINDS.map(([k,label])=>{const kf=pf.filter(f=>f._k===k);
     return `<div class="kb" data-kind="${k}"><h3 class="kh"><i></i>${esc(label)}<small>${kf.length||''}</small></h3>${kf.length?`<div class="grid">${kf.map(card).join('')}</div>`:`<p class="kz">${soon}</p>`}</div>`}).join('')+`</div>`}).join('')+`</section>`});
  if(!secs.length)html=`<div class="none"><div class="em">${EMB}</div><h2>${esc(T.no_files_title||'قريب جداً')}</h2><p>${esc(T.no_files||'')}</p></div>`;
@@ -956,7 +971,7 @@ function send(n){try{localStorage.setItem(DUE,n)}catch(e){}const body=new URLSea
  return fetch(FORM,{method:'POST',mode:'no-cors',keepalive:true,body}).then(()=>{try{if(localStorage.getItem(DUE)===n)localStorage.removeItem(DUE)}catch(e){}}).catch(()=>{})}
 const due=()=>{let w=null;try{w=localStorage.getItem(DUE)}catch(e){}if(w&&navigator.onLine!==false)send(w)};
 due();addEventListener('online',due);
-function ask(){const d=document.createElement('div');d.className='nm-back ask';d.innerHTML=`<form class="nm" role="dialog" aria-modal="true" aria-label="اسمك"><div class="fl"><svg viewBox="0 0 512 512"><use href="#g-horus"/></svg></div><h2>أهلاً بيك في oyka</h2><p>اكتب اسمك عشان تدخل على الملفات.</p><input name="n" required minlength="2" maxlength="60" autocomplete="name" placeholder="اسمك" aria-describedby="nmw"><p class="nmw" id="nmw" role="alert"></p><button class="ok">تمام</button><small><svg class="i" style="flex:none;width:14px;height:14px;margin-top:2px"><use href="#i-info"/></svg><span>اسمك بيوصل لصاحب الموقع بس، ومش بيظهر لحد تاني.</span></small></form>`;
+function ask(){const d=document.createElement('div');d.className='nm-back ask';d.innerHTML=`<form class="nm" role="dialog" aria-modal="true" aria-label="اسمك"><span class="ask-l"><svg viewBox="0 0 870 288" role="img" aria-label="oyka"><use href="#logo"/></svg></span><h2>أهلاً بيك</h2><p>اكتب اسمك عشان تدخل على ملفاتك.</p><input name="n" required minlength="2" maxlength="60" autocomplete="name" enterkeyhint="go" placeholder="اسمك" aria-label="اسمك" aria-describedby="nmw"><p class="nmw" id="nmw" role="alert"></p><button class="ok">ادخل</button><small><svg class="i" style="flex:none;width:14px;height:14px;margin-top:2px"><use href="#i-info"/></svg><span>اسمك بيوصل لصاحب الموقع بس، ومش بيظهر لحد تاني.</span></small></form>`;
  document.body.appendChild(d);document.body.style.overflow='hidden';const f=d.querySelector('form');setTimeout(()=>f.elements.n.focus(),50);
  /* nothing behind the box can be reached until there is a name: not the bottom bar, not the keyboard */
  const lock=()=>[...document.body.children].forEach(x=>{if(x!==d&&!x.inert&&!/^(SCRIPT|STYLE)$/.test(x.tagName)){x.inert=true;held.push(x)}}),held=[];lock();
@@ -1154,7 +1169,7 @@ function runMcq(title,sub,get,opt={}){
   function show(){const q=Q[i],a=ans[i],got=a!==undefined;keepRun();
    body.innerHTML=`<span class="pb"><i style="width:${Math.round(ans.filter(x=>x!==undefined).length*100/Q.length)}%"></i></span><div class="nqt"><span class="nqn">سؤال <b>${i+1}</b> من ${Q.length}</span><span class="stw" title="الوقت من أول الامتحان">${SWI}<b>${clock(Date.now()-t0)}</b></span>${sndBtn(1)}</div>${bk?`<div class="rsb"><span>كمّلنا من مكانك، وإجاباتك زي ما هي</span><button type="button" class="rsn">من الأول</button></div>`:''}<div class="qtl"><button type="button" class="qtb pal${pal?' on':''}" aria-expanded="${pal}">${GRD}<span>كل الأسئلة</span></button><button type="button" class="qtb flg${fl.has(i)?' on':''}" aria-pressed="${fl.has(i)}">${FLG}<span>${fl.has(i)?'متعلّم عليه':'مش متأكد'}</span></button>${SV?SV.btn({k:'m|'+q.f+'|'+q.j,t:'m',f:q.f,j:q.j,q:q.q,ti:opt.from&&opt.from[q.f]||title}):''}</div>${pal?palHtml():''}${opt.from&&opt.from[q.f]?`<p class="sub nqf">من ملف ${esc(opt.from[q.f])}</p>`:''}<p class="qq nqq">${esc(q.q)}</p>${q.o.map((o,k)=>`<button type="button" class="op${got&&k===q.a?' right':''}${got&&k===a&&a!==q.a?' wrong':''}" data-k="${k}"${got?' disabled':''}><i>${L4[k]}</i><span>${esc(o)}</span></button>`).join('')}<p class="fbk${got?(a===q.a?' y':' n'):''}"${got?'':' hidden'}>${got?(a===q.a?'صح ✓':'غلط، الإجابة الصح '+L4[q.a]):''}</p>${got&&a!==q.a&&q.x&&q.x.w&&q.x.w[a]?`<div class="qex"><b>ليه ${L4[a]} غلط؟</b><p>${esc(q.x.w[a])}</p>${q.x.r?`<b class="y">والصح ${L4[q.a]} لأن</b><p>${esc(q.x.r)}</p>`:''}${q.x.p?`<span class="src">من الملف: ${esc(q.x.p)}</span>`:''}</div>`:''}${rm[i]==='ask'?`<div class="wkb"><span>جاوبتها صح. تشيلها من بنك الغلطات؟</span><div><button type="button" class="ok wkr">شيلها</button><button type="button" class="ok alt wkk">سيبها</button></div></div>`:rm[i]?`<p class="wkn">${rm[i]==='out'?'اتشالت من بنك الغلطات':'لسه في بنك الغلطات'}</p>`:''}<div class="qnav"><button type="button" class="ok alt pvq"${i?'':' disabled'}>السابق</button><button type="button" class="ok nx">${i+1<Q.length?'التالي':'شوف نتيجتك'}</button></div>`;
    const rn=body.querySelector('.rsn');if(rn)rn.onclick=()=>{dropRun(RK);get().then(n=>{if(!n.length)return;Q=n;i=0;ans=[];rm=[];t0=Date.now();fl=new Set();pal=false;bk=false;show()})};
-   body.querySelectorAll('.op').forEach(b=>b.onclick=()=>{const k=+b.dataset.k;ans[i]=k;bk=false;beep(k===q.a);if(k===q.a&&(bank[q.f]||[]).includes(q.j))rm[i]='ask';else mark(q.f,q.j,k===q.a);show();body.querySelector('.nx').focus()});
+   body.querySelectorAll('.op').forEach(b=>b.onclick=()=>{const k=+b.dataset.k;ans[i]=k;bk=false;beep(k===q.a);if(k===q.a&&(bank[q.f]||[]).includes(q.j))rm[i]='ask';else mark(q.f,q.j,k===q.a);show();if(k===q.a&&window.oykaSparkOn)window.oykaSparkOn(body.querySelector('.op.right>i'),{radius:52,size:18,count:12});body.querySelector('.nx').focus()});
    const wr=body.querySelector('.wkr');if(wr)wr.onclick=()=>{mark(q.f,q.j,true);rm[i]='out';show()};
    const wk=body.querySelector('.wkk');if(wk)wk.onclick=()=>{rm[i]='keep';show()};
    body.querySelector('.pvq').onclick=()=>{if(i){i--;show()}};
@@ -1329,11 +1344,11 @@ function openCards(f,title){
  const body=d.querySelector('.body');
  load(f).then(data=>{const all=(data.written||[]).map((w,j)=>({...w,j}));let Q=all,i=0,flip=false,known=new Set();
   function show(){const q=Q[i];
-   body.innerHTML=`<span class="pb"><i style="width:${Math.round(i*100/Q.length)}%"></i></span><div class="cdt2"><p class="sub">كارت ${i+1} من ${Q.length}</p>${window.oykaSave?oykaSave.btn({k:'w|'+f+'|'+q.j,t:'w',f,j:q.j,q:q.q,ti:title}):''}</div><button type="button" class="fc${flip?' ans':''}">${flip?`<em>الإجابة النموذجية</em><ul>${q.a.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:`<em>السؤال ${q.j+1}</em><p class="qq">${esc(q.q)}</p><span class="tap">دوس على الكارت عشان تشوف الإجابة</span>`}</button><p class="swh"><i class="y">→ عرفتها</i>اسحب الكارت<i class="n">لسه ←</i></p><div class="qrw"><button type="button" class="ok alt pv"${i?'':' disabled'}>اللي فات</button><button type="button" class="ok alt no">لسه</button><button type="button" class="ok yes">عرفتها ✓</button></div>`;
-   body.querySelector('.fc').onclick=()=>{flip=!flip;show()};
+   body.innerHTML=`<span class="pb"><i style="width:${Math.round(i*100/Q.length)}%"></i></span><div class="cdt2"><p class="sub">كارت ${i+1} من ${Q.length}</p>${window.oykaSave?oykaSave.btn({k:'w|'+f+'|'+q.j,t:'w',f,j:q.j,q:q.q,ti:title}):''}</div><div class="fcz"></div><p class="swh"${flip?'':' data-q=""'}><i class="y">→ عرفتها</i><span>اسحب الكارت</span><i class="n">لسه ←</i><b>دوس على الكارت أو اسحبه عشان يتقلب</b></p><div class="qrw"><button type="button" class="ok alt pv"${i?'':' disabled'}>اللي فات</button><button type="button" class="ok alt no">لسه</button><button type="button" class="ok yes">عرفتها ✓</button></div>`;
+   window.oykaFlip(body.querySelector('.fcz'),{flipped:flip,front:`<em>السؤال ${q.j+1}</em><p class="qq">${esc(q.q)}</p>`,back:`<em>الإجابة النموذجية</em><ul>${q.a.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`,onFlip:b=>{flip=b;body.querySelector('.swh').toggleAttribute('data-q',!b)},onRight:()=>nx(true),onLeft:()=>nx(false)});
    body.querySelector('.pv').onclick=()=>{if(i){i--;flip=false;show()}};
    const nx=k=>{k?known.add(q.j):known.delete(q.j);i++;flip=false;i<Q.length?show():end()};
-   body.querySelector('.no').onclick=()=>nx(false);body.querySelector('.yes').onclick=()=>nx(true);if(window.oykaSwipe)oykaSwipe(body.querySelector('.fc'),()=>nx(true),()=>nx(false))}
+   body.querySelector('.no').onclick=()=>nx(false);body.querySelector('.yes').onclick=()=>nx(true)}
   function end(){const k=Q.filter(q=>known.has(q.j)).length,left=Q.filter(q=>!known.has(q.j));
    if(window.oykaTrack)window.oykaTrack('written',{file:f,total:Q.length,known:k});
    body.innerHTML=`<div class="score"><b>${k} <span>/ ${Q.length}</span></b><p>${k===Q.length?'حافظ الكروت كلها'+(me()?' يا '+esc(me()):''):'عرفت '+k+' من '+Q.length+' كارت'}</p></div><div class="qrw">${left.length?'<button type="button" class="ok alt lft">راجع اللي لسه ('+left.length+')</button>':''}<button type="button" class="ok again">من الأول</button></div>`;
@@ -1427,7 +1442,7 @@ async function open(url,title){if(cur)close();
  document.body.appendChild(el);document.body.style.overflow='hidden';document.documentElement.classList.add('rd');
  const c=cur={el,zoom:1};history.pushState(Object.assign({},history.state,{oykaView:1}),'');
  el.querySelector('.vx').onclick=()=>close();
- const sc=el.querySelector('.vw-sc'),vn=el.querySelector('.vn');
+ const sc=el.querySelector('.vw-sc'),vn=el.querySelector('.vn');c.rf=window.oykaRefine?window.oykaRefine(el):null;
  if(window.oykaKeepFile)window.oykaKeepFile(url);
  try{const m=await pdfjs();const doc=await m.getDocument({url,disableRange:true,httpHeaders:{'X-Oyka-Keep':'1'}}).promise;if(cur!==c){doc.destroy();return}c.doc=doc;
   const p1=await doc.getPage(1),v1=p1.getViewport({scale:1}),ratio=v1.height/v1.width;
@@ -1437,7 +1452,7 @@ async function open(url,title){if(cur)close();
   async function draw(s){if(s.dataset.r)return;s.dataset.r='1';const z=c.zoom;
    try{const pg=await doc.getPage(+s.dataset.n),v=pg.getViewport({scale:1}),dpr=Math.min(window.devicePixelRatio||1,2);
     const vp=pg.getViewport({scale:s.clientWidth*dpr/v.width}),cv=document.createElement('canvas');cv.width=Math.round(vp.width);cv.height=Math.round(vp.height);
-    await pg.render({canvasContext:cv.getContext('2d'),viewport:vp}).promise;if(cur!==c||z!==c.zoom||!s.dataset.r)return;s.replaceChildren(cv)}catch(e){delete s.dataset.r}}
+    await pg.render({canvasContext:cv.getContext('2d'),viewport:vp}).promise;if(cur!==c||z!==c.zoom||!s.dataset.r)return;s.replaceChildren(cv);if(c.rf&&+s.dataset.n===(c.n||1)){c.rf.ready(s,cv);c.rf=null}}catch(e){delete s.dataset.r}}
   const io=c.io=new IntersectionObserver(es=>es.forEach(e=>{const s=e.target;if(e.isIntersecting)draw(s);else if(s.dataset.r){delete s.dataset.r;s.innerHTML=`<i>${s.dataset.n}</i>`}}),{root:sc,rootMargin:'1200px 0px'});
   size();slots.forEach(s=>io.observe(s));
   let ready=false;
@@ -1504,7 +1519,7 @@ async function open(url,title){if(cur)close();
   let rw=0,cw=sc.clientWidth;const onSize=()=>{clearTimeout(rw);rw=setTimeout(()=>{if(cur!==c||!sc.clientWidth||Math.abs(sc.clientWidth-cw)<4)return;cw=sc.clientWidth;const n=c.n||1;twClose();rezoom(c.zoom);goTo(n);where()},180)};
   addEventListener('resize',onSize);c.off=()=>{clearTimeout(rw);removeEventListener('resize',onSize)};
   el.querySelector('.zi').onclick=()=>rezoom(c.zoom+.5);el.querySelector('.zo').onclick=()=>rezoom(c.zoom-.5);
- clearTimeout(slow)}catch(e){clearTimeout(slow);if(cur===c)sc.innerHTML=navigator.onLine===false?'<p class="vw-msg">الملف ده مش محفوظ على جهازك لسه.</p><p class="vw-msg">افتحه مرة وإنت متصل بالنت، وبعد كده هيفتح من غير نت.</p>':fb}}
+ clearTimeout(slow)}catch(e){clearTimeout(slow);if(c.rf){c.rf.end();c.rf=null}if(cur===c)sc.innerHTML=navigator.onLine===false?'<p class="vw-msg">الملف ده مش محفوظ على جهازك لسه.</p><p class="vw-msg">افتحه مرة وإنت متصل بالنت، وبعد كده هيفتح من غير نت.</p>':fb}}
 document.addEventListener('click',e=>{const a=e.target.closest('a[data-view]');if(!a)return;e.preventDefault();const card=a.closest('.card');
  const sec=card&&card.closest('section')&&card.closest('section').querySelector('.sh h2');
  if(window.oykaTrack)window.oykaTrack('open',{file:a.dataset.view,section:sec?sec.textContent.trim():''});
@@ -1645,12 +1660,14 @@ function openDeck(sub,i){const d=(CM[sub]||[])[i];if(!d)return;
  const [el]=sheet(`<div class="nm qs" role="dialog" aria-modal="true" aria-label="تجميعة ${esc(d.ar)}"><button class="x" type="button" aria-label="قفل">×</button><h2>${esc(d.en)}</h2><p class="sub">تجميعة ${esc(d.ar)} من ${isSec(d)?'سكاشن':'محاضرات'} ${esc(sub)}</p><div class="body"></div></div>`);
  const bx=el.querySelector('.body'),all=d.cards.map((c,j)=>({...c,j}));let Q=all,k=0,flip=false,ar=false,known=new Set();
  function show(){const c=Q[k];
-  bx.innerHTML=`<span class="pb"><i style="width:${Math.round(k*100/Q.length)}%"></i></span><div class="cdt2"><p class="sub">كارت ${k+1} من ${Q.length}</p>${window.oykaSave?oykaSave.btn({k:'c|'+sub+'|'+i+'|'+c.j,t:'c',sub,di:i,j:c.j,q:String(c.title).replace(/<[^>]*>/g,''),ti:d.en+' · '+c.lec}):''}</div><div class="fc ckf${flip?' ans':''}" role="button" tabindex="0" aria-label="${flip?'رجّع الكارت':'اقلب الكارت'}">${flip?`<em>${esc(c.lec)}</em><div class="ckb"><div class="ckc">${c.title}</div>${body(c)}</div>`:`<em>${esc(d.ar)}</em><p class="ct">${c.title}</p><p class="cl">من ${isSec(d)?'سكشن':'محاضرة'} <b>${esc(c.lec)}</b></p><span class="tap">افتكر اللي فيه، وبعدين دوس على الكارت عشان تشوفه</span>`}</div><p class="swh"><i class="y">→ عرفتها</i>اسحب الكارت<i class="n">لسه ←</i></p>${flip&&c.ar?`<button type="button" class="cka">${ar?'اخفي بالمصري':'بالمصري'}</button>${ar?`<div class="ckar">${c.ar}</div>`:''}`:''}<div class="qrw"><button type="button" class="ok alt pv"${k?'':' disabled'}>اللي فات</button><button type="button" class="ok alt no">لسه</button><button type="button" class="ok yes">عرفتها ✓</button></div>`;
-  const fc=bx.querySelector('.fc');fc.onclick=()=>{flip=!flip;ar=false;show()};fc.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();fc.click()}};
-  const ab=bx.querySelector('.cka');if(ab)ab.onclick=()=>{ar=!ar;show()};
+  bx.innerHTML=`<span class="pb"><i style="width:${Math.round(k*100/Q.length)}%"></i></span><div class="cdt2"><p class="sub">كارت ${k+1} من ${Q.length}</p>${window.oykaSave?oykaSave.btn({k:'c|'+sub+'|'+i+'|'+c.j,t:'c',sub,di:i,j:c.j,q:String(c.title).replace(/<[^>]*>/g,''),ti:d.en+' · '+c.lec}):''}</div><div class="fcz"></div><p class="swh"${flip?'':' data-q=""'}><i class="y">→ عرفتها</i><span>اسحب الكارت</span><i class="n">لسه ←</i><b>افتكر اللي فيه، وبعدين اقلب الكارت</b></p>${c.ar?`<button type="button" class="cka"${flip?'':' hidden'}>${ar?'اخفي بالمصري':'بالمصري'}</button><div class="ckar"${flip&&ar?'':' hidden'}>${c.ar}</div>`:''}<div class="qrw"><button type="button" class="ok alt pv"${k?'':' disabled'}>اللي فات</button><button type="button" class="ok alt no">لسه</button><button type="button" class="ok yes">عرفتها ✓</button></div>`;
+  const ab=bx.querySelector('.cka'),ax=bx.querySelector('.ckar');
+  window.oykaFlip(bx.querySelector('.fcz'),{flipped:flip,front:`<em>${esc(d.ar)}</em><p class="ct">${c.title}</p><p class="cl">من ${isSec(d)?'سكشن':'محاضرة'} <b>${esc(c.lec)}</b></p>`,back:`<em>${esc(c.lec)}</em><div class="ckb"><div class="ckc">${c.title}</div>${body(c)}</div>`,
+   onFlip:b=>{flip=b;bx.querySelector('.swh').toggleAttribute('data-q',!b);if(ab){ab.hidden=!b;ax.hidden=!b||!ar}},onRight:()=>nx(true),onLeft:()=>nx(false)});
+  if(ab)ab.onclick=()=>{ar=!ar;ab.textContent=ar?'اخفي بالمصري':'بالمصري';ax.hidden=!ar};
   bx.querySelector('.pv').onclick=()=>{if(k){k--;flip=false;ar=false;show()}};
   const nx=y=>{y?known.add(c.j):known.delete(c.j);k++;flip=false;ar=false;k<Q.length?show():end()};
-  bx.querySelector('.no').onclick=()=>nx(false);bx.querySelector('.yes').onclick=()=>nx(true);if(window.oykaSwipe)oykaSwipe(fc,()=>nx(true),()=>nx(false));
+  bx.querySelector('.no').onclick=()=>nx(false);bx.querySelector('.yes').onclick=()=>nx(true);
   el.querySelector('.qs').scrollTop=0}
  function end(){const n=Q.filter(c=>known.has(c.j)).length,left=Q.filter(c=>!known.has(c.j));
   bx.innerHTML=`<div class="score"><b>${n} <span>/ ${Q.length}</span></b><p>${n===Q.length?'حافظ التجميعة كلها':'عرفت '+n+' من '+Q.length+' كارت'}</p></div><div class="qrw">${left.length?'<button type="button" class="ok alt lft">راجع اللي لسه ('+left.length+')</button>':''}<button type="button" class="ok again">من الأول</button></div>`;
@@ -1773,30 +1790,30 @@ const I={home:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke
  sub:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5a2 2 0 0 1 2-2h13v15H6a2 2 0 0 0-2 2z"/><path d="M4 20a2 2 0 0 0 2 2h13v-4"/><path d="M9 8h6"/></svg>',
  test:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2.5"/><path d="m8 9 1.5 1.5L12 8M8 15l1.5 1.5L12 14M14.5 9.5H17M14.5 15.5H17"/></svg>',
  star:SV.STAR,
+ find:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>',
  me:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg>',
  bell:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9a6 6 0 0 1 12 0c0 6 2.5 8 2.5 8h-17S6 15 6 9"/><path d="M10 20.5a2.2 2.2 0 0 0 4 0"/></svg>',
  card:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="14" height="14" rx="2.5"/><path d="M7 3h11a3 3 0 0 1 3 3v11"/></svg>',
  spark:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.9 5.6L19.5 10l-5.6 1.9L12 17.5l-1.9-5.6L4.5 10l5.6-1.4z"/><path d="M19 16l.7 2 2 .7-2 .7-.7 2-.7-2-2-.7 2-.7z"/></svg>'};
-const TABS=[['home','الرئيسية'],['sub','المواد'],['test','الاختبارات'],['star','المحفوظة'],['bell','إشعارات'],['me','ملفي']];
+const TABS=[['home','الرئيسية'],['find','بحث'],['bell','إشعارات'],['test','الاختبارات'],['me','ملفي']];
+const qel=document.getElementById('q'),finding=()=>!!qel&&(document.activeElement===qel||!!qel.value.trim());
 let open=null;
 const nav=document.createElement('nav');nav.className='bnav';nav.setAttribute('aria-label','التنقل');
-nav.innerHTML=TABS.map(([k,t])=>`<button type="button" data-tab="${k}">${I[k]}<span>${t}</span>${k==='star'||k==='bell'?'<i class="bdg" hidden></i>':''}</button>`).join('');
+nav.innerHTML=TABS.map(([k,t])=>`<button type="button" data-tab="${k}">${I[k]}<span>${t}</span>${k==='bell'?'<i class="bdg" hidden></i>':''}</button>`).join('');
 document.body.appendChild(nav);document.body.classList.add('hasbnav');
 const inSec=()=>{const s=document.querySelector('#list section[data-si]:not([hidden])');return !!s&&!document.querySelector('#q').value.trim()};
-function paint(){const t=open&&document.querySelector('.nm-back')?open:(open=null,inSec()?'sub':'home');
- nav.querySelectorAll('button').forEach(b=>{if(b.dataset.tab===t)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current')});
- const n=SV.all().length,bd=nav.querySelector('[data-tab="star"] .bdg');bd.textContent=n>99?'99+':n;bd.hidden=!n}
-new MutationObserver(paint).observe(document.body,{childList:true});addEventListener('hashchange',()=>setTimeout(paint));document.addEventListener('oyka:saved',paint);document.addEventListener('oyka:built',()=>setTimeout(paint,50));
+function paint(){const t=open&&document.querySelector('.nm-back')?open:(open=null,finding()?'find':'home');
+ nav.querySelectorAll('button').forEach(b=>{if(b.dataset.tab===t)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current')});}
+new MutationObserver(paint).observe(document.body,{childList:true});addEventListener('hashchange',()=>setTimeout(paint));if(qel)['focus','blur','input'].forEach(n=>qel.addEventListener(n,()=>setTimeout(paint)));document.addEventListener('oyka:built',()=>setTimeout(paint,50));
 const sheet=html=>{const d=document.createElement('div');d.className='nm-back';d.innerHTML=html;document.body.appendChild(d);document.body.style.overflow='hidden';
  const close=()=>{d.remove();if(!document.querySelector('.nm-back'))document.body.style.overflow=''};d.addEventListener('click',e=>{if(e.target===d||e.target.closest('.x'))close()});return [d,close]};
 const closeAll=()=>{document.querySelectorAll('.nm-back').forEach(x=>x.remove());document.body.style.overflow=''};
 const home=cb=>{if(inSec())window.oykaNav('',true,cb);else if(cb)cb()};
 nav.onclick=e=>{const b=e.target.closest('[data-tab]');if(!b)return;const k=b.dataset.tab;if(window.oykaAsk&&window.oykaAsk())return;closeAll();open=null;
- if(k==='home'||k==='sub'){const q=document.getElementById('q');if(q&&q.value){q.value='';if(window.oykaRender)window.oykaRender()}}
- if(k==='home'){home(()=>scrollTo({top:0,behavior:'smooth'}))}
- else if(k==='sub'){home(()=>{const s=document.getElementById('strip')||document.getElementById('list');setTimeout(()=>scrollTo({top:Math.max(0,s.getBoundingClientRect().top+scrollY-8),behavior:'smooth'}),30)})}
+ if(k==='home'){const q=document.getElementById('q');if(q&&q.value){q.value='';if(window.oykaRender)window.oykaRender()}}
+ if(k==='home'){home(()=>{const g=window.oykaStage;scrollTo({top:g&&g.on?g.end():0,behavior:'smooth'})})}
+ else if(k==='find'){const s=document.getElementById('strip');if(qel){qel.focus({preventScroll:true});if(s)scrollTo({top:Math.max(0,s.getBoundingClientRect().top+scrollY-8),behavior:'smooth'})}}
  else if(k==='test'){open='test';openTests()}
- else if(k==='star'){open='star';openSaved()}
  else if(k==='bell'){open='bell';openNotif()}
  else if(k==='me'){if(A().openProfile){open='me';A().openProfile()}}
  paint()};
@@ -1849,6 +1866,7 @@ function openNotif(){let tab='f';
    if(g.t==='n'){if(/^[/#]/.test(g.u)){close();open=null;paint();location.href=g.u}return}
    close();open=null;if(!(g.fl&&window.oykaOpenFiles&&window.oykaOpenFiles(g.fl)))goSec(g.sec,g.part);paint()}})}
 const strip=h=>{const t=document.createElement('div');t.innerHTML=h;return t.textContent};
+window.oykaOpenSaved=()=>{closeAll();open='me';openSaved();paint()};
 function openSaved(){let flt='all';
  const [d,close]=sheet(`<div class="nm qs" role="dialog" aria-modal="true" aria-label="الأسئلة المحفوظة"><button class="x" type="button" aria-label="قفل">×</button><h2>الأسئلة المحفوظة</h2><p class="sub"></p><div class="body"></div></div>`);
  const body=d.querySelector('.body');
@@ -2949,18 +2967,6 @@ html.lenis,html.lenis body{height:auto}
 .lenis [data-lenis-prevent]{overscroll-behavior:contain}
 .lenis.lenis-smooth iframe{pointer-events:none}
 
-/* the Lightning background (fx/lightning.js, it took the Line Spiral's place) sits under everything in the dark theme, and the page lets it show through on every screen */
-#lsp{position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:0;transition:opacity .5s ease}
-#lsp.on{opacity:1}
-#lsp canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
-html.lsp-on{background:var(--hm-paper,#f6f3ec)}
-html.lsp-on body,html.lsp-on body.hasbnav{background:transparent}
-/* glass cards (dark theme, where the spiral is): every card block is see-through so the spiral shows behind it; the light theme keeps solid cards */
-html.lsp-on.dark :is(#home .tile,#list .pt,#list .card,#list .qrow,#list .ib:not(.cd),#list .es,#list .kz,#tools .p2c,#howto){
-  background:rgba(28,28,30,.6)!important;background:color-mix(in srgb,var(--hm-paper-2,#1c1c1e) 60%,transparent)!important}
-/* tablets and laptops: a soft blur behind the glass keeps the words easy to read */
-@media (min-width:761px){html.lsp-on.dark :is(#home .tile,#list .pt,#list .card,#list .qrow,#list .ib:not(.cd),#list .es,#list .kz,#tools .p2c,#howto){-webkit-backdrop-filter:blur(8px) saturate(140%);backdrop-filter:blur(8px) saturate(140%)}}
-
 /* Liquid Drag: the tab marker is a drop of glass that flows between tabs and can be dragged along the bar */
 .bnav.lq-on{touch-action:none;isolation:isolate}
 .bnav.lq-on .am-ind{display:none!important}
@@ -3061,8 +3067,6 @@ html.dark .pr{background:rgba(44,44,46,.78);box-shadow:inset 0 1px 0 rgba(255,25
 
 /* Dec 21: each subject chip keeps its name on one line, side by side; the row scrolls sideways */
 .chips button{white-space:nowrap!important}
-/* Dec 21: in the dark theme the search strip is see-through, so the background shows behind it too */
-html.lsp-on.dark .strip{background:rgba(0,0,0,.45)!important;-webkit-backdrop-filter:blur(14px) saturate(1.4);backdrop-filter:blur(14px) saturate(1.4)}
 /* Dec 21: in the dark theme the header band is the same black as the page under it (ribbons, logo and gold line unchanged) */
 html.dark .cover{--ivory:#000;--w0:#000;background:#000}
 html.dark .cover .mid{background:#000}
@@ -3118,7 +3122,7 @@ if('serviceWorker' in navigator)navigator.serviceWorker.addEventListener('messag
 let box,tm;
 function note(t){if(!box){box=document.createElement('div');box.className='ofl';box.setAttribute('role','status');box.onclick=()=>box.classList.remove('on');document.body.appendChild(box)}
  box.textContent=t;void box.offsetWidth;box.classList.add('on');clearTimeout(tm);tm=setTimeout(()=>box.classList.remove('on'),6000)}
-const off=()=>note('مفيش نت دلوقتي. الملفات اللي مكتوب عليها «يفتح من غير نت» بتفتح عادي.');
+const off=()=>note('مفيش نت دلوقتي. الملفات اللي عليها علامة صح ✓ بتفتح عادي.');
 addEventListener('offline',off);addEventListener('online',()=>{if(box)box.classList.remove('on')});
 if(navigator.onLine===false)addEventListener('load',()=>setTimeout(off,900));
 })();
@@ -3144,7 +3148,6 @@ html.dark .ctn{border-color:#9b2f4a}
 .ctx:hover{background:color-mix(in srgb,var(--hm-ink) 10%,transparent);color:var(--hm-ink)}
 .ctx:active{background:color-mix(in srgb,var(--hm-ink) 18%,transparent)}
 .ctx:focus-visible{outline:2px solid var(--hm-ink);outline-offset:-2px}
-html.lsp-on.dark :is(.ctn,.hit){background:color-mix(in srgb,var(--hm-paper-2,#1c1c1e) 60%,transparent)}
 
 /* search results: one row for a lecture, with everything it has */
 #hits{display:grid;gap:10px}
@@ -3166,20 +3169,6 @@ html.lsp-on.dark :is(.ctn,.hit){background:color-mix(in srgb,var(--hm-paper-2,#1
 .qz .ol{grid-column:1/-1}
 .dn em{font-style:normal}.dn em.q{display:none}
 
-/* phones: no empty cover, and «افتح · تحميل · خلصته» share one line */
-@media (max-width:699px){
-  #list .card.nc{grid-template-columns:minmax(0,1.3fr) minmax(0,1fr) minmax(0,1fr);column-gap:8px}
-  #list .card.nc .cv{display:none}
-  #list .card.nc .bd h3,#list .card.nc .bd p,#list .card.nc .meta{grid-column:1/-1}
-  #list .card.nc .acts{display:contents}
-  #list .card.nc .acts .btn{grid-row:4;margin-top:10px}
-  #list .card.nc .dn{grid-column:3;grid-row:4;width:auto;margin-top:10px;padding:0 4px;gap:4px}
-  #list .card.nc .dn em:not(.q){display:none}#list .card.nc .dn em.q{display:inline}
-  #list .card.nc .dn>span::after{content:"خلصته؟"}
-  #list .card.nc .qz{grid-column:1/-1;grid-row:5}
-  #list .card.nc .qz.o3{grid-template-columns:repeat(3,minmax(0,1fr))}
-  #list .card.nc .qz.o3 .ol{grid-column:auto}
-}
 /* «جديد»: the dot that parts the page count from the size does not belong inside the badge */
 .card .meta i.new{padding:0 8px!important}
 .card .meta i.new:before{content:none}
@@ -3235,13 +3224,204 @@ html.dark .nm .nmw{color:var(--hm-ink)}
 @keyframes nmno{25%{transform:translateX(7px)}50%{transform:translateX(-6px)}75%{transform:translateX(3px)}}
 @media (prefers-reduced-motion:reduce){.nm.no{animation:none}.ofs .kp i{transition:none}}
 </style>
-<script defer src="fx/study.js?v=202612221300"></script>
-<script defer src="fx/keep-subject.js?v=202612220950"></script>
+<style id="app-ui">
+/* Dec 22 · oyka as an app: full-screen name screen, the logo that grows with the scroll, Glass Surface bar, new file cards, Flip + Holo cards, Refine Frame.
+   React Bits by David Haz (https://reactbits.dev), Copyright (c) 2026 David Haz, MIT + Commons Clause, used as part of this website */
+
+/* 1 · name screen: fills the screen like an app's login, dark in both themes */
+.nm-back.ask{inset:0!important;z-index:90;align-items:center;justify-content:center;padding:max(20px,env(safe-area-inset-top)) 20px max(20px,env(safe-area-inset-bottom));overflow:auto;color-scheme:dark;
+  background:radial-gradient(70% 46% at 50% 0,#5a1628 0,rgba(90,22,40,0) 100%),radial-gradient(60% 36% at 50% 104%,rgba(184,137,43,.2) 0,rgba(184,137,43,0) 100%),#0b0507}
+.ask-c{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.ask .nm{position:relative;z-index:1;width:min(400px,100%);max-width:none;margin:auto;padding:0;background:none!important;border:0;border-radius:0;box-shadow:none;text-align:center}
+.ask .nm:before{display:none}
+.ask-l{display:block;width:min(250px,62vw);margin:0 auto 34px;color:#fdf6ec}
+.ask-l svg{display:block;width:100%;height:auto}
+.ask .nm h2{margin:0;font:700 1.875rem/1.3 var(--hm-body);color:#fdf6ec!important}
+.ask .nm p{margin:4px 0 22px;font:400 1.0625rem/1.6 var(--hm-body);color:#d9cbc6}
+.ask .nm input{width:100%;height:58px;margin:0;padding:0 20px;box-sizing:border-box;border-radius:18px;border:1.5px solid rgba(253,246,236,.28);background:rgba(20,9,13,.82);color:#fff;font:600 1.125rem var(--hm-body);text-align:center}
+.ask .nm input::placeholder{color:#b9a7a3}
+.ask .nm input:focus{outline:0!important;border-color:#f3d58a}
+.ask .nm .nmw{margin:10px 0 0;color:#f3d58a!important}
+.ask .nm .ok{width:100%;min-height:58px;margin:12px 0 0;border-radius:18px;background:#7a1f35;color:#fdf6ec;font:700 1.125rem var(--hm-body);box-shadow:inset 0 1px 0 rgba(255,255,255,.16)}
+.ask .nm .ok:hover{background:#8d2741}
+.ask .nm small{background:none!important;padding:0!important;display:flex;justify-content:center;gap:6px;margin:18px 0 0;font:400 .8125rem/1.6 var(--hm-body);color:#b9a7a3}
+
+/* 2 · Scroll Expand: an app icon in the middle grows to fill the screen, then the subjects */
+.se{display:none}
+html.stg .se{display:block;position:relative;height:190vh;height:190svh}
+html.stg .cover{display:none}
+.se-stage{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;direction:ltr;background:var(--hm-paper)}
+.se-frame{position:absolute;inset:0;background:#7a1f35;clip-path:inset(calc(50% - 86px) calc(50% - 86px) round 40px);will-change:clip-path}
+.se-sun{position:absolute;inset:0;background:radial-gradient(60% 60% at 50% 44%,#96304a 0,rgba(150,48,74,0) 100%)}
+.se-logo{position:absolute;left:50%;top:50%;width:118px;transform:translate(-50%,-50%);color:#fdf6ec;will-change:transform}
+.se-logo svg{display:block;width:100%;height:auto}
+.se-title{position:absolute;inset-inline:0;top:50%;padding:0 24px;text-align:center;direction:rtl}
+.se-title b{font:700 clamp(1.375rem,3.4vw,1.875rem)/1.4 var(--hm-body);color:var(--hm-ink)}
+.se-over{position:absolute;left:50%;top:50%;margin:0;opacity:0;color:#e2c06e}
+.se-over .sw{fill:#e2c06e}
+.se-over .fal,html.dark .se-over .fal{background:#fdf6ec!important;color:#7a1f35!important}
+.se-hint{position:absolute;inset-inline:0;bottom:36px;display:grid;justify-items:center;gap:14px;direction:rtl;font:600 .9375rem/1.4 var(--hm-body);color:var(--hm-ink-2)}
+.se-hint span{display:grid;justify-items:center;gap:2px}
+.se-hint svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;animation:se-n 1.8s ease-in-out infinite}
+@keyframes se-n{50%{transform:translateY(5px)}}
+.se-skip{min-height:46px;padding:0 24px;border-radius:999px;border:1.5px solid var(--hm-edge);background:none;color:var(--hm-ink);font:700 .9375rem var(--hm-body);cursor:pointer}
+.se-skip:hover{background:color-mix(in srgb,var(--hm-ink) 8%,transparent)}
+@media (max-width:1023px){.se-hint{bottom:calc(112px + env(safe-area-inset-bottom))}}
+
+/* 3 · Glass Surface: the bar is a floating piece of glass on every screen */
+.bnav.gls{--fr:.78;border:0!important}
+.bnav.gls.gls-svg{background:hsl(38 36% 95%/var(--fr))!important;-webkit-backdrop-filter:none!important;backdrop-filter:url(#oyka-glass) saturate(1.5)!important;
+  box-shadow:0 0 2px 1px color-mix(in oklch,black,transparent 85%) inset,0 0 10px 4px color-mix(in oklch,black,transparent 92%) inset,0 4px 16px rgba(17,17,26,.08),0 12px 40px rgba(17,17,26,.16)!important}
+html.dark .bnav.gls.gls-svg{--fr:.74;background:hsl(345 12% 9%/var(--fr))!important;
+  box-shadow:0 0 2px 1px color-mix(in oklch,white,transparent 65%) inset,0 0 10px 4px color-mix(in oklch,white,transparent 87%) inset,0 10px 40px rgba(0,0,0,.55)!important}
+.bnav.gls.gls-frost{background:hsl(0 0% 100%/.66)!important;-webkit-backdrop-filter:blur(12px) saturate(1.6) brightness(1.04)!important;backdrop-filter:blur(12px) saturate(1.6) brightness(1.04)!important;
+  box-shadow:inset 0 1px 0 hsl(0 0% 100%/.85),0 0 2px 1px rgba(0,0,0,.08) inset,0 8px 24px rgba(17,17,26,.12)!important}
+html.dark .bnav.gls.gls-frost{background:hsl(345 10% 12%/.62)!important;box-shadow:inset 0 1px 0 hsl(0 0% 100%/.3),inset 0 -1px 0 hsl(0 0% 100%/.08),0 0 12px 3px hsl(0 0% 100%/.07) inset,0 10px 40px rgba(0,0,0,.55)!important}
+.gls-sheen,.gls-rim{position:absolute;inset:0;border-radius:inherit;pointer-events:none;z-index:-1}
+.gls-sheen{background:linear-gradient(135deg,hsl(0 0% 100%/.14),transparent 42%,transparent 64%,hsl(0 0% 100%/.05))}
+.gls-rim{padding:2px;background:linear-gradient(150deg,hsl(0 0% 100%/.34),hsl(0 0% 100%/.03) 45%,hsl(0 0% 100%/.02) 60%,hsl(0 0% 100%/.18));-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0)}
+.bnav.gls button{color:var(--hm-ink)}
+html.dark .bnav.gls button{color:#e9e4e1}
+html:not(.dark) .bnav.gls button[aria-current="page"]{color:#7a1f35}
+@media (prefers-reduced-transparency:reduce){.bnav.gls{background:var(--hm-paper-2)!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important}}
+@media (max-width:760px){
+  .bnav.gls{left:10px;right:10px;bottom:calc(10px + env(safe-area-inset-bottom)*.6);width:auto;border-radius:28px;padding:9px 8px 8px}
+  .bnav.gls svg{width:24px;height:24px}
+  .bnav.gls button{font-size:11.5px}
+  body.hasbnav{padding-bottom:calc(98px + env(safe-area-inset-bottom))}
+}
+
+/* 4 · inside «Lectures»: Explain and Outline are the big two, the rest are smaller, all with the same corners */
+#list .kcs{display:grid;grid-template-columns:repeat(6,minmax(0,1fr))!important;gap:10px!important}
+#list .kcs[hidden]{display:none!important}
+#list .kcs .pt{grid-column:span 2!important;position:relative;min-height:96px!important;padding:14px 8px!important;border:1px solid var(--hm-rule)!important;border-radius:20px!important}
+#list .kcs .pt b{font-size:.9375rem!important}
+#list .kcs .pt small{font-size:.8125rem!important}
+#list .kcs .pt.xc{grid-column:span 3!important}
+#list .kcs .pt[data-kind="explain"],#list .kcs .pt[data-kind="summary"]{grid-column:span 3!important;min-height:176px!important;padding:20px 14px!important}
+#list .kcs .pt[data-kind="explain"]{background:#7a1f35!important;border-color:#7a1f35!important}
+#list .kcs .pt[data-kind="explain"] :is(b,small,.kic){color:#fdf6ec!important}
+#list .kcs .pt[data-kind="summary"]{border-color:#7a1f35!important;border-width:1.5px!important}
+html.dark #list .kcs .pt[data-kind="summary"]{border-color:#9b2f4a!important}
+#list .kcs .pt[data-kind="explain"] b,#list .kcs .pt[data-kind="summary"] b{font-size:clamp(1.0625rem,3.6vw,1.5rem)!important}
+#list .kcs .pt[data-kind="explain"] small,#list .kcs .pt[data-kind="summary"] small{font-size:1rem!important}
+.kic{display:block;color:var(--hm-ink)}
+.kic svg{display:block;width:24px;height:24px;margin:0 auto 6px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+:is([data-kind="explain"],[data-kind="summary"])>.kic svg{width:42px;height:42px;stroke-width:1.5;margin-bottom:12px}
+#list .kcs .pt:hover{border-color:#9b2f4a!important}
+#list .kcs .pt.xc .go{margin-top:8px}
+@media (min-width:900px){
+  #list .kcs{grid-template-columns:repeat(10,minmax(0,1fr))!important;gap:14px!important}
+  #list .kcs .pt,#list .kcs .pt.xc{grid-column:span 2!important;min-height:132px!important}
+  #list .kcs .pt[data-kind="explain"],#list .kcs .pt[data-kind="summary"]{grid-column:span 5!important;min-height:220px!important}
+}
+#list .parts:not(.kcs) .pt{border-radius:20px}
+
+/* 5 · file cards: open and download, the questions, the icon row from the React Bits demo, then save and done */
+#list .card{border-radius:20px!important}
+#list .card .bd{display:flex;flex-direction:column}
+#list .card .meta i.off{display:none}
+#list .card .acts{margin-top:12px;gap:8px}
+#list .card .acts .btn{min-height:50px!important;border-radius:16px!important;font-size:1rem!important}
+#list .card a.btn.dl[data-state=loading],#list .card a.btn.dl[data-state=done]{width:50px!important;border-radius:25px!important}
+#list .card .qz{gap:8px;margin-top:8px}
+#list .card .qz.o3{grid-template-columns:repeat(3,minmax(0,1fr))}
+#list .card .qz.o3 .ol{grid-column:auto}
+#list .card .qb{border-radius:14px!important;white-space:nowrap}
+.icr{display:flex;align-items:center;justify-content:space-between;gap:4px;margin:12px 0 0;direction:ltr}
+.icr button{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0;border:0!important;background:none!important;color:var(--hm-ink-2)!important;font:700 .9375rem var(--hm-body);font-variant-numeric:tabular-nums;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.icr .ti{display:grid;place-items:center;width:44px;height:44px;border-radius:14px;color:var(--hm-ink);background:linear-gradient(180deg,#fff,#f3eee4);box-shadow:inset 0 0 0 1px rgba(24,24,27,.1),inset 0 1px 0 #fff,0 4px 10px -5px rgba(24,24,27,.25);transition:transform .16s var(--hm-ease),filter .16s}
+html.dark .icr .ti{background:#2c2c30;box-shadow:inset 0 0 0 1px rgba(255,255,255,.09),inset 0 1px 0 rgba(255,255,255,.14),0 4px 10px -4px rgba(0,0,0,.7)}
+.icr button:hover .ti{filter:brightness(1.12)}
+.icr button:active{transform:none!important}
+.icr button:active .ti{transform:scale(.92);filter:brightness(.88)}
+.icr svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round;transform-origin:50% 50%}
+.icr .shr1 .ti{color:#1f8a55}html.dark .icr .shr1 .ti{color:#5ee0a0}
+.icr .lk[aria-pressed=true] .ti{color:#c02552}html.dark .icr .lk[aria-pressed=true] .ti{color:#ff6b93}
+.icr .bkm[aria-pressed=true] .ti{color:#b8892b}html.dark .icr .bkm[aria-pressed=true] .ti{color:#f3d58a}
+.icr [aria-pressed=true] svg{fill:currentColor}
+.lst{display:grid;grid-template-columns:repeat(auto-fit,minmax(0,1fr));gap:8px;margin-top:10px}
+.lst{grid-auto-flow:column;grid-template-columns:none;grid-auto-columns:minmax(0,1fr)}
+#list .card .lst .dn{grid-column:auto!important;margin:0!important;width:auto;padding:0 6px;border-radius:14px!important;white-space:nowrap}
+#list .card .lst .dn em:not(.q){display:none}#list .card .lst .dn em.q{display:inline}
+#list .card .lst .dn>span::after{content:"خلصته؟"}
+.ofb{display:flex;align-items:center;justify-content:center;gap:7px;min-height:44px;padding:0 6px;border-radius:14px;border:1.5px solid var(--hm-edge);background:none;color:var(--hm-ink);font:700 .875rem var(--hm-body);white-space:nowrap;cursor:pointer}
+.ofb svg{flex:none;width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.ofb .rg{rotate:-90deg}.ofb .rg .t{opacity:.22}.ofb .rg .b{stroke-dasharray:1;stroke-dashoffset:.95;transition:stroke-dashoffset .25s linear}
+.ofb[data-state=saving] .rg{animation:mo-turn 1.1s linear infinite}
+.ofb[data-state=saved]{border-color:var(--hm-olive-ink);color:var(--hm-olive-ink)}
+.ofb.just .ck path{stroke-dasharray:22;stroke-dashoffset:22;animation:fs-draw .4s .05s cubic-bezier(.22,1,.36,1) forwards}
+.ofb .ck{stroke-width:2.8}
+@media (max-width:699px){
+  #list .card.nc{display:block;padding:16px}
+  #list .card.nc .cv{display:none}
+  #list .card.nc .bd{display:flex;padding:0}
+  #list .card.nc .bd h3{font-size:1.0625rem!important}
+  #list .card .icr,#list .card .lst{grid-column:1/-1}
+}
+@media (min-width:700px){#list .card .bd{padding:16px}#list .grid{grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px}}
+
+/* 6 · Flip Card with a Holo Card face */
+.fcz{position:relative;margin:6px 0 18px}
+.nm.qs:has(.flp){overflow-x:clip}
+.flp.fc{position:relative;display:block;width:100%;height:clamp(300px,48vh,430px);min-height:0!important;margin:0;padding:0!important;border:0!important;background:none!important;box-shadow:none!important;cursor:pointer;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;-webkit-tap-highlight-color:transparent;touch-action:pan-y;outline:none}
+.flp-sh{position:absolute;inset:14% 9% -3%;border-radius:22px;background:rgba(0,0,0,.42);filter:blur(20px);pointer-events:none}
+.flp-r{position:absolute;inset:0;transform-style:preserve-3d;-webkit-transform-style:preserve-3d}
+.flp-f{position:absolute;inset:0;overflow:hidden;border-radius:22px;backface-visibility:hidden;-webkit-backface-visibility:hidden}
+.flp:focus-visible .flp-f{box-shadow:0 0 0 3px #f3d58a}
+.flp-a{background:radial-gradient(90% 70% at 50% 0,#a03350,#7a1f35 60%,#5c1426)}
+.flp-a::after{content:"";position:absolute;inset:0;border-radius:inherit;box-shadow:inset 0 0 0 1px rgba(243,213,138,.35);pointer-events:none}
+.flp-h{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.flp-a.hl .flp-in::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(78% 62% at 50% 50%,rgba(74,15,30,.94) 0,rgba(74,15,30,.82) 55%,rgba(74,15,30,0) 100%)}
+.flp-in{position:absolute;inset:0;z-index:0;display:flex;flex-direction:column;padding:26px 24px}
+.flp-a .flp-in{align-items:center;justify-content:center;gap:12px;text-align:center}
+.flp-b{transform:rotateY(180deg);background:var(--hm-paper-2);box-shadow:inset 0 0 0 1.5px var(--hm-olive-ink)}
+.flp-b .flp-in{display:block;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;scrollbar-width:thin;text-align:left}
+.flp .flp-a em{color:#f3d58a!important;font-size:.9375rem!important}
+.flp .flp-a :is(.qq,.ct){color:#fff!important;margin:0;direction:ltr}
+.flp .flp-a .cl,.flp .flp-a .cl b{color:#f5e6df!important}
+.flp .flp-b em{display:block;margin:0 0 10px;text-align:center;color:var(--hm-olive-ink)!important}
+.flp .swl{z-index:4}
+.flp.swr .flp-b{box-shadow:inset 0 0 0 2.5px var(--okc)}.flp.swn .flp-b{box-shadow:inset 0 0 0 2.5px var(--noc)}
+.flp[data-fade] .flp-f{transform:none;opacity:0;backface-visibility:visible;-webkit-backface-visibility:visible}
+.flp[data-fade=front] .flp-a,.flp[data-fade=back] .flp-b{opacity:1}
+.swh b{display:none;width:100%;text-align:center;font:600 .875rem/1.5 var(--hm-body);color:var(--hm-ink-2)}
+.swh[data-q]>:is(i,span){display:none}.swh[data-q] b{display:block}
+
+/* 7 · Refine Frame while a file opens */
+.rff{position:absolute;left:0;right:0;overflow:hidden;pointer-events:none;z-index:2;transition:opacity .18s}
+.rff.out{opacity:0}
+.rff-f{--g:18px;position:absolute;overflow:visible;border-radius:22px;transform:scale(1.035);will-change:transform}
+.rff-f canvas{display:block;width:100%;height:100%;border-radius:inherit}
+.rff-f::after{content:"";position:absolute;inset:calc(var(--g)*-1);border:2px solid #b8892b;border-radius:calc(var(--g) + 8px)}
+.rff-c{position:absolute;left:50%;bottom:calc(var(--bn-b,0px) + 22px);transform:translateX(-50%);display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:0 16px;border-radius:999px;background:#1c1c1e;color:#fff;font:700 .875rem var(--hm-body);white-space:nowrap}
+.rff-c i{display:grid;width:18px;height:18px}
+.rff-c i:empty{box-sizing:border-box;border:2.4px solid rgba(255,255,255,.3);border-top-color:#f3d58a;border-radius:50%;animation:se-r .8s linear infinite}
+.rff-c svg{width:18px;height:18px;fill:none;stroke:#30d158;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+@keyframes se-r{to{transform:rotate(1turn)}}
+
+/* 8 · Click Spark, and «محفوظاتك» in the profile */
+.spk{position:fixed;inset:0;z-index:95;pointer-events:none}
+.shf{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.shf button{display:grid;justify-items:center;align-content:center;gap:3px;min-height:108px;padding:10px 6px;border-radius:var(--hm-r);border:1px solid var(--hm-rule);background:var(--hm-paper-2);color:var(--hm-ink);font:inherit;cursor:pointer}
+.shf svg{width:24px;height:24px;margin-bottom:4px;fill:none;stroke:#b8892b;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.shf b{font:700 .875rem/1.4 var(--hm-body)}
+.shf small{font:400 .8125rem/1.4 var(--hm-body);color:var(--hm-ink-2)}
+.shf button:hover{border-color:var(--hm-edge)}
+.qs h2.arh{font-family:var(--hm-body)!important}
+@media (prefers-reduced-motion:reduce){.se-hint svg,.ofb.just .ck path{animation:none;stroke-dashoffset:0}.icr .ti{transition:none}}
+</style>
+<script defer src="fx/spark.js?v=202612221500"></script>
+<script defer src="fx/flip.js?v=202612221500"></script>
+<script defer src="fx/refine.js?v=202612221500"></script>
+<script defer src="fx/study.js?v=202612221500"></script>
+<script defer src="fx/keep-subject.js?v=202612221500"></script>
+<script defer src="fx/app-ui.js?v=202612221500"></script>
 <script defer src="vendor/gsap.min.js?v=3.15.1"></script>
 <script defer src="vendor/lenis.min.js?v=1.3.32"></script>
-<script defer src="fx/lightning.js?v=202612211510"></script>
-<script defer src="fx/liquid-nav.js?v=202612210425"></script>
-<script defer src="fx/flow.js?v=202612220940"></script>
+<script defer src="fx/glass.js?v=202612221500"></script>
+<script defer src="fx/liquid-nav.js?v=202612221500"></script>
+<script defer src="fx/flow.js?v=202612221500"></script>
 <script defer src="fx/micro.js?v=202612210425"></script>
 <script defer src="fx/pull.js?v=202612210425"></script>
 </body>

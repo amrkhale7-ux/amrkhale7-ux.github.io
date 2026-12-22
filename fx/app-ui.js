@@ -1,0 +1,94 @@
+/* oyka as an app: the logo that grows with the scroll, the full-screen name screen, and the new file cards.
+ * The growing logo is Scroll Expand from React Bits by David Haz (https://reactbits.dev/animations/scroll-expand,
+ * Copyright (c) 2026 David Haz, MIT + Commons Clause), in plain JavaScript, opening from an app icon in pixels instead of a picture in percent.
+ * Styles: <style id="app-ui"> in index.html. */
+(function(){'use strict';
+const root=document.documentElement,$=id=>document.getElementById(id);
+const RM=matchMedia('(prefers-reduced-motion: reduce)'),esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const get=k=>{try{return localStorage.getItem(k)}catch(e){return null}},set=(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}};
+const jget=(k,d)=>{try{return JSON.parse(get(k))||d}catch(e){return d}};
+
+/* ---------- 1 · the logo grows as you scroll (home, once each time the site is opened) ---------- */
+(function(){const st=$('stage');if(!st||!root.classList.contains('stg'))return;
+  const stage=st.querySelector('.se-stage'),fr=st.querySelector('.se-frame'),lg=st.querySelector('.se-logo'),ti=st.querySelector('.se-title'),hi=st.querySelector('.se-hint'),ov=st.querySelector('.se-over');
+  const cl=(v,a,b)=>v<a?a:v>b?b:v,ss=(a,b,x)=>{const t=cl((x-a)/(b-a),0,1);return t*t*(3-2*t)};
+  let W=0,HH=0,span=1,cur=0,goal=0,raf=0,on=true;
+  function measure(){W=stage.clientWidth;HH=stage.clientHeight;span=Math.max(1,(st.offsetHeight-HH)*.86)}
+  function paint(p){const e=ss(0,1,p),s0=Math.min(172,W*.4),w=s0+(W-s0)*e,h=s0+(HH-s0)*e,up=(1-e)*HH*.06;
+    fr.style.clipPath=`inset(${((HH-h)/2-up).toFixed(1)}px ${((W-w)/2).toFixed(1)}px ${((HH-h)/2+up).toFixed(1)}px round ${(s0*.235*(1-e)).toFixed(1)}px)`;
+    const big=Math.min(W*.74,860),k=s0*.68/big;lg.style.width=big+'px';lg.style.transform=`translate(-50%,-50%) translateY(${(-up).toFixed(1)}px) scale(${(k+(1-k)*e).toFixed(4)})`;
+    const out=ss(.02,.2,p);ti.style.opacity=1-out;ti.style.transform=`translateY(${(s0/2-up+22+(HH/2-s0/2)*e*.6).toFixed(1)}px)`;
+    const gone=ss(0,.16,p);hi.style.opacity=1-gone;hi.style.visibility=gone>=1?'hidden':'';
+    const inn=ss(.7,1,p);ov.style.opacity=inn;ov.style.transform=`translate(-50%,${(18*(1-inn)+big*.166+26).toFixed(1)}px)`}
+  const read=()=>cl(-st.getBoundingClientRect().top/span,0,1);
+  function tick(){raf=0;cur+=(goal-cur)*.17;if(Math.abs(goal-cur)<.0006)cur=goal;paint(cur);if(cur!==goal)raf=requestAnimationFrame(tick)}
+  const onScroll=()=>{if(!on)return;goal=read();if(!raf&&goal!==cur)raf=requestAnimationFrame(tick)};
+  const onSize=()=>{if(!on)return;measure();cur=goal=read();paint(cur)};
+  const name=()=>{const n=get('oyka_name');ti.querySelector('b').textContent=n?'أهلاً يا '+(/^\s*(دكتور|دكتوره|دكتورة|د\s*[./]|dr\.?\s)/i.test(n)?'':'دكتور ')+n:'أهلاً بيك في oyka'};
+  name();onSize();addEventListener('scroll',onScroll,{passive:true});addEventListener('resize',onSize);
+  /* past the logo: where the subjects start */
+  const end=()=>Math.round(st.getBoundingClientRect().bottom+scrollY);
+  const skip=()=>scrollTo({top:end(),behavior:'smooth'});
+  st.querySelector('.se-skip').onclick=skip;
+  /* leaving for a subject takes the logo screen away for this visit, so coming back home is straight to the subjects. The page must not jump, so the place moves with it */
+  function drop(){if(!on)return;const a=$('strip')||document.querySelector('main'),y0=a.getBoundingClientRect().top;on=false;removeEventListener('scroll',onScroll);removeEventListener('resize',onSize);cancelAnimationFrame(raf);
+    root.classList.remove('stg');st.remove();const d=a.getBoundingClientRect().top-y0,at=Math.max(0,scrollY+d);const S=window.__oykaScr;if(S&&S['']!=null)S['']=Math.max(0,S['']+d);scrollTo(0,at)}
+  window.oykaStage={end,skip,drop,name,get on(){return on},get past(){return !on||scrollY>=end()-4}};
+})();
+
+/* ---------- 2 · name screen: Swarm Cursor with a mouse, a spark under the finger on a phone ---------- */
+function askOn(d){if(d.__ui)return;d.__ui=1;const mouse=matchMedia('(hover: hover) and (pointer: fine)').matches;let off=null;
+  if(mouse&&!RM.matches){const c=document.createElement('canvas');c.className='ask-c';c.setAttribute('aria-hidden','true');d.insertBefore(c,d.firstChild);
+    const go=()=>{if(d.isConnected&&window.oykaSwarm)off=window.oykaSwarm(d,c)};
+    if(window.oykaSwarm)go();else{const s=document.createElement('script');s.src='fx/swarm.js?v=202612221500';s.onload=go;document.head.appendChild(s)}}
+  d.addEventListener('pointerdown',e=>{if(e.pointerType!=='mouse'&&window.oykaSpark)window.oykaSpark(e.clientX,e.clientY,{radius:42,size:16})});
+  new MutationObserver((m,o)=>{if(d.isConnected)return;o.disconnect();if(off)off();if(window.oykaStage)window.oykaStage.name()}).observe(document.body,{childList:true})}
+document.querySelectorAll('.nm-back.ask').forEach(askOn);
+new MutationObserver(ms=>ms.forEach(m=>m.addedNodes.forEach(n=>{if(n.nodeType!==1)return;if(n.classList.contains('ask'))askOn(n);const p=n.querySelector&&n.querySelector('.nm.pf');if(p)shelf(p)}))).observe(document.body,{childList:true});
+
+/* ---------- 3 · file cards: share, save, «يفتح من غير نت» ---------- */
+const FAV='oyka_fav',SITE=(document.querySelector('link[rel=canonical]')||{}).href||location.origin+'/';
+const favs=()=>{const a=jget(FAV,[]);return Array.isArray(a)?a:[]};
+const paintFav=()=>{const s=new Set(favs());document.querySelectorAll('#list .bkm').forEach(b=>{const on=s.has(b.dataset.f);if(b.getAttribute('aria-pressed')!==String(on))b.setAttribute('aria-pressed',on)})};
+const titleOf=b=>{const h=b.closest('.card').querySelector('h3');return h?h.textContent.trim():''};
+const SPK={cb:['#ffffff','#b9cc7c'],shr1:['#5ee0a0','#ffffff'],lk:['#ff6b93','#ffffff'],bkm:['#f3d58a','#ffffff']};
+const spark=(b,k)=>{if(!window.oykaSparkOn)return;const dark=root.classList.contains('dark');window.oykaSparkOn(b.querySelector('.ti')||b,{colors:dark?SPK[k]:[{cb:'#4d5b29',shr1:'#1f8a55',lk:'#c02552',bkm:'#b8892b'}[k],'#b8892b'],radius:36,size:12})};
+let tm=0;function toast(t){let x=$('ui-t');if(!x){x=document.createElement('div');x.id='ui-t';x.className='ofl';x.setAttribute('role','status');document.body.appendChild(x)}x.textContent=t;void x.offsetWidth;x.classList.add('on');clearTimeout(tm);tm=setTimeout(()=>x.classList.remove('on'),2600)}
+document.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest('#list .icr button');if(!b)return;const f=b.dataset.f;
+  if(b.classList.contains('bkm')){const a=favs(),i=a.indexOf(f);i<0?a.unshift(f):a.splice(i,1);set(FAV,JSON.stringify(a.slice(0,300)));paintFav();if(i<0){spark(b,'bkm');toast('اتحفظ. هتلاقيه في ملفي')}return}
+  if(b.classList.contains('shr1')){spark(b,'shr1');const t=titleOf(b),u=new URL(f,SITE).href;
+    if(navigator.share)navigator.share({title:t,text:t+' · oyka',url:u}).catch(()=>{});
+    else if(navigator.clipboard)navigator.clipboard.writeText(u).then(()=>toast('اللينك اتنسخ، ابعته لصاحبك'),()=>open('https://wa.me/?text='+encodeURIComponent(t+'\n'+u),'_blank','noopener'));
+    else open('https://wa.me/?text='+encodeURIComponent(t+'\n'+u),'_blank','noopener');return}
+  if(b.classList.contains('cb'))spark(b,'cb');else if(b.classList.contains('lk')&&b.getAttribute('aria-pressed')==='true')spark(b,'lk')});
+
+const TICK='<svg class="ck" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg>',RING='<svg class="rg" viewBox="0 0 24 24" aria-hidden="true"><circle class="t" cx="12" cy="12" r="9"/><circle class="b" cx="12" cy="12" r="9" pathLength="1"/></svg>',CLOUD='<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 18.5a4.5 4.5 0 0 1-.6-8.96A6 6 0 0 1 18 11a3.8 3.8 0 0 1 0 7.5"/><path d="M12 11.5v8m0 0-3-3m3 3 3-3"/></svg>';
+const jobs={},K=()=>window.oykaKeep1;
+function paintOff(only){if(!K()||!K().ok())return;document.querySelectorAll('#list .ofb').forEach(b=>{const f=b.dataset.f;if(only&&f!==only)return;if(!/^\/.+\.pdf$/i.test(f))return;
+  const j=jobs[f],st=j?'saving':window.oykaHave&&window.oykaHave.has(f)?'saved':'idle';
+  if(b.dataset.state!==st){b.dataset.state=st;b.innerHTML=(st==='saving'?RING:st==='saved'?TICK:CLOUD)+`<span>${st==='saving'?'بيتحفظ':'يفتح من غير نت'}</span>`;b.setAttribute('aria-label',st==='saving'?'بيتحفظ، دوس تاني عشان توقّفه':st==='saved'?'محفوظ، يفتح من غير نت':'احفظه على الموقع عشان يفتح من غير نت')}
+  if(j){const c=b.querySelector('.b');if(c)c.style.strokeDashoffset=1-Math.max(.05,j.p)}b.hidden=false})}
+document.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest('#list .ofb');if(!b)return;const f=b.dataset.f;
+  if(jobs[f]){jobs[f].ac.abort();return}
+  if(b.dataset.state==='saved'){toast('الملف ده محفوظ وبيفتح من غير نت');return}
+  if(navigator.onLine===false){toast('مفيش نت دلوقتي. أول ما يرجع دوس تاني');return}
+  const j=jobs[f]={ac:new AbortController(),p:0},sz=document.querySelector(`.sz[data-f="${CSS.escape(f)}"]`),n=sz?+sz.dataset.b||0:0;let q=0;paintOff(f);
+  K().save(f,j.ac.signal,g=>{j.p=n?Math.min(.98,g/n):.3;if(!q)q=requestAnimationFrame(()=>{q=0;paintOff(f)})})
+   .then(()=>{delete jobs[f];if(window.oykaHave)window.oykaHave.add(f);if(K().quiz)K().quiz([f]);paintOff(f);document.querySelectorAll('#list .ofb[data-f="'+CSS.escape(f)+'"]').forEach(x=>x.classList.add('just'))})
+   .catch(x=>{const stop=j.ac.signal.aborted;delete jobs[f];paintOff(f);if(!stop)toast(x&&(x.name==='QuotaExceededError'||x.code===22)?'جهازك مفيهوش مساحة. فضّي شوية ودوس تاني':'الملف ما اتحفظش. دوس تاني')})});
+['oyka:built','oyka:have','oyka:quiz'].forEach(k=>document.addEventListener(k,()=>{paintOff();paintFav()}));paintOff();paintFav();
+
+/* ---------- 4 · «ملفي» holds what left the bar: saved questions, saved files, files that open offline ---------- */
+const where=f=>{for(const s of window.oykaSecs||[]){const x=(s.files||[]).find(y=>y&&y.file===f);if(x)return{s:s.name,x}}return null};
+const nf=n=>n===0?'لسه مفيش':n===1?'ملف واحد':n===2?'ملفين':n+(n<=10?' ملفات':' ملف'),nq=n=>n===0?'لسه مفيش':n===1?'سؤال واحد':n===2?'سؤالين':n+(n<=10?' أسئلة':' سؤال');
+const offs=()=>{const o=[],H=window.oykaHave;if(H)(window.oykaSecs||[]).forEach(s=>(s.files||[]).forEach(f=>{if(f&&f.file&&H.has(f.file)&&!o.includes(f.file))o.push(f.file)}));return o};
+const ST=(window.oykaSave||{}).STAR||'',BK='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3.5h10a1.5 1.5 0 0 1 1.5 1.5v15.5L12 16l-6.5 4.5V5A1.5 1.5 0 0 1 7 3.5z"/></svg>';
+function shelf(p){const g=p.querySelector('.g');if(!g||p.querySelector('.shf'))return;const q=window.oykaSave?window.oykaSave.all().length:0,fv=favs().filter(where),of=offs();
+  g.insertAdjacentHTML('afterend',`<h3>محفوظاتك</h3><div class="shf"><button type="button" data-sh="q">${ST}<b>أسئلة محفوظة</b><small>${nq(q)}</small></button><button type="button" data-sh="f">${BK}<b>ملفات محفوظة</b><small>${nf(fv.length)}</small></button><button type="button" data-sh="o">${CLOUD}<b>تفتح من غير نت</b><small>${nf(of.length)}</small></button></div>`);
+  p.querySelector('.shf').onclick=e=>{const b=e.target.closest('[data-sh]');if(!b)return;const k=b.dataset.sh;if(k==='q'){if(window.oykaOpenSaved)window.oykaOpenSaved();return}list(k==='f'?'ملفات محفوظة':'تفتح من غير نت',k==='f'?fv:of,k==='f'?'دوس على علامة الحفظ تحت أي ملف، وهتلاقيه هنا.':'دوس «يفتح من غير نت» تحت أي ملف، وهتلاقيه هنا.')}}
+function list(t,fs,none){const old=document.querySelector('.nm-back .pf');const d=document.createElement('div');d.className='nm-back';
+  d.innerHTML=`<div class="nm qs" role="dialog" aria-modal="true" aria-label="${t}"><button class="x" type="button" aria-label="قفل">×</button><h2 class="arh">${t}</h2><p class="sub">${fs.length?nf(fs.length):''}</p><div class="body">${fs.length?fs.map(f=>{const w=where(f);return `<button type="button" class="tsr" data-of="${esc(f)}"><span class="tx"><b>${esc(w.x.title_en||w.x.title_ar)}</b><small>${esc(w.s)}${w.x.kind==='summary'?' · Outline':''}</small></span><span class="go">افتح</span></button>`}).join(''):`<div class="svz">${BK}<p>${none}</p></div>`}</div></div>`;
+  document.body.appendChild(d);if(old)old.closest('.nm-back').remove();document.body.style.overflow='hidden';
+  const close=()=>{d.remove();if(!document.querySelector('.nm-back'))document.body.style.overflow=''};
+  d.addEventListener('click',e=>{const r=e.target.closest('[data-of]');if(r){close();setTimeout(()=>window.oykaOpenFile&&window.oykaOpenFile(r.dataset.of),60);return}if(e.target===d||e.target.closest('.x'))close()})}
+})();

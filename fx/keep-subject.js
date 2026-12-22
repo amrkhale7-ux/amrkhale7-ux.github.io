@@ -75,6 +75,8 @@ async function start(si){if(job)return;const s=subject(si);if(!s||!s.left.length
 function quiz(s){try{const QI=(window.oykaMcqApi||{}).QI||{},u=s.files.map(f=>QI[f]&&QI[f].q).filter(Boolean);if(!u.length||window.oykaKeepStore)return;
  navigator.serviceWorker.ready.then(r=>r.active&&r.active.postMessage({oykaWarm:u})).catch(()=>{})}catch(e){}}
 
+/* one file at a time, for «يفتح من غير نت» on each card */
+window.oykaKeep1={ok:()=>store.ok(),save:(f,signal,on)=>one(f,signal,on||(()=>{})),quiz:fs=>quiz({files:fs})};
 document.addEventListener('click',e=>{const b=e.target.closest('.ofs [data-ks]');if(!b)return;const si=+b.closest('.ofs').dataset.si;
  if(b.dataset.ks==='stop'){if(job)job.ac.abort()}else start(si)});
 ['oyka:built','oyka:have','oyka:size','oyka:quiz'].forEach(k=>document.addEventListener(k,()=>paint()));
