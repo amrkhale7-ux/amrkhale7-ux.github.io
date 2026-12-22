@@ -1,0 +1,801 @@
+{
+ "mcq": [
+  {
+   "q": "Constipation affects approximately what percentage of adults?",
+   "o": [
+    "5–10%",
+    "20–30%",
+    "50–60%",
+    "70–80%"
+   ],
+   "a": 1,
+   "x": {
+    "r": "السلايد بتقول 20–30% من الـ adults، وده اللي مخليها من أشهر شكاوى الـ GI.",
+    "w": [
+     "أقل من الرقم اللي في السلايد.",
+     "",
+     "أكبر من الرقم اللي في السلايد.",
+     "أكبر بكتير من اللي في السلايد."
+    ],
+    "p": "Introduction"
+   }
+  },
+  {
+   "q": "Constipation is prevalent among all of the following EXCEPT:",
+   "o": [
+    "Elderly people",
+    "Bedridden patients",
+    "Patients on multiple medications",
+    "Physically active young males"
+   ],
+   "a": 3,
+   "x": {
+    "r": "الحركة بتحسّن الـ bowel movements، والـ young males مش من الفئات المذكورة.",
+    "w": [
+     "الـ elderly حركة الأمعاء عندهم أبطأ، فهم من الفئات فعلاً.",
+     "الـ bedridden مابيتحركوش، فهم من الفئات فعلاً.",
+     "الـ constipation من الـ side effects لأدوية كتير، فهم من الفئات فعلاً.",
+     ""
+    ],
+    "p": "Introduction"
+   }
+  },
+  {
+   "q": "Diabetes leads to constipation mainly through its effect on the:",
+   "o": [
+    "Autonomic nervous system",
+    "Anal skin",
+    "Liver",
+    "Abdominal wall"
+   ],
+   "a": 0,
+   "x": {
+    "r": "السكر بيأثر على الـ autonomic nervous system فالـ intestinal motility بتقل.",
+    "w": [
+     "",
+     "مالهاش علاقة بتأثير السكر على الحركة.",
+     "مش مذكور في المحاضرة كسبب.",
+     "المشكلة في الأعصاب المسؤولة عن الحركة، مش في جدار البطن."
+    ],
+    "p": "Introduction"
+   }
+  },
+  {
+   "q": "In the symptom-based definition, constipation means fewer than how many bowel movements per week?",
+   "o": [
+    "1",
+    "2",
+    "3",
+    "5"
+   ],
+   "a": 2,
+   "x": {
+    "r": "أقل من 3 مرات في الأسبوع يبقى constipation.",
+    "w": [
+     "أقل من الحد اللي في التعريف.",
+     "أقل من الحد اللي في التعريف.",
+     "",
+     "اللي بيعمل 4 مرات مثلاً لسه في الطبيعي، لأن الحد 3."
+    ],
+    "p": "Symptom-Based Definition"
+   }
+  },
+  {
+   "q": "Hard or lumpy stools in the definition of constipation correspond to Bristol types:",
+   "o": [
+    "3–4",
+    "1–2",
+    "5–6",
+    "6–7"
+   ],
+   "a": 1,
+   "x": {
+    "r": "type 1 وtype 2 هما الـ hard أو lumpy.",
+    "w": [
+     "دول الـ normal.",
+     "",
+     "type 5 معناه lacking fiber وtype 6 معناه inflammation.",
+     "دول ناحية الـ inflammation والـ diarrhea."
+    ],
+    "p": "Symptom-Based Definition"
+   }
+  },
+  {
+   "q": "A patient feels that “something is closed from below”. This symptom is called:",
+   "o": [
+    "Incomplete evacuation",
+    "Digital evacuation",
+    "Abdominal bloating",
+    "Sensation of anorectal obstruction"
+   ],
+   "a": 3,
+   "x": {
+    "r": "الإحساس بقفلة من ناحية فتحة الشرج هو الـ anorectal obstruction / blockage.",
+    "w": [
+     "ده إحساس إن لسه في stool مانزلش، مش إن المكان مقفول.",
+     "ده استخدام الصباع عشان يساعد نفسه.",
+     "ده انتفاخ في البطن.",
+     ""
+    ],
+    "p": "Symptom-Based Definition"
+   }
+  },
+  {
+   "q": "On the Bristol stool chart, “a sausage shape with cracks in the surface” is type:",
+   "o": [
+    "3",
+    "1",
+    "5",
+    "7"
+   ],
+   "a": 0,
+   "x": {
+    "r": "type 3 شكله sausage فيه cracks، وهو normal.",
+    "w": [
+     "",
+     "type 1 كور منفصلة ناشفة.",
+     "type 5 عبارة عن soft blobs with clear-cut edges.",
+     "type 7 سايل من غير solid pieces."
+    ],
+    "p": "Bristol Stool Chart"
+   }
+  },
+  {
+   "q": "Bristol type 5 (soft blobs with clear-cut edges) indicates:",
+   "o": [
+    "Very constipated",
+    "Normal stool",
+    "Lacking fiber",
+    "Inflammation and diarrhea"
+   ],
+   "a": 2,
+   "x": {
+    "r": "الـ chart كاتب على type 5: lacking fiber.",
+    "w": [
+     "ده type 1.",
+     "الـ normal هما type 3 وtype 4.",
+     "",
+     "ده type 7."
+    ],
+    "p": "Bristol Stool Chart"
+   }
+  },
+  {
+   "q": "Rome IV criteria require symptoms for at least:",
+   "o": [
+    "1 month",
+    "3 months",
+    "9 months",
+    "12 months"
+   ],
+   "a": 1,
+   "x": {
+    "r": "الأعراض موجودة ≥ 3 months.",
+    "w": [
+     "أقل من المطلوب.",
+     "",
+     "أكتر من المطلوب في السلايد.",
+     "أكتر من المطلوب في السلايد."
+    ],
+    "p": "Rome IV Diagnostic Criteria"
+   }
+  },
+  {
+   "q": "According to Rome IV, the onset of symptoms should be at least:",
+   "o": [
+    "2 weeks ago",
+    "1 month ago",
+    "2 months ago",
+    "6 months ago"
+   ],
+   "a": 3,
+   "x": {
+    "r": "الـ onset لازم يكون ≥ 6 months.",
+    "w": [
+     "قليل جداً على الـ criteria.",
+     "أقل من المطلوب.",
+     "أقل من المطلوب، الـ onset 6 شهور.",
+     ""
+    ],
+    "p": "Rome IV Diagnostic Criteria"
+   }
+  },
+  {
+   "q": "How many of the listed criteria are needed for a Rome IV diagnosis of functional constipation?",
+   "o": [
+    "At least 2",
+    "Only 1",
+    "At least 5",
+    "All 7"
+   ],
+   "a": 0,
+   "x": {
+    "r": "لازم ≥ 2 من الـ criteria.",
+    "w": [
+     "",
+     "واحد بس يكفي في الـ symptom-based definition، مش هنا.",
+     "أكتر من المطلوب.",
+     "مش لازم كلهم يجتمعوا."
+    ],
+    "p": "Rome IV Diagnostic Criteria"
+   }
+  },
+  {
+   "q": "Primary (functional) constipation is constipation that occurs:",
+   "o": [
+    "Because of a tumor",
+    "As a side effect of iron",
+    "Without an identifiable organic cause",
+    "Only in pregnancy"
+   ],
+   "a": 2,
+   "x": {
+    "r": "الـ primary معناها مافيش identifiable organic cause.",
+    "w": [
+     "الـ tumor سبب structural، يبقى secondary.",
+     "الـ iron من الأدوية، يبقى secondary.",
+     "",
+     "الـ pregnancy من أسباب الـ secondary."
+    ],
+    "p": "Classification & Primary NTC"
+   }
+  },
+  {
+   "q": "The most common type of primary constipation is:",
+   "o": [
+    "Slow-transit constipation",
+    "Normal-transit constipation",
+    "Pelvic floor dysfunction",
+    "Drug-induced constipation"
+   ],
+   "a": 1,
+   "x": {
+    "r": "الـ normal-transit هو الـ most common type.",
+    "w": [
+     "ده النوع التاني، ومش الأشهر.",
+     "",
+     "ده النوع التالت.",
+     "ده secondary أصلاً، مش primary."
+    ],
+    "p": "Classification & Primary NTC"
+   }
+  },
+  {
+   "q": "In normal-transit constipation, stool consistency hardens due to:",
+   "o": [
+    "Bleeding",
+    "Tumor compression",
+    "Excess mucus",
+    "Slow colonic water absorption"
+   ],
+   "a": 3,
+   "x": {
+    "r": "الـ stool بتقعد في الـ large intestine والمية بتتسحب منها فتنشف.",
+    "w": [
+     "الـ bleeding من الـ red flags، مش سبب النشفان.",
+     "مافيش سبب عضوي في الـ primary.",
+     "مش مذكور في المحاضرة.",
+     ""
+    ],
+    "p": "Classification & Primary NTC"
+   }
+  },
+  {
+   "q": "Slow-transit constipation results from colonic motor dysfunction or:",
+   "o": [
+    "Reduced colonic response to meals",
+    "Paradoxical sphincter contraction",
+    "Anal fissure",
+    "Excess fiber intake"
+   ],
+   "a": 0,
+   "x": {
+    "r": "يا motor dysfunction يا الـ colon استجابتها للأكل قليلة.",
+    "w": [
+     "",
+     "ده بيحصل في الـ dyssynergic defecation.",
+     "الـ fissure بتخلي العيان يخاف من الـ defecation، مش سبب الـ slow transit.",
+     "الـ fiber بتزوّد الـ motility، مش بتقللها."
+    ],
+    "p": "STC & Pelvic Floor Dysfunction"
+   }
+  },
+  {
+   "q": "In dyssynergic defecation, the external anal sphincter:",
+   "o": [
+    "Relaxes completely",
+    "Is absent",
+    "Contracts paradoxically",
+    "Is replaced by scar tissue"
+   ],
+   "a": 2,
+   "x": {
+    "r": "بيقفل في الوقت اللي المفروض يفتح فيه.",
+    "w": [
+     "ده اللي بيحصل في الـ defecation الطبيعي.",
+     "موجود، المشكلة في وظيفته.",
+     "",
+     "مش مذكورة، المشكلة functional."
+    ],
+    "p": "STC & Pelvic Floor Dysfunction"
+   }
+  },
+  {
+   "q": "Which group of drugs is listed as a cause of secondary constipation?",
+   "o": [
+    "Lactulose and methylcellulose",
+    "Opioids, anticholinergics, iron, calcium channel blockers",
+    "Prucalopride and lubiprostone",
+    "Bisacodyl and enemas"
+   ],
+   "a": 1,
+   "x": {
+    "r": "دول الأربعة اللي في السلايد: opioids وanticholinergics وiron وcalcium channel blockers.",
+    "w": [
+     "دول علاج للـ constipation.",
+     "",
+     "دول علاج: prokinetic وsecretagogue.",
+     "دول بيساعدوا على الـ evacuation."
+    ],
+    "p": "Secondary Constipation"
+   }
+  },
+  {
+   "q": "Which of the following is an endocrine / metabolic cause of constipation?",
+   "o": [
+    "Stroke",
+    "Stricture",
+    "Parkinson’s disease",
+    "Hypercalcemia"
+   ],
+   "a": 3,
+   "x": {
+    "r": "الـ hypercalcemia مع الـ hypothyroidism والـ diabetes.",
+    "w": [
+     "الـ stroke من الـ neurologic diseases.",
+     "الـ stricture من الـ structural lesions.",
+     "من الـ neurologic diseases.",
+     ""
+    ],
+    "p": "Secondary Constipation"
+   }
+  },
+  {
+   "q": "Which of the following is a red flag that warrants urgent evaluation?",
+   "o": [
+    "Weight loss",
+    "Straining",
+    "Prolonged time in the toilet",
+    "Low-fiber diet"
+   ],
+   "a": 0,
+   "x": {
+    "r": "الـ weight loss مع الـ constipation لازم أقف عنده وأقيّم العيان بسرعة.",
+    "w": [
+     "",
+     "عَرَض عادي من أعراض الإمساك.",
+     "عَرَض من أعراض الـ dyssynergic defecation، مش red flag.",
+     "سبب للـ secondary constipation بيتصلح بالأكل."
+    ],
+    "p": "Red Flags"
+   }
+  },
+  {
+   "q": "The digital rectal exam assesses all of the following EXCEPT:",
+   "o": [
+    "Anal tone",
+    "Hemorrhoids and fissures",
+    "Serum calcium",
+    "Masses"
+   ],
+   "a": 2,
+   "x": {
+    "r": "الـ serum calcium تحليل دم، مش بيتعرف بالـ exam.",
+    "w": [
+     "بنقيّم الـ tone فعلاً.",
+     "بنشوفهم فعلاً.",
+     "",
+     "بنحس لو في mass فعلاً."
+    ],
+    "p": "Physical Examination"
+   }
+  },
+  {
+   "q": "TSH is requested in constipation because:",
+   "o": [
+    "Hyperthyroidism causes hemorrhoids",
+    "Hypothyroidism is a common reversible cause",
+    "It detects infection",
+    "It measures dehydration"
+   ],
+   "a": 1,
+   "x": {
+    "r": "الـ hypothyroidism سبب common وreversible: نصلّحه والإمساك يتحسن.",
+    "w": [
+     "مش مذكورة في المحاضرة.",
+     "",
+     "الـ infection بنشوفها في الـ CBC.",
+     "الـ dehydration بنعرفها من الـ renal function tests."
+    ],
+    "p": "Basic Laboratory Tests"
+   }
+  },
+  {
+   "q": "Which electrolyte disturbance often causes constipation?",
+   "o": [
+    "Hyperkalemia",
+    "Hyponatremia",
+    "Hypocalcemia",
+    "Hypokalemia"
+   ],
+   "a": 3,
+   "x": {
+    "r": "الـ hypokalemia هي اللي مكتوبة قدام الـ serum electrolytes.",
+    "w": [
+     "العكس: الـ potassium القليل هو المشكلة.",
+     "الـ Na بنقيسه، بس اللي السلايد ربطته بالإمساك هو الـ hypokalemia.",
+     "العكس: الـ calcium العالي هو اللي بيقلل الـ motility.",
+     ""
+    ],
+    "p": "Basic Laboratory Tests"
+   }
+  },
+  {
+   "q": "The gold standard investigation for new-onset constipation in a patient over 50 years is:",
+   "o": [
+    "Colonoscopy",
+    "Abdominal X-ray",
+    "CBC",
+    "Manometry"
+   ],
+   "a": 0,
+   "x": {
+    "r": "الـ colonoscopy هي الـ gold standard مع الـ alarm features.",
+    "w": [
+     "",
+     "الـ X-ray بيبيّن fecal loading وmegacolon، مش الـ gold standard.",
+     "تحليل basic للـ secondary causes.",
+     "الـ manometry بيقيس الـ pelvic floor قبل الـ surgery."
+    ],
+    "p": "Alarm Features: Colonoscopy"
+   }
+  },
+  {
+   "q": "Flexible sigmoidoscopy is used:",
+   "o": [
+    "For lesions of the ascending colon",
+    "To measure pelvic floor pressure",
+    "For distal lesions if colonoscopy is not immediately available",
+    "To detect hypothyroidism"
+   ],
+   "a": 2,
+   "x": {
+    "r": "بيشوف الـ distal lesions لحد ما الـ colonoscopy تتحضّر.",
+    "w": [
+     "الـ ascending بعيد عليه، محتاج colonoscopy.",
+     "ده الـ manometry.",
+     "",
+     "ده بالـ TSH."
+    ],
+    "p": "X-ray, CT & Sigmoidoscopy"
+   }
+  },
+  {
+   "q": "The recommended goal of fiber intake in constipation is:",
+   "o": [
+    "1–2 g/day",
+    "20–30 g/day",
+    "5–10 g/day",
+    "50–60 g/day"
+   ],
+   "a": 1,
+   "x": {
+    "r": "الهدف 20–30 g/day.",
+    "w": [
+     "ده رقم جرعة الـ methylcellulose.",
+     "",
+     "أقل من الهدف اللي في السلايد.",
+     "أكتر من الهدف اللي في السلايد."
+    ],
+    "p": "Lifestyle Therapy"
+   }
+  },
+  {
+   "q": "Sitting on the toilet after meals makes use of the:",
+   "o": [
+    "Cough reflex",
+    "Knee reflex",
+    "Osmotic pressure",
+    "Gastrocolic reflex"
+   ],
+   "a": 3,
+   "x": {
+    "r": "بعد الوجبة بيحصل gastrocolic reflex فيديك إحساس بالـ defecation.",
+    "w": [
+     "مالوش علاقة بالـ bowel training.",
+     "الـ knees هنا مهمة في الـ posture بس.",
+     "ده mechanism الـ lactulose.",
+     ""
+    ],
+    "p": "Lifestyle Therapy"
+   }
+  },
+  {
+   "q": "Lactulose acts by:",
+   "o": [
+    "Fermentation to organic acids that raise osmotic pressure",
+    "Stimulating serotonin receptors",
+    "Activating chloride channels",
+    "Relaxing the pelvic floor"
+   ],
+   "a": 0,
+   "x": {
+    "r": "بيتخمّر لـ organic acids فالـ osmotic pressure يزيد ويسحب المية.",
+    "w": [
+     "",
+     "ده الـ prucalopride.",
+     "ده الـ lubiprostone.",
+     "ده دور الـ biofeedback."
+    ],
+    "p": "Bulk-Forming & Osmotic Laxatives"
+   }
+  },
+  {
+   "q": "Oral bisacodyl is given in a dose of:",
+   "o": [
+    "24 mcg twice daily",
+    "2 mg/day",
+    "5–10 mg at bedtime",
+    "15–30 mL/day"
+   ],
+   "a": 2,
+   "x": {
+    "r": "الـ bisacodyl oral بيتاخد 5–10 mg at bedtime.",
+    "w": [
+     "دي جرعة الـ lubiprostone.",
+     "دي جرعة الـ prucalopride.",
+     "",
+     "دي جرعة الـ lactulose."
+    ],
+    "p": "Stimulant Laxatives"
+   }
+  },
+  {
+   "q": "Prucalopride, a highly selective 5-HT4 agonist, is used mainly for:",
+   "o": [
+    "Fecal impaction",
+    "Slow-transit constipation",
+    "Anal fissure",
+    "Hypothyroidism"
+   ],
+   "a": 1,
+   "x": {
+    "r": "الـ prokinetics للـ slow-transit لأنها بتنشّط الـ colonic mass movements.",
+    "w": [
+     "مش الاستخدام المذكور.",
+     "",
+     "مش الاستخدام المذكور.",
+     "ده بيتعالج بتصليح الغدة نفسها."
+    ],
+    "p": "Secretagogues & Prokinetics"
+   }
+  },
+  {
+   "q": "The gold standard treatment for dyssynergic (outlet) constipation is:",
+   "o": [
+    "Biofeedback therapy",
+    "Subtotal colectomy",
+    "Lubiprostone",
+    "Iron supplements"
+   ],
+   "a": 0,
+   "x": {
+    "r": "الـ biofeedback بيعيد تدريب الـ pelvic floor relaxation.",
+    "w": [
+     "",
+     "الـ surgery شرطها إن الـ pelvic floor يكون normal.",
+     "ده للـ chronic أو الـ refractory constipation.",
+     "الـ iron أصلاً من أسباب الـ constipation."
+    ],
+    "p": "Treatment of Dyssynergic Constipation"
+   }
+  }
+ ],
+ "written": [
+  {
+   "q": "Define constipation according to symptoms.",
+   "a": [
+    "It is: any of the following:",
+    "Fewer than 3 bowel movements per week",
+    "Hard or lumpy stools (Bristol type 1–2)",
+    "Excessive straining (> 25% of defecations)",
+    "Feeling of incomplete evacuation",
+    "Sensation of anorectal obstruction / blockage",
+    "Need for manual maneuvers (digital evacuation)"
+   ]
+  },
+  {
+   "q": "Who is more prone to constipation?",
+   "a": [
+    "Elderly",
+    "Females",
+    "Bedridden patients",
+    "Individuals with diabetes",
+    "Patients with neurological disorders",
+    "Patients on multiple medications"
+   ]
+  },
+  {
+   "q": "What is the impact of constipation on the patient?",
+   "a": [
+    "Impaired quality of life",
+    "Abdominal discomfort and bloating",
+    "Unnecessary investigations",
+    "Chronic laxative dependence if not properly evaluated"
+   ]
+  },
+  {
+   "q": "Classify the Bristol stool types.",
+   "a": [
+    "Types 1–2: constipated: separate hard lumps; lumpy, sausage-like",
+    "Types 3–4: normal: sausage with cracks; smooth, soft sausage or snake",
+    "Type 5: lacking fiber: soft blobs with clear-cut edges",
+    "Type 6: inflammation: mushy with ragged edges",
+    "Type 7: inflammation and diarrhea: liquid, no solid pieces"
+   ]
+  },
+  {
+   "q": "Write the Rome IV diagnostic criteria of functional constipation.",
+   "a": [
+    "Time: symptoms ≥ 3 months, onset ≥ 6 months, plus ≥ 2 of:",
+    "Straining during > 25% of defecations",
+    "Hard / lumpy stools in > 25% of defecations",
+    "Sensation of incomplete evacuation",
+    "Sensation of anorectal obstruction",
+    "Manual maneuvers needed",
+    "< 3 spontaneous bowel movements / week",
+    "Loose stools rarely occur without laxatives"
+   ]
+  },
+  {
+   "q": "Compare primary and secondary constipation.",
+   "a": [
+    "Primary → without an identifiable organic cause; normal-transit, slow-transit, pelvic floor dysfunction",
+    "Secondary → due to a cause: medications, endocrine, neurologic, structural, pregnancy, dehydration, low-fiber diet; treating the cause treats it"
+   ]
+  },
+  {
+   "q": "Describe normal-transit constipation.",
+   "a": [
+    "Most common type",
+    "Patients feel constipated but stool movement is normal",
+    "Associated with low fiber, poor hydration, sedentary lifestyle",
+    "Frequency normal or slightly reduced",
+    "Stool hardens due to slow colonic water absorption",
+    "Stress and anxiety contribute"
+   ]
+  },
+  {
+   "q": "Explain the mechanism and symptoms of dyssynergic defecation.",
+   "a": [
+    "Nature: a functional outlet obstruction",
+    "Failure to relax pelvic floor muscles during defecation",
+    "External anal sphincter contracts paradoxically",
+    "Symptoms: straining, digital maneuvers, sensation of blockage, prolonged time in toilet"
+   ]
+  },
+  {
+   "q": "List the causes of secondary constipation with examples.",
+   "a": [
+    "Medications: opioids, anticholinergics, iron, CCBs",
+    "Endocrine / metabolic: hypothyroidism, DM, hypercalcemia",
+    "Neurologic: Parkinson’s, stroke, MS",
+    "Structural: tumors, strictures",
+    "Others: pregnancy, dehydration, diet low in fiber"
+   ]
+  },
+  {
+   "q": "Mention the clinical features of constipation.",
+   "a": [
+    "Infrequent bowel movements",
+    "Hard stool consistency",
+    "Straining",
+    "Abdominal bloating or pain",
+    "Sensation of obstruction",
+    "Need for digital evacuation",
+    "Feeling of incomplete evacuation"
+   ]
+  },
+  {
+   "q": "Enumerate the red flags that warrant urgent evaluation.",
+   "a": [
+    "GI bleeding",
+    "Weight loss",
+    "Iron-deficiency anemia",
+    "Acute onset in elderly",
+    "Family history of colon cancer",
+    "Severe persistent symptoms"
+   ]
+  },
+  {
+   "q": "What should you ask about in the history of a constipated patient?",
+   "a": [
+    "Stool frequency and form (Bristol scale)",
+    "Diet and fluid intake",
+    "Medications: opiates, anticholinergics, iron, calcium channel blockers",
+    "Comorbidities: diabetes, CKD, hypothyroidism, Parkinsonism",
+    "Alarm symptoms"
+   ]
+  },
+  {
+   "q": "Give the reason for each basic laboratory test in constipation.",
+   "a": [
+    "CBC → anemia (possible malignancy), infection",
+    "TSH → hypothyroidism, a common reversible cause",
+    "Serum calcium → hypercalcemia reduces colonic motility",
+    "Na, K → hypokalemia often causes constipation",
+    "Fasting glucose or HbA1c → diabetes-related autonomic neuropathy",
+    "Renal function → uremia and dehydration worsen constipation"
+   ]
+  },
+  {
+   "q": "When is colonoscopy the gold standard, and what does it detect?",
+   "a": [
+    "New-onset constipation in age > 50",
+    "GI bleeding",
+    "Iron-deficiency anemia",
+    "Family history of colorectal cancer",
+    "Change in bowel habits",
+    "Detects: tumors, strictures, polyps, IBD"
+   ]
+  },
+  {
+   "q": "Mention the uses of abdominal X-ray, CT and flexible sigmoidoscopy.",
+   "a": [
+    "X-ray → fecal loading, megacolon, bowel obstruction, fecal impaction",
+    "CT → suspected obstruction, strictures, mass lesions",
+    "Sigmoidoscopy → distal lesions if colonoscopy is not immediately available"
+   ]
+  },
+  {
+   "q": "Describe the lifestyle treatment of constipation.",
+   "a": [
+    "Fiber: 20–30 g/day: ↑ stool bulk, stimulates colonic motility",
+    "Hydration: 1.5–2 L/day unless fluid-restricted",
+    "Activity: regular walking / exercise increases transit",
+    "Bowel training: sit after meals (gastrocolic reflex); knees above hips"
+   ]
+  },
+  {
+   "q": "Compare methylcellulose and lactulose.",
+   "a": [
+    "Methylcellulose → bulk-forming; 1–2 g orally 1–3 times/day; non-fermentable fiber, water retention, ↑ bulk",
+    "Lactulose → osmotic; 15–30 mL/day, up to 60 mL/day; fermented to organic acids, ↑ osmotic pressure"
+   ]
+  },
+  {
+   "q": "Discuss bisacodyl in constipation.",
+   "a": [
+    "Group: stimulant laxative: rescue therapy, or when osmotics fail",
+    "Oral: 5–10 mg at bedtime; stimulates enteric neurons → ↑ peristalsis, ↑ secretion",
+    "Suppository: 10 mg PR; stimulates rectal nerves"
+   ]
+  },
+  {
+   "q": "Compare lubiprostone and prucalopride.",
+   "a": [
+    "Lubiprostone → secretagogue; activates ClC-2 channels → ↑ chloride and fluid secretion; 24 mcg twice daily; chronic or refractory cases",
+    "Prucalopride → prokinetic; 5-HT4 agonist → colonic mass movements; 2 mg/day, 1 mg/day in elderly or renal impairment; slow transit"
+   ]
+  },
+  {
+   "q": "What are the indications and the procedure of surgery in constipation?",
+   "a": [
+    "Severe slow-transit constipation",
+    "Failure of all medical therapies",
+    "Normal pelvic floor proven by manometry",
+    "Procedure: subtotal colectomy with ileorectal anastomosis"
+   ]
+  }
+ ]
+}

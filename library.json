@@ -403,6 +403,24 @@
           "file": "/files/Diabetic_Foot_Outline_oyka.pdf",
           "pages": 5,
           "added": "2026-12-22"
+        },
+        {
+          "part": "lectures",
+          "kind": "explain",
+          "title_en": "Constipation",
+          "title_ar": "",
+          "file": "/files/Constipation_Internal_Medicine_oyka.pdf",
+          "pages": 55,
+          "added": "2026-12-22"
+        },
+        {
+          "part": "lectures",
+          "kind": "summary",
+          "title_en": "Constipation",
+          "title_ar": "",
+          "file": "/files/Constipation_Internal_Medicine_Outline_oyka.pdf",
+          "pages": 12,
+          "added": "2026-12-22"
         }
       ]
     },
