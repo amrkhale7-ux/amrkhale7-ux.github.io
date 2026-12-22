@@ -1,0 +1,788 @@
+{
+ "mcq": [
+  {
+   "q": "Normal airway clearance is primarily accomplished through:",
+   "o": [
+    "Postural drainage and percussion",
+    "The mucociliary escalator and the cough reflex",
+    "Suction and PEP",
+    "Collateral ventilation only"
+   ],
+   "a": 1,
+   "x": {
+    "r": "الطبيعي إن الـ airway بتنضف بالـ mucociliary escalator والـ cough reflex.",
+    "w": [
+     "دول techniques بنعملهم إحنا، مش الـ normal mechanism.",
+     "",
+     "الـ suction والـ PEP أجهزة، مش الـ mechanism الطبيعي.",
+     "الـ collateral ventilation طريق للهوا، مش هي الـ mechanism الأساسي للتنضيف."
+    ],
+    "p": "Introduction"
+   }
+  },
+  {
+   "q": "The normal amount of secretions produced by the airways every day is approximately:",
+   "o": [
+    "5–10 ml",
+    "50–120 ml",
+    "100–200 ml",
+    "20–30 ml"
+   ],
+   "a": 3,
+   "x": {
+    "r": "الـ airways بتطلّع حوالي 20–30 ml كل يوم.",
+    "w": [
+     "الرقم ده أقل من اللي في المحاضرة.",
+     "الـ 50–120 ده ضغط الـ high PEP بالـ cm H₂O، مش كمية secretions.",
+     "الرقم ده أكبر بكتير من الطبيعي اللي في المحاضرة.",
+     ""
+    ],
+    "p": "Mucociliary Escalator"
+   }
+  },
+  {
+   "q": "The two basic parts of the mucociliary escalator are:",
+   "o": [
+    "Goblet cells and ciliated epithelium",
+    "Alveoli and pores of Kohn",
+    "Glottis and vocal cords",
+    "Trachea and diaphragm"
+   ],
+   "a": 0,
+   "x": {
+    "r": "الـ goblet cells بتطلّع الـ mucus، والـ ciliated epithelium بيحرّكه.",
+    "w": [
+     "",
+     "دول تبع الـ collateral ventilation.",
+     "الـ glottis دورها في مرحلة الـ compression في الـ cough.",
+     "الـ trachea طريق الـ secretions بس، والـ diaphragm مش جزء من الـ escalator."
+    ],
+    "p": "Mucociliary Escalator"
+   }
+  },
+  {
+   "q": "The thin film of fluid that surrounds the cilia is called the:",
+   "o": [
+    "Gel layer",
+    "Mucus plug",
+    "Sol layer",
+    "Goblet layer"
+   ],
+   "a": 2,
+   "x": {
+    "r": "الـ cilia بتتحرك جوّه الـ sol layer، والـ viscosity بتاعتها قليلة.",
+    "w": [
+     "الـ gel layer فوقها، وهي اللي الـ particles بتلزق فيها.",
+     "الـ mucus plug ده انسداد، مش طبقة طبيعية.",
+     "",
+     "الـ goblet دي cells بتطلّع mucus، مش طبقة."
+    ],
+    "p": "Mucociliary Escalator"
+   }
+  },
+  {
+   "q": "The function of the gel layer is to:",
+   "o": [
+    "Produce the cilia",
+    "Trap the foreign particles",
+    "Open the glottis",
+    "Decrease the mucus"
+   ],
+   "a": 1,
+   "x": {
+    "r": "الـ gel layer sticky، فبتلزق فيها الـ dust والـ bacteria.",
+    "w": [
+     "الـ cilia جزء من الـ epithelium، الـ gel مابتطلعهاش.",
+     "",
+     "الـ glottis ليها علاقة بالـ cough مش بالـ gel.",
+     "الـ gel layer هي نفسها جزء من الـ mucus، مش بتقلله."
+    ],
+    "p": "Mucociliary Escalator"
+   }
+  },
+  {
+   "q": "Cigarette smoke inhibits the mucociliary escalator by causing:",
+   "o": [
+    "Congenital defects",
+    "Dehydration",
+    "Rupture of alveoli",
+    "Paralysis of the cilia"
+   ],
+   "a": 3,
+   "x": {
+    "r": "الـ cigarette smoke بيعمل paralysis للـ cilia.",
+    "w": [
+     "الـ congenital defects دي في الـ PCD.",
+     "الـ dehydration عامل لوحده، مش تأثير الدخان في السلايد.",
+     "مش مذكورة في عوامل المحاضرة.",
+     ""
+    ],
+    "p": "Factors Inhibiting the Escalator"
+   }
+  },
+  {
+   "q": "Which factor inhibiting the escalator is a congenital defect?",
+   "o": [
+    "Bronchiectasis",
+    "Sulphur dioxide inhalation",
+    "PCD",
+    "Dehydration"
+   ],
+   "a": 2,
+   "x": {
+    "r": "الـ PCD هي العيب الـ congenital في الـ cilia.",
+    "w": [
+     "الـ bronchiectasis من الـ chronic respiratory diseases اللي بتدمر الـ cilia.",
+     "ده toxic gas بيعمل paralysis للـ cilia.",
+     "",
+     "الـ dehydration نقص سوائل، مش congenital."
+    ],
+    "p": "Factors Inhibiting the Escalator"
+   }
+  },
+  {
+   "q": "Airway clearance techniques are best described as:",
+   "o": [
+    "Non-pharmacological methods to loosen, mobilize and clear mucus",
+    "Drugs that dissolve mucus",
+    "Surgical removal of secretions",
+    "Methods to suppress the cough"
+   ],
+   "a": 0,
+   "x": {
+    "r": "الـ ACTs طرق non-pharmacological بتـ loosen وتـ mobilize وتـ clear الـ mucus.",
+    "w": [
+     "",
+     "هي non-pharmacological، يعني مش أدوية.",
+     "مافيش surgery في التعريف.",
+     "الـ suppression للـ cough غلط، وبيجمّع الـ secretions."
+    ],
+    "p": "Definition & Goals"
+   }
+  },
+  {
+   "q": "All of the following are goals of ACTs EXCEPT:",
+   "o": [
+    "Preventing respiratory tract infections",
+    "Re-expanding collapsed areas of the lung",
+    "Improving gas exchange",
+    "Increasing the inflammatory response"
+   ],
+   "a": 3,
+   "x": {
+    "r": "الهدف إننا نقلل الـ inflammatory response مش نزوّده، فدي الاستثناء.",
+    "w": [
+     "ده هدف فعلاً من الـ goals.",
+     "ده هدف فعلاً: نرجّع الجزء اللي عمل collapse.",
+     "ده هدف فعلاً، وبيترتب على اللي قبله.",
+     ""
+    ],
+    "p": "Definition & Goals"
+   }
+  },
+  {
+   "q": "In the vicious cycle, inflammation leads to increased mucus production and then to:",
+   "o": [
+    "Better clearance",
+    "Lung damage",
+    "Bronchodilation",
+    "Cough suppression"
+   ],
+   "a": 1,
+   "x": {
+    "r": "بعد الـ inflammation وزيادة الـ mucus بييجي الـ lung damage وبعده mucus retention.",
+    "w": [
+     "العكس: الـ clearance بيبقى أسوأ.",
+     "",
+     "مش من خطوات الـ cycle.",
+     "مش من خطوات الرسمة."
+    ],
+    "p": "Impaired Airway Clearance"
+   }
+  },
+  {
+   "q": "Obstruction of a bronchial segment by secretions leads to collapse, which is called:",
+   "o": [
+    "Atelectasis",
+    "Epistaxis",
+    "Hemoptysis",
+    "Pneumothorax"
+   ],
+   "a": 0,
+   "x": {
+    "r": "لما الهوا مايدخلش الـ segment بيحصل collapse، وده الـ atelectasis.",
+    "w": [
+     "",
+     "الـ epistaxis من موانع الـ PEP، مش collapse.",
+     "الـ hemoptysis لو active بيبقى من موانع الـ PEP.",
+     "الـ untreated pneumothorax من موانع الـ PEP، مش هو نتيجة الانسداد هنا."
+    ],
+    "p": "Definition & Goals"
+   }
+  },
+  {
+   "q": "Which of the following is a non-device strategy?",
+   "o": [
+    "HFCWO vest",
+    "Suction",
+    "Autogenic drainage",
+    "Mechanical cough-assist"
+   ],
+   "a": 2,
+   "x": {
+    "r": "الـ autogenic drainage من الـ non-device strategies.",
+    "w": [
+     "الـ HFCWO vest جهاز متصل بـ generator.",
+     "الـ suction من الـ mechanical devices.",
+     "",
+     "ده جهاز insufflator / exsufflation."
+    ],
+    "p": "Types of Techniques"
+   }
+  },
+  {
+   "q": "Postural drainage differs from autogenic drainage in that it is controlled by:",
+   "o": [
+    "Volume",
+    "Vibration",
+    "Temperature",
+    "Gravity"
+   ],
+   "a": 3,
+   "x": {
+    "r": "الـ postural drainage بيعتمد على الـ gravity، وبحط المريض في position الـ gravity تساعدني فيه.",
+    "w": [
+     "الـ volume ده بتاع الـ autogenic drainage.",
+     "الـ vibration تكنيك تاني لوحده.",
+     "مالهاش دور في الفرق بينهم.",
+     ""
+    ],
+    "p": "Types of Techniques"
+   }
+  },
+  {
+   "q": "The mechanical cough-assist machine simulates a cough by giving:",
+   "o": [
+    "Vibration by a vest",
+    "Positive pressure, then rapid negative pressure",
+    "Constant low pressure",
+    "Suction of the trachea only"
+   ],
+   "a": 1,
+   "x": {
+    "r": "بيدي positive pressure وبعده بسرعة negative pressure، فبيقلّد الـ cough.",
+    "w": [
+     "دي فكرة الـ HFCWO vest.",
+     "",
+     "الفكرة في التحوّل السريع من positive لـ negative، مش ضغط ثابت.",
+     "الـ suction جهاز تاني لوحده."
+    ],
+    "p": "Types of Techniques"
+   }
+  },
+  {
+   "q": "Coughing is most effective in clearing mucus from the:",
+   "o": [
+    "Alveoli",
+    "Peripheral airways",
+    "Trachea and main bronchi",
+    "Pleural space"
+   ],
+   "a": 2,
+   "x": {
+    "r": "الـ cough بتنضف الـ central airways: الـ trachea والـ main bronchi.",
+    "w": [
+     "الـ alveoli بعيدة عن تأثير الـ cough.",
+     "الـ cough receptors مش موجودة في الـ peripheral، فلازم huffing الأول.",
+     "",
+     "الـ pleural space مش جزء من الـ airway."
+    ],
+    "p": "Cough as a Technique"
+   }
+  },
+  {
+   "q": "The correct order of the stages of cough is:",
+   "o": [
+    "Irritation, inspiration, compression, expulsion",
+    "Inspiration, irritation, expulsion, compression",
+    "Compression, irritation, inspiration, expulsion",
+    "Irritation, compression, inspiration, expulsion"
+   ],
+   "a": 0,
+   "x": {
+    "r": "irritation، وبعدها deep inspiration، وبعدها compression، وبعدها expulsion.",
+    "w": [
+     "",
+     "الـ irritation هي الأول، والـ compression قبل الـ expulsion.",
+     "الـ compression مش أول مرحلة، لازم irritation وinspiration قبلها.",
+     "لازم ياخد inspiration قبل ما الـ glottis تقفل ويحصل compression."
+    ],
+    "p": "Cough as a Technique"
+   }
+  },
+  {
+   "q": "Closure of the glottis with a rise of intrathoracic pressure occurs during:",
+   "o": [
+    "Irritation",
+    "Inspiration",
+    "Expulsion",
+    "Compression"
+   ],
+   "a": 3,
+   "x": {
+    "r": "في الـ compression الـ glottis بتقفل والـ intrathoracic pressure بيزيد.",
+    "w": [
+     "دي بداية الـ reflex، إثارة للـ receptors بس.",
+     "هنا المريض بياخد نفس عميق.",
+     "هنا الـ glottis بتفتح والهوا بيطلع.",
+     ""
+    ],
+    "p": "Cough as a Technique"
+   }
+  },
+  {
+   "q": "Huffing is done before coughing in order to:",
+   "o": [
+    "Suppress the cough reflex",
+    "Move secretions from the peripheral to the central airways",
+    "Close the glottis",
+    "Increase mucus production"
+   ],
+   "a": 1,
+   "x": {
+    "r": "الـ huffing بيحرّك الـ secretions للـ central airway، وهناك الـ receptors فتشتغل الـ cough.",
+    "w": [
+     "بالعكس، بيوصّلها للمكان اللي بيثير الـ cough reflex.",
+     "",
+     "قفل الـ glottis ده مرحلة في الـ cough نفسها.",
+     "مش هدف، إحنا عايزين نطلّع الـ mucus."
+    ],
+    "p": "Cough as a Technique"
+   }
+  },
+  {
+   "q": "During PEP therapy, the patient usually generates an expiratory pressure of:",
+   "o": [
+    "10–20 cm H₂O",
+    "1–5 cm H₂O",
+    "25–45 cm H₂O",
+    "150–200 cm H₂O"
+   ],
+   "a": 0,
+   "x": {
+    "r": "الضغط المعتاد في الـ PEP من 10 لـ 20 cm H₂O.",
+    "w": [
+     "",
+     "أقل من الـ range اللي في المحاضرة.",
+     "مش الـ range اللي في المحاضرة، لا low ولا high.",
+     "أعلى حتى من الـ high PEP اللي آخره 120."
+    ],
+    "p": "PEP Therapy: What Is It?"
+   }
+  },
+  {
+   "q": "PEP therapy involves:",
+   "o": [
+    "Forceful inspiration against resistance",
+    "Breath holding for a long time",
+    "Slightly active expiration against an expiratory resistance",
+    "Passive expiration with no resistance"
+   ],
+   "a": 2,
+   "x": {
+    "r": "الـ PEP يعني expiration فيه مجهود بسيط ضد resistance ثابتة.",
+    "w": [
+     "الـ resistance على الـ expiration مش الـ inspiration.",
+     "مش ده تعريف الـ PEP.",
+     "",
+     "لازم يبقى في resistance، والـ expiration slightly active."
+    ],
+    "p": "PEP Therapy: What Is It?"
+   }
+  },
+  {
+   "q": "PEP reduces gas trapping mainly by:",
+   "o": [
+    "Paralysing the cilia",
+    "Relaxing the abdominal muscles",
+    "Closing the collateral channels",
+    "Preventing premature airway closure"
+   ],
+   "a": 3,
+   "x": {
+    "r": "الـ back pressure بيسند الـ airways ويمنع الـ premature closure، فالهوا يطلع.",
+    "w": [
+     "ده تأثير الدخان والـ toxic gases.",
+     "دي خطوة في طريقة الاستخدام، مش الـ mechanism.",
+     "بالعكس، الـ PEP بيشجّع الـ collateral ventilation.",
+     ""
+    ],
+    "p": "Aims & Mechanism of PEP"
+   }
+  },
+  {
+   "q": "The interalveolar collateral channel is the:",
+   "o": [
+    "Channel of Martin",
+    "Pore of Kohn",
+    "Channel of Lambert",
+    "Glottis"
+   ],
+   "a": 1,
+   "x": {
+    "r": "الـ pore of Kohn بين alveolus وalveolus.",
+    "w": [
+     "الـ Martin بين الـ bronchioles (interbronchiolar).",
+     "",
+     "الـ Lambert بين bronchiole وalveoli.",
+     "الـ glottis مش collateral channel."
+    ],
+    "p": "Collateral Ventilation"
+   }
+  },
+  {
+   "q": "High-pressure PEP ranges from:",
+   "o": [
+    "5–10 cm H₂O",
+    "10–20 cm H₂O",
+    "50–120 cm H₂O",
+    "20–30 cm H₂O"
+   ],
+   "a": 2,
+   "x": {
+    "r": "الـ high-pressure PEP من 50 لـ 120 cm H₂O.",
+    "w": [
+     "الرقم ده مش من أنواع الـ PEP في المحاضرة.",
+     "ده الـ low-pressure PEP.",
+     "",
+     "الـ 20–30 ده رقم الـ secretions بالـ ml، مش ضغط."
+    ],
+    "p": "Types of PEP"
+   }
+  },
+  {
+   "q": "Acapella produces oscillations during exhalation by using:",
+   "o": [
+    "A magnetic valve",
+    "A steel ball",
+    "A pneumatic vest",
+    "A face mask"
+   ],
+   "a": 0,
+   "x": {
+    "r": "الـ Acapella فيه magnetic valve بيعمل intermittent occlusions.",
+    "w": [
+     "",
+     "الـ steel ball جوّه الـ Flutter.",
+     "الـ vest ده بتاع الـ HFCWO.",
+     "الـ face mask طريقة لتطبيق الـ PEP، مش اللي بيعمل oscillation."
+    ],
+    "p": "Oscillatory PEP"
+   }
+  },
+  {
+   "q": "Oscillatory PEP differs from non-oscillating PEP because it also creates:",
+   "o": [
+    "Negative pressure",
+    "Suction",
+    "Dryness of mucus",
+    "Vibrations"
+   ],
+   "a": 3,
+   "x": {
+    "r": "الاتنين فيهم resistance، والـ oscillatory بيزوّد عليها vibrations.",
+    "w": [
+     "الـ negative pressure في جهاز الـ cough-assist.",
+     "الـ suction جهاز تاني.",
+     "بالعكس، ممكن يقلل الـ mucus viscosity.",
+     ""
+    ],
+    "p": "Oscillatory PEP"
+   }
+  },
+  {
+   "q": "Which of the following is an indication for PEP?",
+   "o": [
+    "Active hemoptysis",
+    "Cystic fibrosis",
+    "Untreated pneumothorax",
+    "Acute sinusitis"
+   ],
+   "a": 1,
+   "x": {
+    "r": "الـ cystic fibrosis فيها excess secretions، والـ PEP بيحسّن الـ clearance.",
+    "w": [
+     "دي contraindication.",
+     "",
+     "دي contraindication طول ما هو untreated.",
+     "دي contraindication."
+    ],
+    "p": "Indications for PEP"
+   }
+  },
+  {
+   "q": "PEP is contraindicated when the intracranial pressure is above:",
+   "o": [
+    "5 mmHg",
+    "10 mmHg",
+    "20 mmHg",
+    "15 mmHg"
+   ],
+   "a": 2,
+   "x": {
+    "r": "الـ intracranial pressure أكبر من 20 mmHg مانع للـ PEP.",
+    "w": [
+     "مش هو الحد اللي في السلايد.",
+     "مش هو الحد اللي في السلايد.",
+     "",
+     "مش هو الحد اللي في السلايد، الحد 20."
+    ],
+    "p": "Contraindications for PEP"
+   }
+  },
+  {
+   "q": "The FRC gradually increases with the PEP device over:",
+   "o": [
+    "12 to 15 breaths",
+    "2 to 3 breaths",
+    "30 to 40 breaths",
+    "50 to 60 breaths"
+   ],
+   "a": 0,
+   "x": {
+    "r": "الـ FRC بتزيد بالتدريج على 12 لـ 15 breaths، والزيادة temporary.",
+    "w": [
+     "",
+     "عدد قليل عن اللي في السلايد.",
+     "أكتر من اللي في السلايد.",
+     "أكتر بكتير من اللي في السلايد."
+    ],
+    "p": "Physiology of PEP"
+   }
+  },
+  {
+   "q": "While using the PEP device, the patient should inhale:",
+   "o": [
+    "Through the mouth, with maximal force",
+    "Without closing the lips",
+    "Through the device only",
+    "Through the nose, slightly bigger than normal"
+   ],
+   "a": 3,
+   "x": {
+    "r": "ياخد inspiration أكبر شوية من الـ nose، وبعدها ينفخ في الجهاز.",
+    "w": [
+     "من الـ nose، ونفس أكبر شوية بس مش maximal.",
+     "لازم يقفل شفايفه كويس عشان good seal.",
+     "الجهاز للـ expiration، والـ inspiration من الـ nose.",
+     ""
+    ],
+    "p": "Instructions to Use PEP"
+   }
+  },
+  {
+   "q": "The PEP cycle is continued for:",
+   "o": [
+    "1–2 minutes",
+    "3–7 days",
+    "10–20 minutes or until all sputum is cleared",
+    "60 minutes in every session"
+   ],
+   "a": 2,
+   "x": {
+    "r": "الـ cycle بتستمر 10–20 دقيقة، أو لحد ما الـ sputum كله يطلع.",
+    "w": [
+     "قليلة جداً عن المذكور.",
+     "دي مدة أيام، والـ cycle بتتحسب بالدقايق.",
+     "",
+     "أكتر من المذكور، الحد 20 دقيقة."
+    ],
+    "p": "Instructions to Use PEP"
+   }
+  }
+ ],
+ "written": [
+  {
+   "q": "What are the mechanisms of normal airway clearance?",
+   "a": [
+    "Mucociliary escalator mechanism",
+    "Cough reflex",
+    "When is cough needed? when mucus exceeds the normal 20–30 ml per day"
+   ]
+  },
+  {
+   "q": "Describe the two basic parts of the mucociliary escalator.",
+   "a": [
+    "Goblet cells: with submucosal glands, secrete a sticky mucus layer that traps dust, bacteria and foreign particles",
+    "Ciliated epithelium: cilia beat rhythmically and push secretions from peripheral to central airways"
+   ]
+  },
+  {
+   "q": "Compare the sol layer and the gel layer.",
+   "a": [
+    "Sol → thin film of fluid with low viscosity; the cilia move in it",
+    "Gel → sticky layer above it; traps foreign particles"
+   ]
+  },
+  {
+   "q": "Give the reason: the mechanism is called an “escalator”.",
+   "a": [
+    "Cilia have a continual, rhythmic beating motion",
+    "They push secretions from peripheral to central airways",
+    "Then via the trachea to the throat",
+    "There they are swallowed or expectorated"
+   ]
+  },
+  {
+   "q": "Enumerate the factors that inhibit the mucociliary escalator.",
+   "a": [
+    "PCD (congenital defects)",
+    "Cigarette smoke: paralysis of the cilia",
+    "Inhalation of toxic gases (sulphur dioxide)",
+    "Chronic respiratory diseases (bronchiectasis)",
+    "Dehydration",
+    "Large volume of secretions that overloads the system"
+   ]
+  },
+  {
+   "q": "Define ACTs and list their goals.",
+   "a": [
+    "Definition: non-pharmacological methods to loosen, mobilize and clear mucus and secretions from the lungs and airways",
+    "Reduce airway obstruction",
+    "Prevent respiratory tract infections",
+    "Decrease the inflammatory response",
+    "Re-expand collapsed areas of the lung",
+    "Improve gas exchange"
+   ]
+  },
+  {
+   "q": "Explain the vicious cycle of impaired airway clearance.",
+   "a": [
+    "Impaired airway clearance",
+    "Mucus plugging and obstruction",
+    "Lung infection",
+    "Inflammation and ↑ mucus production",
+    "Lung damage",
+    "Mucus retention → impaired clearance again"
+   ]
+  },
+  {
+   "q": "Classify the common types of ACTs.",
+   "a": [
+    "Non-device: postural drainage, manual percussion, manual vibration, ACBT, autogenic drainage",
+    "Mechanical devices: PEP devices, HFCWO vests, mechanical cough-assist machine, suction"
+   ]
+  },
+  {
+   "q": "Compare postural drainage and autogenic drainage.",
+   "a": [
+    "Postural → controlled by gravity; gravity-assisting position",
+    "Autogenic → depends on volume; any position"
+   ]
+  },
+  {
+   "q": "Describe the stages of cough.",
+   "a": [
+    "Irritation: stimulation of the receptors",
+    "Inspiration: deep inspiration",
+    "Compression: glottis closes, ↑ intrathoracic pressure",
+    "Expulsion: glottis opens, air goes out with the secretions"
+   ]
+  },
+  {
+   "q": "Give the reason: post-operative patients accumulate secretions.",
+   "a": [
+    "The patient is afraid of strain on his sutures",
+    "He inhibits his cough again and again",
+    "Secretions accumulate",
+    "Infection and inflammation follow, with more secretions"
+   ]
+  },
+  {
+   "q": "Define PEP therapy and mention its uses.",
+   "a": [
+    "Definition: slightly active expiration against a fixed expiratory resistance, by a device or pursed lips",
+    "Clearance of excess secretions",
+    "Reducing gas trapping and improving ventilation"
+   ]
+  },
+  {
+   "q": "How can PEP be applied?",
+   "a": [
+    "Face mask: close-fitting, with a one-way valve and expiratory resistors (Pari PEP device)",
+    "Mouthpiece: holes of varying diameters, or a dial, to apply expiratory resistance"
+   ]
+  },
+  {
+   "q": "Explain the mechanism of PEP in reducing gas trapping.",
+   "a": [
+    "↑ pressure during exhalation",
+    "It is transmitted to the airways: back pressure",
+    "The airways are stented open",
+    "Premature airway closure is prevented",
+    "Gas trapping is reduced"
+   ]
+  },
+  {
+   "q": "What is collateral ventilation? Mention its channels.",
+   "a": [
+    "Meaning: alveoli are ventilated through channels that bypass normal airways",
+    "Interbronchiolar channel of Martin",
+    "Bronchiole-alveolar channel of Lambert",
+    "Interalveolar pore of Kohn"
+   ]
+  },
+  {
+   "q": "Compare low-pressure and high-pressure PEP.",
+   "a": [
+    "Low → 10–20 cm H₂O at mid-expiration",
+    "High → 50–120 cm H₂O; maximal inspiration followed by a forced expiratory maneuver into the PEP mask"
+   ]
+  },
+  {
+   "q": "How do oscillating PEP devices work? Give examples.",
+   "a": [
+    "Resistance during the breath out",
+    "Vibrations that move mucus from the surface of the airways",
+    "Then huff and cough to clear the mucus",
+    "Examples: Flutter, Acapella, AerobikA, RC-Cornet"
+   ]
+  },
+  {
+   "q": "List the contraindications for PEP.",
+   "a": [
+    "Untreated pneumothorax",
+    "Intracranial pressure > 20 mmHg",
+    "Active hemoptysis",
+    "Acute asthma attack or COPD, unable to tolerate increased work of breathing",
+    "Recent trauma or surgery to skull, face, mouth or oesophagus",
+    "Acute sinusitis or epistaxis",
+    "Tympanic membrane rupture or inner ear pathology",
+    "Nausea"
+   ]
+  },
+  {
+   "q": "Write the instructions for using a PEP device.",
+   "a": [
+    "Sitting or any postural drainage position",
+    "Relax abdominal muscles, a few normal breaths",
+    "Lips closed around the mouthpiece: good seal",
+    "Slightly bigger inspiration through the nose, then blow out through the device",
+    "Repeat 8 to 10 times",
+    "Huffing and coughing",
+    "Continue 10–20 minutes or until all sputum is cleared"
+   ]
+  },
+  {
+   "q": "How do you assess the outcome of PEP therapy?",
+   "a": [
+    "Sound of voluntary or reflex cough",
+    "Increased own ability to clear secretions",
+    "Increased tolerance: SpO₂, clinical appearance, ABGs",
+    "Sputum amount, consistency, color and frequency",
+    "Auscultation of the chest",
+    "Improved chest X-ray"
+   ]
+  }
+ ]
+}

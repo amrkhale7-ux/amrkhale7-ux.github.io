@@ -26,6 +26,24 @@
         {
           "part": "lectures",
           "kind": "explain",
+          "title_en": "Airway Clearance Techniques",
+          "title_ar": "",
+          "file": "/files/Airway_Clearance_Techniques_oyka.pdf",
+          "pages": 50,
+          "added": "2026-12-22"
+        },
+        {
+          "part": "lectures",
+          "kind": "summary",
+          "title_en": "Airway Clearance Techniques",
+          "title_ar": "",
+          "file": "/files/Airway_Clearance_Techniques_Outline_oyka.pdf",
+          "pages": 11,
+          "added": "2026-12-22"
+        },
+        {
+          "part": "lectures",
+          "kind": "explain",
           "title_en": "Chest Physiotherapy",
           "title_ar": "",
           "file": "/files/Chest_Physiotherapy_oyka.pdf",

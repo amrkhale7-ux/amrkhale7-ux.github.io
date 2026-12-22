@@ -133,5 +133,10 @@
   "q": "/quiz/Cardiac_Rehabilitation_Part_1_oyka.json",
   "mcq": 30,
   "written": 20
+ },
+ "/files/Airway_Clearance_Techniques_oyka.pdf": {
+  "q": "/quiz/Airway_Clearance_Techniques_oyka.json",
+  "mcq": 30,
+  "written": 20
  }
 }
