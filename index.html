@@ -616,9 +616,13 @@ html.navfwd #home:not([hidden]),html.navfwd #list section[data-si]:not([hidden])
 <div class="ann" id="ann" role="status" hidden></div>
 <section class="se" id="stage" aria-label="oyka">
  <div class="se-stage">
-  <div class="se-frame"><span class="se-sun"></span></div>
-  <span class="se-logo"><svg viewBox="0 0 870 288" role="img" aria-label="oyka"><use href="#logo"/></svg></span>
-  <div class="se-over motif" aria-hidden="true"><b></b><i></i><svg class="sw" viewBox="0 0 512 512"><use href="#g-sabres"/></svg><span class="fal"><svg viewBox="0 0 512 512"><use href="#g-horus"/></svg></span><svg class="sw" viewBox="0 0 512 512"><use href="#g-sabres"/></svg><i></i><b></b></div>
+  <div class="se-frame"><span class="se-sun"></span>
+   <div class="se-c l" aria-hidden="true"><div class="rib l" aria-hidden="true"><svg viewBox="0 0 512 512"><use href="#g-eye"/></svg><svg viewBox="0 0 512 512"><use href="#g-ankh"/></svg><svg viewBox="0 0 512 512"><use href="#g-lotus"/></svg><svg viewBox="0 0 512 512"><use href="#g-scarab"/></svg><svg viewBox="0 0 512 512"><use href="#g-eye"/></svg></div><div class="hang l" aria-hidden="true"><b></b><i></i><b class="s"></b><span><svg viewBox="0 0 512 512"><use href="#g-horus"/></svg></span></div></div>
+   <div class="se-c r" aria-hidden="true"><div class="rib r" aria-hidden="true"><svg viewBox="0 0 512 512"><use href="#g-palm"/></svg><svg viewBox="0 0 512 512"><use href="#g-sabres"/></svg><svg viewBox="0 0 512 512"><use href="#g-palm"/></svg><svg viewBox="0 0 512 512"><use href="#g-sabres"/></svg><svg viewBox="0 0 512 512"><use href="#g-palm"/></svg></div><div class="hang r" aria-hidden="true"><b></b><i></i><b class="s"></b><span><svg viewBox="0 0 512 512"><use href="#g-sabres"/></svg></span></div></div>
+   <span class="se-logo"><svg viewBox="0 0 870 288" role="img" aria-label="oyka"><use href="#logo"/></svg></span>
+   <div class="se-over motif" aria-hidden="true"><b></b><i></i><svg class="sw" viewBox="0 0 512 512"><use href="#g-sabres"/></svg><span class="fal"><svg viewBox="0 0 512 512"><use href="#g-horus"/></svg></span><svg class="sw" viewBox="0 0 512 512"><use href="#g-sabres"/></svg><i></i><b></b></div>
+  </div>
+  <i class="se-line"></i>
   <div class="se-title"><b></b></div>
   <div class="se-hint"><span>انزل لتحت<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></span><button type="button" class="se-skip">على المواد على طول</button></div>
  </div>
@@ -874,7 +878,7 @@ window.__oykaScr=window.__oykaScr||{};
 function go(k,top,p,kd){if(k!=='all'&&window.oykaStage)window.oykaStage.drop();if($('q').value)$('q').value=''; /* leaving for a screen ends the search */const back=Date.now()-(window.__oykaBack||0)<300;document.documentElement.classList.toggle('navfwd',!back);ft=k;fp=k==='all'?'':(p||'');fk=fp&&fp!=='important'&&FIVE.includes(kd)?kd:'all';press($('types'),ft);press($('kinds'),fk);
  const h=ft==='all'?'':'#s'+(+ft+1)+(fp?fp[0]:'')+(fk!=='all'?'-'+fk:'');if(location.hash!==h)window.oykaNav(h);
  /* الشريط مش بيتحرك لما شاشة تتفتح، فبنقرا مكانه قبل ما نغيّر الـ DOM: قراية واحدة على layout نضيف بدل ما نجبر المتصفح يعمل layout كامل بعد التغيير */
- const y=top!==false?$('strip').getBoundingClientRect().top+scrollY:0;
+ const y=top!==false?document.querySelector('.intro').getBoundingClientRect().bottom+scrollY-(window.oykaStage?window.oykaStage.bar:0):0;
  render();const sv=back?window.__oykaScr[h]:null;if(sv!=null)scrollTo(0,sv);else if(top!==false&&scrollY>y)scrollTo(0,y)}
 function fromHash(){const m=/^#s(\d+)([lsi])?(?:-([a-z]+))?$/.exec(location.hash);return m?[String(+m[1]-1),m[2]==='s'?'sections':m[2]==='l'?'lectures':m[2]==='i'?'important':'',m[2]&&FIVE.includes(m[3])?m[3]:'all']:['all','','all']}
 function stats_tag(id){id=String(id||'').trim().toUpperCase();if(!/^G-[A-Z0-9]{4,15}$/.test(id)||window.gtag)return;
@@ -964,7 +968,7 @@ try{if(navigator.storage&&navigator.storage.persist&&!/firefox/i.test(navigator.
 const FORM='https://docs.google.com/forms/d/e/1FAIpQLSfmy7pYyxXunVhtR61ra5X3KtxFfQJO47aAr4AoTzJybTqzRg/formResponse',FIELD='entry.1594490971',KEY='oyka_name';
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 function hello(n){let t=document.querySelector('.hi');if(!t){t=document.createElement('span');t.className='hi';document.querySelector('.intro').appendChild(t)}
- t.innerHTML=`<span class="hn">أهلاً يا ${/^\s*(دكتور|دكتوره|دكتورة|د\s*[./]|dr\.?\s)/i.test(n)?'':'دكتور '}${esc(n)}<a href="#" id="notme">مش أنا؟</a><a href="#" class="pfb"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7z"/></svg>ملفي</a></span><span class="du">اللهم لا سهل إلا ما جعلته سهلاً، وأنت تجعل الحزن إذا شئت سهلاً</span><span class="tm">ومتنساش تيم oyka من دعائك</span>`;document.getElementById('notme').onclick=e=>{e.preventDefault();try{localStorage.removeItem(KEY)}catch(e){}keep(KEY,'');t.remove();ask()}}
+ t.innerHTML=`<span class="hn">أهلاً يا ${/^\s*(دكتور|دكتوره|دكتورة|د\s*[./]|dr\.?\s)/i.test(n)?'':'دكتور '}${esc(n)}<a href="#" id="notme">مش أنا؟</a></span><span class="du">اللهم لا سهل إلا ما جعلته سهلاً، وأنت تجعل الحزن إذا شئت سهلاً</span><span class="tm">ومتنساش تيم oyka من دعائك</span>`;document.getElementById('notme').onclick=e=>{e.preventDefault();try{localStorage.removeItem(KEY)}catch(e){}keep(KEY,'');t.remove();ask()}}
 /* the name goes to Amr's form. With no internet it waits here and goes out the next time there is one */
 const DUE='oyka_name_due';
 function send(n){try{localStorage.setItem(DUE,n)}catch(e){}const body=new URLSearchParams();body.set(FIELD,n);
@@ -1812,7 +1816,7 @@ const home=cb=>{if(inSec())window.oykaNav('',true,cb);else if(cb)cb()};
 nav.onclick=e=>{const b=e.target.closest('[data-tab]');if(!b)return;const k=b.dataset.tab;if(window.oykaAsk&&window.oykaAsk())return;closeAll();open=null;
  if(k==='home'){const q=document.getElementById('q');if(q&&q.value){q.value='';if(window.oykaRender)window.oykaRender()}}
  if(k==='home'){home(()=>{const g=window.oykaStage;scrollTo({top:g&&g.on?g.end():0,behavior:'smooth'})})}
- else if(k==='find'){const s=document.getElementById('strip');if(qel){qel.focus({preventScroll:true});if(s)scrollTo({top:Math.max(0,s.getBoundingClientRect().top+scrollY-8),behavior:'smooth'})}}
+ else if(k==='find'){const s=document.getElementById('strip');if(qel){qel.focus({preventScroll:true});if(s)scrollTo({top:Math.max(0,document.querySelector('.intro').getBoundingClientRect().bottom+scrollY-8-(window.oykaStage?window.oykaStage.bar:0)),behavior:'smooth'})}}
  else if(k==='test'){open='test';openTests()}
  else if(k==='bell'){open='bell';openNotif()}
  else if(k==='me'){if(A().openProfile){open='me';A().openProfile()}}
@@ -3248,8 +3252,20 @@ html.dark .nm .nmw{color:var(--hm-ink)}
 
 /* 2 · Scroll Expand: an app icon in the middle grows to fill the screen, then the subjects */
 .se{display:none}
-html.stg .se{display:block;position:relative;height:190vh;height:190svh}
-html.stg .cover{display:none}
+html.stg .se{display:block;position:relative;height:220vh;height:220svh}
+html.stg.se-b .se{height:182vh;height:182svh}
+html.se-b:not(.stg) .se{display:block;height:var(--sb)}
+html.se-b{--sb:64px}@media(max-width:760px){html.se-b{--sb:54px}}
+html.stg .cover,html.se-b .cover{display:none}
+html.se-b .se-stage{position:fixed;inset:0 0 auto;z-index:6}
+html.se-b:not(.stg) :is(.se-title,.se-hint){display:none}
+html.se-b .strip{top:var(--sb)}
+.se-c{position:absolute;top:0;width:0;height:0;will-change:transform}.se-c.l{left:0}.se-c.r{right:0}
+.se-stage{--bur:#54101f;--olive:#5b6b32;--gold:#c79a3a;--cream:#f5ecdd;--ivory:#faf7f0;--burt:#7a1f35;--olt:#5b6b32}
+html.dark .se-stage{--bur:#7a1f35}
+html.dark .se-frame{background:#1b0b11}html.dark .se-sun{background:radial-gradient(60% 60% at 50% 44%,#43121f 0,rgba(67,18,31,0) 100%)}
+html.dark .se-c.r .hang span{background:#26262a;color:#e2c06e}
+.se-line{position:absolute;inset-inline:0;top:0;height:3px;background:var(--gold);opacity:0}
 .se-stage{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;direction:ltr;background:var(--hm-paper)}
 .se-frame{position:absolute;inset:0;background:#7a1f35;clip-path:inset(calc(50% - 86px) calc(50% - 86px) round 40px);will-change:clip-path}
 .se-sun{position:absolute;inset:0;background:radial-gradient(60% 60% at 50% 44%,#96304a 0,rgba(150,48,74,0) 100%)}
@@ -3259,7 +3275,7 @@ html.stg .cover{display:none}
 .se-title b{font:700 clamp(1.375rem,3.4vw,1.875rem)/1.4 var(--hm-body);color:var(--hm-ink)}
 .se-over{position:absolute;left:50%;top:50%;margin:0;opacity:0;color:#e2c06e}
 .se-over .sw{fill:#e2c06e}
-.se-over .fal,html.dark .se-over .fal{background:#fdf6ec!important;color:#7a1f35!important}
+html:not(.dark) .se-over .fal{background:#fdf6ec!important;color:#7a1f35!important}
 .se-hint{position:absolute;inset-inline:0;bottom:36px;display:grid;justify-items:center;gap:14px;direction:rtl;font:600 .9375rem/1.4 var(--hm-body);color:var(--hm-ink-2)}
 .se-hint span{display:grid;justify-items:center;gap:2px}
 .se-hint svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;animation:se-n 1.8s ease-in-out infinite}
@@ -3411,17 +3427,17 @@ html.dark .icr .ti{background:#2c2c30;box-shadow:inset 0 0 0 1px rgba(255,255,25
 .qs h2.arh{font-family:var(--hm-body)!important}
 @media (prefers-reduced-motion:reduce){.se-hint svg,.ofb.just .ck path{animation:none;stroke-dashoffset:0}.icr .ti{transition:none}}
 </style>
-<script defer src="fx/spark.js?v=202612221500"></script>
-<script defer src="fx/flip.js?v=202612221500"></script>
-<script defer src="fx/refine.js?v=202612221500"></script>
-<script defer src="fx/study.js?v=202612221500"></script>
-<script defer src="fx/keep-subject.js?v=202612221500"></script>
-<script defer src="fx/app-ui.js?v=202612221500"></script>
+<script defer src="fx/spark.js?v=202612221730"></script>
+<script defer src="fx/flip.js?v=202612221730"></script>
+<script defer src="fx/refine.js?v=202612221730"></script>
+<script defer src="fx/study.js?v=202612221730"></script>
+<script defer src="fx/keep-subject.js?v=202612221730"></script>
+<script defer src="fx/app-ui.js?v=202612221730"></script>
 <script defer src="vendor/gsap.min.js?v=3.15.1"></script>
 <script defer src="vendor/lenis.min.js?v=1.3.32"></script>
-<script defer src="fx/glass.js?v=202612221500"></script>
-<script defer src="fx/liquid-nav.js?v=202612221500"></script>
-<script defer src="fx/flow.js?v=202612221500"></script>
+<script defer src="fx/glass.js?v=202612221730"></script>
+<script defer src="fx/liquid-nav.js?v=202612221730"></script>
+<script defer src="fx/flow.js?v=202612221730"></script>
 <script defer src="fx/micro.js?v=202612210425"></script>
 <script defer src="fx/pull.js?v=202612210425"></script>
 </body>
