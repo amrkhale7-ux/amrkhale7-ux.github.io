@@ -50,6 +50,8 @@ const jget=(k,d)=>{try{return JSON.parse(get(k))||d}catch(e){return d}};
   /* leaving for a subject takes the logo screen away for this visit, so coming back home is straight to the subjects (the thin header stays). The page must not jump, so the place moves with it */
   function drop(){if(!on)return;const a=document.querySelector('.intro')||document.querySelector('main'),y0=a.getBoundingClientRect().top;on=false;cancelAnimationFrame(raf);raf=0;
     root.classList.remove('stg');paint(1,BAR);const d=a.getBoundingClientRect().top-y0,at=Math.max(0,scrollY+d);const S=window.__oykaScr;if(S&&S['']!=null)S['']=Math.max(0,S['']+d);scrollTo(0,at)}
+  /* laptop and tablet: the search box isn't sticky there, so when results shorten the page make sure the box is not left behind the header */
+  const qi=$('q'),sp=$('strip');let qt=0;if(qi&&sp)qi.addEventListener('input',()=>{clearTimeout(qt);if(innerWidth<761)return;qt=setTimeout(()=>{const y=sp.getBoundingClientRect().top;if(y<BAR)scrollTo({top:Math.max(0,scrollY+y-BAR-8),behavior:'smooth'})},380)});
   window.oykaStage={end,skip,drop,name,get bar(){return BAR},get on(){return on},get past(){return !on||scrollY>=end()-4}};
 })();
 

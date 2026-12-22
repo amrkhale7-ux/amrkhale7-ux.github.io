@@ -3434,6 +3434,77 @@ html.dark .icr .ti{background:#2c2c30;box-shadow:inset 0 0 0 1px rgba(255,255,25
 .qs h2.arh{font-family:var(--hm-body)!important}
 @media (prefers-reduced-motion:reduce){.se-hint svg,.ofb.just .ck path{animation:none;stroke-dashoffset:0}.icr .ti{transition:none}}
 </style>
+<style id="wide">
+/* laptop and tablet fit. Phones (760px and under, and phones on their side) keep their own layout: nothing here touches them */
+@media (min-width:761px) and (min-height:501px){
+  /* home: one line for the title, the greeting beside the study streak */
+  .intro.wrap{padding-top:26px;padding-bottom:4px}
+  .intro h1{max-width:none;font-size:clamp(1.625rem,2.6vw,2.125rem);text-wrap:nowrap}
+  .intro .hi{text-align:center}.intro .hi .hn{justify-content:center}
+  .intro .hi .du{margin-top:2px}
+  .intro:has(.stk:not([hidden])){display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:20px;align-items:center}
+  .intro:has(.stk:not([hidden]))>:not(.hi,.stk){grid-column:1/-1}
+  .intro:has(.stk:not([hidden])) .hi{text-align:start}.intro:has(.stk:not([hidden])) .hi .hn{justify-content:flex-start}
+  /* subject chips */
+  .chips{justify-content:flex-start}
+  /* the tools fill the row like the subjects above them */
+  .p2t:not([hidden]){max-width:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:22px}
+  .p2t h3{grid-column:1/-1;margin-bottom:2px}
+  #tools .p2c+.p2c{margin-top:0}
+  /* file cards without a cover picture: no empty box with the same name twice */
+  #list .card.nc .cv{display:none}
+  #list .card.nc .bd h3{font-size:1.125rem!important}
+  /* buttons line up across a row even when one name takes two lines */
+  #list .card.nc{display:flex;flex-direction:column}
+  #list .card.nc .bd{flex:1}
+  #list .card.nc .acts{margin-top:auto;padding-top:12px}
+  /* a short results page still reaches the bottom, so the search box can always come up under the header */
+  main.wrap:has(#hits:not([hidden]):not(:empty)){min-height:calc(100svh - 190px)}
+  /* the big two leave room for the small ones under them */
+  #list .kcs .pt[data-kind="explain"],#list .kcs .pt[data-kind="summary"]{min-height:clamp(150px,22vh,220px)!important}
+  /* the dim layer and the file reader reach every edge; only what is inside stops short of the bar */
+  html.bn-room .nm-back:not(.ask){right:0;bottom:0;padding:20px calc(20px + var(--bn-r,0px)) calc(20px + var(--bn-b,0px)) 20px}
+  html.bn-room .vw{right:0}
+  html.bn-room .vw-sc{padding-right:calc(var(--bn-r,0px) + 8px)}
+  /* wider sheets: less scrolling, lists in two columns */
+  .nm.qs{max-width:680px}
+  .nm.pf{max-width:680px}
+  .nm.pf .g{grid-template-columns:repeat(4,minmax(0,1fr))}
+}
+@media (min-width:761px) and (max-width:1099px) and (min-height:501px){
+  /* the bottom bar floats over the footer, not over an empty strip under it */
+  body.hasbnav{padding-bottom:0}
+  body.hasbnav footer{padding-bottom:calc(118px + env(safe-area-inset-bottom))}
+  .se-hint{bottom:calc(112px + env(safe-area-inset-bottom))}
+}
+@media (min-width:761px) and (max-width:999px) and (min-height:501px){
+  #home .tile:nth-last-child(1 of .tile):nth-child(odd of .tile){grid-column:1/-1}
+}
+@media (min-width:1000px) and (min-height:501px){
+  #home.tiles{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .nm.qs:has(.tsr){max-width:860px}
+  .nm.qs .tsg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+  .nm.qs .tsg h3{grid-column:1/-1}
+  .nm.qs .tsg .tsr{margin:0!important}
+}
+@media (min-width:1100px) and (min-height:501px){
+  .chips{gap:7px!important}
+  .chips button{padding:0 11px!important;font-size:.875rem!important}
+}
+@media (min-width:1100px) and (max-width:1299px) and (min-height:501px){
+  .chips{gap:5px!important}
+  .chips button{padding:0 9px!important}
+}
+@media (min-width:761px) and (min-height:501px) and (max-height:820px){
+  /* short laptop screens: the question, its four answers and the explanation fit with less scrolling */
+  .qs .qq.nqq{padding:14px 16px;margin:8px 0 10px}
+  .qs .op{min-height:46px;padding-block:7px!important;margin-bottom:6px}
+}
+@media (min-width:1600px) and (min-height:501px){
+  .wrap,.frame{max-width:1400px}
+  body.hasbnav .wrap{padding-right:max(18px,calc(126px - max(0px,(100vw - 1400px)/2)))}
+}
+</style>
 <script defer src="fx/spark.js?v=202612221930"></script>
 <script defer src="fx/flip.js?v=202612221930"></script>
 <script defer src="fx/refine.js?v=202612221930"></script>
