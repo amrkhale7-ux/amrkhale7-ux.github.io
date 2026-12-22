@@ -1353,7 +1353,7 @@ document.addEventListener('click',e=>{const a=e.target.closest('a.btn.dl');if(!a
  const href=a.getAttribute('href'),name=decodeURIComponent(href.split('?')[0].split('/').pop()||'oyka.pdf');
  const ac=window.AbortController?new AbortController():null,job={ac,t:0};jobs.set(a,job);
  a.setAttribute('aria-busy','true');a.setAttribute('aria-label','بيتحمّل، دوس تاني عشان توقّفه');pct(a,0);shrink(a);say('التحميل بدأ');
- fetch(href,ac?{signal:ac.signal}:{}).then(async r=>{if(!r.ok)throw 0;const n=+r.headers.get('content-length')||0;
+ fetch(href,ac?{signal:ac.signal,headers:{'X-Oyka-Keep':'1'}}:{headers:{'X-Oyka-Keep':'1'}}).then(async r=>{if(!r.ok)throw 0;const n=+r.headers.get('content-length')||0;
   if(!n||!r.body||!r.body.getReader){a.classList.add('dl-spin');pct(a,.28);return r.blob()}
   const rd=r.body.getReader(),parts=[];let got=0;
   for(;;){const {done,value}=await rd.read();if(done)break;parts.push(value);got+=value.length;pct(a,got/n)}
@@ -1386,7 +1386,7 @@ async function open(url,title){if(cur)close();
  const c=cur={el,zoom:1};history.pushState(Object.assign({},history.state,{oykaView:1}),'');
  el.querySelector('.vx').onclick=()=>close();
  const sc=el.querySelector('.vw-sc'),vn=el.querySelector('.vn');
- try{const m=await pdfjs();const doc=await m.getDocument({url}).promise;if(cur!==c){doc.destroy();return}c.doc=doc;
+ try{const m=await pdfjs();const doc=await m.getDocument({url,disableRange:true,httpHeaders:{'X-Oyka-Keep':'1'}}).promise;if(cur!==c){doc.destroy();return}c.doc=doc;
   const p1=await doc.getPage(1),v1=p1.getViewport({scale:1}),ratio=v1.height/v1.width;
   sc.innerHTML=Array.from({length:doc.numPages},(_,k)=>`<div class="vw-pg" data-n="${k+1}"><i>${k+1}</i></div>`).join('');
   const slots=[...sc.querySelectorAll('.vw-pg')];
@@ -1446,7 +1446,7 @@ async function open(url,title){if(cur)close();
    if(hit||wd)hintOff()}
   const rezoom=z=>{const at=sc.scrollTop/(sc.scrollHeight||1);c.zoom=Math.max(1,Math.min(3,z));slots.forEach(s=>{delete s.dataset.r;s.innerHTML=`<i>${s.dataset.n}</i>`;io.unobserve(s)});size();sc.scrollTop=at*sc.scrollHeight;slots.forEach(s=>io.observe(s));where()};
   el.querySelector('.zi').onclick=()=>rezoom(c.zoom+.5);el.querySelector('.zo').onclick=()=>rezoom(c.zoom-.5);
- clearTimeout(slow)}catch(e){clearTimeout(slow);if(cur===c)sc.innerHTML=fb}}
+ clearTimeout(slow)}catch(e){clearTimeout(slow);if(cur===c)sc.innerHTML=navigator.onLine===false?'<p class="vw-msg">الملف ده مش محفوظ على جهازك لسه.</p><p class="vw-msg">افتحه مرة وإنت متصل بالنت، وبعد كده هيفتح من غير نت.</p>':fb}}
 document.addEventListener('click',e=>{const a=e.target.closest('a[data-view]');if(!a)return;e.preventDefault();const card=a.closest('.card');
  const sec=card&&card.closest('section')&&card.closest('section').querySelector('.sh h2');
  if(window.oykaTrack)window.oykaTrack('open',{file:a.dataset.view,section:sec?sec.textContent.trim():''});
@@ -1490,7 +1490,10 @@ paint();
 /* add oyka to the home screen: Android install button, iPhone steps */
 (function(){
 const lsg=k=>{try{return localStorage.getItem(k)}catch(e){return null}},lss=(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}};
-if('serviceWorker' in navigator)addEventListener('load',()=>navigator.serviceWorker.register('/sw.js').catch(()=>{}));
+if('serviceWorker' in navigator)addEventListener('load',()=>{navigator.serviceWorker.register('/sw.js',{updateViaCache:'none'}).catch(()=>{});
+ /* offline: hand the worker what this visit already loaded, so the site opens next time with no internet */
+ navigator.serviceWorker.ready.then(reg=>{const w=reg.active;if(!w)return;const o=location.origin,list=['/'];
+  for(const x of performance.getEntriesByType('resource'))if(x.name.startsWith(o+'/'))list.push(x.name.slice(o.length));w.postMessage({oykaWarm:list})}).catch(()=>{})});
 if(matchMedia('(display-mode: standalone)').matches||navigator.standalone)return;
 const ua=navigator.userAgent,ios=/iphone|ipad|ipod/i.test(ua)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
 const iosSafari=ios&&!/CriOS|FxiOS|EdgiOS|OPiOS|GSA\/|Instagram|FBAN|FBAV|Line\/|Snapchat|TikTok|musical_ly/i.test(ua);
@@ -3020,6 +3023,41 @@ html.dark .cover .mid{background:#000}
    if(Math.abs(scrollY-v)<3)return;
    if(window.oykaLenis)try{window.oykaLenis.scrollTo(v,{immediate:true,force:true})}catch(e){}
    se.scrollTop=v},d)})});
+})();
+</script>
+<style id="offline">
+/* offline: files saved on this device, and a short note when there is no internet */
+.meta i.off{display:inline-flex;align-items:center;gap:3px;color:var(--hm-olive-ink,#4d5b29)!important;font-weight:600}
+.meta i.off svg{width:12px;height:12px;flex:none;fill:none;stroke:currentColor;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+.ofl{position:fixed;left:50%;bottom:calc(96px + env(safe-area-inset-bottom));z-index:60;transform:translate(-50%,12px);opacity:0;pointer-events:none;
+ width:max-content;max-width:calc(100% - 40px);box-sizing:border-box;padding:10px 16px;border-radius:14px;background:#7a1f35;color:#fff8ec;
+ font:600 13.5px/1.5 Cairo,system-ui,sans-serif;text-align:center;box-shadow:0 10px 28px rgba(27,20,25,.28);transition:opacity .25s,transform .25s;direction:rtl}
+.ofl.on{opacity:1;transform:translate(-50%,0);pointer-events:auto}
+@media (min-width:761px){.ofl{bottom:28px}}
+@media (prefers-reduced-motion:reduce){.ofl{transition:none}}
+</style>
+<script id="offline-js">
+/* marks the files saved on this device («يفتح من غير نت»), and tells the student when the internet is off */
+(function(){
+const F='oyka-files-v1',ICO='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg>';
+const norm=p=>{try{return decodeURIComponent(p)}catch(e){return p}};
+let have=new Set(),q=0;
+function mark(){q=0;document.querySelectorAll('.meta .sz[data-f]').forEach(sz=>{const on=have.has(norm(sz.dataset.f)),b=sz.parentNode.querySelector('i.off');
+ if(on&&!b){const i=document.createElement('i');i.className='off';i.innerHTML=ICO+'<span>يفتح من غير نت</span>';sz.after(i)}else if(!on&&b)b.remove()})}
+const soon=()=>{if(!q)q=requestAnimationFrame(mark)};
+function load(){if(!('caches' in window))return;caches.has(F).then(ok=>ok?caches.open(F).then(c=>c.keys()):[]).then(ks=>{have=new Set(ks.map(k=>norm(new URL(k.url).pathname)));soon()}).catch(()=>{})}
+let mo;const start=()=>{load();const l=document.getElementById('list');if(!mo&&l&&window.MutationObserver){mo=new MutationObserver(soon);mo.observe(l,{childList:true,subtree:true})}};
+document.addEventListener('oyka:built',start);if(window.oykaRender)start();
+let asked=false;
+if('serviceWorker' in navigator)navigator.serviceWorker.addEventListener('message',e=>{const k=e.data&&e.data.oykaSaved;if(!k)return;have.add(norm(k));soon();
+ /* ask the browser to keep the saved files (no prompt on phones; Firefox would ask, so skip it there) */
+ if(!asked&&navigator.storage&&navigator.storage.persist&&!/Firefox/i.test(navigator.userAgent)){asked=true;navigator.storage.persist().catch(()=>{})}});
+let box,tm;
+function note(t){if(!box){box=document.createElement('div');box.className='ofl';box.setAttribute('role','status');box.onclick=()=>box.classList.remove('on');document.body.appendChild(box)}
+ box.textContent=t;void box.offsetWidth;box.classList.add('on');clearTimeout(tm);tm=setTimeout(()=>box.classList.remove('on'),6000)}
+const off=()=>note('مفيش نت دلوقتي. الملفات اللي مكتوب عليها «يفتح من غير نت» بتفتح عادي.');
+addEventListener('offline',off);addEventListener('online',()=>{if(box)box.classList.remove('on')});
+if(navigator.onLine===false)addEventListener('load',()=>setTimeout(off,900));
 })();
 </script>
 <script defer src="vendor/gsap.min.js?v=3.15.1"></script>
