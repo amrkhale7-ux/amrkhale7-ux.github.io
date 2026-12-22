@@ -316,7 +316,7 @@ window.oykaFlip=function(host,o){
   const el=document.createElement('div');el.className='flp fc';el.tabIndex=0;el.setAttribute('role','button');
   el.innerHTML=`<span class="flp-sh" aria-hidden="true"></span><div class="flp-r"><div class="flp-f flp-a"><div class="flp-in">${o.front}</div></div><div class="flp-f flp-b"><div class="flp-in" data-lenis-prevent>${o.back}</div></div></div><span class="swl" aria-hidden="true"></span>`;
   host.replaceChildren(el);
-  const rotor=el.querySelector('.flp-r'),A=el.querySelector('.flp-a'),B=el.querySelector('.flp-b'),lab=el.querySelector('.swl'),sh=el.querySelector('.flp-sh');
+  const A=el.querySelector('.flp-a'),B=el.querySelector('.flp-b'),lab=el.querySelector('.swl'),sh=el.querySelector('.flp-sh');
   const G=RM.matches?null:holo();if(G){A.insertBefore(G.canvas,A.firstChild);A.classList.add('hl')}
   let back=!!o.flipped,goal=back?180:0,drag=null,raf=0,last=0,over=false,awake=performance.now(),px=.5,py=.5;
   const s={t:goal,vt:0,tx:0,vx:0,ty:0,vy:0,lx:.36,vlx:0,ly:.26,vly:0,k:1,vk:0},clock=Math.random()*40;
@@ -334,11 +334,17 @@ window.oykaFlip=function(host,o){
       [s.tx,s.vx]=spr(s.tx,s.vx,gx,150,18,h);[s.ty,s.vy]=spr(s.ty,s.vy,gy,150,18,h);[s.lx,s.vlx]=spr(s.lx,s.vlx,lx,220,30,h);[s.ly,s.vly]=spr(s.ly,s.vly,ly,220,30,h);[s.k,s.vk]=spr(s.k,s.vk,k,320,30,h)}
     const f=Math.abs(Math.cos(s.t*Math.PI/180));
     const still=!drag&&Math.abs(s.t-goal)<.05&&Math.abs(s.vt)<.5;if(still){s.t=goal;s.vt=0}
-    rotor.style.transform=`perspective(1100px) scale(${s.k.toFixed(4)}) rotateX(${(back&&still?0:s.tx).toFixed(3)}deg) rotateY(${(s.t+(back&&still?0:s.ty)).toFixed(3)}deg)`;
+    turn(back&&still?0:s.tx,s.t+(back&&still?0:s.ty),s.k);
     sh.style.transform=`scaleX(${(.1+.9*f).toFixed(3)})`;sh.style.opacity=(.15+.85*f*f).toFixed(3);
     if(G&&G.canvas.parentNode===A&&Math.cos(s.t*Math.PI/180)>-.05)G.draw(s);
     const busy=!still||drag||drift||(over&&!back)||Math.abs(s.vx)+Math.abs(s.vy)+Math.abs(s.vk)*40>.03||Math.abs(s.tx-gx)+Math.abs(s.ty-gy)>.03;
     if(busy)raf=requestAnimationFrame(frame);else last=0}
+  /* Each side turns by itself and only the side that faces you shows; they change over exactly when the card is edge-on.
+     iPhones don't reliably hide the back of a 3D card that holds a moving canvas (the question stayed on, mirrored, then the answer jumped in), so nothing here leans on backface-visibility. */
+  let facing=null;
+  function turn(rx,ry,k){const c=`perspective(1100px) scale(${k.toFixed(4)}) rotateX(${rx.toFixed(3)}deg) rotateY(`,f=Math.cos(ry*Math.PI/180)>=0;
+    A.style.transform=c+ry.toFixed(3)+'deg)';B.style.transform=c+(ry+180).toFixed(3)+'deg)';
+    if(f!==facing){facing=f;A.classList.toggle('off',!f);B.classList.toggle('off',f)}}
   const wake=()=>{awake=performance.now();if(!raf&&!RM.matches){last=0;raf=requestAnimationFrame(frame)}};
   function to(deg){goal=deg;const b=Math.abs(Math.round(deg/180))%2===1;if(b!==back){back=b;if(back)B.firstChild.scrollTop=0;face();if(o.onFlip)o.onFlip(back)}wake()}
   const flip=()=>to(back?goal-180:goal+180);
@@ -359,6 +365,6 @@ window.oykaFlip=function(host,o){
   el.addEventListener('pointerleave',()=>{over=false;wake()});
   el.addEventListener('click',e=>{if(e.detail===0)flip()}); /* a screen reader's press has no pointer */
   el.addEventListener('keydown',e=>{if(e.key!=='Enter'&&e.key!==' ')return;e.preventDefault();if(!e.repeat)flip()});
-  face();rotor.style.transform=`perspective(1100px) rotateY(${goal}deg)`;wake();
+  face();if(!RM.matches)turn(0,goal,1);wake();
   return{el,flip,get back(){return back}}};
 })();

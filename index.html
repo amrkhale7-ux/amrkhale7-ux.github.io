@@ -560,7 +560,7 @@ if(!/^#s\d/.test(location.hash)&&!matchMedia('(prefers-reduced-motion: reduce)')
 </script>
 <script>
 /* if this copy of the page is older than the published one, fetch the new one once */
-(function(V){try{fetch('/version.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{if(!j||!j.v||j.v===V)return;const k='oyka_rl_'+j.v;if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1');fetch(location.pathname,{cache:'reload'}).then(()=>location.reload(),()=>{})}).catch(()=>{})}catch(e){}})('202612222130');
+(function(V){try{fetch('/version.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{if(!j||!j.v||j.v===V)return;const k='oyka_rl_'+j.v;if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1');fetch(location.pathname,{cache:'reload'}).then(()=>location.reload(),()=>{})}).catch(()=>{})}catch(e){}})('202612222200');
 </script>
 <style>
 /* بنك الغلطات وامتحان شامل: كروت زي الخمسة اللي فوق، وزرار ابدأ ظاهر على الكارت دايماً */
@@ -3388,8 +3388,10 @@ html.dark .icr .ti{background:#2c2c30;box-shadow:inset 0 0 0 1px rgba(255,255,25
 .nm.qs:has(.flp){overflow-x:clip}
 .flp.fc{position:relative;display:block;width:100%;height:clamp(300px,48vh,430px);min-height:0!important;margin:0;padding:0!important;border:0!important;background:none!important;box-shadow:none!important;cursor:pointer;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;-webkit-tap-highlight-color:transparent;touch-action:pan-y;outline:none}
 .flp-sh{position:absolute;inset:14% 9% -3%;border-radius:22px;background:rgba(0,0,0,.42);filter:blur(20px);pointer-events:none}
-.flp-r{position:absolute;inset:0;transform-style:preserve-3d;-webkit-transform-style:preserve-3d}
-.flp-f{position:absolute;inset:0;overflow:hidden;border-radius:22px;backface-visibility:hidden;-webkit-backface-visibility:hidden}
+.flp-r{position:absolute;inset:0}
+/* both sides stay painted and ready (.001, not 0 or hidden: Safari would paint the answer late); fx/flip.js says which one shows */
+.flp-f{position:absolute;inset:0;overflow:hidden;border-radius:22px;will-change:transform,opacity}
+.flp-f.off{opacity:.001;pointer-events:none}
 .flp:focus-visible .flp-f{box-shadow:0 0 0 3px #f3d58a}
 .flp-a{background:radial-gradient(90% 70% at 50% 0,#a03350,#7a1f35 60%,#5c1426)}
 .flp-a::after{content:"";position:absolute;inset:0;border-radius:inherit;box-shadow:inset 0 0 0 1px rgba(243,213,138,.35);pointer-events:none}
@@ -3397,7 +3399,7 @@ html.dark .icr .ti{background:#2c2c30;box-shadow:inset 0 0 0 1px rgba(255,255,25
 .flp-a.hl .flp-in::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(78% 62% at 50% 50%,rgba(74,15,30,.94) 0,rgba(74,15,30,.82) 55%,rgba(74,15,30,0) 100%)}
 .flp-in{position:absolute;inset:0;z-index:0;display:flex;flex-direction:column;padding:26px 24px}
 .flp-a .flp-in{align-items:center;justify-content:center;gap:12px;text-align:center}
-.flp-b{transform:rotateY(180deg);background:var(--hm-paper-2);box-shadow:inset 0 0 0 1.5px var(--hm-olive-ink)}
+.flp-b{background:var(--hm-paper-2);box-shadow:inset 0 0 0 1.5px var(--hm-olive-ink)}
 .flp-b .flp-in{display:block;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;scrollbar-width:thin;text-align:left}
 .flp .flp-a em{color:#f3d58a!important;font-size:.9375rem!important}
 .flp .flp-a :is(.qq,.ct){color:#fff!important;margin:0;direction:ltr}
@@ -3405,8 +3407,10 @@ html.dark .icr .ti{background:#2c2c30;box-shadow:inset 0 0 0 1px rgba(255,255,25
 .flp .flp-b em{display:block;margin:0 0 10px;text-align:center;color:var(--hm-olive-ink)!important}
 .flp .swl{z-index:4}
 .flp.swr .flp-b{box-shadow:inset 0 0 0 2.5px var(--okc)}.flp.swn .flp-b{box-shadow:inset 0 0 0 2.5px var(--noc)}
-.flp[data-fade] .flp-f{transform:none;opacity:0;backface-visibility:visible;-webkit-backface-visibility:visible}
+.flp[data-fade] .flp-f{transform:none;opacity:0}
 .flp[data-fade=front] .flp-a,.flp[data-fade=back] .flp-b{opacity:1}
+/* «بالمصري» keeps its place while the question shows, so the card doesn't jump up as it turns */
+.cka[hidden]{display:block!important;visibility:hidden}
 .swh b{display:none;width:100%;text-align:center;font:600 .875rem/1.5 var(--hm-body);color:var(--hm-ink-2)}
 .swh[data-q]>:is(i,span){display:none}.swh[data-q] b{display:block}
 
@@ -3504,17 +3508,17 @@ html.dark .icr .ti{background:#2c2c30;box-shadow:inset 0 0 0 1px rgba(255,255,25
   body.hasbnav .wrap{padding-right:max(18px,calc(126px - max(0px,(100vw - 1400px)/2)))}
 }
 </style>
-<script defer src="fx/spark.js?v=202612222130"></script>
-<script defer src="fx/flip.js?v=202612222130"></script>
-<script defer src="fx/refine.js?v=202612222130"></script>
-<script defer src="fx/study.js?v=202612222130"></script>
-<script defer src="fx/keep-subject.js?v=202612222130"></script>
-<script defer src="fx/app-ui.js?v=202612222130"></script>
+<script defer src="fx/spark.js?v=202612222200"></script>
+<script defer src="fx/flip.js?v=202612222200"></script>
+<script defer src="fx/refine.js?v=202612222200"></script>
+<script defer src="fx/study.js?v=202612222200"></script>
+<script defer src="fx/keep-subject.js?v=202612222200"></script>
+<script defer src="fx/app-ui.js?v=202612222200"></script>
 <script defer src="vendor/gsap.min.js?v=3.15.1"></script>
 <script defer src="vendor/lenis.min.js?v=1.3.32"></script>
-<script defer src="fx/glass.js?v=202612222130"></script>
-<script defer src="fx/liquid-nav.js?v=202612222130"></script>
-<script defer src="fx/flow.js?v=202612222130"></script>
+<script defer src="fx/glass.js?v=202612222200"></script>
+<script defer src="fx/liquid-nav.js?v=202612222200"></script>
+<script defer src="fx/flow.js?v=202612222200"></script>
 <script defer src="fx/micro.js?v=202612210425"></script>
 <script defer src="fx/pull.js?v=202612210425"></script>
 </body>
