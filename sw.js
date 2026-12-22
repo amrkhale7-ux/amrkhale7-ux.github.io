@@ -6,8 +6,8 @@
      checked against the server when online so a re-uploaded file replaces the old copy
    - admin, CMS, stats and version.json are left alone; calls to Google (analytics, comments) are not touched */
 const APP='oyka-app-v2',FILES='oyka-files-v1',FONTS='oyka-fonts-v1',KEEP=[APP,FILES,FONTS];
-const CORE=['/','/manifest.webmanifest?v=2','/favicon.svg','/icon-192.png?v=2','/apple-touch-icon.png?v=2','/settings.json','/library.json',
- '/pdfjs/legacy/pdf.min.mjs','/pdfjs/legacy/pdf.worker.min.mjs'];
+/* small on purpose, so the worker is ready within a second or two; pdf.js and the rest come with the page's warm list */
+const CORE=['/','/manifest.webmanifest?v=2','/favicon.svg','/icon-192.png?v=2','/apple-touch-icon.png?v=2','/settings.json','/library.json'];
 const SKIP=/^\/(admin|cms|stats)(\/|\.html|$)|^\/(version\.json|cms-config\.yml|sw\.js)$/;
 const WAIT=4000;
 
@@ -61,8 +61,9 @@ async function pdf(e,u){const r=e.request,key=u.pathname,range=r.headers.get('ra
  const c=await caches.open(FILES),hit=await c.match(key);
  if(hit){if(range)return slice(hit,range);return keep?fresh(e,c,key,hit):hit}
  if(!keep||range)return fetch(r);
- const res=await fetch(key,{cache:'no-cache'});
- if(res.status===200)keepFile(e,c,key,res.clone());
+ busy.add(key);
+ const res=await fetch(key,{cache:'no-cache'}).catch(x=>{busy.delete(key);throw x});
+ if(res.status===200)e.waitUntil(c.put(key,res.clone()).then(()=>tell({oykaSaved:key})).catch(()=>{}).finally(()=>busy.delete(key)));else busy.delete(key);
  return res}
 
 self.addEventListener('fetch',e=>{const r=e.request;if(r.method!=='GET')return;const u=new URL(r.url);
@@ -73,8 +74,13 @@ self.addEventListener('fetch',e=>{const r=e.request;if(r.method!=='GET')return;c
  if(r.mode!=='navigate'&&(versioned(u)||libs(u)))return e.respondWith(cacheFirst(e,key,!versioned(u)));
  e.respondWith(netFirst(e,key))});
 
+/* a file opened or downloaded before this worker was in charge: the page asks again once it is */
+const busy=new Set();
+async function keepUrl(s){try{const u=new URL(s,location.origin);if(u.origin!==location.origin||!isPdf(u))return;const key=u.pathname,c=await caches.open(FILES);
+ if(busy.has(key)||await c.match(key))return;busy.add(key);try{const res=await fetch(key,{cache:'no-cache'});if(res.status===200){await c.put(key,res);tell({oykaSaved:key})}}finally{busy.delete(key)}}catch(x){}}
+
 /* the first visit loads before this worker is in charge: the page sends what it used so that is saved too */
-self.addEventListener('message',e=>{const d=e.data||{};if(!Array.isArray(d.oykaWarm))return;
+self.addEventListener('message',e=>{const d=e.data||{};if(typeof d.oykaKeep==='string')return e.waitUntil(keepUrl(d.oykaKeep));if(!Array.isArray(d.oykaWarm))return;
  e.waitUntil(caches.open(APP).then(c=>Promise.all(d.oykaWarm.slice(0,80).map(async s=>{try{const u=new URL(s,location.origin);
   if(u.origin!==location.origin||SKIP.test(u.pathname)||isPdf(u))return;const key=u.pathname==='/index.html'?'/':u.pathname+u.search;if(await c.match(key))return;
   const res=await fetch(key);if(res.ok&&res.type==='basic')await put(c,key,res)}catch(x){}}))))});

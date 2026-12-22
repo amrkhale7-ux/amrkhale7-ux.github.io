@@ -1353,6 +1353,7 @@ document.addEventListener('click',e=>{const a=e.target.closest('a.btn.dl');if(!a
  const href=a.getAttribute('href'),name=decodeURIComponent(href.split('?')[0].split('/').pop()||'oyka.pdf');
  const ac=window.AbortController?new AbortController():null,job={ac,t:0};jobs.set(a,job);
  a.setAttribute('aria-busy','true');a.setAttribute('aria-label','بيتحمّل، دوس تاني عشان توقّفه');pct(a,0);shrink(a);say('التحميل بدأ');
+ if(window.oykaKeepFile)window.oykaKeepFile(href);
  fetch(href,ac?{signal:ac.signal,headers:{'X-Oyka-Keep':'1'}}:{headers:{'X-Oyka-Keep':'1'}}).then(async r=>{if(!r.ok)throw 0;const n=+r.headers.get('content-length')||0;
   if(!n||!r.body||!r.body.getReader){a.classList.add('dl-spin');pct(a,.28);return r.blob()}
   const rd=r.body.getReader(),parts=[];let got=0;
@@ -1386,6 +1387,7 @@ async function open(url,title){if(cur)close();
  const c=cur={el,zoom:1};history.pushState(Object.assign({},history.state,{oykaView:1}),'');
  el.querySelector('.vx').onclick=()=>close();
  const sc=el.querySelector('.vw-sc'),vn=el.querySelector('.vn');
+ if(window.oykaKeepFile)window.oykaKeepFile(url);
  try{const m=await pdfjs();const doc=await m.getDocument({url,disableRange:true,httpHeaders:{'X-Oyka-Keep':'1'}}).promise;if(cur!==c){doc.destroy();return}c.doc=doc;
   const p1=await doc.getPage(1),v1=p1.getViewport({scale:1}),ratio=v1.height/v1.width;
   sc.innerHTML=Array.from({length:doc.numPages},(_,k)=>`<div class="vw-pg" data-n="${k+1}"><i>${k+1}</i></div>`).join('');
@@ -1490,10 +1492,10 @@ paint();
 /* add oyka to the home screen: Android install button, iPhone steps */
 (function(){
 const lsg=k=>{try{return localStorage.getItem(k)}catch(e){return null}},lss=(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}};
-if('serviceWorker' in navigator)addEventListener('load',()=>{navigator.serviceWorker.register('/sw.js',{updateViaCache:'none'}).catch(()=>{});
+if('serviceWorker' in navigator){navigator.serviceWorker.register('/sw.js',{updateViaCache:'none'}).catch(()=>{});addEventListener('load',()=>{
  /* offline: hand the worker what this visit already loaded, so the site opens next time with no internet */
- navigator.serviceWorker.ready.then(reg=>{const w=reg.active;if(!w)return;const o=location.origin,list=['/'];
-  for(const x of performance.getEntriesByType('resource'))if(x.name.startsWith(o+'/'))list.push(x.name.slice(o.length));w.postMessage({oykaWarm:list})}).catch(()=>{})});
+ navigator.serviceWorker.ready.then(reg=>{const w=reg.active;if(!w)return;const o=location.origin,list=['/','/pdfjs/legacy/pdf.min.mjs','/pdfjs/legacy/pdf.worker.min.mjs'];
+  for(const x of performance.getEntriesByType('resource'))if(x.name.startsWith(o+'/'))list.push(x.name.slice(o.length));w.postMessage({oykaWarm:list})}).catch(()=>{})});}
 if(matchMedia('(display-mode: standalone)').matches||navigator.standalone)return;
 const ua=navigator.userAgent,ios=/iphone|ipad|ipod/i.test(ua)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
 const iosSafari=ios&&!/CriOS|FxiOS|EdgiOS|OPiOS|GSA\/|Instagram|FBAN|FBAV|Line\/|Snapchat|TikTok|musical_ly/i.test(ua);
@@ -3048,6 +3050,8 @@ const soon=()=>{if(!q)q=requestAnimationFrame(mark)};
 function load(){if(!('caches' in window))return;caches.has(F).then(ok=>ok?caches.open(F).then(c=>c.keys()):[]).then(ks=>{have=new Set(ks.map(k=>norm(new URL(k.url).pathname)));soon()}).catch(()=>{})}
 let mo;const start=()=>{load();const l=document.getElementById('list');if(!mo&&l&&window.MutationObserver){mo=new MutationObserver(soon);mo.observe(l,{childList:true,subtree:true})}};
 document.addEventListener('oyka:built',start);if(window.oykaRender)start();
+/* also ask the worker straight out to keep an opened file: this covers a file opened before the worker was in charge of the page */
+window.oykaKeepFile=u=>{try{if('serviceWorker' in navigator)navigator.serviceWorker.ready.then(r=>r.active&&r.active.postMessage({oykaKeep:u})).catch(()=>{})}catch(e){}};
 let asked=false;
 if('serviceWorker' in navigator)navigator.serviceWorker.addEventListener('message',e=>{const k=e.data&&e.data.oykaSaved;if(!k)return;have.add(norm(k));soon();
  /* ask the browser to keep the saved files (no prompt on phones; Firefox would ask, so skip it there) */
