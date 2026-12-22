@@ -557,7 +557,7 @@ try{if(localStorage.getItem('oyka_theme')==='dark')document.documentElement.clas
 </script>
 <script>
 /* if this copy of the page is older than the published one, fetch the new one once */
-(function(V){try{fetch('/version.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{if(!j||!j.v||j.v===V)return;const k='oyka_rl_'+j.v;if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1');fetch(location.pathname,{cache:'reload'}).then(()=>location.reload(),()=>{})}).catch(()=>{})}catch(e){}})('202612220950');
+(function(V){try{fetch('/version.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{if(!j||!j.v||j.v===V)return;const k='oyka_rl_'+j.v;if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1');fetch(location.pathname,{cache:'reload'}).then(()=>location.reload(),()=>{})}).catch(()=>{})}catch(e){}})('202612221300');
 </script>
 <style>
 /* بنك الغلطات وامتحان شامل: كروت زي الخمسة اللي فوق، وزرار ابدأ ظاهر على الكارت دايماً */
@@ -3136,6 +3136,14 @@ if(navigator.onLine===false)addEventListener('load',()=>setTimeout(off,900));
 .ctn .pbr{grid-column:1/-1;height:6px;margin-top:6px;border-radius:9px;background:var(--hm-rule);overflow:hidden}
 .ctn .pbr i{display:block;height:100%;border-radius:9px;background:var(--hm-band)}
 html.dark .ctn{border-color:#9b2f4a}
+/* «×» takes a carry-on card off the home screen */
+.ctw{position:relative}
+.ctw .ctn{padding-inline-end:60px}
+.ctx{position:absolute;inset-inline-end:8px;top:50%;width:44px;height:44px;margin-top:-22px;display:grid;place-items:center;padding:0;border:0;border-radius:50%;background:none;color:var(--hm-ink-2);cursor:pointer}
+.ctx svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round}
+.ctx:hover{background:color-mix(in srgb,var(--hm-ink) 10%,transparent);color:var(--hm-ink)}
+.ctx:active{background:color-mix(in srgb,var(--hm-ink) 18%,transparent)}
+.ctx:focus-visible{outline:2px solid var(--hm-ink);outline-offset:-2px}
 html.lsp-on.dark :is(.ctn,.hit){background:color-mix(in srgb,var(--hm-paper-2,#1c1c1e) 60%,transparent)}
 
 /* search results: one row for a lecture, with everything it has */
@@ -3227,7 +3235,7 @@ html.dark .nm .nmw{color:var(--hm-ink)}
 @keyframes nmno{25%{transform:translateX(7px)}50%{transform:translateX(-6px)}75%{transform:translateX(3px)}}
 @media (prefers-reduced-motion:reduce){.nm.no{animation:none}.ofs .kp i{transition:none}}
 </style>
-<script defer src="fx/study.js?v=202612220950"></script>
+<script defer src="fx/study.js?v=202612221300"></script>
 <script defer src="fx/keep-subject.js?v=202612220950"></script>
 <script defer src="vendor/gsap.min.js?v=3.15.1"></script>
 <script defer src="vendor/lenis.min.js?v=1.3.32"></script>
