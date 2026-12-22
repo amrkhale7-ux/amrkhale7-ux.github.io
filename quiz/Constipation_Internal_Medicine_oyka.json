@@ -10,7 +10,7 @@
    ],
    "a": 1,
    "x": {
-    "r": "السلايد بتقول 20–30% من الـ adults، وده اللي مخليها من أشهر شكاوى الـ GI.",
+    "r": "السلايد بتقول ‎20–30%‎ من الـ adults، وده اللي مخليها من أشهر شكاوى الـ GI.",
     "w": [
      "أقل من الرقم اللي في السلايد.",
      "",
@@ -70,12 +70,12 @@
    ],
    "a": 2,
    "x": {
-    "r": "أقل من 3 مرات في الأسبوع يبقى constipation.",
+    "r": "أقل من ‎3‎ مرات في الأسبوع يبقى constipation.",
     "w": [
      "أقل من الحد اللي في التعريف.",
      "أقل من الحد اللي في التعريف.",
      "",
-     "اللي بيعمل 4 مرات مثلاً لسه في الطبيعي، لأن الحد 3."
+     "اللي بيعمل ‎4‎ مرات مثلاً لسه في الطبيعي، لأن الحد ‎3‎."
     ],
     "p": "Symptom-Based Definition"
    }
@@ -90,11 +90,11 @@
    ],
    "a": 1,
    "x": {
-    "r": "type 1 وtype 2 هما الـ hard أو lumpy.",
+    "r": "type ‎1‎ وtype ‎2‎ هما الـ hard أو lumpy.",
     "w": [
      "دول الـ normal.",
      "",
-     "type 5 معناه lacking fiber وtype 6 معناه inflammation.",
+     "type ‎5‎ معناه lacking fiber وtype ‎6‎ معناه inflammation.",
      "دول ناحية الـ inflammation والـ diarrhea."
     ],
     "p": "Symptom-Based Definition"
@@ -130,12 +130,12 @@
    ],
    "a": 0,
    "x": {
-    "r": "type 3 شكله sausage فيه cracks، وهو normal.",
+    "r": "type ‎3‎ شكله sausage فيه cracks، وهو normal.",
     "w": [
      "",
-     "type 1 كور منفصلة ناشفة.",
-     "type 5 عبارة عن soft blobs with clear-cut edges.",
-     "type 7 سايل من غير solid pieces."
+     "type ‎1‎ كور منفصلة ناشفة.",
+     "type ‎5‎ عبارة عن soft blobs with clear-cut edges.",
+     "type ‎7‎ سايل من غير solid pieces."
     ],
     "p": "Bristol Stool Chart"
    }
@@ -150,12 +150,12 @@
    ],
    "a": 2,
    "x": {
-    "r": "الـ chart كاتب على type 5: lacking fiber.",
+    "r": "الـ chart كاتب على type ‎5‎: lacking fiber.",
     "w": [
-     "ده type 1.",
-     "الـ normal هما type 3 وtype 4.",
+     "ده type ‎1‎.",
+     "الـ normal هما type ‎3‎ وtype ‎4‎.",
      "",
-     "ده type 7."
+     "ده type ‎7‎."
     ],
     "p": "Bristol Stool Chart"
    }
@@ -170,7 +170,7 @@
    ],
    "a": 1,
    "x": {
-    "r": "الأعراض موجودة ≥ 3 months.",
+    "r": "الأعراض موجودة ‎≥ 3 months‎.",
     "w": [
      "أقل من المطلوب.",
      "",
@@ -190,11 +190,11 @@
    ],
    "a": 3,
    "x": {
-    "r": "الـ onset لازم يكون ≥ 6 months.",
+    "r": "الـ onset لازم يكون ‎≥ 6 months‎.",
     "w": [
      "قليل جداً على الـ criteria.",
      "أقل من المطلوب.",
-     "أقل من المطلوب، الـ onset 6 شهور.",
+     "أقل من المطلوب، الـ onset ‎6‎ شهور.",
      ""
     ],
     "p": "Rome IV Diagnostic Criteria"
@@ -210,7 +210,7 @@
    ],
    "a": 0,
    "x": {
-    "r": "لازم ≥ 2 من الـ criteria.",
+    "r": "لازم ‎≥ 2‎ من الـ criteria.",
     "w": [
      "",
      "واحد بس يكفي في الـ symptom-based definition، مش هنا.",
@@ -490,7 +490,7 @@
    ],
    "a": 1,
    "x": {
-    "r": "الهدف 20–30 g/day.",
+    "r": "الهدف ‎20–30 g/day‎.",
     "w": [
      "ده رقم جرعة الـ methylcellulose.",
      "",
@@ -550,7 +550,7 @@
    ],
    "a": 2,
    "x": {
-    "r": "الـ bisacodyl oral بيتاخد 5–10 mg at bedtime.",
+    "r": "الـ bisacodyl oral بيتاخد ‎5–10 mg‎ at bedtime.",
     "w": [
      "دي جرعة الـ lubiprostone.",
      "دي جرعة الـ prucalopride.",
