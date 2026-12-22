@@ -11,7 +11,7 @@ const jget=(k,d)=>{try{return JSON.parse(get(k))||d}catch(e){return d}};
 /* ---------- 1 · the logo grows as you scroll (home, once each time the site is opened) ---------- */
 /* It grows, holds a moment, then shrinks with the scroll into a thin header that stays on top. */
 (function(){const st=$('stage');if(!st)return;
-  const q=s=>st.querySelector(s),stage=q('.se-stage'),fr=q('.se-frame'),lg=q('.se-logo'),ti=q('.se-title'),hi=q('.se-hint'),ov=q('.se-over'),cL=q('.se-c.l'),cR=q('.se-c.r'),ln=q('.se-line'),hg=st.querySelectorAll('.hang');
+  const q=s=>st.querySelector(s),stage=q('.se-stage'),fr=q('.se-frame'),lg=q('.se-logo'),ti=q('.se-title'),hi=q('.se-hint'),ov=q('.se-over'),cL=q('.se-c.l'),cR=q('.se-c.r'),ln=q('.se-line'),dk=q('.se-dk'),mk=q('.se-mark'),hg=st.querySelectorAll('.hang');
   const cl=(v,a,b)=>v<a?a:v>b?b:v,ss=(a,b,x)=>{const t=cl((x-a)/(b-a),0,1);return t*t*(3-2*t)},mix=(a,b,t)=>a+(b-a)*t;
   let W=0,HH=0,BAR=0,N=215,mw=300,mh=48,cur=0,goal=0,raf=0,on=root.classList.contains('stg');
   function measure(){W=stage.clientWidth;HH=stage.clientHeight;N=innerWidth>760?215:112;mw=ov.offsetWidth||300;mh=ov.offsetHeight||48;BAR=parseFloat(getComputedStyle(root).getPropertyValue('--sb'))||0}
@@ -22,11 +22,12 @@ const jget=(k,d)=>{try{return JSON.parse(get(k))||d}catch(e){return d}};
     const big=Math.min(W*.74,860),lh=big*.331,m1=1-ss(.62,.8,out),gap=mix(.05*s0,24,e),m0=mix(s0*.66/mw,1,e);
     let k=mix(s0*.66/big,1,e);const room=lh+(24+mh)*m1;if(out)k=Math.min(1,h*mix(.7,.6,out)/room);
     const ms=out?k:m0,L=lh*k,g=out?gap*k:gap,all=L+(g+mh*ms)*m1,mid=out?h/2:HH/2-up,cy=mid-all/2+L/2+(1-e)*s0*.05;
+    const mv=mk.firstElementChild?ss(.72,.94,out):0,mr=mv?+mk.querySelector('svg').dataset.r:1,mh2=Math.min(h-9,W*.86/mr);dk.style.opacity=mv;lg.style.opacity=1-ss(.66,.84,mk.firstElementChild?out:0);mk.style.visibility=mv?'visible':'hidden';mk.style.opacity=mv;if(mv){mk.style.height=mh2.toFixed(1)+'px';mk.style.width=(mh2*mr).toFixed(1)+'px';mk.style.transform=`translate(-50%,-50%) translateY(${((h-3)/2).toFixed(1)}px)`}
     lg.style.width=big+'px';lg.style.transform=`translate(-50%,-50%) translateY(${(cy-HH/2).toFixed(1)}px) scale(${k.toFixed(4)})`;
     ov.style.opacity=m1;ov.style.transform=`translate(-50%,-50%) translateY(${(cy+L/2+g+mh*ms/2-HH/2).toFixed(1)}px) scale(${ms.toFixed(4)})`;
     const c=out?Math.min(1,h*1.35/N):mix(s0*.42/N,1,e);
     cL.style.transform=`translate(${x.toFixed(1)}px,${y.toFixed(1)}px) scale(${c.toFixed(4)})`;cR.style.transform=`translate(${(-x).toFixed(1)}px,${y.toFixed(1)}px) scale(${c.toFixed(4)})`;
-    const ho=ss(.5,.85,e);hg.forEach(n=>n.style.opacity=ho);
+    const ho=ss(.5,.85,e)*(1-mv);hg.forEach(n=>n.style.opacity=ho);
     ln.style.opacity=ss(0,.1,out);ln.style.transform=`translateY(${(h-3).toFixed(1)}px)`;
     const o=ss(.02,.2,p);ti.style.opacity=1-o;ti.style.transform=`translateY(${(s0/2-up+22+(HH/2-s0/2)*e*.6).toFixed(1)}px)`;
     const gone=ss(0,.16,p);hi.style.opacity=1-gone;hi.style.visibility=gone>=1?'hidden':''}
@@ -50,7 +51,7 @@ const jget=(k,d)=>{try{return JSON.parse(get(k))||d}catch(e){return d}};
 function askOn(d){if(d.__ui)return;d.__ui=1;const mouse=matchMedia('(hover: hover) and (pointer: fine)').matches;let off=null;
   if(mouse&&!RM.matches){const c=document.createElement('canvas');c.className='ask-c';c.setAttribute('aria-hidden','true');d.insertBefore(c,d.firstChild);
     const go=()=>{if(d.isConnected&&window.oykaSwarm)off=window.oykaSwarm(d,c)};
-    if(window.oykaSwarm)go();else{const s=document.createElement('script');s.src='fx/swarm.js?v=202612221800';s.onload=go;document.head.appendChild(s)}}
+    if(window.oykaSwarm)go();else{const s=document.createElement('script');s.src='fx/swarm.js?v=202612221900';s.onload=go;document.head.appendChild(s)}}
   d.addEventListener('pointerdown',e=>{if(e.pointerType!=='mouse'&&window.oykaSpark)window.oykaSpark(e.clientX,e.clientY,{radius:42,size:16})});
   new MutationObserver((m,o)=>{if(d.isConnected)return;o.disconnect();if(off)off();if(window.oykaStage)window.oykaStage.name()}).observe(document.body,{childList:true})}
 document.querySelectorAll('.nm-back.ask').forEach(askOn);
