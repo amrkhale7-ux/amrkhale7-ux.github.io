@@ -1,0 +1,778 @@
+{
+ "mcq": [
+  {
+   "q": "PAD is best defined as:",
+   "o": [
+    "Inflammation of the leg veins",
+    "Occlusion of the coronary vessels",
+    "Atherosclerotic occlusive disease of the arteries of the extremities",
+    "Occlusion of the intracranial vessels"
+   ],
+   "a": 2,
+   "x": {
+    "r": "الـ PAD انسداد atherosclerotic في شرايين الأطراف، upper أو lower.",
+    "w": [
+     "المشكلة في الـ arteries مش الـ veins.",
+     "الـ coronary مستبعدة من التعريف.",
+     "",
+     "الـ intracranial vessels مستبعدة من التعريف."
+    ],
+    "p": "Definition & Overview"
+   }
+  },
+  {
+   "q": "PAD is considered a marker of:",
+   "o": [
+    "Systemic atherosclerosis",
+    "Venous insufficiency",
+    "Osteoporosis",
+    "Autoimmune disease"
+   ],
+   "a": 0,
+   "x": {
+    "r": "نفس الـ pathology في كل الشرايين، عشان كده بييجي مع CAD وcerebrovascular disease.",
+    "w": [
+     "",
+     "الـ PAD مرض شرايين، مالوش دعوة بالـ veins.",
+     "الـ osteoporosis اتقالت في الـ mineral bone disorder بتاع الـ CKD بس.",
+     "مش مذكورة في المحاضرة."
+    ],
+    "p": "Definition & Overview"
+   }
+  },
+  {
+   "q": "A patient with PAD is most likely to die from:",
+   "o": [
+    "Limb ischemia",
+    "Associated coronary artery disease",
+    "Hair loss and nail changes",
+    "Intermittent claudication"
+   ],
+   "a": 1,
+   "x": {
+    "r": "العيان مش بيموت من الرجل، بيموت من الـ CAD اللي معاها.",
+    "w": [
+     "الـ limb ischemia بتهدد الرجل، بس الـ heart هو السبب الأول للوفاة.",
+     "",
+     "دي trophic changes، علامات بس.",
+     "ده عرض، مش سبب وفاة."
+    ],
+    "p": "Epidemiology"
+   }
+  },
+  {
+   "q": "The first step in the development of atherosclerosis is:",
+   "o": [
+    "Monocyte recruitment",
+    "LDL oxidation",
+    "Fibrous plaque formation",
+    "Endothelial injury"
+   ],
+   "a": 3,
+   "x": {
+    "r": "أول حاجة شرخ بسيط في الـ endothelium، وبعده الـ LDL يدخل.",
+    "w": [
+     "بتيجي بعد الـ oxidation.",
+     "الـ LDL لازم يدخل الأول وبعدين يحصله oxidation.",
+     "دي آخر خطوة مش أولها.",
+     ""
+    ],
+    "p": "Etiology: Atherosclerosis"
+   }
+  },
+  {
+   "q": "After LDL infiltrates the vessel wall, the next step is:",
+   "o": [
+    "Thrombosis",
+    "Oxidation",
+    "Endothelial injury",
+    "Amputation"
+   ],
+   "a": 1,
+   "x": {
+    "r": "الترتيب: injury، وبعده LDL infiltration، وبعده oxidation، وبعده monocytes.",
+    "w": [
+     "الـ thrombosis بتيجي في الآخر على الـ plaque.",
+     "",
+     "دي قبل دخول الـ LDL.",
+     "ده علاج في الحالات المتأخرة، مش خطوة في الـ atherosclerosis."
+    ],
+    "p": "Etiology: Atherosclerosis"
+   }
+  },
+  {
+   "q": "The strongest modifiable risk factor for PAD is:",
+   "o": [
+    "Smoking",
+    "Male sex",
+    "Obesity",
+    "Age"
+   ],
+   "a": 0,
+   "x": {
+    "r": "السلايد كاتبة الـ smoking إنه strongest modifiable risk.",
+    "w": [
+     "",
+     "الـ male sex من الـ non-modifiable.",
+     "modifiable فعلاً، بس مش الأقوى.",
+     "السن non-modifiable."
+    ],
+    "p": "Risk Factors"
+   }
+  },
+  {
+   "q": "Which of the following is a non-modifiable risk factor?",
+   "o": [
+    "Hypertension",
+    "Dyslipidemia",
+    "Physical inactivity",
+    "Family history of early atherosclerosis"
+   ],
+   "a": 3,
+   "x": {
+    "r": "مقدرش أغيّر الـ family history، زي السن والـ male sex.",
+    "w": [
+     "الضغط ينفع أعمله tight control.",
+     "الدهون ينفع أحسّنها.",
+     "ينفع أخلّيه يتحرك ويتمشى.",
+     ""
+    ],
+    "p": "Risk Factors"
+   }
+  },
+  {
+   "q": "Which of the following is a disease-related risk factor?",
+   "o": [
+    "Smoking",
+    "Male sex",
+    "Elevated homocysteine",
+    "Physical inactivity"
+   ],
+   "a": 2,
+   "x": {
+    "r": "الـ homocysteine مع الـ diabetes والـ CKD والـ hypercoagulable states في عمود الـ disease-related.",
+    "w": [
+     "الـ smoking من الـ modifiable.",
+     "الـ male sex من الـ non-modifiable.",
+     "",
+     "من الـ modifiable مع الـ obesity."
+    ],
+    "p": "Risk Factors"
+   }
+  },
+  {
+   "q": "All of the following are modifiable risk factors EXCEPT:",
+   "o": [
+    "Hypertension",
+    "Age ≥ 65 years",
+    "Obesity",
+    "Dyslipidemia"
+   ],
+   "a": 1,
+   "x": {
+    "r": "السن مقدرش أغيّره، فهو الاستثناء.",
+    "w": [
+     "modifiable: أظبط الضغط.",
+     "",
+     "modifiable: أنزّل الوزن.",
+     "modifiable: أحسّن الـ lipid profile."
+    ],
+    "p": "Risk Factors"
+   }
+  },
+  {
+   "q": "Hypercoagulable states related to PAD include:",
+   "o": [
+    "Polycythemia and thrombophilia",
+    "Obesity and smoking",
+    "Hypertension and age",
+    "Claudication and gangrene"
+   ],
+   "a": 0,
+   "x": {
+    "r": "الاتنين دول مكتوبين تحت الـ hypercoagulable states: دم تقيل، أو platelets فيها مشكلة.",
+    "w": [
+     "",
+     "دول modifiable risk factors.",
+     "الضغط modifiable والسن non-modifiable.",
+     "دول أعراض، مش risk factors."
+    ],
+    "p": "Risk Factors"
+   }
+  },
+  {
+   "q": "Accelerated vascular calcification in CKD occurs especially in the:",
+   "o": [
+    "Tunica adventitia",
+    "Endothelium only",
+    "Tunica media",
+    "Fibrous cap"
+   ],
+   "a": 2,
+   "x": {
+    "r": "السلايد محددة الـ tunica media.",
+    "w": [
+     "مش الطبقة المذكورة في السلايد.",
+     "الـ endothelium بيحصله damage من الـ oxidative stress، مش ده مكان الـ calcification.",
+     "",
+     "الـ fibrous cap جزء من الـ plaque."
+    ],
+    "p": "PAD in CKD"
+   }
+  },
+  {
+   "q": "Mineral bone disorder in CKD is characterized by:",
+   "o": [
+    "Low phosphate and low PTH",
+    "High phosphate and high PTH",
+    "Low phosphate and high HDL",
+    "Normal phosphate and PTH"
+   ],
+   "a": 1,
+   "x": {
+    "r": "الـ phosphate عالي والـ PTH عالي.",
+    "w": [
+     "العكس، الاتنين عاليين.",
+     "",
+     "الـ phosphate عالي، والـ HDL مالوش دعوة هنا.",
+     "الاتنين بيزيدوا في الـ CKD."
+    ],
+    "p": "PAD in CKD"
+   }
+  },
+  {
+   "q": "Endothelial dysfunction in PAD is characterized by:",
+   "o": [
+    "Increased nitric oxide and decreased endothelin-1",
+    "Increased nitric oxide only",
+    "Decreased nitric oxide and increased endothelin-1",
+    "Decreased endothelin-1 only"
+   ],
+   "a": 2,
+   "x": {
+    "r": "الـ nitric oxide بيوسّع وبيقل، والـ endothelin-1 بيضيّق وبيزيد.",
+    "w": [
+     "ده العكس بالظبط.",
+     "الـ nitric oxide بيقل مش بيزيد.",
+     "",
+     "الـ endothelin-1 بيزيد."
+    ],
+    "p": "Pathophysiology"
+   }
+  },
+  {
+   "q": "Plaque rupture or thrombosis leads to:",
+   "o": [
+    "Acute limb ischemia",
+    "Painless claudication",
+    "Improved perfusion",
+    "Hair growth"
+   ],
+   "a": 0,
+   "x": {
+    "r": "الـ thrombosis بتقفل الشريان مرة واحدة، فيحصل acute limb ischemia.",
+    "w": [
+     "",
+     "الـ claudication ألم، وسببها chronic ischemia.",
+     "العكس، الـ perfusion بتقف.",
+     "العكس، نقص الدم بيوقّع الشعر."
+    ],
+    "p": "Pathophysiology"
+   }
+  },
+  {
+   "q": "The part of the plaque that protects the lipid core from the circulation is the:",
+   "o": [
+    "Tunica media",
+    "Fibrous cap",
+    "Monocyte",
+    "Thrombus"
+   ],
+   "a": 1,
+   "x": {
+    "r": "الـ fibrous cap غطا، لو اتشرخ يحصل thrombosis.",
+    "w": [
+     "دي طبقة من جدار الشريان.",
+     "",
+     "الـ monocyte خلية داخلة في تكوين الـ plaque.",
+     "الـ thrombus بيتكوّن لما الـ cap تتشرخ."
+    ],
+    "p": "Pathophysiology"
+   }
+  },
+  {
+   "q": "Intermittent claudication is typically:",
+   "o": [
+    "Pain at rest that improves with walking",
+    "Continuous pain day and night",
+    "Painless weakness of the leg",
+    "Reproducible pain during walking, relieved by rest"
+   ],
+   "a": 3,
+   "x": {
+    "r": "ألم أو cramp مع المشي وبيروح مع الراحة.",
+    "w": [
+     "ده عكس التعريف.",
+     "لو الألم في الراحة وبالليل نفكر في CLTI.",
+     "هي ألم أو cramp، مش ضعف من غير ألم.",
+     ""
+    ],
+    "p": "Clinical Manifestations"
+   }
+  },
+  {
+   "q": "A patient has calf pain on walking. The likely site of disease is:",
+   "o": [
+    "Aortoiliac",
+    "Coronary",
+    "Femoropopliteal",
+    "Cerebral"
+   ],
+   "a": 2,
+   "x": {
+    "r": "ألم الـ calf يبقى femoropopliteal disease.",
+    "w": [
+     "الـ aortoiliac بيوجع في الـ thigh أو الـ buttock.",
+     "الـ coronary مالهاش علاقة بألم السمانة.",
+     "",
+     "الـ cerebral بيعمل stroke، مش ألم calf."
+    ],
+    "p": "Clinical Manifestations"
+   }
+  },
+  {
+   "q": "Which of the following suggests CLTI?",
+   "o": [
+    "Pain only after long walking",
+    "Rest pain, often nocturnal",
+    "Normal pulses and warm skin",
+    "Pain relieved by rest"
+   ],
+   "a": 1,
+   "x": {
+    "r": "الـ rest pain بالليل، أو ulcer مش بتلم، أو gangrene، دول الـ CLTI.",
+    "w": [
+     "ده intermittent claudication.",
+     "",
+     "في الـ PAD الـ pulse ضعيف أو غايب والجلد cool.",
+     "ده وصف الـ claudication."
+    ],
+    "p": "Clinical Manifestations"
+   }
+  },
+  {
+   "q": "The arterial ulcer in PAD is typically:",
+   "o": [
+    "Painless with a wet base",
+    "Painless over soft tissue",
+    "Superficial with irregular edges",
+    "Painful, punched-out, over bony prominences"
+   ],
+   "a": 3,
+   "x": {
+    "r": "painful وpunched-out وعلى الـ bony prominences وقاعها dry necrotic.",
+    "w": [
+     "هي painful، والقاع dry necrotic.",
+     "هي painful، وعلى الـ bony prominences.",
+     "الحرف punched-out يعني مقطوع بالظبط.",
+     ""
+    ],
+    "p": "Clinical Manifestations"
+   }
+  },
+  {
+   "q": "Which pulses are diminished or absent in lower limb PAD?",
+   "o": [
+    "Dorsalis pedis and posterior tibial",
+    "Radial and brachial",
+    "Carotid and radial",
+    "Brachial and carotid"
+   ],
+   "a": 0,
+   "x": {
+    "r": "دول الـ pulses اللي بحسهم في الـ foot.",
+    "w": [
+     "",
+     "دول في الـ upper limb.",
+     "مش في الـ lower limb.",
+     "مش في الـ lower limb."
+    ],
+    "p": "Clinical Manifestations"
+   }
+  },
+  {
+   "q": "ABI is calculated as:",
+   "o": [
+    "Brachial systolic ÷ ankle systolic",
+    "Ankle diastolic ÷ brachial diastolic",
+    "Ankle systolic ÷ brachial systolic",
+    "Ankle systolic × brachial systolic"
+   ],
+   "a": 2,
+   "x": {
+    "r": "الـ ankle فوق والـ brachial تحت، والاتنين systolic.",
+    "w": [
+     "معكوسة.",
+     "المستخدم الـ systolic مش الـ diastolic.",
+     "",
+     "قسمة مش ضرب."
+    ],
+    "p": "Diagnosis"
+   }
+  },
+  {
+   "q": "An ABI of 0.35 indicates:",
+   "o": [
+    "Normal circulation",
+    "Borderline result",
+    "Non-compressible artery",
+    "Severe ischemia"
+   ],
+   "a": 3,
+   "x": {
+    "r": "أقل من ‎0.40‎ يبقى severe ischemia.",
+    "w": [
+     "الـ normal من ‎1.0–1.3‎.",
+     "الـ borderline من ‎0.91–0.99‎.",
+     "الـ non-compressible لما الرقم ‎> 1.3‎.",
+     ""
+    ],
+    "p": "Diagnosis"
+   }
+  },
+  {
+   "q": "The first-line non-invasive imaging study in PAD is:",
+   "o": [
+    "Duplex ultrasonography",
+    "CTA",
+    "MRA",
+    "Coronary angiography"
+   ],
+   "a": 0,
+   "x": {
+    "r": "الـ duplex أول أشعة، بتدي anatomy مع flow velocity.",
+    "w": [
+     "",
+     "الـ CTA للـ intervention planning.",
+     "الـ MRA لمرضى حساسية الـ iodine contrast.",
+     "دي للـ coronary، مش الأولى في الـ PAD."
+    ],
+    "p": "Diagnosis"
+   }
+  },
+  {
+   "q": "If the ABI is > 1.3, the next step is to use:",
+   "o": [
+    "Aspirin",
+    "TBI or Doppler waveform",
+    "Amputation",
+    "Chest X-ray"
+   ],
+   "a": 1,
+   "x": {
+    "r": "الشريان non-compressible، فالـ ABI مايعتمدش عليه.",
+    "w": [
+     "ده علاج مش اختبار بديل.",
+     "",
+     "مالوش علاقة بالرقم ده.",
+     "مش مذكورة في تشخيص الـ PAD."
+    ],
+    "p": "Diagnosis"
+   }
+  },
+  {
+   "q": "The goals of PAD treatment include all of the following EXCEPT:",
+   "o": [
+    "Relief of claudication",
+    "Prevention of limb loss",
+    "Reduction of cardiovascular mortality",
+    "Raising the LDL level"
+   ],
+   "a": 3,
+   "x": {
+    "r": "إحنا عايزين ننزّل الـ LDL مش نعلّيه.",
+    "w": [
+     "هدف فعلاً: alleviate symptoms.",
+     "هدف فعلاً.",
+     "هدف فعلاً، عشان الـ heart هو اللي بيموّت.",
+     ""
+    ],
+    "p": "Treatment: Goals & Lifestyle"
+   }
+  },
+  {
+   "q": "The recommended LDL target in PAD is:",
+   "o": [
+    "< 130 mg/dL",
+    "< 100 mg/dL",
+    "< 70 mg/dL",
+    "< 120 mg/dL"
+   ],
+   "a": 2,
+   "x": {
+    "r": "أقل من 70 mg/dL، أو نزول ‎≥ 50%‎.",
+    "w": [
+     "أعلى من الـ target.",
+     "أعلى من الـ target.",
+     "",
+     "ده الرقم اللي المعمل كاتبه normal، مش target عيان الـ PAD."
+    ],
+    "p": "Medical Management"
+   }
+  },
+  {
+   "q": "The target blood pressure and HbA1c in PAD are:",
+   "o": [
+    "< 130/80 mmHg and < 7%",
+    "< 150/90 mmHg and < 7%",
+    "< 130/80 mmHg and < 10%",
+    "< 160/100 mmHg and < 9%"
+   ],
+   "a": 0,
+   "x": {
+    "r": "الضغط ‎< 130/80‎ والـ HbA1c ‎< 7%‎.",
+    "w": [
+     "",
+     "الضغط هنا أعلى من الـ target.",
+     "الـ HbA1c هنا أعلى من الـ target.",
+     "الاتنين أعلى من الـ target."
+    ],
+    "p": "Medical Management"
+   }
+  },
+  {
+   "q": "Revascularization is indicated in:",
+   "o": [
+    "Every patient with a risk factor",
+    "Claudication that improves with walking exercise",
+    "Lifestyle-limiting claudication unresponsive to medical therapy",
+    "Borderline ABI without symptoms"
+   ],
+   "a": 2,
+   "x": {
+    "r": "لما العلاج مايجيبش نتيجة والـ claudication موقّفة حياته، أو critical limb ischemia.",
+    "w": [
+     "الـ risk factor بنعدّله، مش بندخل قسطرة عشانه.",
+     "اتحسّن خلاص، مش محتاج.",
+     "",
+     "مافيش أعراض، فمش من الـ indications."
+    ],
+    "p": "Revascularization Therapy"
+   }
+  },
+  {
+   "q": "Which technique mechanically removes the plaque?",
+   "o": [
+    "Balloon angioplasty",
+    "Atherectomy",
+    "Stenting",
+    "Bypass grafting"
+   ],
+   "a": 1,
+   "x": {
+    "r": "الـ atherectomy جهاز بيشيل الـ plaque نفسها.",
+    "w": [
+     "الـ balloon بيوسّع بس.",
+     "",
+     "الـ stent بيحافظ على الـ vessel مفتوح.",
+     "الـ bypass بيعدّي حوالين الانسداد."
+    ],
+    "p": "Endovascular Intervention"
+   }
+  },
+  {
+   "q": "All of the following are indications for amputation EXCEPT:",
+   "o": [
+    "Irreversible gangrene",
+    "Severe infection or sepsis",
+    "Non-reconstructable arterial disease",
+    "Mild intermittent claudication"
+   ],
+   "a": 3,
+   "x": {
+    "r": "الـ mild claudication علاجها lifestyle وأدوية.",
+    "w": [
+     "indication فعلاً.",
+     "indication فعلاً، عشان نشيل الـ septic focus.",
+     "indication فعلاً، الشريان مش هينفع يتصلّح.",
+     ""
+    ],
+    "p": "Amputation"
+   }
+  }
+ ],
+ "written": [
+  {
+   "q": "Define PAD.",
+   "a": [
+    "Atherosclerotic occlusive disease of the arteries of the lower or upper extremities",
+    "Excluding coronary and intracranial vessels",
+    "A marker of systemic atherosclerosis"
+   ]
+  },
+  {
+   "q": "Enumerate the high-risk groups for PAD.",
+   "a": [
+    "Diabetics",
+    "CKD patients",
+    "Smokers"
+   ]
+  },
+  {
+   "q": "Enumerate the steps of atherosclerosis.",
+   "a": [
+    "Endothelial injury",
+    "LDL infiltration",
+    "Oxidation",
+    "Monocyte recruitment",
+    "Fibrous plaque → stenosis and thrombosis"
+   ]
+  },
+  {
+   "q": "Enumerate the modifiable risk factors of PAD.",
+   "a": [
+    "Smoking (strongest)",
+    "Hypertension",
+    "Dyslipidemia",
+    "Obesity and physical inactivity"
+   ]
+  },
+  {
+   "q": "Enumerate the non-modifiable risk factors of PAD.",
+   "a": [
+    "Age ≥ 65 years",
+    "Male sex",
+    "Family history of early atherosclerosis"
+   ]
+  },
+  {
+   "q": "Enumerate the disease-related risk factors of PAD.",
+   "a": [
+    "Diabetes mellitus",
+    "CKD",
+    "Elevated homocysteine",
+    "Hypercoagulable states (polycythemia, thrombophilia)"
+   ]
+  },
+  {
+   "q": "How does CKD promote PAD?",
+   "a": [
+    "Chronic inflammation",
+    "Accelerated vascular calcification, especially in the tunica media",
+    "Mineral bone disorder: ↑ phosphate, ↑ PTH",
+    "↑ oxidative stress and endothelial damage"
+   ]
+  },
+  {
+   "q": "Describe the pathophysiology of PAD.",
+   "a": [
+    "Endothelial dysfunction: ↓ nitric oxide, ↑ endothelin-1",
+    "Atherogenesis: intimal thickening, plaque with lipid core and fibrous cap",
+    "Luminal narrowing: progressive; perfusion often insufficient",
+    "Plaque rupture or thrombosis: acute limb ischemia"
+   ]
+  },
+  {
+   "q": "Give the reason: not every atherosclerotic patient gets acute ischemia.",
+   "a": [
+    "The fibrous cap protects the lipid core",
+    "Intact cap → chronic ischemia only",
+    "Crack or rupture → thrombosis → acute ischemia"
+   ]
+  },
+  {
+   "q": "What is intermittent claudication? Relate the site of pain to the artery.",
+   "a": [
+    "Definition: reproducible muscle pain or cramp during walking, relieved by rest",
+    "Calf → femoropopliteal disease",
+    "Thigh / buttock → aortoiliac disease"
+   ]
+  },
+  {
+   "q": "Enumerate the manifestations of CLTI.",
+   "a": [
+    "Rest pain, often nocturnal",
+    "Non-healing ulcers",
+    "Gangrene",
+    "Action: urgent revascularization to prevent limb loss"
+   ]
+  },
+  {
+   "q": "Enumerate the signs of PAD on examination of the lower limb.",
+   "a": [
+    "Diminished or absent dorsalis pedis / posterior tibial pulses",
+    "Cool, pale, shiny skin",
+    "Hair loss",
+    "Thickened nails",
+    "Arterial ulcers"
+   ]
+  },
+  {
+   "q": "Describe the arterial ulcer.",
+   "a": [
+    "Typically painful",
+    "Punched-out",
+    "Over bony prominences",
+    "Dry necrotic base"
+   ]
+  },
+  {
+   "q": "Enumerate the investigations of a patient with PAD.",
+   "a": [
+    "Bedside: ABI",
+    "Imaging: duplex ultrasonography (first-line), CTA, MRA"
+   ]
+  },
+  {
+   "q": "How is the ABI calculated and interpreted?",
+   "a": [
+    "Formula: ankle systolic ÷ brachial systolic pressure",
+    "Normal: 1.0–1.3",
+    "Borderline: 0.91–0.99",
+    "PAD: < 0.90",
+    "Severe ischemia: < 0.40",
+    "Non-compressible: > 1.3 → TBI or Doppler waveform"
+   ]
+  },
+  {
+   "q": "Enumerate the target values in the medical treatment of PAD.",
+   "a": [
+    "LDL: < 70 mg/dL or ≥ 50% reduction",
+    "Blood pressure: < 130/80 mmHg",
+    "HbA1c: < 7%"
+   ]
+  },
+  {
+   "q": "Enumerate the goals of PAD treatment and the lifestyle measures.",
+   "a": [
+    "Goals: relieve symptoms, prevent limb loss, reduce cardiovascular morbidity and mortality",
+    "Smoking cessation",
+    "Exercise therapy (supervised walking)",
+    "Dietary modification",
+    "Weight reduction",
+    "Control of comorbidities"
+   ]
+  },
+  {
+   "q": "Enumerate the indications and goals of revascularization.",
+   "a": [
+    "Indications: lifestyle-limiting claudication unresponsive to medical therapy; critical limb ischemia",
+    "Goals: restore blood flow, relieve ischemic symptoms, prevent limb loss"
+   ]
+  },
+  {
+   "q": "Compare endovascular intervention and surgical bypass.",
+   "a": [
+    "Endovascular → minimally invasive, short stay, short focal lesions; higher restenosis in long lesions",
+    "Surgical → long complex occlusions, durable patency; more invasive, longer recovery"
+   ]
+  },
+  {
+   "q": "Enumerate the indications and goals of amputation.",
+   "a": [
+    "Indications: irreversible necrosis / gangrene; severe infection / sepsis; non-reconstructable arterial disease",
+    "Goals: remove necrotic tissue, control infection, preserve maximum limb length for prosthesis"
+   ]
+  }
+ ]
+}

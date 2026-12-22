@@ -143,5 +143,10 @@
   "q": "/quiz/Constipation_Internal_Medicine_oyka.json",
   "mcq": 30,
   "written": 20
+ },
+ "/files/Peripheral_Arterial_Disease_oyka.pdf": {
+  "q": "/quiz/Peripheral_Arterial_Disease_oyka.json",
+  "mcq": 30,
+  "written": 20
  }
 }
