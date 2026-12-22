@@ -638,6 +638,7 @@ html.navfwd #home:not([hidden]),html.navfwd #list section[data-si]:not([hidden])
 </div>
 <main class="wrap">
  <div class="frame">
+  <div id="hits" hidden></div>
   <div id="list"><p class="empty"><span class="mo-fl"><span class="w">بيحمّل</span><i aria-hidden="true">.</i><i aria-hidden="true">.</i><i aria-hidden="true">.</i></span></p></div>
   <p class="empty" id="empty" hidden></p>
   <div class="howto" id="howto" hidden></div>
@@ -714,11 +715,11 @@ function isNew(d){if(!d)return false;const t=new Date(String(d)+'T00:00:00');if(
 function card(f){
  const cover=safe(f.cover),file=safe(f.file),subs=(f.subjects||[]).map(String),T=S.texts||{};
  const key=[f.title_en,f.title_ar,file,f._sec,PL[f._p],KL[f._k],...subs].join(' ').toLowerCase();
- return `<article class="card" data-sec="${esc(f._si)}" data-kind="${esc(f._k)}" data-k="${esc(key)}">
+ return `<article class="card${cover?'':' nc'}" data-sec="${esc(f._si)}" data-kind="${esc(f._k)}" data-k="${esc(key)}">
  <div class="cv">${cover?`<img loading="lazy" src="${esc(cover)}" alt="${esc(f.title_ar||f.title_en)}">`:`<div class="ph">${EMB}<span>${esc(f.title_en||f.title_ar)}</span></div>`}</div>
  <div class="bd"><h3>${esc(f.title_en)}</h3><p>${esc(f.title_ar)}</p>
  <div class="meta">${f.pages?`<i>${esc(f.pages)} ${esc(T.pages_word||'صفحة')}</i>`:''}<i class="sz" data-f="${esc(file)}" hidden></i>${subs.map(s=>`<i>${esc(s)}</i>`).join('')}${isNew(f.added)?`<i class="new">${esc(T.new_word||'جديد')}</i>`:''}<span class="soc"><button type="button" class="cb" data-f="${esc(file)}" aria-label="${esc(T.comments_word||'التعليقات')}"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/></svg><span>0</span></button><button type="button" class="lk" data-f="${esc(file)}" aria-pressed="false" aria-label="لاف"><svg viewBox="0 0 24 24"><path d="M12 20.5s-7.5-4.6-9.3-9.1C1.5 8.3 3.4 5 6.7 5c2 0 3.5 1.1 4.3 2.6h2C13.8 6.1 15.3 5 17.3 5c3.3 0 5.2 3.3 4 6.4-1.8 4.5-9.3 9.1-9.3 9.1z"/></svg><span>0</span></button></span></div>
- <div class="acts"><a class="btn" href="${esc(file)}" data-view="${esc(file)}">${ico('open')}${esc(T.open||'افتح')}</a><a class="btn dl" href="${esc(file)}" download>${ico('down')}${esc(T.download||'تحميل')}</a></div><div class="qz" data-f="${esc(file)}" hidden></div><button type="button" class="dn" data-f="${esc(file)}" aria-pressed="false"><i class="bl" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></i><span>علّم إنك خلصته</span></button></div></article>`;
+ <div class="acts"><a class="btn" href="${esc(file)}" data-view="${esc(file)}">${ico('open')}${esc(T.open||'افتح')}</a><a class="btn dl" href="${esc(file)}" download>${ico('down')}${esc(T.download||'تحميل')}</a></div><div class="qz" data-f="${esc(file)}" hidden></div><button type="button" class="dn" data-f="${esc(file)}" aria-pressed="false"><i class="bl" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></i><span><b><em>علّم إنك </em>خلصته<em class="q">؟</em></b></span></button></div></article>`;
 }
 /* first page of the PDF as its cover, when no cover image was uploaded */
 const PDFJS='/pdfjs/';
@@ -736,6 +737,9 @@ function covers(){const boxes=document.querySelectorAll('.cv[data-pdf]');if(!box
  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){io.unobserve(e.target);thumb(e.target)}}),{rootMargin:'300px'});boxes.forEach(b=>io.observe(b))}
 function render(){
  const w=$('q').value.trim().toLowerCase(),home=$('home'),T=S.texts||{};let n=0;
+ /* search has its own list: one row per lecture with everything it has (fx/study.js) */
+ if(window.oykaHits){const k=window.oykaHits(w);press($('types'),w?'all':ft);
+  if(w){if(home)home.hidden=true;document.querySelectorAll('#list section[data-si]').forEach(x=>x.hidden=true);$('kinds').parentElement.hidden=true;$('empty').hidden=k>0;kcount();if(window.oykaTools)window.oykaTools();return}}
  const wx=w?arEN(w):'';let wre=null;try{wre=wx?new RegExp(wx,'i'):null}catch(e){wre=null}
  const inSec=ft!=='all';
  if(home)home.hidden=!!w||inSec;
@@ -772,6 +776,13 @@ new MutationObserver(()=>{clearTimeout(kcount.t);kcount.t=setTimeout(()=>{kcount
 function press(el,k){el.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x.dataset.k===k))}
 function chips(el,arr,get,set){el.innerHTML=arr.map(([k,v])=>`<button type="button" data-k="${esc(k)}" aria-pressed="${get()===k}">${esc(v)}</button>`).join('');
  el.onclick=e=>{const b=e.target.closest('button');if(!b)return;set(b.dataset.k);press(el,b.dataset.k);render()}}
+/* the outline that belongs to an explain file: same subject, same part, same lecture name */
+window.oykaOutline=f=>{for(const s of (L&&L.sections)||[]){const a=(s.files||[]).find(x=>x&&x.file===f);if(!a)continue;if(a.kind!=='explain')return null;
+ const t=String(a.title_en||'').trim().toLowerCase();return (s.files||[]).find(x=>x&&x.kind==='summary'&&x.part===a.part&&safe(x.file)&&String(x.title_en||'').trim().toLowerCase()===t)||null}return null};
+const outBtn=f=>{const o=window.oykaOutline(f);return o?`<button type="button" class="qb ol" data-out="${esc(o.file)}">Outline${o.pages?` <small>${esc(o.pages)} ص</small>`:''}</button>`:''};window.oykaOutBtn=outBtn;
+/* open a file from anywhere: press its own «افتح», so the reader, the streak and the counts all work the same */
+window.oykaOpenFile=f=>{const a=document.querySelector('#list a[data-view="'+CSS.escape(f)+'"]');if(a)a.click();return !!a};
+document.addEventListener('click',e=>{const b=e.target.closest('[data-out]');if(b)window.oykaOpenFile(b.dataset.out)});
 /* every move inside the site is a real step in the browser's history, so the phone's back (and the swipe from the edge) goes back one step */
 window.oykaNav=window.oykaNav||(function(){
  var H=history,P=location.pathname+location.search,pend=null,to=null;
@@ -845,7 +856,7 @@ window.__oykaScr=window.__oykaScr||{};
  addEventListener('hashchange',function(){seen=hs()});
  /* رجوع من غير ما الشاشة تتغير (قفلت ملف أو قايمة): رجّع نفس المكان */
  addEventListener('popstate',function(){var h=hs();if(h===seen){var v=window.__oykaScr[h];if(v!=null)setTimeout(function(){scrollTo(0,v)},0)}seen=h})})();
-function go(k,top,p,kd){const back=Date.now()-(window.__oykaBack||0)<300;document.documentElement.classList.toggle('navfwd',!back);ft=k;fp=k==='all'?'':(p||'');fk=fp&&fp!=='important'&&FIVE.includes(kd)?kd:'all';press($('types'),ft);press($('kinds'),fk);
+function go(k,top,p,kd){if($('q').value)$('q').value=''; /* leaving for a screen ends the search */const back=Date.now()-(window.__oykaBack||0)<300;document.documentElement.classList.toggle('navfwd',!back);ft=k;fp=k==='all'?'':(p||'');fk=fp&&fp!=='important'&&FIVE.includes(kd)?kd:'all';press($('types'),ft);press($('kinds'),fk);
  const h=ft==='all'?'':'#s'+(+ft+1)+(fp?fp[0]:'')+(fk!=='all'?'-'+fk:'');if(location.hash!==h)window.oykaNav(h);
  /* الشريط مش بيتحرك لما شاشة تتفتح، فبنقرا مكانه قبل ما نغيّر الـ DOM: قراية واحدة على layout نضيف بدل ما نجبر المتصفح يعمل layout كامل بعد التغيير */
  const y=top!==false?$('strip').getBoundingClientRect().top+scrollY:0;
@@ -1088,10 +1099,10 @@ function exam(S,name){const e=(S.exams||[]).find(x=>norm(x.section)===norm(name)
 /* done mark, kept on this device */
 const DK='oyka_done';
 let done=new Set();try{done=new Set(JSON.parse(ls.get(DK)||'[]'))}catch(e){}
-function paintDone(){document.querySelectorAll('.dn').forEach(b=>{const on=done.has(b.dataset.f);b.setAttribute('aria-pressed',on);b.querySelector('span').textContent=on?'خلصته':'علّم إنك خلصته';const c=b.closest('.card');if(c)c.classList.toggle('done',on)});
+function paintDone(){document.querySelectorAll('.dn').forEach(b=>{const on=done.has(b.dataset.f);b.setAttribute('aria-pressed',on);b.querySelector('span').innerHTML=on?'<b>خلصته</b>':'<b><em>علّم إنك </em>خلصته<em class="q">؟</em></b>';const c=b.closest('.card');if(c)c.classList.toggle('done',on)});
  document.querySelectorAll('.sinfo').forEach(box=>{const sec=box.closest('section'),fs=[...new Set([...sec.querySelectorAll('.dn')].map(b=>b.dataset.f))];const pg=box.querySelector('.pg');
   if(!fs.length){if(pg)pg.remove();return}const k=fs.filter(f=>done.has(f)).length,pct=Math.round(k*100/fs.length);
-  const html=`<b>${k}/${fs.length}</b><span><strong>${k===fs.length?'خلصت كل ملفات القسم':'خلصت '+k+' من '+fs.length+' ملفات'}</strong><span class="pb"><i style="width:${pct}%"></i></span></span>`;
+  const html=`<b>${k}/${fs.length}</b><span><strong>${k===fs.length?'خلصت كل ملفات القسم':'خلصت '+k+' من '+fs.length+(fs.length>10||fs.length<3?' ملف':' ملفات')}</strong><span class="pb"><i style="width:${pct}%"></i></span></span>`;
   if(pg)pg.innerHTML=html;else box.insertAdjacentHTML('beforeend',`<div class="ib pg">${html}</div>`)})}
 document.addEventListener('click',e=>{const b=e.target.closest('.dn');if(!b)return;b.classList.add('mo-go');clearTimeout(b._mo);b._mo=setTimeout(()=>b.classList.remove('mo-go'),900);const f=b.dataset.f;done.has(f)?done.delete(f):done.add(f);ls.set(DK,JSON.stringify([...done]));paintDone()});
 /* bottom sheet */
@@ -1111,15 +1122,26 @@ let bank={};try{bank=JSON.parse(ls.get(WK)||'{}')||{}}catch(e){bank={}}
 function mark(f,j,right){const s=new Set(bank[f]||[]);right?s.delete(j):s.add(j);if(s.size)bank[f]=[...s].sort((a,b)=>a-b);else delete bank[f];ls.set(WK,JSON.stringify(bank));paintX()}
 const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const k=Math.floor(Math.random()*(i+1));[a[i],a[k]]=[a[k],a[i]]}return a};
 const items=(f,d)=>(d.mcq||[]).map((q,j)=>({...q,f,j}));
+/* an unfinished test stays on this device until it is finished: the questions in their order, the answers, the place and the time */
+const RUN='oyka_run_';
+function readRun(rk){let r=null;try{r=JSON.parse(ls.get(RUN+rk)||'null')}catch(e){}
+ return r&&Array.isArray(r.o)&&r.o.length&&Array.isArray(r.a)&&Date.now()-(+r.d||0)<21*864e5?r:null}
+function dropRun(rk){try{localStorage.removeItem(RUN+rk)}catch(e){}document.dispatchEvent(new Event('oyka:run'))}
 /* one MCQ runner for a file test, the mistakes bank and the mixed exam */
 function runMcq(title,sub,get,opt={}){
  const [d]=sheet(`<div class="nm qs" role="dialog" aria-modal="true" aria-label="${esc(sub)}"><button class="x" type="button" aria-label="قفل">×</button><h2>${esc(title)}</h2><p class="sub">${esc(sub)}</p><div class="body"><p class="sub"><span class="mo-fl"><span class="w">بيحمّل</span><i aria-hidden="true">.</i><i aria-hidden="true">.</i><i aria-hidden="true">.</i></span></p></div></div>`);
  const body=d.querySelector('.body');
- get().then(Q0=>{if(!Q0.length){body.innerHTML=`<p class="sub">${esc(opt.empty||'مفيش أسئلة هنا.')}</p>`;return}
-  let Q=Q0,i=0,ans=[],rm=[],t0=Date.now(),pal=false,fl=new Set();const SV=window.oykaSave;const tick=setInterval(()=>{if(!d.isConnected){clearInterval(tick);return}const c=d.querySelector('.stw b');if(c)c.textContent=clock(Date.now()-t0)},1000);
-  function show(){const q=Q[i],a=ans[i],got=a!==undefined;
-   body.innerHTML=`<span class="pb"><i style="width:${Math.round(ans.filter(x=>x!==undefined).length*100/Q.length)}%"></i></span><div class="nqt"><span class="nqn">سؤال <b>${i+1}</b> من ${Q.length}</span><span class="stw" title="الوقت من أول الامتحان">${SWI}<b>${clock(Date.now()-t0)}</b></span>${sndBtn(1)}</div><div class="qtl"><button type="button" class="qtb pal${pal?' on':''}" aria-expanded="${pal}">${GRD}<span>كل الأسئلة</span></button><button type="button" class="qtb flg${fl.has(i)?' on':''}" aria-pressed="${fl.has(i)}">${FLG}<span>${fl.has(i)?'متعلّم عليه':'مش متأكد'}</span></button>${SV?SV.btn({k:'m|'+q.f+'|'+q.j,t:'m',f:q.f,j:q.j,q:q.q,ti:opt.from&&opt.from[q.f]||title}):''}</div>${pal?palHtml():''}${opt.from&&opt.from[q.f]?`<p class="sub nqf">من ملف ${esc(opt.from[q.f])}</p>`:''}<p class="qq nqq">${esc(q.q)}</p>${q.o.map((o,k)=>`<button type="button" class="op${got&&k===q.a?' right':''}${got&&k===a&&a!==q.a?' wrong':''}" data-k="${k}"${got?' disabled':''}><i>${L4[k]}</i><span>${esc(o)}</span></button>`).join('')}<p class="fbk${got?(a===q.a?' y':' n'):''}"${got?'':' hidden'}>${got?(a===q.a?'صح ✓':'غلط، الإجابة الصح '+L4[q.a]):''}</p>${got&&a!==q.a&&q.x&&q.x.w&&q.x.w[a]?`<div class="qex"><b>ليه ${L4[a]} غلط؟</b><p>${esc(q.x.w[a])}</p>${q.x.r?`<b class="y">والصح ${L4[q.a]} لأن</b><p>${esc(q.x.r)}</p>`:''}${q.x.p?`<span class="src">من الملف: ${esc(q.x.p)}</span>`:''}</div>`:''}${rm[i]==='ask'?`<div class="wkb"><span>جاوبتها صح. تشيلها من بنك الغلطات؟</span><div><button type="button" class="ok wkr">شيلها</button><button type="button" class="ok alt wkk">سيبها</button></div></div>`:rm[i]?`<p class="wkn">${rm[i]==='out'?'اتشالت من بنك الغلطات':'لسه في بنك الغلطات'}</p>`:''}<div class="qnav"><button type="button" class="ok alt pvq"${i?'':' disabled'}>السابق</button><button type="button" class="ok nx">${i+1<Q.length?'التالي':'شوف نتيجتك'}</button></div>`;
-   body.querySelectorAll('.op').forEach(b=>b.onclick=()=>{const k=+b.dataset.k;ans[i]=k;beep(k===q.a);if(k===q.a&&(bank[q.f]||[]).includes(q.j))rm[i]='ask';else mark(q.f,q.j,k===q.a);show();body.querySelector('.nx').focus()});
+ const RK=opt.rk||'';
+ const take=()=>{const rs=RK&&readRun(RK);if(!rs)return get();return (opt.pool||get)().then(p=>{const m=new Map(p.map(q=>[q.f+'|'+q.j,q])),R=rs.o.map(o=>{const q=m.get(o[0]+'|'+o[1]);return q&&q.q.length===o[2]?q:null});
+  if(R.some(q=>!q)){dropRun(RK);return opt.pool?get():p}R.rs=rs;return R})};
+ take().then(Q0=>{if(!Q0.length){body.innerHTML=`<p class="sub">${esc(opt.empty||'مفيش أسئلة هنا.')}</p>`;return}
+  let Q=Q0,i=0,ans=[],rm=[],t0=Date.now(),pal=false,fl=new Set(),bk=false;
+  if(Q0.rs){const r=Q0.rs;ans=r.a.map(x=>x===null?undefined:x);i=Math.max(0,Math.min(Q.length-1,+r.i||0));t0=Date.now()-(+r.el||0);fl=new Set(r.fl||[]);bk=true}
+  const keepRun=()=>{if(!RK||!ans.some(x=>x!==undefined))return;ls.set(RUN+RK,JSON.stringify({o:Q.map(q=>[q.f,q.j,q.q.length]),a:Array.from(Q,(_,k)=>ans[k]===undefined?null:ans[k]),i,el:Date.now()-t0,fl:[...fl],d:Date.now(),t:title}));document.dispatchEvent(new Event('oyka:run'))};const SV=window.oykaSave;const tick=setInterval(()=>{if(!d.isConnected){clearInterval(tick);return}const c=d.querySelector('.stw b');if(c)c.textContent=clock(Date.now()-t0)},1000);
+  function show(){const q=Q[i],a=ans[i],got=a!==undefined;keepRun();
+   body.innerHTML=`<span class="pb"><i style="width:${Math.round(ans.filter(x=>x!==undefined).length*100/Q.length)}%"></i></span><div class="nqt"><span class="nqn">سؤال <b>${i+1}</b> من ${Q.length}</span><span class="stw" title="الوقت من أول الامتحان">${SWI}<b>${clock(Date.now()-t0)}</b></span>${sndBtn(1)}</div>${bk?`<div class="rsb"><span>كمّلنا من مكانك، وإجاباتك زي ما هي</span><button type="button" class="rsn">من الأول</button></div>`:''}<div class="qtl"><button type="button" class="qtb pal${pal?' on':''}" aria-expanded="${pal}">${GRD}<span>كل الأسئلة</span></button><button type="button" class="qtb flg${fl.has(i)?' on':''}" aria-pressed="${fl.has(i)}">${FLG}<span>${fl.has(i)?'متعلّم عليه':'مش متأكد'}</span></button>${SV?SV.btn({k:'m|'+q.f+'|'+q.j,t:'m',f:q.f,j:q.j,q:q.q,ti:opt.from&&opt.from[q.f]||title}):''}</div>${pal?palHtml():''}${opt.from&&opt.from[q.f]?`<p class="sub nqf">من ملف ${esc(opt.from[q.f])}</p>`:''}<p class="qq nqq">${esc(q.q)}</p>${q.o.map((o,k)=>`<button type="button" class="op${got&&k===q.a?' right':''}${got&&k===a&&a!==q.a?' wrong':''}" data-k="${k}"${got?' disabled':''}><i>${L4[k]}</i><span>${esc(o)}</span></button>`).join('')}<p class="fbk${got?(a===q.a?' y':' n'):''}"${got?'':' hidden'}>${got?(a===q.a?'صح ✓':'غلط، الإجابة الصح '+L4[q.a]):''}</p>${got&&a!==q.a&&q.x&&q.x.w&&q.x.w[a]?`<div class="qex"><b>ليه ${L4[a]} غلط؟</b><p>${esc(q.x.w[a])}</p>${q.x.r?`<b class="y">والصح ${L4[q.a]} لأن</b><p>${esc(q.x.r)}</p>`:''}${q.x.p?`<span class="src">من الملف: ${esc(q.x.p)}</span>`:''}</div>`:''}${rm[i]==='ask'?`<div class="wkb"><span>جاوبتها صح. تشيلها من بنك الغلطات؟</span><div><button type="button" class="ok wkr">شيلها</button><button type="button" class="ok alt wkk">سيبها</button></div></div>`:rm[i]?`<p class="wkn">${rm[i]==='out'?'اتشالت من بنك الغلطات':'لسه في بنك الغلطات'}</p>`:''}<div class="qnav"><button type="button" class="ok alt pvq"${i?'':' disabled'}>السابق</button><button type="button" class="ok nx">${i+1<Q.length?'التالي':'شوف نتيجتك'}</button></div>`;
+   const rn=body.querySelector('.rsn');if(rn)rn.onclick=()=>{dropRun(RK);get().then(n=>{if(!n.length)return;Q=n;i=0;ans=[];rm=[];t0=Date.now();fl=new Set();pal=false;bk=false;show()})};
+   body.querySelectorAll('.op').forEach(b=>b.onclick=()=>{const k=+b.dataset.k;ans[i]=k;bk=false;beep(k===q.a);if(k===q.a&&(bank[q.f]||[]).includes(q.j))rm[i]='ask';else mark(q.f,q.j,k===q.a);show();body.querySelector('.nx').focus()});
    const wr=body.querySelector('.wkr');if(wr)wr.onclick=()=>{mark(q.f,q.j,true);rm[i]='out';show()};
    const wk=body.querySelector('.wkk');if(wk)wk.onclick=()=>{rm[i]='keep';show()};
    body.querySelector('.pvq').onclick=()=>{if(i){i--;show()}};
@@ -1127,7 +1149,7 @@ function runMcq(title,sub,get,opt={}){
    body.querySelectorAll('.qpn').forEach(b=>b.onclick=()=>{i=+b.dataset.j;pal=false;show();d.querySelector('.qs').scrollTop=0});
    body.querySelector('.nx').onclick=()=>{i++;i<Q.length?show():result()};d.querySelector('.qs').scrollTop=0}
   function palHtml(){return `<div class="qpal"><div class="qpg">${Q.map((x,j)=>{const a=ans[j],st=a===undefined?'':a===x.a?' r':' w';return `<button type="button" class="qpn${st}${j===i?' cur':''}${fl.has(j)?' f':''}" data-j="${j}" aria-label="سؤال ${j+1}">${j+1}</button>`}).join('')}</div><p class="qpl"><span><i class="r"></i>صح</span><span><i class="w"></i>غلط</span><span><i class="f"></i>مش متأكد</span><span><i></i>لسه</span></p></div>`}
-  function result(){const k=Q.filter((q,j)=>ans[j]===q.a).length,skip=Q.filter((q,j)=>ans[j]===undefined).length,tm=mm(Date.now()-t0);
+  function result(){const k=Q.filter((q,j)=>ans[j]===q.a).length,skip=Q.filter((q,j)=>ans[j]===undefined).length,tm=mm(Date.now()-t0);if(RK)dropRun(RK);
    if(opt.f&&window.oykaTrack)window.oykaTrack('quiz',{file:opt.f,total:Q.length,correct:k});
    if(opt.f)saveBest(opt.f,k,Q.length,opt.best?ls.get(opt.best):null);if(opt.best)ls.set(opt.best,k+'/'+Q.length);paintBest();
    const pend=Q.map((q,j)=>rm[j]==='ask'?q:null).filter(Boolean),left=opt.bankLeft?opt.bankLeft():null,secs=Math.round((Date.now()-t0)/1000),tb=opt.f&&!skip?timeBox(opt.f,secs,k,Q.length):'';
@@ -1241,7 +1263,7 @@ function mergeProg(o){let nd=0,nt=0,nw=0;
   /* الجهاز والثيم: اللي جاي في الكود هو اللي يكسب */
   if(k==='oyka_dev'||k==='oyka_theme'){if(v&&v!==cur)ls.set(k,v);continue}
   /* المحفوظة: تتجمع زي مجموعة، مش تتحل محل اللي موجود */
-  if(k==='oyka_saved'){const a=new Set(jp(cur,[])),b=jp(v,[]);if(Array.isArray(b))b.forEach(x=>{if(!a.has(x))a.add(x)});ls.set(k,JSON.stringify([...a]));continue}
+  if(k==='oyka_saved'){const a=jp(cur,[]),b=jp(v,[]),hv=new Set(a.map(x=>x&&x.k));if(Array.isArray(b))b.forEach(x=>{if(x&&x.k&&!hv.has(x.k)){a.push(x);hv.add(x.k)}});ls.set(k,JSON.stringify(a));continue}
   if(k==='oyka_done'){const a=new Set(jp(cur,[])),b=jp(v,[]);if(Array.isArray(b))b.forEach(x=>{if(!a.has(x)){a.add(x);nd++}});ls.set(k,JSON.stringify([...a]))}
   else if(k==='oyka_wrong'){const a=jp(cur,{}),b=jp(v,{});for(const f in b){if(!Array.isArray(b[f]))continue;const s=new Set(a[f]||[]);b[f].forEach(j=>{if(!s.has(j)){s.add(j);nw++}});a[f]=[...s].sort((x,y)=>x-y)}ls.set(k,JSON.stringify(a))}
   else if(k==='oyka_streak'){const a=jp(cur,{d:[],b:0}),b=jp(v,{d:[],b:0});ls.set(k,JSON.stringify({d:[...new Set([...(a.d||[]),...(b.d||[])])].sort(),b:Math.max(+a.b||0,+b.b||0)}))}
@@ -1269,16 +1291,22 @@ function moveUi(box,mode){box.innerHTML='<p class="mvs"><span class="mo-fl"><spa
 const qn=n=>n===1?'سؤال واحد':n===2?'سؤالين':n<=10?n+' أسئلة':n+' سؤال';
 document.addEventListener('click',e=>{if(!e.target.closest('.pfb'))return;e.preventDefault();openProfile()});
 function openMcq(f,title){const b=document.querySelector(`.dn[data-f="${CSS.escape(f)}"]`),h=b&&b.closest('section')&&b.closest('section').querySelector('.sh h2');
- runMcq(title,'امتحان MCQ',()=>load(f).then(d=>shuffle(items(f,d))),{best:bestKey(f),f,sec:h?h.textContent.trim():'',reload:true})}
+ runMcq(title,'امتحان MCQ',()=>load(f).then(d=>shuffle(items(f,d))),{best:bestKey(f),f,rk:f,sec:h?h.textContent.trim():'',reload:true})}
 const PV=[];
 function names(fs){const m={};fs.forEach(([f,t])=>m[f]=t);return m}
 function openBank(n){const fs=PV[n];if(!fs)return;const from=names(fs);
  const get=()=>Promise.all(fs.filter(([f])=>(bank[f]||[]).length).map(([f])=>load(f).then(d=>{const s=new Set(bank[f]||[]);return items(f,d).filter(q=>s.has(q.j))}))).then(a=>a.flat());
  runMcq('بنك الغلطات','الأسئلة اللي غلطت فيها',get,{from,reload:true,again:'حل الباقي',empty:'بنك الغلطات فاضي دلوقتي.',bankLeft:()=>fs.reduce((s,[f])=>s+(bank[f]||[]).length,0)})}
-function openMixed(n){const fs=PV[n];if(!fs)return;const from=names(fs),total=fs.reduce((s,[f])=>s+(QI[f].mcq||0),0);
- const [d,close]=sheet(`<div class="nm qs" role="dialog" aria-modal="true" aria-label="امتحان شامل"><button class="x" type="button" aria-label="قفل">×</button><h2>امتحان شامل</h2><p class="sub">أسئلة متلخبطة من ${fs.length} ملفات، زي الفاينل</p><div class="body"><p class="qq" style="direction:rtl;text-align:right">عاوز كام سؤال؟</p><div class="cnt">${[20,40].filter(x=>x<total).map(x=>`<button type="button" class="ok alt" data-n="${x}" style="background:var(--w);color:var(--navy);border:1.5px solid var(--cline)">${x} سؤال</button>`).join('')}<button type="button" class="ok" data-n="${total}">الكل (${total})</button></div></div></div>`);
- d.querySelector('.cnt').onclick=e=>{const b=e.target.closest('[data-n]');if(!b)return;const k=+b.dataset.n;close();
-  runMcq('امتحان شامل',k+' سؤال من كل الملفات',()=>Promise.all(fs.map(([f])=>load(f).then(d=>items(f,d)))).then(a=>shuffle(a.flat()).slice(0,k)),{from,reload:true,again:'امتحان جديد'})}}
+function openMixed(n){const fs=PV[n];if(!fs)return;const from=names(fs),total=fs.reduce((s,[f])=>s+(QI[f].mcq||0),0),rk='mix|'+fs[0][0],old=readRun(rk);
+ const [d,close]=sheet(`<div class="nm qs" role="dialog" aria-modal="true" aria-label="امتحان شامل"><button class="x" type="button" aria-label="قفل">×</button><h2>امتحان شامل</h2><p class="sub">أسئلة متلخبطة من ${fs.length} ملفات، زي الفاينل</p><div class="body">${old?`<button type="button" class="ok mxc" data-c="1">كمّل امتحانك، سؤال ${old.i+1} من ${old.o.length}</button>`:''}<p class="qq" style="direction:rtl;text-align:right">${old?'أو ابدأ واحد جديد. عاوز كام سؤال؟':'عاوز كام سؤال؟'}</p><div class="cnt">${[20,40].filter(x=>x<total).map(x=>`<button type="button" class="ok alt" data-n="${x}" style="background:var(--w);color:var(--navy);border:1.5px solid var(--cline)">${x} سؤال</button>`).join('')}<button type="button" class="ok" data-n="${total}">الكل (${total})</button></div></div></div>`);
+ const mc=d.querySelector('.mxc');if(mc)mc.onclick=()=>{close();runMixed(fs,old.o.length)};
+ d.querySelector('.cnt').onclick=e=>{const b=e.target.closest('[data-n]');if(!b)return;const k=+b.dataset.n;close();dropRun(rk);runMixed(fs,k)}}
+function runMixed(fs,k){const pool=()=>Promise.all(fs.map(([f])=>load(f).then(d=>items(f,d)))).then(a=>a.flat());
+ runMcq('امتحان شامل',k+' سؤال من كل الملفات',()=>pool().then(a=>shuffle(a).slice(0,k)),{from:names(fs),reload:true,again:'امتحان جديد',rk:'mix|'+fs[0][0],pool})}
+/* every unfinished test, newest first, for the home screen and the tests list */
+function runs(){const o=[];try{for(let i=0;i<localStorage.length;i++){const k=localStorage.key(i);if(!k||k.indexOf(RUN)!==0)continue;const rk=k.slice(RUN.length),r=readRun(rk);if(r)o.push({rk,i:r.i,n:r.o.length,d:r.d,t:r.t,done:r.a.filter(x=>x!==null).length})}}catch(e){}return o.sort((a,b)=>b.d-a.d)}
+function resume(rk,t){if(rk.indexOf('mix|')){if(!QI[rk])return false;openMcq(rk,t);return true}
+ const fs=PV.find(x=>x[0]&&x[0][0]===rk.slice(4)),r=readRun(rk);if(!fs||!r)return false;runMixed(fs,r.o.length);return true}
 function paintX(){document.querySelectorAll('.qrow.x[data-x="mistakes"]').forEach(r=>{const fs=PV[+r.dataset.n]||[],n=fs.reduce((s,[f])=>s+(bank[f]||[]).length,0),files=fs.filter(([f])=>(bank[f]||[]).length).length;
   r.querySelector('small').textContent=n?(n===1?'سؤال واحد غلطت فيه':n===2?'سؤالين غلطت فيهم':n+' سؤال غلطت فيهم')+(files===1?' من ملف واحد':' من '+files+' ملفات'):'لسه مفيش غلطات. أي سؤال تغلط فيه في MCQ هيتجمع هنا';
   r.classList.toggle('off',!n);r.querySelector('.go').textContent=n?'حلهم':'فاضي';const sm=r.closest('.kb').querySelector('.kh small');sm.textContent=n||''})}
@@ -1300,7 +1328,7 @@ function openCards(f,title){
    const l=body.querySelector('.lft');if(l)l.onclick=()=>{Q=left;i=0;flip=false;show()}}
   show()}).catch(()=>{body.innerHTML='<p class="sub">الأسئلة مش بتحمّل دلوقتي، جرّب تاني.</p>'})}
 function paintBest(){document.querySelectorAll('.qrow[data-m="mcq"]').forEach(r=>{const b=ls.get(bestKey(r.dataset.f)),s=r.querySelector('small');s.textContent=QI[r.dataset.f].mcq+' سؤال'+(b?' · آخر نتيجة '+b:'')})}
-window.oykaMcqApi={run:runMcq,load,items,openMcq,openProfile,QI,bestKey,ls};
+window.oykaMcqApi={runs,resume,readRun,run:runMcq,load,items,openMcq,openProfile,QI,bestKey,ls};
 document.addEventListener('click',e=>{const b=e.target.closest('[data-m][data-f]');if(!b||!QI[b.dataset.f])return;const t=b.dataset.t||'';b.dataset.m==='mcq'?openMcq(b.dataset.f,t):openCards(b.dataset.f,t)});
 document.addEventListener('oyka:built',ev=>{const S=ev.detail.S;
  /* countdown */
@@ -1313,7 +1341,7 @@ document.addEventListener('oyka:built',ev=>{const S=ev.detail.S;
  const onIdle=window.requestIdleCallback||function(f){return setTimeout(f,120)};
  qidx.then(idx=>{onIdle(()=>{Object.assign(QI,idx);
   document.querySelectorAll('.qz').forEach(z=>{const q=QI[z.dataset.f];if(!q)return;const t=z.closest('.card').querySelector('h3').textContent;
-   z.innerHTML=`${q.mcq?`<button type="button" class="qb" data-m="mcq" data-f="${esc(z.dataset.f)}" data-t="${esc(t)}">MCQ <small>${q.mcq}</small></button>`:''}<button type="button" class="qb" data-m="written" data-f="${esc(z.dataset.f)}" data-t="${esc(t)}">Written <small>${q.written}</small></button>`;z.hidden=false});
+   z.innerHTML=`${q.mcq?`<button type="button" class="qb" data-m="mcq" data-f="${esc(z.dataset.f)}" data-t="${esc(t)}">MCQ <small>${q.mcq}</small></button>`:''}<button type="button" class="qb" data-m="written" data-f="${esc(z.dataset.f)}" data-t="${esc(t)}">Written <small>${q.written}</small></button>${window.oykaOutBtn?window.oykaOutBtn(z.dataset.f):''}`;z.classList.toggle('o3',!!z.querySelector('.ol'));z.hidden=false});
   document.querySelectorAll('#list .pv').forEach(pv=>{const cs=[...pv.querySelectorAll('.card')].filter(c=>{const z=c.querySelector('.qz');return z&&QI[z.dataset.f]});if(!cs.length)return;
    for(const m of ['mcq','written']){const kb=pv.querySelector(`.kb[data-kind="${m}"]`);if(!kb)continue;
     const rows=cs.map(c=>{const f=c.querySelector('.qz').dataset.f,t=c.querySelector('h3').textContent,q=QI[f];if(!q[m])return '';
@@ -1326,7 +1354,7 @@ document.addEventListener('oyka:built',ev=>{const S=ev.detail.S;
    put('mixed',`<button type="button" class="qrow x" data-x="mixed" data-n="${n}" data-k="امتحان شامل mixed exam"><span class="t"><b>امتحان من كل الملفات</b><small>${tot} سؤال من ${cs.filter(c=>QI[c.querySelector('.qz').dataset.f].mcq).length} ملفات، بترتيب عشوائي</small></span><span class="go">ابدأ</span></button>`);
    const mk=pv.querySelector('.kb[data-kind="mixed"] .kh small');if(mk)mk.textContent=tot});
   paintX();
-  paintBest();if(window.oykaRender)window.oykaRender()})})});
+  paintBest();if(window.oykaRender)window.oykaRender();document.dispatchEvent(new Event('oyka:quiz'))})})});
 })();
 </script>
 <script>
@@ -1374,16 +1402,16 @@ const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&
 let lib;const pdfjs=()=>lib||(lib=import('/pdfjs/legacy/pdf.min.mjs').then(m=>{m.GlobalWorkerOptions.workerSrc='/pdfjs/legacy/pdf.worker.min.mjs';return m}).catch(e=>{lib=null;throw e}));
 let cur=null;
 const PK=u=>'oyka_pg_'+u,lsg=k=>{try{return localStorage.getItem(k)}catch(e){return null}},lss=(k,v)=>{try{v?localStorage.setItem(k,v):localStorage.removeItem(k)}catch(e){}};
-function close(fromPop){if(!cur)return;const c=cur;cur=null;c.io&&c.io.disconnect();c.el.remove();c.doc&&c.doc.destroy();if(!document.querySelector('.nm-back,.vw'))document.body.style.overflow='';
+function close(fromPop){if(!cur)return;const c=cur;cur=null;document.documentElement.classList.remove('rd');c.off&&c.off();setTimeout(()=>document.dispatchEvent(new Event('oyka:read')));c.io&&c.io.disconnect();c.el.remove();c.doc&&c.doc.destroy();if(!document.querySelector('.nm-back,.vw'))document.body.style.overflow='';
  if(!fromPop&&history.state&&history.state.oykaView)history.back()}
 addEventListener('popstate',()=>{if(!(history.state&&history.state.oykaView))close(true)});
 async function open(url,title){if(cur)close();
  const el=document.createElement('div');el.className='vw';el.setAttribute('role','dialog');el.setAttribute('aria-modal','true');el.setAttribute('aria-label',title);
  const fb=`<p class="vw-msg">الملف ما اتفتحش هنا.</p><p class="vw-msg"><a class="btn" href="${esc(url)}" target="_blank" rel="noopener">افتحه في المتصفح</a></p>`;
- el.innerHTML=`<div class="vw-top"><button type="button" class="vx" aria-label="قفل">×</button><h2>${esc(title)}</h2><span class="vn"></span><button type="button" class="wa" data-wa="${esc(location.origin+url)}" data-t="${esc(title)}" aria-label="شارك على واتساب">↗</button><button type="button" class="zo" aria-label="صغّر">−</button><button type="button" class="zi" aria-label="كبّر">+</button></div><div class="vw-sc"><p class="vw-msg"><span class="mo-fl"><span class="w">بيفتح</span><span class="w">الملف</span><i aria-hidden="true">.</i><i aria-hidden="true">.</i><i aria-hidden="true">.</i></span></p></div>`;
+ el.innerHTML=`<div class="vw-top"><button type="button" class="vx" aria-label="قفل">×</button><h2>${esc(title)}</h2><button type="button" class="vn" aria-expanded="false" title="روح لصفحة" hidden></button><button type="button" class="wa" data-wa="${esc(location.origin+url)}" data-t="${esc(title)}" aria-label="شارك على واتساب">↗</button><button type="button" class="zo" aria-label="صغّر">−</button><button type="button" class="zi" aria-label="كبّر">+</button></div><div class="vw-sc"><p class="vw-msg"><span class="mo-fl"><span class="w">بيفتح</span><span class="w">الملف</span><i aria-hidden="true">.</i><i aria-hidden="true">.</i><i aria-hidden="true">.</i></span></p></div>`;
  const slow=setTimeout(()=>{const m=el.querySelector('.vw-sc .vw-msg');if(m&&cur&&cur.el===el&&!el.querySelector('.vw-pg'))m.insertAdjacentHTML('afterend',`<p class="vw-msg"><a class="btn" href="${esc(url)}" target="_blank" rel="noopener">بياخد وقت؟ افتحه في المتصفح</a></p>`)},15000);
  el.addEventListener('contextmenu',e=>e.preventDefault());
- document.body.appendChild(el);document.body.style.overflow='hidden';
+ document.body.appendChild(el);document.body.style.overflow='hidden';document.documentElement.classList.add('rd');
  const c=cur={el,zoom:1};history.pushState(Object.assign({},history.state,{oykaView:1}),'');
  el.querySelector('.vx').onclick=()=>close();
  const sc=el.querySelector('.vw-sc'),vn=el.querySelector('.vn');
@@ -1400,14 +1428,26 @@ async function open(url,title){if(cur)close();
   const io=c.io=new IntersectionObserver(es=>es.forEach(e=>{const s=e.target;if(e.isIntersecting)draw(s);else if(s.dataset.r){delete s.dataset.r;s.innerHTML=`<i>${s.dataset.n}</i>`}}),{root:sc,rootMargin:'1200px 0px'});
   size();slots.forEach(s=>io.observe(s));
   let ready=false;
-  const where=()=>{const top=sc.getBoundingClientRect().top+40;let n=1;for(const s of slots){if(s.getBoundingClientRect().top<=top)n=+s.dataset.n;else break}vn.textContent='صفحة '+n+' من '+slots.length;if(ready)lss(PK(url),n>1?String(n):'');
+  const where=()=>{const top=sc.getBoundingClientRect().top+40;let n=1;for(const s of slots){if(s.getBoundingClientRect().top<=top)n=+s.dataset.n;else break}vn.textContent=n+' من '+slots.length;vn.setAttribute('aria-label','صفحة '+n+' من '+slots.length+'، دوس عشان تروح لصفحة');vn.hidden=false;c.n=n;if(c.jp)c.jp(n);
+  if(ready){lss(PK(url),n>1?String(n):'');lss('oyka_last',JSON.stringify({f:url,t:title,n,of:slots.length,d:Date.now()}))}
   if(slots.length&&window.oykaDepth)window.oykaDepth(url,Math.round(n*100/slots.length))};
   /* carry on from the page they stopped at last time */
   const last=+lsg(PK(url))||0;
   if(last>1&&last<=slots.length){sc.scrollTop=slots[last-1].offsetTop-10;
    el.querySelector('.vw-top').insertAdjacentHTML('afterend',`<div class="vr"><span>كمّلت من صفحة ${last}، المكان اللي وقفت عنده</span><button type="button">ابدأ من الأول</button></div>`);
    el.querySelector('.vr button').onclick=()=>{sc.scrollTop=0;el.querySelector('.vr').remove()}}
-  where();ready=true;sc.addEventListener('scroll',where,{passive:true});
+  where();ready=true;where();sc.addEventListener('scroll',where,{passive:true});
+  /* go to a page: tap the page number, then drag the bar or press the arrows */
+  const goTo=n=>{const s=slots[Math.max(1,Math.min(slots.length,n))-1];if(s)sc.scrollTop=s.offsetTop-10};
+  vn.onclick=()=>{const o=el.querySelector('.vj');if(o){o.remove();c.jp=null;vn.setAttribute('aria-expanded','false');return}
+   const N=slots.length,j=document.createElement('div');j.className='vj';
+   j.innerHTML=`<button type="button" class="pr1" aria-label="الصفحة اللي قبلها">−</button><input type="range" min="1" max="${N}" step="1" dir="ltr" aria-label="رقم الصفحة"><output></output><button type="button" class="nx1" aria-label="الصفحة اللي بعدها">+</button>`;
+   el.querySelector('.vw-top').insertAdjacentElement('afterend',j);vn.setAttribute('aria-expanded','true');
+   const rg=j.querySelector('input'),ot=j.querySelector('output');let tm=0,held=false;
+   const put=n=>{rg.value=n;ot.textContent=n;rg.setAttribute('aria-valuetext','صفحة '+n+' من '+N)};put(c.n||1);
+   c.jp=n=>{if(!held)put(n)};
+   rg.oninput=()=>{held=true;const n=+rg.value;ot.textContent=n;clearTimeout(tm);tm=setTimeout(()=>{goTo(n);held=false},90)};
+   j.querySelector('.pr1').onclick=()=>goTo((c.n||1)-1);j.querySelector('.nx1').onclick=()=>goTo((c.n||1)+1)};
   /* tap an English word to see its meaning (glossary from the oyka explain files) */
   c.tc={};
   const TWK='oyka_tw_hint',hintOff=()=>{lss(TWK,'1');const h=el.querySelector('.twh');h&&h.remove()};
@@ -1447,6 +1487,9 @@ async function open(url,title){if(cur)close();
    bb.style.top=y+'px';bb.style.setProperty('--ax',Math.max(18,Math.min(bw-18,cx-left))+'px');bb.style.visibility='';
    if(hit||wd)hintOff()}
   const rezoom=z=>{const at=sc.scrollTop/(sc.scrollHeight||1);c.zoom=Math.max(1,Math.min(3,z));slots.forEach(s=>{delete s.dataset.r;s.innerHTML=`<i>${s.dataset.n}</i>`;io.unobserve(s)});size();sc.scrollTop=at*sc.scrollHeight;slots.forEach(s=>io.observe(s));where()};
+  /* turning the phone, or a new window size: the pages take the new width and the place stays */
+  let rw=0,cw=sc.clientWidth;const onSize=()=>{clearTimeout(rw);rw=setTimeout(()=>{if(cur!==c||!sc.clientWidth||Math.abs(sc.clientWidth-cw)<4)return;cw=sc.clientWidth;const n=c.n||1;twClose();rezoom(c.zoom);goTo(n);where()},180)};
+  addEventListener('resize',onSize);c.off=()=>{clearTimeout(rw);removeEventListener('resize',onSize)};
   el.querySelector('.zi').onclick=()=>rezoom(c.zoom+.5);el.querySelector('.zo').onclick=()=>rezoom(c.zoom-.5);
  clearTimeout(slow)}catch(e){clearTimeout(slow);if(cur===c)sc.innerHTML=navigator.onLine===false?'<p class="vw-msg">الملف ده مش محفوظ على جهازك لسه.</p><p class="vw-msg">افتحه مرة وإنت متصل بالنت، وبعد كده هيفتح من غير نت.</p>':fb}}
 document.addEventListener('click',e=>{const a=e.target.closest('a[data-view]');if(!a)return;e.preventDefault();const card=a.closest('.card');
@@ -1601,7 +1644,7 @@ function openDeck(sub,i){const d=(CM[sub]||[])[i];if(!d)return;
   bx.querySelector('.again').onclick=()=>{Q=all;k=0;flip=false;known=new Set();show()};
   const l=bx.querySelector('.lft');if(l)l.onclick=()=>{Q=left;k=0;flip=false;show()}}
  show()}
-window.oykaDeckApi={load,body,CM:()=>CM};
+window.oykaDeckApi={load,body,CM:()=>CM,open:(s,i)=>load().then(()=>openDeck(s,i))};
 document.addEventListener('click',e=>{const r=e.target.closest('.qrow.cmp');if(!r)return;load().then(()=>openDeck(r.dataset.cs,+r.dataset.ci))});
 document.addEventListener('oyka:built',()=>load().then(paint));
 if(document.querySelector('#list section[data-si]'))load().then(paint);
@@ -1736,6 +1779,7 @@ const sheet=html=>{const d=document.createElement('div');d.className='nm-back';d
 const closeAll=()=>{document.querySelectorAll('.nm-back').forEach(x=>x.remove());document.body.style.overflow=''};
 const home=cb=>{if(inSec())window.oykaNav('',true,cb);else if(cb)cb()};
 nav.onclick=e=>{const b=e.target.closest('[data-tab]');if(!b)return;const k=b.dataset.tab;closeAll();open=null;
+ if(k==='home'||k==='sub'){const q=document.getElementById('q');if(q&&q.value){q.value='';if(window.oykaRender)window.oykaRender()}}
  if(k==='home'){home(()=>scrollTo({top:0,behavior:'smooth'}))}
  else if(k==='sub'){home(()=>{const s=document.getElementById('strip')||document.getElementById('list');setTimeout(()=>scrollTo({top:Math.max(0,s.getBoundingClientRect().top+scrollY-8),behavior:'smooth'}),30)})}
  else if(k==='test'){open='test';openTests()}
@@ -1746,7 +1790,7 @@ nav.onclick=e=>{const b=e.target.closest('[data-tab]');if(!b)return;const k=b.da
 function title(f){const c=[...document.querySelectorAll('.qz')].find(z=>z.dataset.f===f),h=c&&c.closest('.card').querySelector('h3');return h?h.textContent.trim():String(f).split('/').pop().replace(/_oyka\.pdf$/,'').replace(/_/g,' ')}
 function openTests(){const QI=A().QI||{},ls=A().ls,bk=A().bestKey;let h='';
  document.querySelectorAll('#list section[data-si]').forEach(s=>{const nm=s.querySelector('.sh h2').textContent.trim(),fs=[...new Set([...s.querySelectorAll('.qz')].map(z=>z.dataset.f))].filter(f=>QI[f]&&QI[f].mcq);if(!fs.length)return;
-  h+=`<div class="tsg"><h3>${esc(nm)}</h3>${fs.map(f=>{const b=ls&&bk?ls.get(bk(f)):null;return `<button type="button" class="tsr" data-tf="${esc(f)}"><span class="tx"><b>${esc(title(f))}</b><small>${QI[f].mcq} سؤال${b?' · آخر نتيجة '+esc(b):' · لسه ما اتحلش'}</small></span><span class="go">ابدأ</span></button>`}).join('')}</div>`});
+  h+=`<div class="tsg"><h3>${esc(nm)}</h3>${fs.map(f=>{const b=ls&&bk?ls.get(bk(f)):null,ru=A().readRun?A().readRun(f):null;return `<button type="button" class="tsr" data-tf="${esc(f)}"><span class="tx"><b>${esc(title(f))}</b><small>${ru?'واقف عند سؤال '+(ru.i+1)+' من '+ru.o.length:QI[f].mcq+' سؤال'+(b?' · آخر نتيجة '+esc(b):' · لسه ما اتحلش')}</small></span><span class="go">${ru?'كمّل':'ابدأ'}</span></button>`}).join('')}</div>`});
  const [d,close]=sheet(`<div class="nm qs" role="dialog" aria-modal="true" aria-label="الاختبارات"><button class="x" type="button" aria-label="قفل">×</button><h2>الاختبارات</h2><p class="sub">كل امتحانات الـ MCQ في مكان واحد</p><div class="body">${h||'<p class="sub">لسه مفيش اختبارات.</p>'}</div></div>`);
  d.onclick=e=>{const r=e.target.closest('[data-tf]');if(!r)return;close();open=null;A().openMcq(r.dataset.tf,title(r.dataset.tf))}}
 /* oyka notifications: new files, flash cards and news from settings.json */
@@ -3064,6 +3108,86 @@ addEventListener('offline',off);addEventListener('online',()=>{if(box)box.classL
 if(navigator.onLine===false)addEventListener('load',()=>setTimeout(off,900));
 })();
 </script>
+<style id="study">
+/* Dec 22 · study flow: carry on from the home screen, one-row search results, shorter file cards on phones, a reader that turns with the phone */
+
+/* carry on: the file or the test you left, first thing on the home screen */
+#cont{grid-column:1/-1;display:grid;gap:10px}
+#cont:empty{display:none}
+.ctn{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:4px 14px;width:100%;min-height:76px;padding:14px 16px;border-radius:var(--hm-r);background:var(--hm-paper-2);border:1.5px solid var(--hm-accent);color:var(--hm-ink);font:inherit;text-align:start;cursor:pointer}
+.ctn .k{grid-column:1;font:400 .875rem/1.5 var(--hm-body);color:var(--hm-ink-2)}
+.ctn b{grid-column:1;font:700 1rem/1.35 var(--hm-display);overflow-wrap:break-word}
+.ctn .go{grid-column:2;grid-row:1/span 2;display:grid;place-items:center;min-height:44px;padding:0 18px;border-radius:999px;background:var(--hm-band);color:var(--hm-band-ink);font:700 .9375rem var(--hm-body)}
+.ctn .pbr{grid-column:1/-1;height:6px;margin-top:6px;border-radius:9px;background:var(--hm-rule);overflow:hidden}
+.ctn .pbr i{display:block;height:100%;border-radius:9px;background:var(--hm-band)}
+html.dark .ctn{border-color:#9b2f4a}
+html.lsp-on.dark :is(.ctn,.hit){background:color-mix(in srgb,var(--hm-paper-2,#1c1c1e) 60%,transparent)}
+
+/* search results: one row for a lecture, with everything it has */
+#hits{display:grid;gap:10px}
+#hits .hn0{margin:0;font:400 .875rem/1.5 var(--hm-body);color:var(--hm-ink-2)}
+.hit{padding:14px;border-radius:var(--hm-r);background:var(--hm-paper-2);border:1px solid var(--hm-rule)}
+.hit h3{margin:0;font:700 1rem/1.35 var(--hm-display);color:var(--hm-ink);direction:ltr;text-align:left;overflow-wrap:break-word}
+.hit p{margin:2px 0 0;font:400 .875rem/1.5 var(--hm-body);color:var(--hm-ink-2)}
+.hit .ha{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.hit .ha>*{flex:1 1 auto;padding:0 12px}
+.hit .ha .btn{flex-grow:2;border:0;cursor:pointer}
+.hsub{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;min-height:52px;padding:8px 14px;border-radius:var(--hm-r);background:none;border:1px solid var(--hm-edge);color:var(--hm-ink);font:inherit;text-align:start;cursor:pointer}
+.hsub b{font:700 .9375rem/1.4 var(--hm-display)}
+.hsub span{font:400 .875rem var(--hm-body);color:var(--hm-ink-2)}
+@media (min-width:900px){#hits{grid-template-columns:repeat(2,minmax(0,1fr))}#hits .hn0{grid-column:1/-1}}
+/* one ring round the search box, not a second box inside it */
+.search input:focus-visible{outline:0!important}
+
+/* the outline sits with the lecture's own questions */
+.qz .ol{grid-column:1/-1}
+.dn em{font-style:normal}.dn em.q{display:none}
+
+/* phones: no empty cover, and «افتح · تحميل · خلصته» share one line */
+@media (max-width:699px){
+  #list .card.nc{grid-template-columns:minmax(0,1.3fr) minmax(0,1fr) minmax(0,1fr);column-gap:8px}
+  #list .card.nc .cv{display:none}
+  #list .card.nc .bd h3,#list .card.nc .bd p,#list .card.nc .meta{grid-column:1/-1}
+  #list .card.nc .acts{display:contents}
+  #list .card.nc .acts .btn{grid-row:4;margin-top:10px}
+  #list .card.nc .dn{grid-column:3;grid-row:4;width:auto;margin-top:10px;padding:0 4px;gap:4px}
+  #list .card.nc .dn em:not(.q){display:none}#list .card.nc .dn em.q{display:inline}
+  #list .card.nc .dn>span::after{content:"خلصته؟"}
+  #list .card.nc .qz{grid-column:1/-1;grid-row:5}
+  #list .card.nc .qz.o3{grid-template-columns:repeat(3,minmax(0,1fr))}
+  #list .card.nc .qz.o3 .ol{grid-column:auto}
+}
+/* «جديد»: the dot that parts the page count from the size does not belong inside the badge */
+.card .meta i.new{padding:0 8px!important}
+.card .meta i.new:before{content:none}
+/* tests list: the line under the name starts where the name starts */
+.tsr small{display:block;margin:0;text-align:start}
+
+/* an unfinished test, picked up again */
+.rsb{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:8px 0;padding:6px 14px;border-radius:12px;background:var(--hm-paper-2);border:1px solid var(--hm-rule);font:600 .875rem/1.5 var(--hm-body);color:var(--hm-ink)}
+.rsb button{flex:none;min-height:40px;padding:0 6px;border:0;background:none;color:var(--hm-ink);font:700 .875rem var(--hm-body);text-decoration:underline;text-underline-offset:4px;cursor:pointer}
+.nm .mxc{margin:0 0 14px}
+
+/* reader: page number opens the page bar */
+.vw-top button.vn{width:auto!important;border-radius:999px;padding:0 12px;font:600 13px/1 var(--bf);white-space:nowrap}
+.vw-top button.vn[hidden]{display:none}
+.vj{flex:none;display:flex;align-items:center;gap:10px;padding:6px 12px;background:var(--hm-paper-2);border-bottom:1px solid var(--hm-rule);color:var(--hm-ink)}
+.vj button{flex:none;width:44px;height:44px;border-radius:50%;border:1.5px solid var(--hm-edge);background:none;color:var(--hm-ink);font:700 20px/1 var(--hm-body);cursor:pointer}
+.vj input{flex:1;height:44px;margin:0;accent-color:#7a1f35;cursor:pointer}
+html.dark .vj input{accent-color:#c0506d}
+.vj output{flex:none;min-width:2.2em;text-align:center;font:700 1.0625rem var(--hm-display);font-variant-numeric:tabular-nums}
+@media (max-width:420px){.vw-top{gap:6px!important;padding-inline:8px!important}}
+/* tablets: the pages run under the floating bar instead of leaving a gap that shows the screen behind */
+@media (min-width:601px){html.bn-room .vw{bottom:0}html.bn-room .vw-sc{padding-bottom:calc(var(--bn-b,0px) + 24px)}}
+/* a phone on its side is short: while a file is open the bar steps aside and the page gets the height */
+@media (max-height:500px) and (orientation:landscape){
+  html.rd .bnav{visibility:hidden}
+  html.rd.bn-room .vw{bottom:0;right:0}
+  html.rd.bn-room .vw-sc{padding-bottom:24px}
+  html.rd .vw-top{padding-block:2px!important;border-bottom-width:2px}
+}
+</style>
+<script defer src="fx/study.js?v=202612220900"></script>
 <script defer src="vendor/gsap.min.js?v=3.15.1"></script>
 <script defer src="vendor/lenis.min.js?v=1.3.32"></script>
 <script defer src="fx/lightning.js?v=202612211510"></script>
