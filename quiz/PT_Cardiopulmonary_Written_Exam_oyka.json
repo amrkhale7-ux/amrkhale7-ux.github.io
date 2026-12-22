@@ -1,0 +1,946 @@
+{
+ "mcq": [],
+ "written": [
+  {
+   "q": "Define respiratory failure. Why is it called a syndrome, not a disease?",
+   "a": [
+    "Definition: a condition in which the respiratory system fails in its gas exchange function; it may be acute or chronic.",
+    "Syndrome: it has a collection of causes and signs (neurological, muscular, chest wall, airway, lung) that we must search for.",
+    "Disease: has one known underlying cause, e.g. TB is caused by a known bacterium.",
+    "⁧ملحوظة: الفرق بين الـ syndrome والـ disease من شرح المحاضرة.⁩"
+   ]
+  },
+  {
+   "q": "Define acute respiratory failure and differentiate it from chronic respiratory failure.",
+   "a": [
+    "Acute: acute dysfunction of the respiratory system with sudden onset over hours to days; potentially life-threatening (e.g. foreign body closing the upper airway).",
+    "It fails in: 1) O₂ delivery to metabolically active tissue for energy production · 2) CO₂ removal from these tissues.",
+    "Chronic: develops slowly, within years, e.g. COPD or lung fibrosis in the long run.",
+    "⁧ملحوظة: مدة الـ chronic والأمثلة من شرح المحاضرة.⁩"
+   ]
+  },
+  {
+   "q": "Mention the functions of the respiratory system.",
+   "a": [
+    "Ventilation: air moves from the atmosphere into the lungs.",
+    "Diffusion: gases pass between the alveoli and the capillary blood.",
+    "Gas transport.",
+    "Internal respiration.",
+    "Cellular respiration."
+   ]
+  },
+  {
+   "q": "What are the prerequisites for (normal) breathing?",
+   "a": [
+    "Normal CNS control.",
+    "Intact neuromuscular transmission and bellows.",
+    "Patent airways.",
+    "Normal capillary gas exchange."
+   ]
+  },
+  {
+   "q": "Describe the mechanics of breathing (inspiration versus expiration).",
+   "a": [
+    "Muscles: Inspiration: diaphragm and external intercostals contract  |  Expiration: passive recoil at rest",
+    "Forced: Inspiration: accessory muscles  |  Expiration: internal intercostals and abdominals contract",
+    "Effect: Inspiration: rib cage elevates → ↑ vertical and AP diameters  |  Expiration: the lungs recoil",
+    "How air enters: ↑ volume → ↓ intrapulmonary pressure below atmospheric (Boyle’s law: volume and pressure are inverse) → air flows in.",
+    "⁧ملحوظة: شرح الـ pressure من المحاضرة.⁩"
+   ]
+  },
+  {
+   "q": "Mention the components of the respiratory system (gas exchange part and ventilatory pump).",
+   "a": [
+    "Gas exchange: lungs and blood vessels → its failure = Type I (lung failure).",
+    "Ventilatory pump: 1) cerebral cortex · 2) brainstem · 3) anterior horn cells · 4) phrenic and intercostal nerves · 5) respiratory muscles · 6) thoracic wall → its failure = Type II (pump failure)."
+   ]
+  },
+  {
+   "q": "Define Type I and Type II respiratory failure by arterial blood gases, with the normal values.",
+   "a": [
+    "Gas: Hypoxemic, Type I: PaO₂  |  Hypercapnic, Type II: PaCO₂",
+    "Normal: Hypoxemic, Type I: 80–100 mmHg  |  Hypercapnic, Type II: 35–45 mmHg",
+    "Failure: Hypoxemic, Type I: < 60 mmHg on room air  |  Hypercapnic, Type II: > 50 mmHg with pH < 7.30 (acidosis)",
+    "Gold standard test: arterial blood gas (ABG).",
+    "⁧ملحوظة: ⚠ في الشرح اتقال إن الـ pH أقل من ‎7.35‎، والسلايد كاتب ‎7.30‎، فامشي على السلايد.⁩"
+   ]
+  },
+  {
+   "q": "Compare between Type I and Type II respiratory failure.",
+   "a": [
+    "Mechanism: Type I, Hypoxemic: lung failure (oxygenation failure)  |  Type II, Hypercapnic: pump failure (ventilation failure)",
+    "PaO₂: Type I, Hypoxemic: ↓ < 60  |  Type II, Hypercapnic: ↓ < 60",
+    "PaCO₂: Type I, Hypoxemic: normal or ↓  |  Type II, Hypercapnic: ↑ > 50",
+    "pH: Type I, Hypoxemic: not acidotic  |  Type II, Hypercapnic: ↓ acidosis",
+    "A–a gradient: Type I, Hypoxemic: normal or ↑ (mostly ↑)  |  Type II, Hypercapnic: normal or ↑ (normal in pure hypoventilation)",
+    "Causes: Type I, Hypoxemic: V/Q mismatch, shunt, diffusion defect, low inspired O₂  |  Type II, Hypercapnic: respiratory pump failure → alveolar hypoventilation → CO₂ accumulation",
+    "Result: Type I, Hypoxemic: hypoxemia  |  Type II, Hypercapnic: hypercapnia (with hypoxemia)",
+    "⁧ملحوظة: المقارنة دي اتقال عليها في المحاضرة «ممكن نجيبها في الامتحان».⁩"
+   ]
+  },
+  {
+   "q": "Why is CO₂ not raised in Type I respiratory failure, while both gases are affected in Type II?",
+   "a": [
+    "Type I: the problem is in diffusion or perfusion at the lung. CO₂ has a very high diffusibility, so it still passes the alveolar-capillary membrane; O₂ has low diffusibility, so only O₂ falls.",
+    "Severe cases: if the membrane damage becomes severe, CO₂ is affected too.",
+    "Type II: the problem is in ventilation: O₂ cannot enter and CO₂ cannot be removed → hypoxemia + hypercapnia.",
+    "⁧ملحوظة: السؤال ده متشرح بالتفصيل في المحاضرة.⁩"
+   ]
+  },
+  {
+   "q": "Explain the ventilation / perfusion (V/Q) ratio: normal, shunt and dead space.",
+   "a": [
+    "Meaning: Shunt: perfusion without ventilation  |  Normal: ventilation and perfusion matched  |  Dead space: ventilation without perfusion",
+    "V/Q: Shunt: low  |  Normal: ≈ 0.8  |  Dead space: high",
+    "Examples: Shunt: airway obstruction, pneumonia  |  Dead space: pulmonary embolism, cardiogenic shock"
+   ]
+  },
+  {
+   "q": "Mention the causes (mechanisms) of hypoxemia, with the A–a gradient and the response to O₂ of each.",
+   "a": [
+    "1. V/Q mismatch (most common): Explanation / examples: airspace not perfused, or perfused areas not ventilated: asthma, COPD, ILD, PE  |  A–a: ↑  |  O₂ therapy: responds",
+    "2. Right-to-left shunt: Explanation / examples: pulmonary (collapsed or filled alveoli), intracardiac, intravascular  |  A–a: ↑  |  O₂ therapy: poor response",
+    "3. Decreased diffusion: Explanation / examples: mild at rest, worse on exertion: ILD  |  A–a: ↑  |  O₂ therapy: improves",
+    "4. Hypoventilation: Explanation / examples: high CO₂: drug overdose, neuromuscular disease  |  A–a: normal",
+    "5. High altitude: Explanation / examples: low FiO₂  |  A–a: normal"
+   ]
+  },
+  {
+   "q": "Differentiate between hypoxemia and hypoxia, and mention the causes of hypoxia.",
+   "a": [
+    "Hypoxemia: low O₂ in the blood.",
+    "Hypoxia: low O₂ in the tissues and organs.",
+    "1. Reduced O₂ delivery: ↓ cardiac output (heart failure) · systemic shunting (septic shock).",
+    "2. Decreased O₂ uptake: left-shifted Hb curve: alkalosis, abnormal Hb, excess carbon monoxide · cyanide poisoning of mitochondria.",
+    "⁧ملحوظة: الفرق بينهم اتقال عليه في المحاضرة إنه سؤال امتحان.⁩"
+   ]
+  },
+  {
+   "q": "Mention the clinical signs of hypoxemia (Type I).",
+   "a": [
+    "Dyspnea.",
+    "Tachycardia.",
+    "Tachypnea (to compensate for the small tidal volume).",
+    "Accessory muscle use.",
+    "Nasal flaring.",
+    "Cyanosis (peripheral, central).",
+    "Irritability, confusion → coma."
+   ]
+  },
+  {
+   "q": "Mention the causes of hypercapnia.",
+   "a": [
+    "1. CNS depression: narcotics, benzodiazepines; rarely stroke or brain tumor.",
+    "2. Neuromuscular: Guillain-Barré, botulism, ALS, myxedema.",
+    "3. Chest wall: kyphoscoliosis, obesity (Pickwickian syndrome).",
+    "4. COPD",
+    "5. Upper airway obstruction: sleep apnea, laryngospasm, epiglottitis.",
+    "6. Lower airway obstruction: asthma, COPD.",
+    "7. Increased dead space: parenchymal damage from infection or ARDS."
+   ]
+  },
+  {
+   "q": "Mention the sites and causes of failure to ventilate.",
+   "a": [
+    "1. Neurological: respiratory center (opioids, anesthetics, brain injuries) · cervical nerves C3, 4, 5 (spinal injuries) · phrenic nerves (chest trauma, surgery).",
+    "2. Neuromuscular junction: neuromuscular blockers, myasthenia gravis.",
+    "3. Muscular: myopathy: steroids, myasthenia gravis, polyneuropathy or polymyopathy of critical illness.",
+    "4. Chest wall and pleura: flail chest · pneumothorax, hemothorax, pleural effusion.",
+    "5. Airway obstruction: upper: teeth, tongue · glottic: laryngeal edema, laryngospasm · lower: bronchospasm, inhaled objects.",
+    "6. Abdominal compression: ascites, hemoperitoneum, surgical packs."
+   ]
+  },
+  {
+   "q": "Mention the signs of Type II respiratory failure (hypercapnia).",
+   "a": [
+    "Neurological signs: 1) severe, persistent headache · 2) confusion, agitation, disorientation · 3) drowsiness, lethargy · 4) irritability, restlessness · 5) tremors, asterixis (flapping) · 6) coma in severe cases.",
+    "Other signs: 1) dyspnea · 2) tachypnea · 3) fatigue, exhaustion · 4) warm, flushed skin (CO₂) · 5) cyanosis (with hypoxemia) · 6) sweating · 7) tachycardia · 8) arrhythmias.",
+    "Flapping tremor test: wrist in hyperextension then release → a coarse flap that can be counted, unlike fine tremors.",
+    "⁧ملحوظة: اختبار الـ flapping tremor من شرح المحاضرة.⁩"
+   ]
+  },
+  {
+   "q": "Mention the investigations of respiratory failure and the use of each.",
+   "a": [
+    "1. ABG: gold standard: PaO₂ ≤ 60 mmHg = hypoxemic type, PaCO₂ ≥ 50 mmHg = hypercapnic type.",
+    "2. Chest X-ray: finds the cause (infection, fluid).",
+    "3. Bronchoscopy: airways: tumors, blockages, biopsy.",
+    "4. Chest CT / angiography: complex infection, injury, pulmonary embolism.",
+    "5. Lung biopsy / BAL: specific infections, cell changes.",
+    "6. Spirometry / PFTs: obstructive versus restrictive.",
+    "⁧ملحوظة: الجهاز اسمه spirometer وطريقة القياس اسمها spirometry.⁩"
+   ]
+  },
+  {
+   "q": "Define FiO₂, PAO₂, PaO₂, SaO₂ and SpO₂.",
+   "a": [
+    "FiO₂: inspired O₂ fraction: 21% on room air at sea level; the effective O₂ falls at altitude.",
+    "PAO₂: alveolar PO₂: must be calculated; upper normal ≈ 104 mmHg.",
+    "PaO₂: arterial PO₂: dissolved O₂ pressure, independent of Hb; upper normal 100 mmHg; measured by ABG.",
+    "SaO₂: arterial saturation: % of Hb saturated with O₂, measured by ABG (more accurate).",
+    "SpO₂: pulse oximetry: ideally equals SaO₂; unreliable in poor perfusion, nail polish and hypothermia."
+   ]
+  },
+  {
+   "q": "Write the alveolar gas equation, define the A–a gradient and explain its interpretation.",
+   "a": [
+    "Alveolar gas equation: PAO₂ = FiO₂ × (Patm − PH₂O) − PaCO₂ / 0.8.",
+    "A–a gradient: PAO₂ − PaO₂ = how well O₂ moves from the alveoli to the blood.",
+    "Normal: 10–20 mmHg; rises with age: about age × 0.29.",
+    "Increased in: V/Q mismatch, right-to-left shunt, diffusion defect.",
+    "Normal in: decreased FiO₂ and hypoventilation."
+   ]
+  },
+  {
+   "q": "Outline the medical treatment of respiratory failure.",
+   "a": [
+    "1. Ventilatory support: invasive ventilation (endotracheal tube or tracheostomy) or NPPV (non-invasive).",
+    "2. Oxygen therapy: supports oxygenation.",
+    "3. Medications: bronchodilators, steroids, diuretics.",
+    "4. Treat the cause: infection, heart failure, other.",
+    "5. ECMO: an artificial lung outside the body, for severe cases.",
+    "⁧ملحوظة: أهم نقطة في العلاج: عالج السبب مش الأعراض بس.⁩"
+   ]
+  },
+  {
+   "q": "Mention the goals and the techniques of physical therapy in respiratory failure.",
+   "a": [
+    "Goals: 1) improve oxygenation and ventilation · 2) clear excessive pulmonary secretions · 3) prevent atelectasis (lung collapse) · 4) reduce ventilator dependency · 5) enhance quality of life and function.",
+    "Techniques: 1) breathing exercises · 2) postural drainage · 3) manual hyperinflation · 4) mobilization · 5) assisted coughing · 6) ventilator management and weaning."
+   ]
+  },
+  {
+   "q": "Define COPD and mention its types, symptoms and causes.",
+   "a": [
+    "Definition: a group of progressive lung diseases that make it difficult to breathe.",
+    "Types: emphysema and chronic bronchitis.",
+    "Symptoms: chronic cough, production of mucus, fatigue, shortness of breath (dyspnea), chest discomfort.",
+    "Causes: smoking (main cause), air pollutants, genes."
+   ]
+  },
+  {
+   "q": "Define pulmonary rehabilitation according to ATS and ERS.",
+   "a": [
+    "An evidence-based, multidisciplinary and comprehensive intervention for patients with chronic respiratory diseases who are symptomatic and often have decreased daily life activities.",
+    "ATS: American Thoracic Society.",
+    "ERS: European Respiratory Society."
+   ]
+  },
+  {
+   "q": "Compare between chronic bronchitis and emphysema.",
+   "a": [
+    "Site: Chronic bronchitis: bronchi  |  Emphysema: alveoli",
+    "Change: Chronic bronchitis: inflammation and excess mucus → narrow lumen  |  Emphysema: alveolar membranes break down → loss of elastic fibers",
+    "Air trapping: Chronic bronchitis: airways narrow more in expiration → air is retained  |  Emphysema: no elastic recoil → air is not pushed out",
+    "Both lead to: air retention → hyperinflation (barrel chest, horizontal ribs, flat diaphragm) → accessory muscle use → dyspnea.",
+    "⁧ملحوظة: ميكانيزم حبس الهوا من شرح المحاضرة.⁩"
+   ]
+  },
+  {
+   "q": "Describe the downward spiral (vicious circle) of COPD.",
+   "a": [
+    "Order: airflow limitation → hyperinflation → dyspnea → inactivity → poor quality of life → deconditioning → muscle impairment → weight loss → isolation → depression → severe dyspnea → hypoxia.",
+    "Why weight loss? 1) hyperinflation presses on the stomach, so eating increases the dyspnea · 2) depression · 3) high effort of breathing.",
+    "Rehabilitation: aims to break this circle.",
+    "⁧ملحوظة: أسباب نقص الوزن من شرح المحاضرة.⁩"
+   ]
+  },
+  {
+   "q": "Mention the members of the multidisciplinary team in pulmonary rehabilitation.",
+   "a": [
+    "Team: 1) physicians · 2) pulmonologist · 3) physical therapist · 4) occupational therapists · 5) nurse · 6) nutritionist · 7) psychologist · 8) social worker."
+   ]
+  },
+  {
+   "q": "What are the goals of pulmonary rehabilitation?",
+   "a": [
+    "Decreased respiratory symptoms.",
+    "Increased exercise tolerance.",
+    "Improved sense of well-being and more independence in daily functioning.",
+    "Increased knowledge of the respiratory disease and its management.",
+    "Reduced hospitalizations."
+   ]
+  },
+  {
+   "q": "What is the role of the occupational therapist in pulmonary rehabilitation? Give examples.",
+   "a": [
+    "Role: help patients achieve functional independence and improve quality of life by teaching strategies to manage breathlessness and fatigue during daily activities.",
+    "Energy conservation and work simplification: perform daily tasks using less energy → ↓ O₂ consumption and breathlessness.",
+    "Examples: 1) pacing activities with rest breaks · 2) sitting down while dressing, cooking or doing laundry · 3) adaptive equipment: long-handled shoehorn, shower chair."
+   ]
+  },
+  {
+   "q": "Mention the indications of pulmonary rehabilitation.",
+   "a": [
+    "1. COPD: symptomatic patients (emphysema and chronic bronchitis).",
+    "2. Interstitial lung diseases: e.g. pulmonary fibrosis.",
+    "3. Cystic fibrosis: thick mucus blocks the airways.",
+    "4. Lung surgery: before or after surgery (e.g. lung transplant).",
+    "5. Other conditions: bronchiectasis, asthma and certain muscle-wasting disorders affecting the breathing muscles."
+   ]
+  },
+  {
+   "q": "Mention the contraindications of pulmonary rehabilitation.",
+   "a": [
+    "Unstable angina or recent myocardial infarction.",
+    "Severe pulmonary hypertension.",
+    "Decompensated congestive heart failure.",
+    "Severe orthopedic impairments that prevent safe exercise.",
+    "Severe cognitive deficits, dementia or psychiatric disease that interferes with participation.",
+    "Severe visual impairment.",
+    "Active malignancy.",
+    "Exercise-induced hypoxemia that cannot be corrected with oxygen."
+   ]
+  },
+  {
+   "q": "Mention the components of a pulmonary rehabilitation program.",
+   "a": [
+    "Inspiratory muscle training.",
+    "Exercise training.",
+    "Neuromuscular electrical stimulation.",
+    "Psychosocial counseling.",
+    "Nutritional evaluation and counseling.",
+    "Education, including proper use of prescribed drugs."
+   ]
+  },
+  {
+   "q": "Describe the order of a pulmonary rehabilitation session and why airway clearance comes first.",
+   "a": [
+    "1. Airway clearance first: clear the secretions → fresh air enters → better gas exchange and SpO₂; otherwise the patient fatigues easily and cannot complete the session.",
+    "2. Breathing exercise: pursed-lip breathing → long expiration → ↓ air retention; 3–5 times.",
+    "3. Strengthening of respiratory muscles: external intercostals: hand resists on the ribs inward and downward during inspiration · diaphragm: hand between the umbilicus and the epigastric angle resists inward and upward; 3–5 times, then rest.",
+    "4. Electrical stimulation: strengthens the lower limb without loading the respiratory system.",
+    "5. Aerobic exercise: treadmill, cycling or walking → ↑ endurance → long-term goal: better quality of life.",
+    "Monitoring: pulse oximeter before, during and after the session.",
+    "⁧ملحوظة: الترتيب ده كله من شرح المحاضرة، مش مكتوب في السلايدات.⁩"
+   ]
+  },
+  {
+   "q": "How is respiratory muscle training performed (inspiratory and expiratory)?",
+   "a": [
+    "Inspiratory 1: normocapnic hyperpnea: voluntary training at a high level for an extended time (about 15 min).",
+    "Inspiratory 2: inspiratory resistive loading: inhale through a mouthpiece with an adapter of adjustable diameter.",
+    "Inspiratory 3: inspiratory threshold loading: through a flow-independent resistance.",
+    "Expiratory muscle training (EMT): uses an expiratory muscle strength training (EMST) device → ↑ strength and endurance of the expiratory muscles; performed as low-intensity endurance or high-intensity strength training."
+   ]
+  },
+  {
+   "q": "Define breathing exercise and describe the breathing control exercises.",
+   "a": [
+    "Definition: “an exercise intended to promote effective and healthy breathing and breathing control”.",
+    "1. Diaphragm breathing: slow and deep breathing with the diaphragm; ↓ the work of the accessory muscles during inspiration.",
+    "2. Yoga breathing: instruction on breathing, relaxation and body position.",
+    "3. Body position (relaxation) exercises: positions that relax the upper chest, shoulders and arms and allow movement of the lower chest and abdomen: high side lying, relaxed sitting, forward lean standing, knee leaning.",
+    "4. Pursed-lip breathing: breathing out with half-opened lips; expiratory mouth pressure about 5 cm H₂O."
+   ]
+  },
+  {
+   "q": "What is inspiratory muscle training (IMT)? Mention its benefits.",
+   "a": [
+    "Definition: breathing exercises and devices (e.g. a pressure threshold device) that use resistance training to strengthen the inspiratory muscles; “dumbbells for the diaphragm”.",
+    "Use: a component of pulmonary rehabilitation, usually together with traditional aerobic exercise.",
+    "Benefits: ↓ shortness of breath and ↑ ability to exercise."
+   ]
+  },
+  {
+   "q": "Compare between the types of breathing (inspiratory muscle) trainers.",
+   "a": [
+    "1. Flow resistance: How it works: holes of varying size restrict the airflow as the patient breathes in  |  Notes: most basic; like breathing through straws of various sizes",
+    "2. Pressure threshold resistance: How it works: a calibrated, spring-loaded valve opens only when enough inspiratory pressure is generated  |  Notes: measured in cmH₂O; more scientific: accurate training load",
+    "3. Electronic tapered resistance: How it works: a computer-controlled valve automatically matches the resistance to muscle strength  |  Notes: most advanced and accurate (POWERbreathe K-series)"
+   ]
+  },
+  {
+   "q": "Mention the types of exercise used in pulmonary rehabilitation and the benefits of each.",
+   "a": [
+    "1. Stretching: slow lengthening of the muscles (arms and legs before and after exercise) → prepares muscles, prevents injury and strain, ↑ range of motion and flexibility.",
+    "2. Aerobic (cardiopulmonary): steady activity using large muscle groups → strengthens heart and lungs, ↑ use of O₂, ↓ HR and BP, improves breathing. E.g. walking, jogging, jumping rope, bicycling, skiing, skating, rowing, water aerobics.",
+    "3. Strengthening: repeated contractions until the muscle becomes tired; upper body strengthening is especially helpful in COPD → ↑ strength of the respiratory muscles."
+   ]
+  },
+  {
+   "q": "What are the phases of an exercise session? Mention the importance of each.",
+   "a": [
+    "1. Warm-up: stretching, range of motion and low-intensity start → body adjusts slowly from rest; ↓ stress on heart and muscles; slowly ↑ breathing, HR and temperature; ↑ flexibility, ↓ soreness.",
+    "2. Conditioning phase: the benefits are gained and calories burned; monitor the intensity (by HR) and gradually ↑ the duration.",
+    "3. Cool-down: slowly decrease the intensity → HR and BP return near resting values. Do not sit, stand still or lie down right after exercise → dizziness, lightheadedness, palpitations.",
+    "⁧ملحوظة: اتقال في المحاضرة إن حساب الـ intensity والـ guidelines جزء عملي ومش هييجي في النظري، فمحطتش عليهم سؤال.⁩"
+   ]
+  },
+  {
+   "q": "Explain neuromuscular electrical stimulation (NMES) in COPD and its advantage.",
+   "a": [
+    "Definition: a device applies intermittent electrical impulses through the skin → contraction of a superficial peripheral muscle → strengthens it.",
+    "Aim: ↑ muscle power or endurance.",
+    "Site in COPD: generally the thigh muscles.",
+    "Advantage: very low ventilatory load, so less dyspnea than whole-body exercise → suits patients with severe lung and/or heart disease who cannot do typical exercise training."
+   ]
+  },
+  {
+   "q": "Discuss psychosocial counseling in pulmonary rehabilitation.",
+   "a": [
+    "Why: depression and anxiety are common reactions to the life changes; shortness of breath itself causes anxiety and depression and difficulty relaxing.",
+    "How: counseling, group therapy and drug treatment when needed → the patient copes with psychosocial problems; family members sometimes take part.",
+    "Value of group therapy: the patient sees others improving → motivation and a good psychological impact.",
+    "⁧ملحوظة: قيمة الـ group therapy من شرح المحاضرة.⁩"
+   ]
+  },
+  {
+   "q": "What is the aim of nutritional intervention in COPD?",
+   "a": [
+    "Aim: patients with chronic lung disease often lose weight → help them avoid weight loss and maintain muscle mass.",
+    "1. Energy: adequate calories and protein.",
+    "2. Quality: whole foods rich in antioxidants and fiber; limit simple carbohydrates and gas-producing foods.",
+    "3. Meals: small, frequent, nutrient-dense meals (a big meal increases the dyspnea).",
+    "4. Fluids: adequate hydration to thin mucus secretions.",
+    "5. Dietitian: tailors the plan and may add supplements such as vitamin D."
+   ]
+  },
+  {
+   "q": "Mention the topics of education in pulmonary rehabilitation.",
+   "a": [
+    "Main topics: 1) lung disease and how to manage it · 2) healthy, balanced diet · 3) energy-conserving techniques · 4) breathing strategies · 5) psychological counselling and/or group support.",
+    "Group sessions also cover: what is wrong in common lung diseases, breathing medications, oxygen therapy, relaxation techniques, pursed-lip and diaphragmatic breathing, nutrition, emergencies, traveling with lung disease, end-of-life issues."
+   ]
+  },
+  {
+   "q": "Define heart failure and mention its diagnostic triad.",
+   "a": [
+    "Definition: inability of the heart to maintain cardiac output sufficient for body tissue requirement despite good venous return.",
+    "1. Symptoms: breathlessness, fatigue.",
+    "2. Signs: peripheral edema, tachycardia, tachypnea, bilateral basal crepitation, raised JVP.",
+    "3. Cause: structural or functional defect (e.g. seen on echo)."
+   ]
+  },
+  {
+   "q": "Mention the normal function of the heart as a pump, with the equations of cardiac output and ejection fraction.",
+   "a": [
+    "Pump: right heart → lungs; left heart → body.",
+    "Cardiac output: CO = HR × SV ≈ 5 L/min.",
+    "Ejection fraction: EF = SV / EDV = the percentage of blood ejected with each beat; normal LVEF ≈ 50–70%, measured by echo.",
+    "⁧ملحوظة: سلايد الـ echo كاتب الطبيعي ‎55–70%‎، وسلايد الـ normal heart كاتب ‎50–70%‎.⁩"
+   ]
+  },
+  {
+   "q": "What are the factors controlling cardiac output?",
+   "a": [
+    "1. Preload: the volume filling the ventricle (↑ in valve regurgitation, VSD, hyperdynamic circulation).",
+    "2. Afterload: the resistance the heart pumps against (↑ in valve stenosis, hypertension).",
+    "3. Contractility: the force of ventricular squeeze (↓ in MI, myocarditis, cardiomyopathy).",
+    "4. Heart rate: number of heart beats per minute (extreme tachycardia → no time for filling)."
+   ]
+  },
+  {
+   "q": "Describe the vicious cycle of heart failure.",
+   "a": [
+    "Cycle: heart injury lowers output → SNS + RAAS activated → salt and water retained → preload and afterload rise → ventricle remodels → pump fails further → output falls again.",
+    "Clinical importance: treatment aims to break this cycle."
+   ]
+  },
+  {
+   "q": "Explain the Frank–Starling curve in the normal and the failing heart.",
+   "a": [
+    "Curve: relation between filling pressure (mmHg) and stroke volume (mL).",
+    "Normal heart: more filling (stretch) gives a stronger beat within a certain limit.",
+    "Failing heart: flat curve: more filling, little gain in stroke volume.",
+    "Why: dilatation compensates at first, but excessive stretch of the fibers → failure."
+   ]
+  },
+  {
+   "q": "Classify heart failure (mention the six classifications).",
+   "a": [
+    "1. Etiology: ischemic, hypertensive, valvular.",
+    "2. Side: left-sided, right-sided.",
+    "3. Function: systolic, diastolic.",
+    "4. Ejection fraction: reduced EF ≤ 40%, preserved EF ≥ 50%.",
+    "5. Onset: acute, chronic.",
+    "6. Cardiac output: low CO, high CO."
+   ]
+  },
+  {
+   "q": "Classify heart failure according to etiology.",
+   "a": [
+    "Ischemic HF: weak ventricular contraction due to ischemia.",
+    "Hypertensive HF: left-sided HF due to systemic hypertension.",
+    "Valvular HF: HF due to valvular stenosis or regurgitation."
+   ]
+  },
+  {
+   "q": "Compare between the clinical picture of left-sided and right-sided heart failure.",
+   "a": [
+    "Left-sided HF, lung congestion: Dyspnea: on exertion, later at rest  |  Right-sided HF, body congestion: Raised JVP: distended neck veins",
+    "Left-sided HF, lung congestion: Orthopnea: breathless lying flat  |  Right-sided HF, body congestion: Peripheral edema: pitting, ankles first",
+    "Left-sided HF, lung congestion: PND: wakes at night gasping for air  |  Right-sided HF, body congestion: Hepatomegaly: tender, congested liver",
+    "Left-sided HF, lung congestion: Cough: dry or frothy pink sputum  |  Right-sided HF, body congestion: Ascites: abdominal swelling",
+    "Left-sided HF, lung congestion: Fatigue: low output to the muscles  |  Right-sided HF, body congestion: Weight gain: fluid retention",
+    "N.B: signs of both sides often coexist."
+   ]
+  },
+  {
+   "q": "Compare between the causes of left-sided and right-sided heart failure.",
+   "a": [
+    "Fluid backs up: Left-sided HF: into the lungs  |  Right-sided HF: into the body",
+    "↓ Contractility: Left-sided HF: MI, myopathy, myocarditis  |  Right-sided HF: MI, myopathy, myocarditis",
+    "↑ Preload: Left-sided HF: aortic or mitral regurgitation, VSD, hyperdynamic circulation  |  Right-sided HF: tricuspid or pulmonary regurgitation, VSD, hyperdynamic circulation",
+    "↑ Afterload: Left-sided HF: aortic stenosis, systemic hypertension, coarctation of the aorta  |  Right-sided HF: pulmonary stenosis, pulmonary hypertension (mitral stenosis, left-sided HF)"
+   ]
+  },
+  {
+   "q": "Compare between systolic and diastolic heart failure.",
+   "a": [
+    "Defect: Systolic (HFrEF): weak contraction  |  Diastolic (HFpEF): failure or poor relaxation",
+    "Ventricle: Systolic (HFrEF): dilated, thin  |  Diastolic (HFpEF): hypertrophied, small cavity",
+    "EF: Systolic (HFrEF): low ≤ 40%  |  Diastolic (HFpEF): normal ≥ 50%",
+    "Causes: Systolic (HFrEF): MI, cardiomyopathy, myocarditis  |  Diastolic (HFpEF): hypertension, older age, aortic stenosis, coarctation",
+    "Why EF is normal in diastolic HF: the filling volume itself is small, so the ejected percentage looks normal but the output is not sufficient for the body."
+   ]
+  },
+  {
+   "q": "Explain the pathophysiology (compensatory mechanisms) of heart failure.",
+   "a": [
+    "1. Volume overload: → dilatation → later weak contraction.",
+    "2. Tension (pressure) overload: → hypertrophy → later ischemia and poor filling.",
+    "3. Tachycardia: CO = HR × SV → ↑ HR to ↑ CO; if excessive → no time for filling.",
+    "4. Redistribution of blood: sympathetic stimulation → peripheral vasoconstriction → ↓ peripheral circulation to save blood for the brain and heart.",
+    "5. Salt and water retention: through the renin–angiotensin–aldosterone system."
+   ]
+  },
+  {
+   "q": "Compare between acute and chronic heart failure.",
+   "a": [
+    "Onset: Acute HF: sudden, commonly massive MI  |  Chronic HF: gradual, commonly valvular disease",
+    "Symptoms: Acute HF: dyspnea, fatigue  |  Chronic HF: dyspnea, fatigue",
+    "Edema / cardiomegaly: Acute HF: absent  |  Chronic HF: present",
+    "Cardiac output: Acute HF: low CO, low BP  |  Chronic HF: may be nearly normal (compensatory tachycardia)"
+   ]
+  },
+  {
+   "q": "Compare between heart failure with low and with high cardiac output.",
+   "a": [
+    "Occurs in: Low cardiac output: HF with low EF (systolic HF)  |  High cardiac output: hyperdynamic circulation, e.g. thyrotoxicosis",
+    "Pulse: Low cardiac output: weak  |  High cardiac output: strong (water hammer)",
+    "Periphery: Low cardiac output: cold  |  High cardiac output: warm",
+    "Why failure with high output? despite the high CO, it is not sufficient for the body tissue requirement (high metabolic demand)."
+   ]
+  },
+  {
+   "q": "Mention the common causes of heart failure.",
+   "a": [
+    "Coronary disease: the most common cause.",
+    "Hypertension: pressure overload / ↑ afterload.",
+    "Cardiomyopathy: weak, dilated or hypertrophic.",
+    "Valve disease: stenosis, regurgitation.",
+    "Arrhythmias: AF, tachycardia.",
+    "Toxins and drugs: alcohol, chemotherapy."
+   ]
+  },
+  {
+   "q": "Mention the triggers and risk factors of heart failure.",
+   "a": [
+    "Missed medicines or malnutrition.",
+    "Infection: fever, chest infection.",
+    "Arrhythmia, especially AF.",
+    "Anemia and kidney disease.",
+    "NSAIDs: retain salt and water.",
+    "Lifestyle: smoking, obesity, diabetes.",
+    "N.B: a trigger acts only when a cause already exists in the heart (e.g. pregnancy in a patient with mitral regurgitation).",
+    "⁧ملحوظة: الفرق بين الـ trigger والـ cause من شرح المحاضرة.⁩"
+   ]
+  },
+  {
+   "q": "Explain the mechanism of salt and water retention in heart failure.",
+   "a": [
+    "Steps: low CO → poor kidney perfusion → secretion of renin → converts angiotensinogen to angiotensin I → converted to angiotensin II → stimulates secretion of aldosterone → ↑ salt and water retention.",
+    "Result: ↑ blood volume (preload) and vasoconstriction (afterload) → more load on the heart."
+   ]
+  },
+  {
+   "q": "Mention the NYHA functional classification of heart failure.",
+   "a": [
+    "I: Limitation: no limitation  |  Description: ordinary activity causes no symptoms",
+    "II: Limitation: slight limitation  |  Description: comfortable at rest; symptoms with ordinary activity",
+    "III: Limitation: marked limitation  |  Description: symptoms with less than ordinary activity",
+    "IV: Limitation: symptoms at rest  |  Description: unable to do any activity without discomfort",
+    "Use: NYHA class helps set the starting exercise dose."
+   ]
+  },
+  {
+   "q": "Mention the ACC/AHA stages of heart failure. How do they differ from the NYHA classes?",
+   "a": [
+    "Stage A: at risk.",
+    "Stage B: structural disease.",
+    "Stage C: symptomatic HF.",
+    "Stage D: refractory HF.",
+    "Difference: ACC/AHA stages track disease progression; NYHA tracks symptoms."
+   ]
+  },
+  {
+   "q": "How is heart failure diagnosed?",
+   "a": [
+    "1. History and exam: symptoms, edema, JVP.",
+    "2. Chest X-ray: heart size, congestion.",
+    "3. Echo: EF and valves.",
+    "4. ECG: rhythm, ischemia.",
+    "5. Blood tests: BNP, kidney function, Hb.",
+    "6. Advanced: MRI, angiography.",
+    "BNP: a hormone released from the ventricles when they are stretched; it helps the kidney excrete salt and water (opposite to aldosterone).",
+    "⁧ملحوظة: أرقام الـ BNP مش مطلوبة، اتقالت في المحاضرة. وظيفة الـ BNP من الشرح.⁩"
+   ]
+  },
+  {
+   "q": "What are the goals of treatment of heart failure? Mention the devices and surgery used.",
+   "a": [
+    "Goals: 1) relieve symptoms and congestion · 2) slow disease progression · 3) reduce hospital admissions · 4) improve survival and quality of life.",
+    "ICD: implantable cardiac defibrillator: a shock to prevent sudden cardiac death.",
+    "CRT: resynchronizes the ventricles (pacemaker).",
+    "LVAD / heart transplantation: advanced heart failure (left ventricular assist device).",
+    "Surgery / PCI: revascularization, valve repair."
+   ]
+  },
+  {
+   "q": "Mention the benefits of exercise training in heart failure.",
+   "a": [
+    "1. Higher capacity: better VO₂max and walk distance.",
+    "2. Better quality of life: less fatigue and dyspnea.",
+    "3. Fewer admissions: lower HF hospitalization.",
+    "4. Stronger muscles: better function in daily life."
+   ]
+  },
+  {
+   "q": "Mention the drug effects that matter to the physical therapist in heart failure.",
+   "a": [
+    "Beta-blockers: Effect: blunt the heart rate  |  What the PT does: use RPE, not HR",
+    "Diuretics: Effect: dizziness, cramps, low K⁺  |  What the PT does: start with light intensity",
+    "ACEi / ARB / ARNI: Effect: low BP  |  What the PT does: change position slowly",
+    "Digoxin: Effect: nausea, arrhythmia risk  |  What the PT does: monitor",
+    "⁧ملحوظة: أسماء أدوية العلاج نفسها مش مطلوبة، المهم تأثيرها على التمرين.⁩"
+   ]
+  },
+  {
+   "q": "What is the role of the physical therapist in heart failure?",
+   "a": [
+    "1. Exercise: safe and individualized.",
+    "2. Education: self-care and symptoms.",
+    "3. Monitoring: vitals and red flags.",
+    "4. Function: mobility, ADL, balance.",
+    "5. Breathing: ease dyspnea, train respiratory muscles.",
+    "6. Team work: refer when unstable."
+   ]
+  },
+  {
+   "q": "Describe the physical therapy assessment of a patient with heart failure.",
+   "a": [
+    "1. Vitals: HR, BP, SpO₂ at rest.",
+    "2. Symptoms: dyspnea, fatigue, Borg.",
+    "3. Fluid status: edema, weight, JVP.",
+    "4. Function: 6-minute walk test.",
+    "5. Medicines: beta-blocker, diuretics.",
+    "6. NYHA class: sets the starting dose (ordinary activity and symptoms)."
+   ]
+  },
+  {
+   "q": "Write the exercise prescription (FITT) for heart failure and how to monitor the intensity.",
+   "a": [
+    "Aerobic: 3–5 days/week, 20–60 min.",
+    "Resistance: 2–3 days/week, 8–15 reps.",
+    "Intensity: RPE 11–14 (Borg 6–20): light to somewhat hard.",
+    "Progression: start with 5–10 min bouts, progress weekly.",
+    "RPE zones: 6–10 easy · 11–14 target · 15–20 too hard.",
+    "Monitoring: beta-blockers: use RPE, not HR targets · talk test: able to speak in sentences · SpO₂ ≥ 90% and BP responds normally."
+   ]
+  },
+  {
+   "q": "When should exercise be stopped, and when should it be postponed, in heart failure?",
+   "a": [
+    "Stop exercise if: chest pain or dizziness  |  Postpone if: decompensated HF (worsening signs and symptoms, needs urgent medical care)",
+    "Stop exercise if: excess dyspnea or pallor  |  Postpone if: weight up > 2 kg in 3 days",
+    "Stop exercise if: SBP falls ≥ 10 mmHg  |  Postpone if: fever or acute illness",
+    "Stop exercise if: SpO₂ < 90%  |  Postpone if: uncontrolled arrhythmia",
+    "Stop exercise if: new arrhythmia  |  Postpone if: new dyspnea at rest",
+    "⁧ملحوظة: اتقال عليها في المحاضرة «دي مهمة جدًا».⁩"
+   ]
+  },
+  {
+   "q": "Mention the patient education points in heart failure.",
+   "a": [
+    "1. Weigh daily: report a gain > 2 kg in 3 days = early warning sign of fluid retention and worsening of HF.",
+    "2. Salt and fluid: follow medical advice (varies with symptoms, medication and kidney function).",
+    "3. Take medicines: every day, as prescribed.",
+    "4. Stay active: walk daily, stop smoking."
+   ]
+  },
+  {
+   "q": "Define cardiac rehabilitation and mention its multidisciplinary team.",
+   "a": [
+    "Definition: a medically supervised program by a multidisciplinary team that helps patients recover after a heart problem or heart surgery and lowers the risk of future heart issues.",
+    "Team: 1) physician / cardiologist · 2) physical therapist · 3) dietitian / nutritionist · 4) cardiac nurse · 5) psychologist · 6) pharmacist · 7) occupational therapist · 8) social worker."
+   ]
+  },
+  {
+   "q": "Mention the goals of cardiac rehabilitation.",
+   "a": [
+    "Physical: improve exercise capacity.",
+    "Medical: control risk factors.",
+    "Psychological: reduce anxiety and depression.",
+    "Social: return to work and daily life.",
+    "Preventive: prevent a new cardiac event."
+   ]
+  },
+  {
+   "q": "Mention the benefits of cardiac rehabilitation. What is a MET?",
+   "a": [
+    "Higher functional capacity (METs).",
+    "Lower cardiovascular mortality.",
+    "Fewer hospital readmissions.",
+    "Better quality of life.",
+    "Better BP, lipid and glucose control.",
+    "MET: O₂ consumption at rest = 3.5 mL O₂/kg/min. Low up to 2.9 · moderate 3–5.9 · high from 6 METs.",
+    "⁧ملحوظة: تعريف الـ MET ودرجاته من شرح المحاضرة.⁩"
+   ]
+  },
+  {
+   "q": "What is the significance of cardiac rehabilitation?",
+   "a": [
+    "Cardiovascular disease (coronary heart disease and stroke) is the leading cause of death and disease burden globally.",
+    "About 32% of deaths worldwide in 2019 were due to CVD (≈ 17.9 million).",
+    "Ischemic heart disease affects about 126 million people (≈ 1.72% of the world’s population).",
+    "⁧ملحوظة: ⚠ في الشرح اتقال ‎39%‎ (إحصائية مصر)، والـ ‎32%‎ اللي في السلايد عالمية.⁩"
+   ]
+  },
+  {
+   "q": "Mention the indications of cardiac rehabilitation.",
+   "a": [
+    "Coronary disease: 1) recent MI · 2) stable angina · 3) after PCI (angioplasty or stent) · 4) after CABG (bypass surgery).",
+    "Heart failure and valves: 5) chronic stable heart failure · 6) valve repair or replacement · 7) stable cardiomyopathy.",
+    "Other conditions: 8) heart transplantation · 9) ventricular assist device (VAD) · 10) peripheral artery disease · 11) adult congenital heart disease."
+   ]
+  },
+  {
+   "q": "Mention the absolute contraindications of cardiac rehabilitation (exercise).",
+   "a": [
+    "Unstable angina.",
+    "Acute MI in the first 2 days.",
+    "Uncontrolled symptomatic arrhythmia.",
+    "Uncontrolled symptomatic heart failure.",
+    "Symptomatic severe aortic stenosis.",
+    "Acute pulmonary embolism.",
+    "Acute myocarditis or pericarditis.",
+    "Acute aortic dissection.",
+    "⁧ملحوظة: مش موانع للأبد: لما الحالة تتظبط المريض يقدر يدخل البرنامج (من شرح المحاضرة).⁩"
+   ]
+  },
+  {
+   "q": "Mention the relative contraindications of cardiac rehabilitation.",
+   "a": [
+    "Left main coronary stenosis.",
+    "Moderate valvular stenosis.",
+    "Resting SBP > 200 or DBP > 110 mmHg.",
+    "Hypertrophic obstructive cardiomyopathy.",
+    "High-degree AV block."
+   ]
+  },
+  {
+   "q": "What are the signs to stop exercise during cardiac rehabilitation?",
+   "a": [
+    "Chest pain or severe dyspnea.",
+    "Dizziness, pallor or confusion.",
+    "Drop in systolic BP during effort more than 10 mmHg.",
+    "New arrhythmia or ST changes.",
+    "The patient asks to stop.",
+    "Talk test: if the patient cannot complete a sentence, the workload is too high.",
+    "⁧ملحوظة: اتكررت في المحاضرة كذا مرة واتقال «ممكن تيجي في الامتحان». الـ talk test من الشرح.⁩"
+   ]
+  },
+  {
+   "q": "Mention the phases of cardiac rehabilitation with the setting and duration of each.",
+   "a": [
+    "I: Setting: hospital (inpatient)  |  Duration: 3–7 days",
+    "II: Setting: supervised center  |  Duration: 6–12 weeks",
+    "III: Setting: supervised / home  |  Duration: 3–6 months",
+    "IV: Setting: community / home  |  Duration: lifelong",
+    "N.B: some sources merge phases III and IV."
+   ]
+  },
+  {
+   "q": "What are the special considerations for post-surgical patients in Phase I?",
+   "a": [
+    "Ambulation begins from the first day.",
+    "Activity progression is faster, at a slightly higher intensity.",
+    "Emphasis on upper extremity ROM to counteract shoulder and chest pain."
+   ]
+  },
+  {
+   "q": "Define Phase I of cardiac rehabilitation; mention its setting, start, duration, intensity and team.",
+   "a": [
+    "Definition: the period of hospitalization following an acute cardiac event; its duration depends on the initial diagnosis and severity, usually one week (acute event / post-operative).",
+    "Setting: coronary care, hospital ward.",
+    "Starts: when stable, often 24–48 h after admission.",
+    "Duration: about 3–7 days.",
+    "Intensity: low: 1–2.9 METs.",
+    "Team: PT, nurse, physician.",
+    "Classic Wenger program: from bed rest to climbing 2 flights of stairs in 14 days; now modified to 3–5 days."
+   ]
+  },
+  {
+   "q": "Mention the components of Phase I.",
+   "a": [
+    "Early, progressive mobilization.",
+    "Breathing exercises and active limb exercises.",
+    "Patient and family education.",
+    "Risk factor counseling.",
+    "Discharge planning."
+   ]
+  },
+  {
+   "q": "Describe the exercise progression within Phase I.",
+   "a": [
+    "Passive → active → resistive exercise.",
+    "Distal → intermediate → proximal joints.",
+    "Extremities → trunk.",
+    "Supine → sitting → standing.",
+    "↑ ambulation distance → stair climbing down, then up.",
+    "Start with low intensity, short duration, high frequency (several times a day) until the condition improves, then the reverse.",
+    "Rule: increase the duration first, then the intensity; never both together (cardiac overload).",
+    "⁧ملحوظة: قاعدة الـ duration الأول من شرح المحاضرة.⁩"
+   ]
+  },
+  {
+   "q": "Explain heart rate monitoring in Phase I. When is exercise terminated according to HR?",
+   "a": [
+    "Value: an easily measurable index of myocardial O₂ consumption and work; linear relationship between HR and workload intensity.",
+    "Timing: before, during and immediately after exercise (it drops rapidly in recovery).",
+    "Not reliable with: beta-blockers and antihypertensive drugs: slow resting HR that rises very little → use RPE.",
+    "Expected rise: standing resting HR + 10–20 beats/min (low intensity).",
+    "Terminate if: 1) HR exceeds this value · 2) HR decreases or fails to increase as the intensity increases.",
+    "N.B: anxious patients have a small anticipatory HR rise before exercise that levels off once it begins."
+   ]
+  },
+  {
+   "q": "Define the rate pressure product (RPP). Mention the normal and abnormal blood pressure response to exercise.",
+   "a": [
+    "Definition: index of myocardial O₂ consumption: RPP = HR × SBP.",
+    "Timing: before, during and immediately after exercise, within the first 15 seconds.",
+    "Normal response: SBP rises linearly with intensity; DBP changes very little.",
+    "Abnormal response: 1) hypertensive response · 2) failure of SBP to rise as intensity increases · 3) progressive fall of SBP about 15–20 mmHg → may indicate shock."
+   ]
+  },
+  {
+   "q": "Mention the points to be considered during cardiac rehabilitation (PVCs and blood tests).",
+   "a": [
+    "PVCs: more than 2 or 3 frequent PVCs in a run with no P wave = emergency: stop exercise and admit the patient. If not frequent, 4–5 PVCs in one minute can be accepted; up to 100 PVCs per 24 hours is within normal limits.",
+    "Prothrombin time: normal 11–15 seconds; if clotting time is 2.5 times greater than normal → physical therapy is contraindicated.",
+    "Platelets: normal 150,000–450,000.",
+    "Hematocrit: 40.7–50%.",
+    "WBCs: 4,500–10,000 cells/mcL (higher = infection)."
+   ]
+  },
+  {
+   "q": "Mention the levels of RPP and the cardiac workload of each.",
+   "a": [
+    "High: RPP: > 30,000  |  Cardiac workload: very high O₂ demand; danger sign",
+    "High intermediate: RPP: 25,000–29,999  |  Cardiac workload: heavy workload; marked rise in O₂ demand",
+    "Intermediate: RPP: 20,000–24,999  |  Cardiac workload: moderate workload (moderate exercise)",
+    "Low intermediate: RPP: 15,000–19,999  |  Cardiac workload: mild workload (light activity, early rehab)",
+    "Low: RPP: 10,000–14,999  |  Cardiac workload: minimal workload (rest / very light activity)",
+    "Importance: high RPP = O₂ demand may exceed supply → ischemia; keep exercise below the ischemic threshold.",
+    "⁧ملحوظة: ⚠ في الشرح اتقال إن الـ early rehab من ‎10,000‎ لـ ‎14,999‎، والسلايد كاتب ‎15,000–19,999‎، فامشي على السلايد. الفرق بين كل مستوى والتاني ‎5000‎.⁩"
+   ]
+  },
+  {
+   "q": "Describe ECG monitoring in Phase I: purpose, what to watch and when to stop.",
+   "a": [
+    "Purpose: detect arrhythmias and ischemia early; continuous telemetry while sitting, standing and walking.",
+    "Watch: 1) HR rise ≤ 20 bpm above rest (post-MI), ≤ 30 bpm (post-surgery) · 2) ST depression or elevation · 3) rhythm: PVCs, VT, AF with fast rate, AV block · 4) symptoms matching ECG changes.",
+    "Stop if: 1) ST depression ≥ 1 mm or new ST elevation · 2) sustained VT, frequent PVCs, new AF or high-grade AV block · 3) chest pain, dyspnea, dizziness, pallor."
+   ]
+  },
+  {
+   "q": "Mention the criteria of safe exercise in Phase I.",
+   "a": [
+    "Resting HR below 120 bpm.",
+    "HR rise ≤ 20 bpm (≤ 30 after surgery).",
+    "No new chest pain or arrhythmia.",
+    "RPE 13 or less (Borg 6–20).",
+    "No fall in SBP of 10 mmHg or more."
+   ]
+  },
+  {
+   "q": "Mention the criteria for termination of inpatient exercise programs.",
+   "a": [
+    "Excessive fatigue.",
+    "New chest pain and new arrhythmia.",
+    "Peripheral circulatory insufficiency: pallor, cyanosis, significant exertional dyspnea, confusion, nausea, lightheadedness.",
+    "Inappropriate bradycardia or tachycardia for the intensity.",
+    "Hypertensive response to exercise.",
+    "Drop in SBP more than 10 mmHg."
+   ]
+  },
+  {
+   "q": "What are sternal precautions? Mention their importance and the higher-risk patients.",
+   "a": [
+    "Definition: restrictions on arm and trunk movements after median sternotomy for about 6–8 weeks (up to 12 in some protocols) until the sternum unites.",
+    "Importance: 1) prevent sternal instability and opening · 2) ↓ risk of wound infection and mediastinitis · 3) limit pain and allow normal bone healing · 4) safe early mobilization and independence.",
+    "Higher-risk patients: obesity, diabetes, smoking · COPD or chronic cough · osteoporosis, older age · bilateral internal mammary harvest."
+   ]
+  },
+  {
+   "q": "Mention the movements to avoid and the safe movements after open heart surgery.",
+   "a": [
+    "Avoid: lifting, pushing or pulling more than 5–10 lb (2–4.5 kg)  |  Safe: walking with upright posture",
+    "Avoid: pushing up with the arms from bed or chair  |  Safe: light daily tasks with elbows near the body",
+    "Avoid: reaching both arms behind the back  |  Safe: gentle arm movements within comfort",
+    "Avoid: heavy lifting overhead or wide arm opening  |  Safe: deep breathing exercises",
+    "Avoid: driving early and sudden trunk twisting  |  Safe: sleeping on the back with pillow support",
+    "N.B: weight limits differ between protocols: follow the surgeon’s instructions."
+   ]
+  },
+  {
+   "q": "Mention the safe techniques and the red flags after open heart surgery.",
+   "a": [
+    "Safe techniques: 1) splint the chest with a pillow when coughing, sneezing or laughing · 2) log roll to get out of bed, no pulling on rails · 3) sit to stand using the legs, elbows close to the body · 4) walk with deep breathing and good posture.",
+    "Red flags: 1) clicking, popping or movement of the sternum · 2) fever, redness or drainage from the wound · 3) increasing chest pain or shortness of breath · 4) wound edges separating.",
+    "Action: stop activity and inform the surgeon or nurse."
+   ]
+  },
+  {
+   "q": "What should the patient achieve before discharge from Phase I?",
+   "a": [
+    "Walk and climb one flight of stairs.",
+    "Know home activity and warning signs.",
+    "Understand medications and risk factors.",
+    "Referral to a Phase II program."
+   ]
+  },
+  {
+   "q": "Mention the cardio-protective therapies.",
+   "a": [
+    "Anti-platelet therapy.",
+    "Lipid-lowering therapies.",
+    "Beta-blockers (post MI).",
+    "ACE inhibitors / ARBs (angiotensin receptor blockers).",
+    "Calcium channel blockers.",
+    "Anticoagulant, if necessary.",
+    "Diuretics, if necessary (e.g. heart failure)."
+   ]
+  },
+  {
+   "q": "Discuss risk factor management and lipid management in cardiac rehabilitation.",
+   "a": [
+    "Initially: lipid, hypertension and diabetes management.",
+    "Advice about: smoking / tobacco cessation, lifestyle modification, stress management.",
+    "Lipid goals: LDL  40 mg/dL · TC < 200 mg/dL · TG < 150 mg/dL.",
+    "If LDL > 100: nutritional counselling, weight reduction and statins.",
+    "If HDL < 40: exercise and smoking cessation."
+   ]
+  },
+  {
+   "q": "What is the effect of exercise on blood pressure?",
+   "a": [
+    "Acute effect: aerobic exercise → BP drops after a session (post-exercise hypotension) by 5–15 mmHg, mainly SBP; lasts up to 22 h; greater in hypertensive patients.",
+    "Chronic effect: regular aerobic exercise lowers resting BP by about 7/5 mmHg without drugs (3/2 mmHg on drug therapy); resistance exercise lowers it less, by 3–5 mmHg.",
+    "Mechanism: 1) better endothelial function · 2) shear stress → ↑ NO → vasodilatation · 3) ↑ vessel length, diameter and new vessels · 4) ↑ arterial compliance · 5) ↓ sympathetic activity.",
+    "⁧ملحوظة: السؤال جه قبل كده في ورقة الكارديو، وإجابته من محاضرة Hypertension.⁩"
+   ]
+  }
+ ]
+}

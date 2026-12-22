@@ -1,0 +1,375 @@
+{
+ "mcq": [],
+ "written": [
+  {
+   "q": "Define aging and differentiate between chronological age and biological age.",
+   "a": [
+    "Aging: a progressive, predictable process in which gradual changes (decline) in the body's physical, physiological and mental status occur over time, not caused by disease or accident.",
+    "Onset: some age-related changes start as early as the 20s; others may not appear until the 70s.",
+    "Chronological age: the number of years lived.",
+    "Biological (physiological) age: a measure of how well the body systems function compared to the calendar (chronological) age."
+   ]
+  },
+  {
+   "q": "Define gerontology, geriatrics and geriatric medicine.",
+   "a": [
+    "Gerontology: the study of the social, psychological and biological aspects of aging.",
+    "Geriatrics: from the Greek geron (old man) + iatrics (medical care) → the branch of medicine that studies the diseases of elderly people.",
+    "Geriatric medicine: the branch of general medicine concerned with the clinical, preventive and social aspects of illness in the elderly.",
+    "Old age: the period at which we are no longer capable of fighting off various insults.",
+    "WHO classes: young-old 65–74 · middle-old (old-old) 75–84 · oldest old ≥ 85 years."
+   ]
+  },
+  {
+   "q": "Explain the free radical theory of aging.",
+   "a": [
+    "Free radicals: atoms that contain an unpaired electron → always searching to bind another electron to stabilize themselves → damage DNA and other cell parts.",
+    "Chain reaction: the extra electron gives an extra negative charge → the radical steals electrons from a balanced molecule → that molecule becomes a free radical itself.",
+    "Source: the oxygen free radical from oxidative phosphorylation (mitochondria).",
+    "Damage: attack cell membranes, DNA, RNA, proteins and membrane lipids → may cause cancer and other diseases and accelerate aging.",
+    "Defenses: natural antioxidants (e.g. bilirubin) · enzymes: SOD, catalase, glutathione peroxidase · dietary antioxidants: beta carotene, vitamins C and E."
+   ]
+  },
+  {
+   "q": "Theories of aging: mention the three main classes and the theories under each.",
+   "a": [
+    "1. Genetic theories: aging genes, accumulation of errors in gene machinery and telomeres → error catastrophe theory, genes and programmed aging, telomere theory.",
+    "2. Biochemical theories: energy metabolism, free radicals, rate of living, health of mitochondria → rate of living theory, free radical theory, mitochondrial decline theory.",
+    "Also in the lecture: membrane and cross-linking theories (the slides do not put them under a class).",
+    "3. Physiological theories: the endocrine system and hormones regulating cellular senescence → hormone imbalance theory.",
+    "Error catastrophe: errors in protein synthesis build up → mis-synthesised proteins → impaired cell function → death of the cell.",
+    "Programmed aging: genes regulate life span; defect by genes turning on or off at the wrong time, or a mutation that damages the protein product.",
+    "Rate of living: \"live fast and hard, life will be short\" → wearing out of non-replicable parts (brain, muscle); prevention by ↓ activity level and caloric intake.",
+    "Hormone imbalance: the hypothalamus loses its precise regulation and receptors become less sensitive → loss of ovarian cycle, ↓ vigor, strength and endurance.",
+    "Mitochondrial decline: damage to mitochondria and mtDNA → ↓ ATP and ↑ ROS (a variant of the free radical theory).",
+    "Membrane: cell membrane becomes less lipid (more solid) → lipofuscin accumulates; Na⁺/K⁺, electrical and heat transfer impaired.",
+    "Cross-linking (glycosylation): glucose binds to proteins → impaired, cross-linked proteins → senile cataract, tough leathery yellow skin; sugar on DNA → cancer.",
+    "⁧ملحوظة: اتسأل بأكتر من صيغة: «Theories of Aging» و«Main three theory of aging» (مرتين) وسؤال عاوز التلات تصنيفات وكل theory تبع أنهي تصنيف. السلايدات مش حاطة الـ membrane والـ cross-linking تحت تصنيف بعينه.⁩"
+   ]
+  },
+  {
+   "q": "Explain the telomere theory and the role of the telomerase enzyme.",
+   "a": [
+    "Telomeres: specialized DNA sequences (nucleic acids) at the ends of chromosomes; they protect the chromosome ends from damage, degradation or fusing with neighbouring chromosomes during division.",
+    "Theory: in DNA replication the chromosome end is not copied exactly → an unreplicated gap → telomeres shorten with every cell division → each division copies a little worse → when too short the cell enters senescence (Hayflick limit) → cellular dysfunction and aging.",
+    "Telomerase: an enzyme made of proteins and RNA units; it uses its RNA subunit as a template to synthesize and add repeating units to the chromosome ends → extends and maintains the telomeres.",
+    "Deficiency: when telomerase is deficient → chromosomal abnormality → aging."
+   ]
+  },
+  {
+   "q": "Explain the membrane theory of aging.",
+   "a": [
+    "Idea: aging is due to age-related changes in the cell membrane's ability to transfer chemicals, heat and electrical processes.",
+    "Change: with age the cell membrane becomes less lipid (less watery and more solid) → impedes its efficiency in its normal function.",
+    "Result 1: toxic accumulation: cellular toxins called lipofuscin deposits increase in the brain, heart, lungs and skin.",
+    "Result 2: the essential, regular transfer of sodium and potassium is impaired; electrical and heat transfer are also impaired → cell function declines."
+   ]
+  },
+  {
+   "q": "Describe the mitochondrial decline theory of aging.",
+   "a": [
+    "Mitochondria: the power-producing organelles in every cell; their primary job is to create ATP.",
+    "Theory: a variant of the free radical theory: accumulated damage to mitochondria and mitochondrial DNA (mtDNA) leads to aging.",
+    "Evidence: mitochondrial function declines and mtDNA mutations increase in tissue cells in an age-dependent manner.",
+    "Mechanism: age-related impairment of the respiratory enzymes → ↓ ATP synthesis and ↑ ROS (through increased electron leakage in the respiratory chain) → more damage → aging."
+   ]
+  },
+  {
+   "q": "Define obesity and explain what happens to fat cells.",
+   "a": [
+    "Definition: an abnormal accumulation of body fat over the ideal body weight: > 25% in males and > 30% in females; obesity = energy imbalance (energy in > energy out).",
+    "Fat cells: excess energy is stored in fat cells, which enlarge = hypertrophy or multiply = hyperplasia → with time the excess storage leads to obesity."
+   ]
+  },
+  {
+   "q": "Compare between apple-shaped and pear-shaped obesity.",
+   "a": [
+    "Excess fat: Apple-shaped (android): above the waist line  |  Pear-shaped: below the waist line",
+    "Fat type: Apple-shaped (android): excess visceral and subcutaneous fat  |  Pear-shaped: more commonly subcutaneous fat",
+    "Complications: Apple-shaped (android): more: higher morbidity and mortality (metabolic syndrome)  |  Pear-shaped: less (e.g. knee and ankle osteoarthritis)",
+    "More common in: Apple-shaped (android): males  |  Pear-shaped: females",
+    "Apple shape is more dangerous because the fat lies on the viscera (visceral fat); high risk when waist > 102 cm in men and > 88 cm in women. WHR differentiates central from peripheral obesity."
+   ]
+  },
+  {
+   "q": "Mention the causes of obesity.",
+   "a": [
+    "Lifestyle and diet: energy imbalance: too many calories with too little physical activity (main cause).",
+    "Environmental factors: surroundings that keep stimulating the feeding center (restaurants, food advertisements).",
+    "Genetic factors: 77% of childhood obesity inherited from obese parents; Prader-Willi syndrome (chromosome 15), Bardet-Biedl syndrome (chromosome 16).",
+    "Hormonal diseases: hypothyroidism, Cushing syndrome, recent smoking cessation.",
+    "Medications: anticonvulsants, anti-diabetics (sulfonylureas), some antidepressants, oral contraceptives, corticosteroids, antihistamines."
+   ]
+  },
+  {
+   "q": "Mention the complications of obesity.",
+   "a": [
+    "1. Cardiovascular: stroke, coronary heart disease.",
+    "2. Metabolic: type 2 diabetes, hypertension, dyslipidemia.",
+    "3. Pulmonary: pulmonary disease, obstructive sleep apnea (a full abdomen presses on the diaphragm → breathing stops at night).",
+    "4. Digestive: non-alcoholic fatty liver disease, gallbladder disease.",
+    "5. Cancers: breast, colon, uterus and other malignancies.",
+    "6. Joints: osteoarthritis (degenerative joint disease) and gout.",
+    "Overweight and obesity are linked to more deaths worldwide than underweight: about 4.7 million premature deaths a year (8.4% of deaths in 2017). Physiotherapists identify, evaluate and treat obesity and its comorbidities."
+   ]
+  },
+  {
+   "q": "How is food intake regulated?",
+   "a": [
+    "Centers: in the hypothalamus: feeding center (lateral nuclei; activation → hyperphagia, inhibition → anorexia) and satiety center (medial nuclei; activation inhibits the feeding center).",
+    "Long-term factors: glucostatic theory (↑ blood glucose → satiety); lipostatic theory (adipose tissue releases leptin → activates satiety, inhibits feeding); temperature (cold stimulates feeding, heat depresses it).",
+    "Short-term factors: psychological state; taste receptors in the mouth, stomach fullness and food in the intestine (CCK and glucagon) all inhibit the feeding center."
+   ]
+  },
+  {
+   "q": "Mention the five steps in evaluating obesity.",
+   "a": [
+    "A focused obesity-related history.",
+    "Physical examination: degree and type of obesity (anthropometry: height, weight, waist).",
+    "Assessment of comorbid conditions (HTN, T2DM, dyslipidemia, sleep apnea, fatty liver, joint disease).",
+    "Determination of fitness level.",
+    "Readiness to adopt lifestyle changes."
+   ]
+  },
+  {
+   "q": "Give the BMI classification table.",
+   "a": [
+    "Formula: BMI = weight (kg) ÷ height² (m²); obesity = BMI ≥ 30.",
+    "BMI (kg/m²): < 18.5  |  Classification: Underweight",
+    "BMI (kg/m²): 18.5 – 24.9  |  Classification: Normal",
+    "BMI (kg/m²): 25.0 – 29.9  |  Classification: Overweight",
+    "BMI (kg/m²): 30.0 – 34.9  |  Classification: Obesity class I",
+    "BMI (kg/m²): 35.0 – 39.9  |  Classification: Obesity class II",
+    "BMI (kg/m²): ≥ 40  |  Classification: Obesity class III",
+    "Degree: > 40 severe · 40–49.9 morbid · > 50 super obesity.",
+    "Limitation: BMI can overestimate fat in muscular people (athletes)."
+   ]
+  },
+  {
+   "q": "How do you know the percentage of body fat?",
+   "a": [
+    "Bioelectrical impedance: (in-body devices) measures body fat directly.",
+    "Deurenberg equation: Body fat % = 1.2 (BMI) + 0.23 (age) − 10.8 (sex) − 5.4; sex = 1 for males, 0 for females.",
+    "Skin-fold thickness: triceps, biceps, subscapular, supra-iliac; obese if male > 40 mm, female > 50 mm.",
+    "Imaging: DXA, abdominal CT at L4–L5, MRI.",
+    "⁧ملحوظة: اتسأل شفوي برا الورقة.⁩"
+   ]
+  },
+  {
+   "q": "When is pharmacotherapy indicated? Name the drugs and their side effects.",
+   "a": [
+    "Indication: BMI ≥ 30 and the non-pharmacological approach failed to reach the goal within 6 months (e.g. 10% weight reduction).",
+    "Amphetamine: inhibits the feeding center · side effects: nervousness, ↑ BP.",
+    "Sibutramine: ↓ eating desire and ↑ energy expenditure · side effects: nervousness, ↑ BP.",
+    "Orlistat: lipase inhibitor · side effects: flatulence with discharge, fecal urgency and incontinence, steatorrhea, oily spotting, ↓ absorption of vitamins A, D, E, K."
+   ]
+  },
+  {
+   "q": "How do you measure waist circumference? Mention the cut-off points.",
+   "a": [
+    "Tool: a flexible tape measure.",
+    "Procedure: measure around the abdomen at the level between the umbilicus and the anterior superior iliac spine → to detect central (visceral) obesity.",
+    "Cut-off (high risk): men > 102 cm (> 40 in) · women > 88 cm (> 35 in) → central (visceral) obesity.",
+    "Next step: if above the limit → check fasting TG: > 177 mg/dL → visceral fat → risk of CVD and T2DM; < 177 mg/dL → subcutaneous fat, not at this risk.",
+    "WHR: waist ÷ widest hip; normal men < 0.9, women < 0.7.",
+    "⁧ملحوظة: المستوى (بين السرة والـ anterior superior iliac spine) من شرح الدكتور في التفريغ.⁩"
+   ]
+  },
+  {
+   "q": "Explain the treatment of obesity and lifestyle modification.",
+   "a": [
+    "Treatment pyramid: lifestyle modification (diet + physical activity) at the base → pharmacotherapy → surgery at the top.",
+    "Guidelines: BMI ≥ 25 lifestyle · BMI ≥ 27 with comorbidity (or > 30) pharmacotherapy · BMI ≥ 35 with comorbidity (or > 40) bariatric surgery.",
+    "Diet: calculate BMR × activity factor, then reduce intake by 500–1000 kcal/day → loss of 0.5–1 kg/week.",
+    "Exercise: aerobic isotonic 30–60 min, 5–7 times/week; resistance training added cautiously after the aerobic goal → preserves lean mass.",
+    "Behavior modification: no eating between meals, always eat at the table, no other activities while eating, eat slowly."
+   ]
+  },
+  {
+   "q": "Mention the types of diet for weight reduction.",
+   "a": [
+    "Low-fat diet: fat below 20%, protein high, carbohydrate normal.",
+    "Low-carb diet: carbohydrate below 50%, protein high, fat normal."
+   ]
+  },
+  {
+   "q": "What are the side effects of calorie restriction?",
+   "a": [
+    "Gallstones: rapid loss → liver secretes extra cholesterol into bile.",
+    "Nausea: too few nutrients and very little carbohydrate and sodium.",
+    "Fatigue: extreme calorie cuts drop blood sugar → energy drops.",
+    "Headache: low blood glucose.",
+    "Constipation: reduced daily carbohydrates and fibers.",
+    "Muscle loss: the body uses muscle tissue for energy."
+   ]
+  },
+  {
+   "q": "Mention the indications and types of surgery for obesity.",
+   "a": [
+    "Indications: 1) BMI ≥ 40 · 2) BMI ≥ 35 plus an additional risk factor · 3) no response to lifestyle and drug treatment.",
+    "Liposuction: no longer popular (complications, long-term side effects).",
+    "Banded gastroplasty: (vertical banded gastroplasty) restricts gastric volume.",
+    "Roux-en-Y gastric bypass: limits food intake and alters digestion.",
+    "⁧ملحوظة: اتسأل كسؤالين: Indications of surgery و Types of surgery.⁩"
+   ]
+  },
+  {
+   "q": "Mention the contraindications of obesity treatment.",
+   "a": [
+    "Active cancer.",
+    "Eating disorders (anorexia nervosa, bulimia).",
+    "Pregnancy.",
+    "Any severe or terminal illness."
+   ]
+  },
+  {
+   "q": "Define hypertension and mention its grades.",
+   "a": [
+    "Definition: a sustained elevation of systemic arterial pressure: SBP ≥ 140 and/or DBP ≥ 90 mmHg.",
+    "Prehypertension (high normal): Systolic (mmHg): 130–139  |  Diastolic (mmHg): 85–89",
+    "Grade I (mild): Systolic (mmHg): 140–159  |  Diastolic (mmHg): 90–99",
+    "Grade II (moderate): Systolic (mmHg): 160–179  |  Diastolic (mmHg): 100–109",
+    "Grade III (severe): Systolic (mmHg): ≥ 180  |  Diastolic (mmHg): ≥ 110"
+   ]
+  },
+  {
+   "q": "Explain the effect of the renin–angiotensin–aldosterone system (RAAS) on blood pressure.",
+   "a": [
+    "1. Trigger: glomerular under-perfusion or SNS stimulation (also in diabetes and obesity).",
+    "2. Renin: the kidney (juxtaglomerular apparatus) secretes renin → converts angiotensinogen to angiotensin I.",
+    "3. ACE: angiotensin-converting enzyme converts angiotensin I to angiotensin II (a potent vasoconstrictor).",
+    "4. Angiotensin II raises BP in 2 ways: a) vasoconstriction → ↑ peripheral resistance → HTN · b) stimulates aldosterone release from the adrenal gland → sodium and water retention → ↑ blood volume → further rise in BP.",
+    "Basis: BP = CO × TPR, so RAAS raises both the resistance and the volume."
+   ]
+  },
+  {
+   "q": "Mention the laboratory tests for a hypertensive patient.",
+   "a": [
+    "Essential (all patients): urine dipstick (protein, blood, sugar) · blood tests: sugar and creatinine.",
+    "Recommended (if available): lipid profile (total cholesterol, LDL, HDL, triglycerides) · uric acid · serum potassium · hemoglobin · ECG · special investigations in resistant or suspected secondary HTN · optic fundus in severe HTN."
+   ]
+  },
+  {
+   "q": "Mention the causes of secondary hypertension.",
+   "a": [
+    "Secondary HTN = 5–10% of cases; sudden, severe, refractory; females more than males.",
+    "Renal: renal artery stenosis, diabetic nephropathy, polycystic kidney disease.",
+    "Drugs: sympathomimetics (amphetamine), oral contraceptives, NSAIDs, glucocorticoids.",
+    "Endocrine: hyperaldosteronism, Cushing syndrome, hyperthyroidism, hyperparathyroidism.",
+    "Cardiac: coarctation of the aorta.",
+    "Pulmonary: obstructive sleep apnea (↓ O₂, ↑ CO₂ → sympathetic activity).",
+    "Pregnancy: pre-eclampsia and eclampsia."
+   ]
+  },
+  {
+   "q": "Mention the complications of hypertension.",
+   "a": [
+    "Main mechanism: high pressure on the vessel wall → endothelial damage → atherosclerosis (fatty plaques that harden with age) → narrowed arteries → BP rises more; a plaque may detach as an embolus and travel in the blood.",
+    "Target organs: 4: heart, brain, kidneys and eyes.",
+    "1. Cardiovascular: LVH, angina, MI, ischemic heart disease, atherosclerosis and peripheral vascular disease.",
+    "2. Neurological: cerebrovascular hemorrhage or thrombosis → stroke.",
+    "3. Retinal: retinal hemorrhage or vessel occlusion (seen on fundus examination).",
+    "4. Renal: nephrosclerosis → renal failure.",
+    "N.B: BP ≥ 180/110 needs hospital: urgency = very high BP without target-organ damage; emergency = with target-organ damage.",
+    "⁧ملحوظة: الـ mechanism والـ embolus من شرح الدكتور في التفريغ (قال إنه سؤال short note بـ ‎5‎ أو ‎10‎ درجات).⁩"
+   ]
+  },
+  {
+   "q": "How do you measure blood pressure correctly?",
+   "a": [
+    "1. Position: patient seated quietly for at least 5 minutes in a chair, feet on the floor, arm supported at heart level.",
+    "2. Cuff: appropriately sized cuff: the bladder encircles at least 80% of the arm.",
+    "3. Repeat: at least 2 measurements.",
+    "4. Both arms: measure both arms, then use the arm with the higher reading for later measurements.",
+    "Diagnosis: needs several elevated readings over several weeks (unless > 180/110)."
+   ]
+  },
+  {
+   "q": "Compare between the effect of aerobic and resistance exercise on blood pressure.",
+   "a": [
+    "Acute: Aerobic exercise: post-exercise hypotension 5–15 mmHg (mainly SBP), lasts up to 22 h",
+    "Chronic: Aerobic exercise: larger fall in SBP and DBP  |  Resistance exercise: smaller fall: SBP and DBP ↓ by 3–5 mmHg",
+    "Benefit: Aerobic exercise: main exercise for HTN  |  Resistance exercise: SBP ↓ 2 mmHg: stroke risk ↓ 14%, CAD risk ↓ 9% · DBP ↓ 2 mmHg: stroke risk ↓ 17%, CAD risk ↓ 6%",
+    "Role: Aerobic exercise: primary exercise program  |  Resistance exercise: not primary; main role = restore muscle mass",
+    "How exercise lowers BP: better endothelial function · ↑ NO → vasodilatation · ↑ vessel size and new vessels · ↑ arterial compliance · ↓ sympathetic activity."
+   ]
+  },
+  {
+   "q": "Mention the types of diabetes.",
+   "a": [
+    "T1DM: defective insulin secretion (autoimmune destruction of beta cells); children and adolescents.",
+    "T2DM: defective insulin action (insulin resistance); middle-aged and older adults.",
+    "MODY: maturity-onset diabetes of the young.",
+    "LADA: latent autoimmune diabetes of adults.",
+    "Gestational: diabetes that first appears during pregnancy.",
+    "Secondary: endocrinopathies (acromegaly, Cushing, glucagonoma, hyperthyroidism), steroid use, hemochromatosis."
+   ]
+  },
+  {
+   "q": "Differentiate between type 1 and type 2 diabetes (onset, age, treatment, weight).",
+   "a": [
+    "Cause: Type 1: autoimmune → absolute insulin deficiency  |  Type 2: insulin resistance → relative deficiency",
+    "Onset: Type 1: rapid  |  Type 2: slow, insidious",
+    "Age: Type 1: younger (peaks 4–6 and 10–14 years)  |  Type 2: older (risk ↑ after 45)",
+    "Weight: Type 1: normal or thin  |  Type 2: often overweight / obese",
+    "First signs: Type 1: DKA, weight loss  |  Type 2: fatigue, blurred vision",
+    "Treatment: Type 1: insulin needed immediately  |  Type 2: oral hypoglycemic drugs; insulin if not controlled"
+   ]
+  },
+  {
+   "q": "Explain the mechanism of gestational diabetes.",
+   "a": [
+    "Definition: diabetes that first manifests during pregnancy.",
+    "1. High hormone levels: progesterone, cortisol, prolactin, human placental lactogen and estrogen → affect beta-cell function and ↓ insulin sensitivity.",
+    "2. Excess proinsulin: may induce beta-cell stress.",
+    "Later risk: past gestational diabetes = higher risk of T2DM later."
+   ]
+  },
+  {
+   "q": "Mention the modifiable and non-modifiable risk factors of diabetes.",
+   "a": [
+    "Modifiable: obesity and overweight (abdominal fat ↑ insulin resistance) · sedentary lifestyle · unhealthy diet · smoking and alcohol · past gestational diabetes · PCOS.",
+    "Non-modifiable: family history (one parent ↑ risk) · age (T2DM risk ↑ after 45) · ethnicity (African, Hispanic, Native American, South Asian) · genetic mutations."
+   ]
+  },
+  {
+   "q": "Mention the symptoms of diabetes.",
+   "a": [
+    "Classic: polyuria (frequent urination), polydipsia (excessive thirst), polyphagia (excessive hunger), weight loss, fatigue, blurred vision, fast heart rate.",
+    "More in type 1: rapid unexplained weight loss, fruity breath (ketones), nausea, vomiting, abdominal pain, DKA.",
+    "More in type 2: mild or no symptoms for years, tingling and numbness (neuropathy), recurrent infections, acanthosis nigricans, obesity."
+   ]
+  },
+  {
+   "q": "Mention the chronic complications of diabetes.",
+   "a": [
+    "Microvascular: neuropathy, retinopathy, nephropathy.",
+    "Macrovascular: cardiovascular disease: angina, myocardial infarction (and peripheral artery disease).",
+    "Diabetic foot: result of neuropathy, poor circulation and infection.",
+    "Prevention: control glucose, blood pressure and cholesterol."
+   ]
+  },
+  {
+   "q": "Diabetic foot.",
+   "a": [
+    "Definition: infection, ulceration or destruction of foot tissues associated with neuropathy and/or PAD in a diabetic patient.",
+    "Causes: neuropathy (loss of protective sensation, deformities, dry cracked skin) · poor circulation (PAD) · infection (impaired immunity).",
+    "Can lead to: poor wound healing, ulcers, infection, gangrene and amputation.",
+    "Wagner grades: 0 intact high-risk skin · 1 superficial ulcer · 2 deep ulcer to tendon or bone · 3 abscess or osteomyelitis · 4 localized gangrene · 5 gangrene of the whole foot.",
+    "Prevention: glucose, BP and cholesterol control; inspect feet daily and after exercise; proper footwear; annual foot risk assessment.",
+    "⁧ملحوظة: الأساس من محاضرة Diabetes بتاعة د. هشام، ودرجات Wagner من محاضرة Diabetic foot في الإنترنال ميديسن.⁩"
+   ]
+  },
+  {
+   "q": "Mention the composition of the diet and the role of the glycemic index.",
+   "a": [
+    "Carbohydrates: 45–55% of calories, mostly complex; avoid concentrated sweets and simple sugars.",
+    "Fat: 30% of total calories.",
+    "Protein: 20% of calories, or 0.8 g/kg.",
+    "Fibers: 15–30 g/day (fruits, vegetables) → prevent diarrhea and constipation.",
+    "Glycemic index: the rise in blood glucose after 50 g of carbohydrate compared with glucose → the same amount of CHO does not give the same glucose rise.",
+    "GI levels: low 0–55 (lentils, legumes, nuts, apple) choose most · medium 56–69 · high ≥ 70 (white rice, white bread, potato) choose least."
+   ]
+  }
+ ]
+}

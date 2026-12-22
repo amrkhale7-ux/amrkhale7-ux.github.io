@@ -148,5 +148,40 @@
   "q": "/quiz/Peripheral_Arterial_Disease_oyka.json",
   "mcq": 30,
   "written": 20
+ },
+ "/files/Balance_and_Falling_in_Elderly_oyka.pdf": {
+  "q": "/quiz/Balance_and_Falling_in_Elderly_oyka.json",
+  "mcq": 30,
+  "written": 20
+ },
+ "/files/Doctor_Exam_Hints_Cardio_oyka.pdf": {
+  "q": "/quiz/Doctor_Exam_Hints_Cardio_oyka.json",
+  "mcq": 0,
+  "written": 15
+ },
+ "/files/PT_Cardiopulmonary_Written_Exam_oyka.pdf": {
+  "q": "/quiz/PT_Cardiopulmonary_Written_Exam_oyka.json",
+  "mcq": 0,
+  "written": 96
+ },
+ "/files/Cardio_Written_Questions_oyka.pdf": {
+  "q": "/quiz/Cardio_Written_Questions_oyka.json",
+  "mcq": 0,
+  "written": 21
+ },
+ "/files/Doctor_Exam_Hints_Internal_oyka.pdf": {
+  "q": "/quiz/Doctor_Exam_Hints_Internal_oyka.json",
+  "mcq": 0,
+  "written": 14
+ },
+ "/files/PT_Internal_and_Geriatric_Written_Exam_oyka.pdf": {
+  "q": "/quiz/PT_Internal_and_Geriatric_Written_Exam_oyka.json",
+  "mcq": 0,
+  "written": 102
+ },
+ "/files/Internal_Written_Questions_oyka.pdf": {
+  "q": "/quiz/Internal_Written_Questions_oyka.json",
+  "mcq": 0,
+  "written": 37
  }
 }

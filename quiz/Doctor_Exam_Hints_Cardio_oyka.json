@@ -1,0 +1,152 @@
+{
+ "mcq": [],
+ "written": [
+  {
+   "q": "Compare between Type I and Type II respiratory failure.",
+   "a": [
+    "Mechanism: Type I, Hypoxemic: lung failure (oxygenation failure)  |  Type II, Hypercapnic: pump failure (ventilation failure)",
+    "PaO₂: Type I, Hypoxemic: ↓ < 60  |  Type II, Hypercapnic: ↓ < 60",
+    "PaCO₂: Type I, Hypoxemic: normal or ↓  |  Type II, Hypercapnic: ↑ > 50",
+    "pH: Type I, Hypoxemic: not acidotic  |  Type II, Hypercapnic: ↓ acidosis",
+    "A–a gradient: Type I, Hypoxemic: normal or ↑ (mostly ↑)  |  Type II, Hypercapnic: normal or ↑ (normal in pure hypoventilation)",
+    "Causes: Type I, Hypoxemic: V/Q mismatch, shunt, diffusion defect, low inspired O₂  |  Type II, Hypercapnic: respiratory pump failure → alveolar hypoventilation → CO₂ accumulation",
+    "Result: Type I, Hypoxemic: hypoxemia  |  Type II, Hypercapnic: hypercapnia (with hypoxemia)"
+   ]
+  },
+  {
+   "q": "Which device measures pulmonary function? What is the measurement called?",
+   "a": [
+    "Device: spirometer.",
+    "Measurement (test): spirometry = pulmonary function test.",
+    "Use: differentiates obstructive from restrictive disease."
+   ]
+  },
+  {
+   "q": "Differentiate between hypoxemia and hypoxia.",
+   "a": [
+    "Hypoxemia: low O₂ in the blood.",
+    "Hypoxia: low O₂ in the tissues and organs.",
+    "1. Reduced O₂ delivery: ↓ cardiac output (heart failure) · systemic shunting (septic shock).",
+    "2. Decreased O₂ uptake: left-shifted Hb curve: alkalosis, abnormal Hb, excess carbon monoxide · cyanide poisoning of mitochondria.",
+    "⁧ملحوظة: الكلمة في التفريغ «الام سي»، والأقرب إنها MCQ.⁩"
+   ]
+  },
+  {
+   "q": "Define respiratory failure. Why is it called a syndrome, not a disease?",
+   "a": [
+    "Definition: a condition in which the respiratory system fails in its gas exchange function; it may be acute or chronic.",
+    "Syndrome: it has a collection of causes and signs (neurological, muscular, chest wall, airway, lung) that we must search for.",
+    "Disease: has one known underlying cause, e.g. TB is caused by a known bacterium.",
+    "⁧ملحوظة: يعني التعريف مش لازم بالنص، المهم المعنى يبقى كامل.⁩"
+   ]
+  },
+  {
+   "q": "Mention the functions of the respiratory system.",
+   "a": [
+    "Ventilation: air moves from the atmosphere into the lungs.",
+    "Diffusion: gases pass between the alveoli and the capillary blood.",
+    "Gas transport.",
+    "Internal respiration.",
+    "Cellular respiration."
+   ]
+  },
+  {
+   "q": "Outline the medical treatment of respiratory failure.",
+   "a": [
+    "1. Ventilatory support: invasive ventilation (endotracheal tube or tracheostomy) or NPPV (non-invasive).",
+    "2. Oxygen therapy: supports oxygenation.",
+    "3. Medications: bronchodilators, steroids, diuretics.",
+    "4. Treat the cause: infection, heart failure, other.",
+    "5. ECMO: an artificial lung outside the body, for severe cases."
+   ]
+  },
+  {
+   "q": "When should exercise be stopped, and when should it be postponed, in heart failure?",
+   "a": [
+    "Stop exercise if: chest pain or dizziness  |  Postpone if: decompensated HF (worsening signs and symptoms, needs urgent medical care)",
+    "Stop exercise if: excess dyspnea or pallor  |  Postpone if: weight up > 2 kg in 3 days",
+    "Stop exercise if: SBP falls ≥ 10 mmHg  |  Postpone if: fever or acute illness",
+    "Stop exercise if: SpO₂ < 90%  |  Postpone if: uncontrolled arrhythmia",
+    "Stop exercise if: new arrhythmia  |  Postpone if: new dyspnea at rest"
+   ]
+  },
+  {
+   "q": "Define heart failure and mention its diagnostic triad.",
+   "a": [
+    "Definition: inability of the heart to maintain cardiac output sufficient for body tissue requirement despite good venous return.",
+    "1. Symptoms: breathlessness, fatigue.",
+    "2. Signs: peripheral edema, tachycardia, tachypnea, bilateral basal crepitation, raised JVP.",
+    "3. Cause: structural or functional defect (e.g. seen on echo).",
+    "⁧ملحوظة: الكلمة المقصودة sufficient: لازم تتكتب في التعريف.⁩"
+   ]
+  },
+  {
+   "q": "Mention the drug effects that matter to the physical therapist in heart failure.",
+   "a": [
+    "Beta-blockers: Effect: blunt the heart rate  |  What the PT does: use RPE, not HR",
+    "Diuretics: Effect: dizziness, cramps, low K⁺  |  What the PT does: start with light intensity",
+    "ACEi / ARB / ARNI: Effect: low BP  |  What the PT does: change position slowly",
+    "Digoxin: Effect: nausea, arrhythmia risk  |  What the PT does: monitor"
+   ]
+  },
+  {
+   "q": "What are the signs to stop exercise during cardiac rehabilitation?",
+   "a": [
+    "Chest pain or severe dyspnea.",
+    "Dizziness, pallor or confusion.",
+    "Drop in systolic BP during effort more than 10 mmHg.",
+    "New arrhythmia or ST changes.",
+    "The patient asks to stop.",
+    "Talk test: if the patient cannot complete a sentence, the workload is too high."
+   ]
+  },
+  {
+   "q": "Mention the levels of the rate pressure product (RPP).",
+   "a": [
+    "High: RPP: > 30,000  |  Cardiac workload: very high O₂ demand; danger sign",
+    "High intermediate: RPP: 25,000–29,999  |  Cardiac workload: heavy workload; marked rise in O₂ demand",
+    "Intermediate: RPP: 20,000–24,999  |  Cardiac workload: moderate workload (moderate exercise)",
+    "Low intermediate: RPP: 15,000–19,999  |  Cardiac workload: mild workload (light activity, early rehab)",
+    "Low: RPP: 10,000–14,999  |  Cardiac workload: minimal workload (rest / very light activity)",
+    "Importance: high RPP = O₂ demand may exceed supply → ischemia; keep exercise below the ischemic threshold.",
+    "⁧ملحوظة: أول الجملة شكلها سؤال من طالب، والرد: لا سهلة. ⚠ في الشرح مكان الـ early rehab من ‎10,000‎ لـ ‎14,999‎، والسلايد كاتب ‎15,000–19,999‎، فامشي على السلايد.⁩"
+   ]
+  },
+  {
+   "q": "What are the special considerations for post-surgical patients in Phase I?",
+   "a": [
+    "Ambulation begins from the first day.",
+    "Activity progression is faster, at a slightly higher intensity.",
+    "Emphasis on upper extremity ROM to counteract shoulder and chest pain."
+   ]
+  },
+  {
+   "q": "Mention the goals of cardiac rehabilitation.",
+   "a": [
+    "Physical: improve exercise capacity.",
+    "Medical: control risk factors.",
+    "Psychological: reduce anxiety and depression.",
+    "Social: return to work and daily life.",
+    "Preventive: prevent a new cardiac event."
+   ]
+  },
+  {
+   "q": "What should be monitored continuously in Phase I?",
+   "a": [
+    "1. Heart rate: before, during and immediately after exercise; expected rise 10–20 beats/min.",
+    "2. Rate pressure product: HR × SBP, before, during and within the first 15 seconds after exercise.",
+    "3. ECG: continuous telemetry: new arrhythmia, ST depression or elevation."
+   ]
+  },
+  {
+   "q": "Mention the benefits of cardiac rehabilitation.",
+   "a": [
+    "Higher functional capacity (METs).",
+    "Lower cardiovascular mortality.",
+    "Fewer hospital readmissions.",
+    "Better quality of life.",
+    "Better BP, lipid and glucose control."
+   ]
+  }
+ ]
+}

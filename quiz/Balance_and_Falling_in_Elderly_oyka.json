@@ -1,0 +1,790 @@
+{
+ "mcq": [
+  {
+   "q": "Balance is the ability of the individual to maintain the:",
+   "o": [
+    "Base of support within the line of gravity",
+    "Line of gravity within the base of support",
+    "Line of gravity outside the base of support",
+    "Head position within the trunk"
+   ],
+   "a": 1,
+   "x": {
+    "r": "التعريف: الـ LOG يفضل جوّه الـ BOS.",
+    "w": [
+     "دي معكوسة، الخط هو اللي جوّه المساحة.",
+     "",
+     "لو الخط خرج برّه الـ BOS التوازن بيضيع.",
+     "ده مش تعريف الـ balance في المحاضرة."
+    ],
+    "p": "Definition of Balance"
+   }
+  },
+  {
+   "q": "Recovering from an unexpected perturbation describes:",
+   "o": [
+    "Static balance",
+    "Proactive balance",
+    "Anticipatory balance",
+    "Reactive balance"
+   ],
+   "a": 3,
+   "x": {
+    "r": "كلمة unexpected يبقى reactive: بيلحق نفسه بعد هزة مفاجئة.",
+    "w": [
+     "الـ static ثبات في الوقوف أو القعدة من غير هزة.",
+     "الـ proactive بيتفعّل قبل الهزة مش بعدها.",
+     "الـ anticipatory هو نفسه الـ proactive، والهزة فيه متوقعة.",
+     ""
+    ],
+    "p": "Types of Balance"
+   }
+  },
+  {
+   "q": "Anticipatory postural control is evaluated by having the patient:",
+   "o": [
+    "Perform voluntary movements that require a postural set",
+    "Stand still with the eyes open",
+    "Recover from a sudden push",
+    "Read a book while sitting"
+   ],
+   "a": 0,
+   "x": {
+    "r": "الحركة الإرادية بتخليه يجهّز وضعه ضد هزة متوقعة.",
+    "w": [
+     "",
+     "ده ثبات، يعني static balance.",
+     "الزقة المفاجئة unexpected، يبقى reactive.",
+     "القراءة في الـ vestibular بتبقى وهو ماشي، ومش بتقيس الـ anticipatory."
+    ],
+    "p": "Types of Balance"
+   }
+  },
+  {
+   "q": "The percentage of those over 65 who fall annually is:",
+   "o": [
+    "10%",
+    "15.5%",
+    "30%",
+    "50%"
+   ],
+   "a": 2,
+   "x": {
+    "r": "السلايد: ‎30%‎ من اللي فوق 65 بيقعوا كل سنة.",
+    "w": [
+     "أقل من الرقم اللي في السلايد.",
+     "ده رقم الـ cataract مش الوقوع.",
+     "",
+     "النص ده للي بيكرروا الوقوع، مش اللي بيقعوا كل سنة."
+    ],
+    "p": "Significance of Falling in Old Age"
+   }
+  },
+  {
+   "q": "In the United States of America, moderate to severe injuries affect what proportion of older people who fall?",
+   "o": [
+    "5–10%",
+    "20–30%",
+    "50–60%",
+    "80–90%"
+   ],
+   "a": 1,
+   "x": {
+    "r": "من ‎20–30%‎ بيتصابوا إصابات متوسطة لشديدة.",
+    "w": [
+     "أقل من المذكور.",
+     "",
+     "أعلى من المذكور.",
+     "أعلى بكتير من المذكور."
+    ],
+    "p": "Significance of Falling in Old Age"
+   }
+  },
+  {
+   "q": "The part of the balance system that integrates sensory inputs and generates motor commands is the:",
+   "o": [
+    "Vestibular apparatus",
+    "Skeletal musculature",
+    "Proprioceptive apparatus",
+    "Central nervous system"
+   ],
+   "a": 3,
+   "x": {
+    "r": "الـ CNS بيعمل الاتنين: integrates وgenerates.",
+    "w": [
+     "ده بيبعت sensory input بس.",
+     "العضلات بتنفّذ الأمر مش بتطلّعه.",
+     "ده كمان مصدر sensory input.",
+     ""
+    ],
+    "p": "Components of Balance System"
+   }
+  },
+  {
+   "q": "Which of the following is NOT a sensory input relevant to balance?",
+   "o": [
+    "Muscle endurance",
+    "Vision",
+    "Proprioception",
+    "Vestibular system"
+   ],
+   "a": 0,
+   "x": {
+    "r": "الـ endurance جزء من الـ motor system مش sensory.",
+    "w": [
+     "",
+     "النظر واحد من التلات مصادر الحسية.",
+     "الـ proprioception من التلات مصادر الحسية.",
+     "الـ vestibular من التلات مصادر الحسية."
+    ],
+    "p": "Components of Balance System"
+   }
+  },
+  {
+   "q": "Vision begins to deteriorate after the age of:",
+   "o": [
+    "30",
+    "40",
+    "50",
+    "65"
+   ],
+   "a": 2,
+   "x": {
+    "r": "السلايد: بعد سن 50 النظر بيبدأ يضعف.",
+    "w": [
+     "بدري عن المذكور.",
+     "بدري عن المذكور.",
+     "",
+     "رقم 65 جه مع نسبة الوقوع السنوية."
+    ],
+    "p": "Visual Signals"
+   }
+  },
+  {
+   "q": "Loss of edge contrast sensitivity increases the propensity to:",
+   "o": [
+    "Lose hearing",
+    "Trip over steps, curbs and cracks",
+    "Feel tinnitus",
+    "Lose lean body mass"
+   ],
+   "a": 1,
+   "x": {
+    "r": "الحواف مابتبانش، فيتكعبل في السلم والرصيف والشروخ.",
+    "w": [
+     "السمع مالوش علاقة بالـ contrast.",
+     "",
+     "الـ tinnitus علامة في تقييم الـ vestibular.",
+     "ده تغيّر في الـ motor apparatus."
+    ],
+    "p": "Visual Signals"
+   }
+  },
+  {
+   "q": "The incidence of cataract in older adults given in the lecture is:",
+   "o": [
+    "3.5%",
+    "49.4%",
+    "84.8%",
+    "15.5%"
+   ],
+   "a": 3,
+   "x": {
+    "r": "الـ cataract نسبته ‎15.5%‎.",
+    "w": [
+     "ده رقم الـ glaucoma.",
+     "ده الـ vestibulopathies في العقد السابع.",
+     "ده الـ vestibulopathies في العقد التاسع.",
+     ""
+    ],
+    "p": "Visual Signals"
+   }
+  },
+  {
+   "q": "Angular acceleration of the head is detected by the:",
+   "o": [
+    "Semicircular canals",
+    "Utriculosaccular system",
+    "Cochlea",
+    "Golgi tendon organs"
+   ],
+   "a": 0,
+   "x": {
+    "r": "الـ semicircular canals للـ angular acceleration.",
+    "w": [
+     "",
+     "ده للـ linear acceleration والـ tilt.",
+     "الـ cochlea عضو السمع.",
+     "دي receptors للـ proprioception."
+    ],
+    "p": "Vestibular Apparatus"
+   }
+  },
+  {
+   "q": "The vestibulo-ocular reflex:",
+   "o": [
+    "Stabilizes the head during trunk movements",
+    "Controls stepping",
+    "Maintains visual fixation during head movements",
+    "Produces tinnitus"
+   ],
+   "a": 2,
+   "x": {
+    "r": "ocular يعني عين: بيثبّت النظر والراس بتتحرك.",
+    "w": [
+     "دي وظيفة الـ vestibulospinal reflex.",
+     "تنسيق الخطوة من شغل الـ proprioception.",
+     "",
+     "الـ tinnitus علامة خلل، مش وظيفة reflex."
+    ],
+    "p": "Vestibular Apparatus"
+   }
+  },
+  {
+   "q": "The prevalence of vestibulopathies in the 9th decade is:",
+   "o": [
+    "15.5%",
+    "49.4%",
+    "50%",
+    "84.8%"
+   ],
+   "a": 3,
+   "x": {
+    "r": "بتوصل ‎84.8%‎ في العقد التاسع.",
+    "w": [
+     "ده رقم الـ cataract.",
+     "ده في العقد السابع.",
+     "ده مقدار فقد قوة العضلات على سن 80.",
+     ""
+    ],
+    "p": "Vestibular Apparatus"
+   }
+  },
+  {
+   "q": "All of the following receptors serve proprioception EXCEPT:",
+   "o": [
+    "Muscle spindles",
+    "Semicircular canals",
+    "Golgi tendon organs",
+    "Joint capsule mechanoreceptors"
+   ],
+   "a": 1,
+   "x": {
+    "r": "الـ semicircular canals تبع الـ vestibular، فهي الاستثناء.",
+    "w": [
+     "من الـ proprioceptive receptors فعلاً.",
+     "",
+     "من الـ proprioceptive receptors فعلاً.",
+     "من الـ proprioceptive receptors فعلاً."
+    ],
+    "p": "Proprioceptive Apparatus"
+   }
+  },
+  {
+   "q": "By the age of 80, the loss of muscle strength may be as much as:",
+   "o": [
+    "50%",
+    "10%",
+    "90%",
+    "30%"
+   ],
+   "a": 0,
+   "x": {
+    "r": "ممكن يوصل الفقد لـ ‎50%‎ على سن 80.",
+    "w": [
+     "",
+     "أقل من المذكور.",
+     "رقم ‎90%‎ جه مع وزن المخ على سن 90.",
+     "رقم ‎30%‎ جه مع نسبة الوقوع السنوية."
+    ],
+    "p": "Motor Apparatus"
+   }
+  },
+  {
+   "q": "The morphological changes correlated with the decline of central processing are:",
+   "o": [
+    "Cataract and glaucoma",
+    "Loss of joint capsule receptors",
+    "A shrinking neuron pool and myelin loss",
+    "Inner ear inflammation"
+   ],
+   "a": 2,
+   "x": {
+    "r": "الـ neurons بتقل والـ myelin بيقل.",
+    "w": [
+     "دول أمراض عين.",
+     "مش مذكور مع الـ central processing.",
+     "",
+     "ده جه في تقييم الـ vestibular."
+    ],
+    "p": "Central Nervous System"
+   }
+  },
+  {
+   "q": "Hypoglycemia, anaemia and hypokalaemia are classified as:",
+   "o": [
+    "Neurological factors",
+    "Metabolic factors",
+    "Extrinsic factors",
+    "Psychological factors"
+   ],
+   "a": 1,
+   "x": {
+    "r": "التلاتة تحت الـ metabolic في العوامل الـ pathological.",
+    "w": [
+     "الـ neurological زي الـ Parkinsonism والـ stroke.",
+     "",
+     "الـ extrinsic حاجات برّه المريض، زي الإضاءة.",
+     "الـ psychological: depression وfalling phobia."
+    ],
+    "p": "Pathological & Psychological Factors"
+   }
+  },
+  {
+   "q": "Which of the following is an intrinsic physiological risk factor?",
+   "o": [
+    "Poor lighting",
+    "Stroke",
+    "Diuretics",
+    "Decreased muscle strength"
+   ],
+   "a": 3,
+   "x": {
+    "r": "ضعف قوة العضلات تحت الـ postural reflexes في العوامل الـ physiological.",
+    "w": [
+     "ده extrinsic environmental.",
+     "ده intrinsic بس pathological.",
+     "دي من الـ medications.",
+     ""
+    ],
+    "p": "Risk Factors: Overview & Physiological"
+   }
+  },
+  {
+   "q": "Standing on a chair in place of a step stool is a:",
+   "o": [
+    "Behavioral risk factor",
+    "Pathological risk factor",
+    "Physiological risk factor",
+    "Medication effect"
+   ],
+   "a": 0,
+   "x": {
+    "r": "ده risky behavior، يعني extrinsic behavioral.",
+    "w": [
+     "",
+     "الـ pathological يعني مرض.",
+     "الـ physiological يعني تغيّر في وظيفة الجسم.",
+     "مالوش علاقة بالأدوية."
+    ],
+    "p": "Extrinsic Factors & Medications"
+   }
+  },
+  {
+   "q": "Which group of drugs is listed among medications associated with falls?",
+   "o": [
+    "Vitamins",
+    "Antibiotics",
+    "Tricyclic antidepressants",
+    "Bronchodilators"
+   ],
+   "a": 2,
+   "x": {
+    "r": "من الخمس مجموعات اللي في السلايد.",
+    "w": [
+     "مش في القايمة.",
+     "مش في القايمة.",
+     "",
+     "مش في القايمة."
+    ],
+    "p": "Extrinsic Factors & Medications"
+   }
+  },
+  {
+   "q": "Motion sickness after rotation of the head and a sudden stop suggests:",
+   "o": [
+    "Peripheral neuropathy",
+    "Inflammation of the inner ear",
+    "Dorsal column lesion",
+    "Macular degeneration"
+   ],
+   "a": 1,
+   "x": {
+    "r": "السلايد: لو حس بـ motion sickness يبقى في التهاب في الـ inner ear.",
+    "w": [
+     "دي بتأثر على الـ proprioception.",
+     "",
+     "الـ dorsal columns بنختبرها بالـ Romberg.",
+     "ده مرض في العين."
+    ],
+    "p": "Vestibular Assessment"
+   }
+  },
+  {
+   "q": "During marching in place with the eyes closed, the patient with vestibular dysfunction will:",
+   "o": [
+    "Stay exactly in his place",
+    "Read without difficulty",
+    "Feel a vibration",
+    "Deviate markedly from the initial position"
+   ],
+   "a": 3,
+   "x": {
+    "r": "هيبعد عن مكانه بشكل واضح.",
+    "w": [
+     "ده المتوقع من السليم مش من المريض.",
+     "القراءة اختبار تاني، وعينه هنا مقفولة أصلاً.",
+     "الـ vibration بتتقاس بالشوكة الرنانة.",
+     ""
+    ],
+    "p": "Vestibular Assessment"
+   }
+  },
+  {
+   "q": "In testing the sense of position, movement of a finger should be detected at:",
+   "o": [
+    "1 degree",
+    "5 degrees",
+    "10 degrees",
+    "2–3 cm"
+   ],
+   "a": 0,
+   "x": {
+    "r": "صباع الإيد بيحس بدرجة واحدة، وصباع الرجل ‎2–3‎ درجات.",
+    "w": [
+     "",
+     "أكبر من المذكور.",
+     "أكبر من المذكور.",
+     "دي مسافة الـ cutaneous stimulus في الـ sense of motion."
+    ],
+    "p": "Proprioceptive Assessment"
+   }
+  },
+  {
+   "q": "The tuning fork used to test the sense of vibration is:",
+   "o": [
+    "64 Hz",
+    "256 Hz",
+    "128 Hz",
+    "512 Hz"
+   ],
+   "a": 2,
+   "x": {
+    "r": "السلايد كاتب 128 Hz.",
+    "w": [
+     "مش الرقم اللي في السلايد.",
+     "مش الرقم اللي في السلايد.",
+     "",
+     "مش الرقم اللي في السلايد."
+    ],
+    "p": "Proprioceptive Assessment"
+   }
+  },
+  {
+   "q": "Romberg’s test depends mainly on healthy functioning of the:",
+   "o": [
+    "Cochlea",
+    "Dorsal columns of the spinal cord",
+    "Optic lens",
+    "Quadriceps"
+   ],
+   "a": 1,
+   "x": {
+    "r": "هو اختبار للـ proprioception، ودي محتاجة الـ dorsal columns.",
+    "w": [
+     "الـ cochlea للسمع.",
+     "",
+     "النظر بنشيله بغلق العين.",
+     "الـ quadriceps بنقيسها في الـ muscle power."
+    ],
+    "p": "Romberg’s Test"
+   }
+  },
+  {
+   "q": "To maintain balance while standing, a person requires at least:",
+   "o": [
+    "One of three senses",
+    "All three senses",
+    "Vision only",
+    "Two of three senses"
+   ],
+   "a": 3,
+   "x": {
+    "r": "الـ premise: على الأقل اتنين من proprioception وvestibular وvision.",
+    "w": [
+     "حاسة واحدة مش كفاية.",
+     "مش لازم التلاتة، اتنين كفاية.",
+     "النظر لوحده يبقى حاسة واحدة.",
+     ""
+    ],
+    "p": "Romberg’s Test"
+   }
+  },
+  {
+   "q": "A total Berg score of 30 means that the patient is:",
+   "o": [
+    "Walking with assistance",
+    "Wheelchair bound",
+    "Independent",
+    "Unable to do any activity"
+   ],
+   "a": 0,
+   "x": {
+    "r": "الـ 30 جوّه ‎21–40‎، يعني walking with assistance.",
+    "w": [
+     "",
+     "دي من ‎0–20‎.",
+     "دي من ‎41–56‎.",
+     "صفر هو no activity في البند الواحد."
+    ],
+    "p": "Berg Balance Scale"
+   }
+  },
+  {
+   "q": "The maximum total score of the Berg balance scale is:",
+   "o": [
+    "14",
+    "40",
+    "56",
+    "100"
+   ],
+   "a": 2,
+   "x": {
+    "r": "14 بند، وأعلى درجة في كل بند 4، يبقى 56.",
+    "w": [
+     "ده عدد البنود.",
+     "ده آخر فئة walking with assistance.",
+     "",
+     "مش من أرقام المقياس."
+    ],
+    "p": "Berg Balance Scale"
+   }
+  },
+  {
+   "q": "Which functional reach result is associated with a high risk of falls?",
+   "o": [
+    "More than 10 inches",
+    "Less than 6 inches",
+    "12 inches",
+    "17 inches"
+   ],
+   "a": 1,
+   "x": {
+    "r": "أقل من 6 inches يعني high risk.",
+    "w": [
+     "ده minimal fall risk.",
+     "",
+     "أكتر من 10، يبقى minimal risk.",
+     "أكتر من 10، يبقى minimal risk."
+    ],
+    "p": "Functional Reach Test"
+   }
+  },
+  {
+   "q": "In the timed up & go test, a time of 35 seconds suggests:",
+   "o": [
+    "Normal mobility",
+    "Mildly dependent mobility",
+    "Independent transfers",
+    "Higher dependence and risk of falls"
+   ],
+   "a": 3,
+   "x": {
+    "r": "أكتر من 30 ثانية يعني higher dependence وخطر وقوع.",
+    "w": [
+     "الـ normal في حدود 10 ثواني.",
+     "دي لأقل من 20 ثانية.",
+     "الوقت الطويل معناه اعتماد أكتر.",
+     ""
+    ],
+    "p": "Timed Up & Go Test"
+   }
+  }
+ ],
+ "written": [
+  {
+   "q": "Define balance and enumerate its types.",
+   "a": [
+    "Definition: ability of the individual to maintain the line of gravity within the base of support",
+    "Static: maintain a stable position in standing or sitting",
+    "Reactive: recover from an unexpected perturbation",
+    "Proactive: activate balance in advance"
+   ]
+  },
+  {
+   "q": "Discuss the significance of studying falls in the elderly.",
+   "a": [
+    "Public health concern: morbidity, mortality, quality of life, health services and costs",
+    "30% of those over 65 fall annually",
+    "Half are repeat fallers",
+    "Falls go up with each decade of life",
+    "Over half of those in nursing homes and hospitals fall each year",
+    "20–30% of older people who fall (USA) suffer moderate to severe injuries: bruises, hip fractures, head trauma"
+   ]
+  },
+  {
+   "q": "Enumerate the systems that maintain balance.",
+   "a": [
+    "Visual system",
+    "Vestibular system",
+    "Proprioception",
+    "CNS control: posterior column of the spinal cord, sensory area in brain, cerebellum",
+    "Motor system: muscle strength, endurance and flexibility"
+   ]
+  },
+  {
+   "q": "How does vision change with age and how does it cause falls?",
+   "a": [
+    "After age 50: progressive decline in acuity, depth perception, contrast and glare sensitivity, accommodation, dark adaptation",
+    "Edge contrast: lost → trips over steps, curbs and cracks",
+    "Diseases: cataract (15.5%), glaucoma (3.5%), macular degeneration"
+   ]
+  },
+  {
+   "q": "Describe the function of the vestibular apparatus.",
+   "a": [
+    "Semicircular canals: angular acceleration",
+    "Utriculosaccular: linear acceleration and tilt related to gravity",
+    "Vestibulo-ocular reflex: visual fixation during head movements",
+    "Vestibulospinal reflex: stabilizes the head during movements of trunk and extremities"
+   ]
+  },
+  {
+   "q": "Mention the proprioceptive receptors, their role in gait, and the diseases that affect them.",
+   "a": [
+    "Receptors: muscle spindles, Golgi tendon organs, joint capsule mechanoreceptors",
+    "Gait: coordination of stepping → ideal foot placement",
+    "Diseases: peripheral neuropathy and degenerative joint disease"
+   ]
+  },
+  {
+   "q": "Describe the effect of aging on muscles and on the central nervous system.",
+   "a": [
+    "Lean mass: progressive loss from the mid-twenties",
+    "Strength: peak until the 5th or 6th decade, then accelerated decline: up to 50% lost by age 80",
+    "CNS: shrinking neuron pool and myelin loss; brain at age 90 ≈ 90% of its maximum weight"
+   ]
+  },
+  {
+   "q": "Classify the risk factors of falling in the elderly.",
+   "a": [
+    "Intrinsic: physiological, pathological, psychological",
+    "Extrinsic: environmental, habitual (behavioral)",
+    "Medications: diuretics, antihypertensives, sedatives / hypnotics, antipsychotics, tricyclic antidepressants"
+   ]
+  },
+  {
+   "q": "Enumerate the pathological risk factors of falling.",
+   "a": [
+    "Neurological: Parkinsonism, seizures, stroke, dementia",
+    "Cardiovascular: MI, hypotension",
+    "Metabolic: hypoglycemia, anaemia, hypokalaemia",
+    "GIT: acute bleeding",
+    "Musculoskeletal: muscle weakness, OA, LL pain"
+   ]
+  },
+  {
+   "q": "List the extrinsic risk factors of falling.",
+   "a": [
+    "Uneven surfaces",
+    "Obstacles, stairs, curbs",
+    "Poor or suddenly changing lighting",
+    "Slippery or wet surfaces",
+    "Poor footwear",
+    "Poorly fitted clothes and assistive devices",
+    "Behavioral: inactivity, alcohol intake, risky behaviors (standing on a chair)"
+   ]
+  },
+  {
+   "q": "How do you assess the vestibular system?",
+   "a": [
+    "Rotate the head then sudden stop: motion sickness → inner ear inflammation",
+    "Hot tube or vibration fork behind the ear may stimulate motion sickness",
+    "Presence of tinnitus",
+    "Reading a book while walking: loses visual fixation",
+    "Marching in place with eyes closed: deviates markedly"
+   ]
+  },
+  {
+   "q": "Describe the test of the sense of position.",
+   "a": [
+    "Hold the most distal joint of a digit by its sides, move it slightly up or down",
+    "Demonstrate with the patient watching, then test with eyes closed",
+    "Normal: 1 degree in a finger, 2–3 degrees in a toe",
+    "If inaccurate, test a more proximal joint until he identifies the movement"
+   ]
+  },
+  {
+   "q": "How are the senses of vibration and motion tested?",
+   "a": [
+    "Vibration: 128 Hz tuning fork over a bone or bony prominence",
+    "Compare: patient with yourself, distal with proximal, right with left",
+    "Motion: ability to detect the direction of a 2–3 cm cutaneous stimulus"
+   ]
+  },
+  {
+   "q": "Explain the idea and steps of Romberg’s test.",
+   "a": [
+    "Premise: standing needs at least two of three senses: proprioception, vestibular function, vision",
+    "Stand erect, head on trunk, feet together, eyes open, hands by the sides",
+    "Close the eyes while the examiner observes for a full minute",
+    "Tests: proprioception, which requires healthy dorsal columns of the spinal cord"
+   ]
+  },
+  {
+   "q": "When is Romberg’s test positive?",
+   "a": [
+    "The patient sways forward or backward",
+    "Falls while the eyes are closed",
+    "Opens his eyes",
+    "Steps forward or backward"
+   ]
+  },
+  {
+   "q": "What does the musculoskeletal assessment include?",
+   "a": [
+    "Muscle power: quadriceps, hamstring, dorsiflexors, plantar flexors; functional muscle test",
+    "Endurance: 10 Repetition Maximum",
+    "ROM: especially cervical, trunk, hip, knee and ankle"
+   ]
+  },
+  {
+   "q": "Write the scoring and interpretation of the Berg balance scale.",
+   "a": [
+    "Tasks: 14 tasks, each scored 0–4",
+    "Score: 4 independent, 3 mild, 2 moderate, 1 severe dependent, 0 no activity",
+    "0–20: wheelchair bound",
+    "21–40: walking with assistance",
+    "41–56: independent"
+   ]
+  },
+  {
+   "q": "Describe the functional reach test and its results.",
+   "a": [
+    "Side of the body faces the wall, shoulder about six inches from it",
+    "Arm raised to 90 degrees, hand in a fist, trunk upright: mark the start",
+    "Reach forward as far as possible without moving the feet: mark the end",
+    "Score = distance between the two marks",
+    "Results: < 6 inches high risk; > 10 inches minimal risk"
+   ]
+  },
+  {
+   "q": "Describe the timed up & go test and its interpretation.",
+   "a": [
+    "Rise from sitting → walk 10 feet → turn around → return to the chair → sit down",
+    "Within 10 s: normal",
+    "< 20 s: mildly dependent transfers and mobility",
+    "> 30 s: higher dependence and risk of falls"
+   ]
+  },
+  {
+   "q": "What do you check in the environmental assessment of an elderly patient’s home?",
+   "a": [
+    "Bedroom: bed height, no cross wires, furniture position, light beside bed, wall rails, no loose rugs",
+    "Bathroom: not slippery, floor carpet, rubber mat in the shower, rails, arm seat over the toilet",
+    "Living room: no cross wires, good lighting, no loose rugs, wireless phone, furniture position",
+    "Stairs, outdoor: height 12–15 cm, width 30 cm, good light, not slippery, repair missing steps, parallel rails"
+   ]
+  }
+ ]
+}

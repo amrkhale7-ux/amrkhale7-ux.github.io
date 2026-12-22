@@ -1,0 +1,978 @@
+{
+ "mcq": [],
+ "written": [
+  {
+   "q": "Define balance and mention its types.",
+   "a": [
+    "Definition: the ability of the individual to maintain the line of gravity within the base of support.",
+    "1. Steady state (static): maintain a stable position in standing or sitting.",
+    "2. Reactive: recovering from an unexpected perturbation.",
+    "3. Proactive (anticipatory): activating balance in advance; evaluated by voluntary movements that need a postural set to counteract a predicted postural disturbance."
+   ]
+  },
+  {
+   "q": "Discuss the significance of falling in old age.",
+   "a": [
+    "Why it matters: a public health concern because of its frequency and its effect on morbidity, mortality and quality of life, and on health system services and costs.",
+    "Numbers: 1) 30% of those over 65 fall annually · 2) half are repeat fallers · 3) falls go up with each decade of life · 4) over half of those in nursing homes and hospitals fall each year.",
+    "Injury: older people have the highest risk of death or serious injury from a fall, and it increases with age; in the USA 20–30% of older fallers suffer moderate to severe injuries: bruises, hip fractures, head trauma.",
+    "Why the risk is high: physical, sensory and cognitive changes of ageing + environments not adapted for an ageing population."
+   ]
+  },
+  {
+   "q": "Describe the components of the balance system and how balance is maintained.",
+   "a": [
+    "Three systems: sensory, motor and central processing; impairment in any of them → balance deficit.",
+    "1. Sensory input: visual, vestibular and proprioceptive signals reach the CNS.",
+    "2. Integration: brainstem integrates and sorts sensory information · cerebellum coordinates and regulates posture, movement and balance · cerebral cortex adds higher level thinking and memory.",
+    "3. Motor output: vestibulo-ocular reflex and motor impulses to control eye movements + motor impulses to make postural adjustments → balance.",
+    "Causes of impairment: specific pathology, or progressive decline of function in normal aging."
+   ]
+  },
+  {
+   "q": "Enumerate the systems that maintain balance.",
+   "a": [
+    "Visual system.",
+    "Vestibular system.",
+    "Proprioception.",
+    "CNS control: posterior column of the spinal cord, sensory area in the brain and cerebellum.",
+    "Motor system: muscle strength, endurance and flexibility."
+   ]
+  },
+  {
+   "q": "Explain the role of vision in balance and its changes with aging.",
+   "a": [
+    "Role: creates the spatial map of the environment: location, speed and direction of movement of objects.",
+    "After age 50: progressive decline in 1) acuity · 2) depth perception · 3) contrast and glare sensitivity · 4) accommodation · 5) dark adaptation.",
+    "Edge contrast sensitivity lost: ↑ tripping over obstacles such as steps, curbs and cracks in the foot path.",
+    "Common eye diseases: 1) cataract (15.5%) · 2) glaucoma (3.5%) · 3) macular degeneration."
+   ]
+  },
+  {
+   "q": "Explain the role of the vestibular apparatus in balance and its changes with aging.",
+   "a": [
+    "Role: gives information about the position and movements of the head.",
+    "Semicircular canals: angular acceleration.",
+    "Utriculo-saccular system: linear acceleration and tilt related to gravity.",
+    "Vestibulo-ocular reflex: maintains visual fixation during head movements.",
+    "Vestibulo-spinal reflex: stabilizes the head during movements of the trunk and extremities.",
+    "Aging: function deteriorates; vestibulopathies rise from 49.4% in the 7th decade to 84.8% in the 9th decade → ↑ risk of falls and fall-related injuries."
+   ]
+  },
+  {
+   "q": "Explain the role of the proprioceptive apparatus in balance and its changes with aging.",
+   "a": [
+    "Receptors: 1) muscle spindles · 2) Golgi tendon organs · 3) joint capsule mechanoreceptors.",
+    "Role: collect information about joint position and movement; during gait, coordinate stepping to ensure ideal foot placement.",
+    "Aging: proprioceptive acuity declines; deficits in the lower extremities are associated with falls.",
+    "Pathologies in old age: peripheral neuropathy and degenerative joint disease."
+   ]
+  },
+  {
+   "q": "Explain the changes of the motor apparatus and the central nervous system with aging.",
+   "a": [
+    "Motor apparatus: the skeletal musculature, the skeleton and its joints.",
+    "Lean body mass: progressive loss starting in the mid-twenties.",
+    "Muscle strength: peak level kept into the 5th or 6th decade, then accelerated decline: as much as 50% lost by age 80.",
+    "Fall risk: lower extremity muscle weakness is highly correlated with fall risk.",
+    "Central processing: deteriorates with age: shrinking neuron pool and myelin loss; the brain at age 90 is about 90% of its maximum weight."
+   ]
+  },
+  {
+   "q": "Classify the factors affecting balance (risk factors of falling) in elderly.",
+   "a": [
+    "1. Intrinsic: physiological (vision, hearing, postural reflexes) · pathological (neurological, cardiovascular, metabolic, GIT, musculoskeletal) · psychological (depression, falling phobia).",
+    "2. Extrinsic: environmental (surfaces, obstacles, lighting, footwear) · behavioral (habitual) (inactivity, alcohol, risky behaviors).",
+    "3. Medications: e.g. diuretics, antihypertensives, sedatives."
+   ]
+  },
+  {
+   "q": "Mention the extrinsic risk factors of falling in elderly.",
+   "a": [
+    "A. Environmental: 1) uneven surfaces · 2) obstacles, stairs, curbs · 3) poor lighting, sudden changes in lighting · 4) slippery or wet surfaces · 5) poor footwear · 6) poorly fitted clothes and assistive devices for walking.",
+    "B. Behavioral: 1) inactivity · 2) alcohol intake · 3) risky behaviors, e.g. standing on a chair in place of a step stool."
+   ]
+  },
+  {
+   "q": "Mention the intrinsic risk factors of falling in elderly.",
+   "a": [
+    "A. Physiological: 1) vision: dark adaptation, cataracts · 2) hearing problems · 3) postural reflexes: ↓ sensory input, ↓ muscle strength, changes in vestibular activity.",
+    "B. Pathological",
+    "1. Neurological: parkinsonism, seizures, cerebrovascular disease (stroke), dementia.",
+    "2. Cardiovascular: MI, hypotension.",
+    "3. Metabolic: hypoglycemia, anaemia, hypokalemia.",
+    "4. GIT: acute bleeding.",
+    "5. Musculoskeletal: muscle weakness, OA and lower limb pain.",
+    "C. Psychological: depression and falling phobia."
+   ]
+  },
+  {
+   "q": "Mention the medications associated with falls.",
+   "a": [
+    "Diuretics.",
+    "Antihypertensives.",
+    "Sedatives / hypnotics.",
+    "Antipsychotics.",
+    "Tricyclic antidepressants."
+   ]
+  },
+  {
+   "q": "Outline the evaluation of balance and falls in elderly.",
+   "a": [
+    "A. Etiological: 1) sensory: visual (ophthalmologist), vestibular, proprioceptive, hearing · 2) musculoskeletal: muscle power, endurance, range of motion.",
+    "B. Functional: 1) Berg scale · 2) functional reach test · 3) timed up and go test · 4) reaction time test.",
+    "C. Environmental: 1) bedroom · 2) bathroom · 3) living room · 4) stairs and outdoor."
+   ]
+  },
+  {
+   "q": "Describe the musculoskeletal assessment of balance in elderly.",
+   "a": [
+    "1. Muscle power: muscles with large displacement and fast forceful movement: quadriceps, hamstrings, dorsiflexors and plantar flexors; by rational muscle test and functional muscle test.",
+    "2. Endurance: 10 repetition maximum.",
+    "3. Range of motion: especially cervical, trunk, hip, knee and ankle."
+   ]
+  },
+  {
+   "q": "How do you assess the vestibular system in elderly?",
+   "a": [
+    "System: the otoliths and semicircular canals inform the CNS about head movement and position.",
+    "1. Head rotation then sudden stop: motion sickness → inflammation of the inner ear.",
+    "2. Hot tube or vibration fork behind the ear: may stimulate motion sickness.",
+    "3. Tinnitus: ask about its presence.",
+    "4. Reading a book while walking: vestibular dysfunction → unable to keep visual fixation and move at the same time.",
+    "5. Marching in place, eyes closed: vestibular dysfunction → deviates markedly from the initial position.",
+    "N.B: tests 4 and 5 are the clinical tests of dynamic stability."
+   ]
+  },
+  {
+   "q": "How do you assess proprioception (sense of position, motion and vibration)?",
+   "a": [
+    "1. Sense of position: hold the most distal joint of a digit by its sides and move it slightly up or down; demonstrate first, then test with eyes closed.",
+    "Normal: detects 1° of movement of a finger and 2–3° of a toe; if not → test a more proximal joint progressively.",
+    "2. Sense of motion: ability to detect the direction of a 2–3 cm cutaneous stimulus.",
+    "3. Sense of vibration: a 128 Hz tuning fork over a bone or bony prominence; vary the force, compare the patient to yourself, distal versus proximal and right versus left.",
+    "4. Romberg’s test: see the next question."
+   ]
+  },
+  {
+   "q": "Describe Romberg’s test: its basis, procedure and positive signs.",
+   "a": [
+    "Basis: a person needs at least 2 of 3 senses to keep balance in standing: proprioception, vestibular function and vision.",
+    "Tests: proprioception, which needs healthy dorsal columns of the spinal cord.",
+    "Step 1: stand erect (head on trunk), feet together (exclude vestibular system), eyes open, hands by the sides.",
+    "Step 2: close the eyes (exclude vision) while the examiner observes for a full minute.",
+    "Positive if the patient: 1) sways forward or backward · 2) falls while the eyes are closed · 3) opens the eyes · 4) steps forward or backward."
+   ]
+  },
+  {
+   "q": "Describe the Berg balance scale: grading and interpretation of the score.",
+   "a": [
+    "Definition: 14 tasks, each scored 0–4; total 56.",
+    "Grades: 4 best performance (independent) · 3 mild dependent · 2 moderate dependent · 1 severe dependent · 0 no activity.",
+    "Total score: 0–20  |  Interpretation: wheelchair bound",
+    "Total score: 21–40  |  Interpretation: walking with assistance",
+    "Total score: 41–56  |  Interpretation: independent"
+   ]
+  },
+  {
+   "q": "Enumerate the 14 items of the Berg balance scale.",
+   "a": [
+    "Sitting and transfers: 1) sitting unsupported · 2) sitting to standing · 3) standing to sitting · 4) transfers.",
+    "Standing: 5) standing unsupported · 6) with eyes closed · 7) with feet together · 8) tandem standing · 9) standing on one leg.",
+    "Moving in standing: 10) turning trunk (feet fixed) · 11) retrieving objects from floor · 12) turning 360 degrees · 13) stool stepping · 14) reaching forward while standing.",
+    "Standing positions: A) feet together · B) semi-tandem · C) tandem · D) stand on one leg."
+   ]
+  },
+  {
+   "q": "Describe the functional reach test: purpose, procedure and results.",
+   "a": [
+    "Purpose: assess balance and mobility status of the old subject, and measure progress with balance exercises.",
+    "Position: side of the body facing the wall, shoulder about 6 inches from it; arm raised 90° parallel to the floor, hand in a fist, trunk upright; mark the fist on a ruler on the wall.",
+    "Reach: move the trunk and arm forward as far as possible without losing balance and without moving either foot; mark the end.",
+    "Score: distance between the two marks (e.g. 25.5 − 8.5 = 17).",
+    "Results: 10 inches = minimal risk."
+   ]
+  },
+  {
+   "q": "Describe the timed up and go test: technique and interpretation.",
+   "a": [
+    "Technique: 1) rise from sitting · 2) walk 10 feet (3 meters) · 3) turn around · 4) return to the chair and sit down.",
+    "Normal: within 10 seconds.",
+    "Mildly dependent: < 20 seconds: transfers and mobility mildly dependent.",
+    "High risk: > 30 seconds: higher dependence and risk of falls."
+   ]
+  },
+  {
+   "q": "What is the reaction time test?",
+   "a": [
+    "Reaction time: the ability to respond quickly to a stimulus.",
+    "Idea: measures the time taken to press the stop button after the background color changes.",
+    "Steps: 1) choose the color · 2) click start: the background changes within 20 seconds · 3) click stop as quickly as possible · 4) the time is displayed · 5) repeat a few times and compare the results."
+   ]
+  },
+  {
+   "q": "Describe the environmental assessment of the home for an elderly patient.",
+   "a": [
+    "1. Bedroom: 1) suitable bed height · 2) avoid cross wires · 3) good furniture position · 4) light beside the bed · 5) rails in the wall · 6) avoid loose rugs.",
+    "2. Bathroom: 1) avoid slippery surface · 2) carpet on the floor · 3) rubber mat under the feet during shower · 4) rails to catch while walking · 5) arm seat over the toilet.",
+    "3. Living room: 1) avoid cross wires · 2) good lighting · 3) avoid loose rugs · 4) wireless phone · 5) good furniture position.",
+    "4. Stairs and outdoor: 1) suitable height (12–15 cm) · 2) suitable width (30 cm) · 3) good light · 4) not slippery · 5) repair missing steps · 6) parallel rails."
+   ]
+  },
+  {
+   "q": "Define obesity and explain what happens to fat cells.",
+   "a": [
+    "Definition: an abnormal accumulation of body fat over the ideal body weight: > 25% in males and > 30% in females.",
+    "Obesity = energy imbalance: energy in (food) > energy out (exercise, body functions).",
+    "Fat cells: excess energy is stored in fat cells, which enlarge = hypertrophy or multiply = hyperplasia → with time → obesity."
+   ]
+  },
+  {
+   "q": "Mention the causes of obesity.",
+   "a": [
+    "1. Lifestyle and diet: energy imbalance: too many calories with too little physical activity (main cause).",
+    "2. Environmental factors: surroundings that keep stimulating the feeding center (restaurants, food advertisements).",
+    "3. Genetic factors: 77% of childhood obesity is inherited from obese parents; Prader-Willi and Bardet-Biedl syndromes.",
+    "4. Hormonal diseases: hypothyroidism, Cushing’s syndrome, recent smoking cessation (nicotine suppresses appetite).",
+    "5. Medications: anticonvulsants (carbamazepine, valproate), antidiabetics (sulfonylureas, TZDs), certain antidepressants, oral contraceptives, corticosteroids, antihistamines.",
+    "⁧ملحوظة: أمثلة الـ environmental من شرح المحاضرة.⁩"
+   ]
+  },
+  {
+   "q": "Differentiate between Prader-Willi and Bardet-Biedl syndromes.",
+   "a": [
+    "Prader-Willi: 7 genes on chromosome 15 are missing or unexpressed.",
+    "Bardet-Biedl: defect in chromosome 16.",
+    "Both: genetic causes of obesity."
+   ]
+  },
+  {
+   "q": "How is food intake regulated? (feeding and satiety centers)",
+   "a": [
+    "Site: Feeding center: lateral nuclei of the hypothalamus  |  Satiety center: medial nuclei of the hypothalamus",
+    "Activation: Feeding center: hyperphagia  |  Satiety center: inhibits the feeding center",
+    "Inhibition: Feeding center: anorexia",
+    "Controlled by: long-term factors and short-term factors (next question)."
+   ]
+  },
+  {
+   "q": "Give an account on the long-term and short-term factors affecting food intake.",
+   "a": [
+    "Long-term 1 · Glucostatic theory: ↑ blood glucose → satiety; a drop has the opposite effect.",
+    "Long-term 2 · Lipostatic theory: adipose tissue releases leptin → signals the fat-store size to the brain → activates the satiety center and inhibits the feeding center.",
+    "Long-term 3 · Temperature: cold weather stimulates the feeding center; hot weather depresses it.",
+    "Short-term 1 · Psychological factors: subjective state may ↑ or ↓ feeding-center activation.",
+    "Short-term 2 · Taste receptors in the mouth: inhibit the feeding center.",
+    "Short-term 3 · Stomach fullness: inhibits the feeding center.",
+    "Short-term 4 · Food in the intestine: secretion of CCK and glucagon inhibits the feeding center.",
+    "⁧ملحوظة: اتقال في المحاضرة إنها ممكن تيجي «Give account on» أو «short note» على long term أو short term factors.⁩"
+   ]
+  },
+  {
+   "q": "How do you determine the percentage of body fat?",
+   "a": [
+    "Bioelectrical impedance: (in-body devices) measures body fat directly.",
+    "Deurenberg equation (indirect): Body fat % = 1.2 (BMI) + 0.23 (age) − 10.8 (sex) − 5.4; sex = 1 for males, 0 for females.",
+    "Skin-fold thickness: four sites, measured by a caliper.",
+    "Imaging: DXA, abdominal CT at L4–L5, MRI.",
+    "⁧ملحوظة: اتسأل شفوي برا الورقة.⁩"
+   ]
+  },
+  {
+   "q": "Mention the complications of obesity.",
+   "a": [
+    "1. Cardiovascular: stroke, coronary heart disease, hypertension.",
+    "2. Metabolic: type 2 diabetes, dyslipidemia.",
+    "3. Pulmonary: pulmonary disease, obstructive sleep apnea, hypoventilation syndrome.",
+    "4. Digestive: non-alcoholic fatty liver disease, gallbladder disease.",
+    "5. Cancers: breast, colon, uterus and others.",
+    "6. Joints: osteoarthritis (degenerative joint disease) and gout.",
+    "7. Gynecologic: abnormal menses, infertility, polycystic ovarian syndrome.",
+    "8. Others: idiopathic intracranial hypertension, cataracts, severe pancreatitis, phlebitis (venous stasis)."
+   ]
+  },
+  {
+   "q": "Mention the five steps in evaluating obesity.",
+   "a": [
+    "A focused obesity-related history.",
+    "Physical examination: degree and type of obesity.",
+    "Assessment of comorbid conditions.",
+    "Determination of fitness level.",
+    "Readiness to adopt lifestyle changes."
+   ]
+  },
+  {
+   "q": "Mention the anthropometric measurements used in obesity.",
+   "a": [
+    "Three basic measurements: 1) height · 2) weight · 3) waist circumference.",
+    "Derived from them: BMI (weight and height), waist-hip ratio; skin-fold thickness is also measured."
+   ]
+  },
+  {
+   "q": "How do you measure the waist-hip ratio (WHR)? Mention its normal values and importance.",
+   "a": [
+    "Method: measure the waist → measure the widest part of the hips → divide waist by hip.",
+    "Normal: men < 0.9 · women < 0.7.",
+    "Importance: differentiates central from peripheral obesity; a better marker of obesity-related risk."
+   ]
+  },
+  {
+   "q": "Define BMI, give its classification and mention its limitation.",
+   "a": [
+    "Formula: BMI = weight (kg) ÷ height² (m²), or weight (lb) ÷ height (in)² × 703. It estimates body fat and relates to disease risk; obesity = BMI ≥ 30.",
+    "BMI (kg/m²): < 18.5  |  Classification: Underweight",
+    "BMI (kg/m²): 18.5 – 24.9  |  Classification: Normal",
+    "BMI (kg/m²): 25.0 – 29.9  |  Classification: Overweight",
+    "BMI (kg/m²): 30.0 – 34.9  |  Classification: Obesity class I",
+    "BMI (kg/m²): 35.0 – 39.9  |  Classification: Obesity class II",
+    "BMI (kg/m²): ≥ 40  |  Classification: Obesity class III",
+    "Degree: > 40 severe · 40–49.9 morbid · > 50 super obesity.",
+    "Limitation: overestimates fatness in muscular people (athletes): high BMI because of muscle mass, not fat.",
+    "Children (2–20 years): use BMI-for-age percentile charts, separate for boys and girls."
+   ]
+  },
+  {
+   "q": "Mention the types (sites) of skin-fold thickness and the obesity values.",
+   "a": [
+    "Triceps.",
+    "Biceps.",
+    "Subscapular.",
+    "Supra-iliac.",
+    "Obese if: male > 40 mm · female > 50 mm.",
+    "⁧ملحوظة: اتقال في المحاضرة إنه ممكن ييجي سؤال: أربع كلمات بخمس درجات.⁩"
+   ]
+  },
+  {
+   "q": "Describe the obesity treatment pyramid and the Endocrine Society guidelines.",
+   "a": [
+    "Pyramid (base to top): lifestyle modification (diet + physical activity) → pharmacotherapy → surgery; as the BMI rises we go up.",
+    "BMI ≥ 25: lifestyle: diet, exercise and behavioral modification, in all approaches.",
+    "BMI ≥ 27 with comorbidity, or > 30: pharmacotherapy.",
+    "BMI ≥ 35 with comorbidity, or > 40: bariatric surgery."
+   ]
+  },
+  {
+   "q": "How do you measure waist circumference? Mention the cut-off points.",
+   "a": [
+    "Procedure: a flexible tape measure around the abdomen at the level between the umbilicus and the anterior superior iliac spine → detects central (visceral) obesity.",
+    "High risk: men > 102 cm (> 40 in) · women > 88 cm (> 35 in).",
+    "Next step: above the limit → check fasting triglycerides: TG > 177 mg/dL (> 2.0 mmol/L) → visceral fat → hyperinsulinemia, high small dense LDL, high Apo-B → CVD and T2DM; TG < 177 → subcutaneous fat, not at this risk.",
+    "⁧ملحوظة: مستوى القياس من شرح المحاضرة.⁩"
+   ]
+  },
+  {
+   "q": "Compare between apple-shaped and pear-shaped obesity (types of obesity according to fat distribution).",
+   "a": [
+    "Excess fat: Apple-shaped (android): above the waist line  |  Pear-shaped: below the waist line",
+    "Fat type: Apple-shaped (android): excess visceral and subcutaneous fat  |  Pear-shaped: more commonly subcutaneous fat",
+    "Shape: Apple-shaped (android): abdominal girth bigger than the hips  |  Pear-shaped: waist relatively thinner, large hips",
+    "Risk: Apple-shaped (android): higher morbidity and mortality (metabolic syndrome)  |  Pear-shaped: less (e.g. knee and ankle osteoarthritis)",
+    "More common in: Apple-shaped (android): males  |  Pear-shaped: females",
+    "⁧ملحوظة: ممكن ييجي بصيغة «types of obesity according to fat distribution»، ونفس الإجابة.⁩"
+   ]
+  },
+  {
+   "q": "What is behavior modification in the treatment of obesity?",
+   "a": [
+    "Aim: addresses learned behaviors behind excessive food intake, poor dietary habits and sedentary habits.",
+    "No eating between meals.",
+    "Always eat at the table.",
+    "No other activities while eating.",
+    "Eat slowly, with concentration (gives leptin and the taste receptors time to act)."
+   ]
+  },
+  {
+   "q": "Describe the steps of diet planning (calculation of calories) for weight reduction.",
+   "a": [
+    "Step 1 · BMR (kcal / 24 h): men = 66.47 + (13.75 × weight kg) + (5.003 × height cm) − (6.755 × age) · women = 655.1 + (9.563 × weight kg) + (1.85 × height cm) − (4.676 × age).",
+    "Simple way: BMR ≈ 1 kcal/kg/hour → weight × 24.",
+    "Step 2 · × activity factor: little or no exercise 1.2 · light 1.375 · moderate (3–5 days/week) 1.55 · very active (6–7 days/week) 1.725.",
+    "Step 3: reduce the intake by 500–1000 kcal/day → loss of 0.5–1 kg/week (2–4 kg/month).",
+    "⁧ملحوظة: الطريقة السهلة (الوزن × ‎24‎) من شرح المحاضرة.⁩"
+   ]
+  },
+  {
+   "q": "Mention the types of diet for weight reduction.",
+   "a": [
+    "Fat: Low-fat diet: below 20%  |  Low-carb diet: normal",
+    "Protein: Low-fat diet: high  |  Low-carb diet: high",
+    "Carbohydrate: Low-fat diet: normal  |  Low-carb diet: below 50%"
+   ]
+  },
+  {
+   "q": "What are the side effects of calorie restriction?",
+   "a": [
+    "Gallstones: rapid loss → the liver secretes extra cholesterol into bile.",
+    "Nausea: too few nutrients and very little carbohydrate and sodium.",
+    "Fatigue: blood sugar drops → energy drops.",
+    "Headache: low blood glucose.",
+    "Constipation: reduced daily carbohydrates and fibers.",
+    "Muscle loss: the body uses muscle tissue for energy."
+   ]
+  },
+  {
+   "q": "Describe the exercise program for obesity and its benefits.",
+   "a": [
+    "Benefits: with caloric restriction → ↑ weight loss, long-term maintenance, preserves lean body mass.",
+    "Aerobic isotonic: 30–60 minutes continuous, 5–7 times/week.",
+    "Anaerobic isometric (resistance): added cautiously as an adjunct after the aerobic goal is achieved."
+   ]
+  },
+  {
+   "q": "Explain the treatment of obesity (non-pharmacological, pharmacological, surgical).",
+   "a": [
+    "1. Non-pharmacological: diet (BMR × activity factor, then − 500–1000 kcal/day) + aerobic exercise 30–60 min, 5–7/week + behavior modification.",
+    "2. Pharmacological: amphetamine, sibutramine, orlistat.",
+    "3. Surgical: banded gastroplasty, Roux-en-Y gastric bypass.",
+    "When to go up: no response after 6 months, or higher BMI with comorbidity."
+   ]
+  },
+  {
+   "q": "When is pharmacotherapy indicated? Name the drugs, their action and side effects.",
+   "a": [
+    "Indication: BMI ≥ 30 and the non-pharmacological approach failed to reach the goal within 6 months (e.g. 10% weight reduction).",
+    "Amphetamine: inhibits the feeding center · side effects: nervousness, raised BP.",
+    "Sibutramine: ↓ eating desire and ↑ energy expenditure · side effects: nervousness, raised BP.",
+    "Orlistat: lipase inhibitor · side effects: 1) flatulence with discharge · 2) fecal urgency · 3) fecal incontinence · 4) steatorrhea, oily spotting, frequent defecation · 5) ↓ absorption of vitamins A, D, E, K."
+   ]
+  },
+  {
+   "q": "Mention the indications and types of surgery for obesity.",
+   "a": [
+    "Indications: 1) BMI ≥ 40 · 2) BMI ≥ 35 plus an additional risk factor · 3) no response to lifestyle and drug treatment.",
+    "Banded gastroplasty (VBG): restricts gastric volume.",
+    "Roux-en-Y gastric bypass (RYGB): limits food intake and alters digestion.",
+    "Liposuction: no longer popular (complications, long-term side effects).",
+    "⁧ملحوظة: اتسأل كسؤالين: Indications of surgery و Types of surgery.⁩"
+   ]
+  },
+  {
+   "q": "Mention the contraindications of obesity treatment.",
+   "a": [
+    "Active cancer.",
+    "Eating disorders (anorexia nervosa, bulimia).",
+    "Pregnancy.",
+    "Any severe or terminal illness."
+   ]
+  },
+  {
+   "q": "Define hypertension and mention its grades according to severity.",
+   "a": [
+    "Definition: a sustained elevation of systemic arterial pressure: SBP ≥ 140 and/or DBP ≥ 90 mmHg.",
+    "Prehypertension (high normal): Systolic (mmHg): 130–139  |  Diastolic (mmHg): 85–89",
+    "Grade I (mild): Systolic (mmHg): 140–159  |  Diastolic (mmHg): 90–99",
+    "Grade II (moderate): Systolic (mmHg): 160–179  |  Diastolic (mmHg): 100–109",
+    "Grade III (severe): Systolic (mmHg): ≥ 180  |  Diastolic (mmHg): ≥ 110",
+    "⁧ملحوظة: الأرقام دي ممكن تيجي في الامتحان، وامشي على أرقام المحاضرة دي مش أرقام الميديسن.⁩"
+   ]
+  },
+  {
+   "q": "Classify hypertension according to etiology.",
+   "a": [
+    "Cause: Primary (essential): unknown  |  Secondary: specific cause",
+    "Percentage: Primary (essential): 90–95%  |  Secondary: 5–10%",
+    "Features: Primary (essential): family history is a strong factor; usually appears at 25–50 years  |  Secondary: sudden, severe, refractory; females more than males",
+    "⁧ملحوظة: السن والـ family history من شرح المحاضرة.⁩"
+   ]
+  },
+  {
+   "q": "Mention the factors contributing to primary hypertension.",
+   "a": [
+    "Lifestyle and diet: 1) excessive sodium · 2) excessive alcohol · 3) obesity · 4) sedentary lifestyle · 5) prolonged stress · 6) low potassium intake.",
+    "Biological factors: 1) ↑ SNS activity · 2) diabetes mellitus · 3) genes for high BP · 4) low level of nitric oxide · 5) aging · 6) high LDL / high triglycerides."
+   ]
+  },
+  {
+   "q": "What determines normal blood pressure? Write its equation.",
+   "a": [
+    "Equation: BP = CO × TPR (cardiac output × total peripheral vascular resistance).",
+    "Cardiac output: CO = HR × SV (heart rate × stroke volume).",
+    "Balance: a normal BP depends on the balance between CO and TPR: if one rises, the other should fall, otherwise BP rises."
+   ]
+  },
+  {
+   "q": "Explain how SNS over-activity and aging raise blood pressure.",
+   "a": [
+    "SNS pathway 1: ↑ heart rate and contractility → ↑ stroke volume → ↑ cardiac output → hypertension.",
+    "SNS pathway 2: vasoconstriction of peripheral arteries → ↑ peripheral resistance → hypertension.",
+    "Aging: loss of elastic fibers relative to collagen → ↓ vascular wall compliance (stretchability) → ↑ peripheral resistance → hypertension."
+   ]
+  },
+  {
+   "q": "Explain how endocrine disorders cause secondary hypertension.",
+   "a": [
+    "Hyperaldosteronism: ↑ sodium and water retention → ↑ blood volume → ↑ BP.",
+    "Cushing syndrome (↑ cortisol): ↑ sympathetic activity → ↑ BP.",
+    "Hyperthyroidism: ↑ T3 and T4 → ↑ HR and SV → ↑ cardiac output → ↑ BP.",
+    "Hyperparathyroidism: ↑ Ca²⁺ → contraction of vascular smooth muscle → ↑ TPR → ↑ BP."
+   ]
+  },
+  {
+   "q": "Explain the effect of the renin–angiotensin–aldosterone system (RAAS) on blood pressure.",
+   "a": [
+    "1. Trigger: glomerular under-perfusion or SNS stimulation (also in diabetes and obesity).",
+    "2. Renin: secreted by the kidney (juxtaglomerular apparatus) → converts angiotensinogen to angiotensin I.",
+    "3. ACE: converts angiotensin I to angiotensin II (potent vasoconstrictor).",
+    "4. Angiotensin II raises BP in 2 ways: a) vasoconstriction → ↑ peripheral resistance · b) stimulates aldosterone release (adrenal gland) → sodium and water retention → ↑ blood volume → further rise in BP."
+   ]
+  },
+  {
+   "q": "Mention the causes of secondary hypertension.",
+   "a": [
+    "1. Renal: renal artery stenosis, diabetic nephropathy, polycystic kidney disease.",
+    "2. Drugs: sympathomimetics (amphetamine), oral contraceptives, NSAIDs, glucocorticoids.",
+    "3. Endocrine: hyperaldosteronism, Cushing syndrome, hyperthyroidism, hyperparathyroidism.",
+    "4. Cardiac: coarctation of the aorta.",
+    "5. Pulmonary: obstructive sleep apnea.",
+    "6. Pregnancy: pre-eclampsia and eclampsia."
+   ]
+  },
+  {
+   "q": "Explain how drugs cause secondary hypertension.",
+   "a": [
+    "Sympathomimetics (e.g. amphetamine): ↑ sympathetic nervous system activity.",
+    "Oral contraceptives (estrogen): act on the liver to form angiotensinogen → renin → angiotensin I → angiotensin II → ↑ BP.",
+    "NSAIDs: renal vasoconstriction → ↑ renin and angiotensin II; also sodium and water retention → ↑ blood volume and BP."
+   ]
+  },
+  {
+   "q": "Explain the cardiac, pulmonary and pregnancy-related causes of hypertension.",
+   "a": [
+    "Coarctation of the aorta: a narrowed area of the aorta → forceful contraction is needed to pass it → BP is higher in the arms than in the legs.",
+    "Obstructive sleep apnea: temporary stops of breathing during sleep → ↓ O₂ and ↑ CO₂ → triggers sympathetic activity → hypertension.",
+    "Pre-eclampsia and eclampsia: causes unknown; higher risk in women with diabetes, obesity or kidney disease. Pre-eclampsia = hypertension + protein in urine; with convulsions = eclampsia.",
+    "⁧ملحوظة: فرق الضغط بين الدراع والرجل، وتعريف الـ pre-eclampsia من شرح المحاضرة.⁩"
+   ]
+  },
+  {
+   "q": "Mention the complications of hypertension.",
+   "a": [
+    "Main mechanism: atherosclerosis (“hardening of arteries”): normal artery → plaque of fatty deposits that harden with age → narrowed artery; a plaque may detach as an embolus.",
+    "1. Cardiovascular: LVH, angina, MI, IHD, atherosclerosis and peripheral vascular disease.",
+    "2. Neurological: cerebrovascular hemorrhage or thrombosis (stroke).",
+    "3. Retinal: hemorrhage or vessel occlusion.",
+    "4. Renal: nephrosclerosis and renal failure.",
+    "Target organs: 4: heart, brain, kidney and eyes.",
+    "⁧ملحوظة: اتقال في المحاضرة إنه ممكن ييجي short note بـ ‎5‎ أو ‎10‎ درجات.⁩"
+   ]
+  },
+  {
+   "q": "Describe the clinical picture of hypertension.",
+   "a": [
+    "Most patients: asymptomatic (“silent killer”).",
+    "Prominent symptom: headache in symptomatic patients.",
+    "Other symptoms: dyspnea, nausea, vomiting, chest pain, confusion, arrhythmia, blurred vision, anxiety, nosebleeds, tinnitus."
+   ]
+  },
+  {
+   "q": "What are the benefits of lowering blood pressure?",
+   "a": [
+    "Stroke: incidence ↓ 35–40%.",
+    "Myocardial infarction: ↓ 20–25%.",
+    "Heart failure: ↓ 50%."
+   ]
+  },
+  {
+   "q": "How is hypertension diagnosed? Describe the correct measurement of blood pressure.",
+   "a": [
+    "Diagnosis: several elevated readings over several weeks (unless > 180/110).",
+    "1. Position: seated quietly for at least 5 minutes in a chair, feet on the floor, arm supported at heart level.",
+    "2. Cuff: appropriately sized: the bladder encircles at least 80% of the arm.",
+    "3. Repeat: at least 2 measurements.",
+    "4. Both arms: use the arm with the higher reading for later measurements.",
+    "White coat hypertension: BP rises from fear of doctors, so repeat in different situations.",
+    "⁧ملحوظة: الـ white coat hypertension من شرح المحاضرة.⁩"
+   ]
+  },
+  {
+   "q": "Differentiate between hypertensive urgency and hypertensive emergency.",
+   "a": [
+    "Both: very high BP (≥ 180/110) → the patient must go to hospital.",
+    "Urgency: without target-organ damage.",
+    "Emergency: with target-organ damage.",
+    "⁧ملحوظة: من شرح المحاضرة، مش مكتوب في السلايدات.⁩"
+   ]
+  },
+  {
+   "q": "Mention the laboratory tests for a hypertensive patient.",
+   "a": [
+    "Essential (all patients): urine dipstick (protein, blood, sugar) · blood tests: sugar, creatinine.",
+    "Recommended (if available): lipid profile (total cholesterol, LDL, HDL, triglycerides) · uric acid · serum potassium · hemoglobin · ECG · special investigations in resistant or suspected secondary HTN · optic fundus in severe HTN."
+   ]
+  },
+  {
+   "q": "Discuss the non-pharmacological management (lifestyle modification) of hypertension.",
+   "a": [
+    "1. Weight loss: ↓ BP by 5–20 mmHg per 10 kg.",
+    "2. Diet modification: ↑ fruits, vegetables, fat-free milk and milk products.",
+    "3. Limit alcohol",
+    "4. Stop smoking",
+    "5. Reduce sodium: no more than 2.4 g/day.",
+    "6. Reduce fats: less saturated fat and cholesterol.",
+    "7. Adequate minerals: potassium (90 mmol/d), calcium and magnesium."
+   ]
+  },
+  {
+   "q": "Mention the benefits of exercise for hypertensive patients.",
+   "a": [
+    "Physical activity lowers the risk of developing HTN (inactive individuals have 30–50% higher risk).",
+    "First-line intervention for prehypertension (up to 139/89).",
+    "Recommended for grade 1 and grade 2 hypertension.",
+    "Favorable effect on other cardiovascular risk factors.",
+    "Low cost with few adverse effects.",
+    "N.B: less than 50% of hypertensive patients reach optimal results with drugs only."
+   ]
+  },
+  {
+   "q": "Compare between the effect of aerobic and resistance exercise on blood pressure.",
+   "a": [
+    "Acute: Aerobic exercise: post-exercise hypotension 5–15 mmHg (mainly SBP), up to 22 h regardless of intensity; greater in hypertensives",
+    "Chronic: Aerobic exercise: larger fall: about 7/5 mmHg without drugs, 3/2 mmHg on drug therapy  |  Resistance exercise: smaller fall: 3–5 mmHg in SBP and DBP",
+    "Benefit: Aerobic exercise: main exercise for HTN  |  Resistance exercise: SBP ↓ 2 mmHg: stroke ↓ 14%, CAD ↓ 9% · DBP ↓ 2 mmHg: stroke ↓ 17%, CAD ↓ 6%",
+    "Role: Aerobic exercise: primary program  |  Resistance exercise: not primary; restores muscle mass"
+   ]
+  },
+  {
+   "q": "Explain how exercise reduces blood pressure.",
+   "a": [
+    "1. Endothelial function: keeps vasomotor tone, blood fluidity and vascular growth normal (abnormality causes angina, MI and HTN).",
+    "2. Nitric oxide: shear stress on the vessel wall → ↑ NO → smooth muscle relaxes → vasodilatation → ↓ vascular resistance.",
+    "3. Vascular structure: ↑ length, diameter and cross-section, and growth of new vessels.",
+    "4. Artery compliance: ↑ compliance of large arteries.",
+    "5. Sympathetic activity: ↓ the elevated sympathetic nerve activity common in essential HTN."
+   ]
+  },
+  {
+   "q": "Classify hypertensive patients (categories A, B, C) for exercise prescription, and mention the monitoring of each.",
+   "a": [
+    "A: Patients: prehypertensive or grade 1 HTN, under 50 years, no suspected CVD  |  Monitoring: not necessary",
+    "B: Patients: prehypertensive with suspected CVD · prehypertensive above 50, no CVD · grade 2 HTN under 50  |  Monitoring: not necessary unless sedentary for years or uncomfortable with exercise",
+    "C: Patients: HTN above 50, no suspected CVD · HTN with suspected CVD  |  Monitoring: periodic monitoring necessary",
+    "⁧ملحوظة: اتقال في المحاضرة إن الـ prescription هيتاخد في العملي، بس موجود في السلايدات فحطيته احتياطي.⁩"
+   ]
+  },
+  {
+   "q": "Mention the recent techniques in the management of hypertension.",
+   "a": [
+    "1. Myofascial trigger-point massage: head, neck and shoulders → ↑ parasympathetic activity → vasodilatation.",
+    "2. Trigger-point compression of leg muscles: ↑ parasympathetic activity: tibialis anterior, extensor hallucis longus, peroneus tertius, soleus and gastrocnemius.",
+    "3. Breathing exercise: twice per day, 30 min each: inhale 4 s → hold 4 s → exhale 4 s."
+   ]
+  },
+  {
+   "q": "Write the exercise prescription of hypertensive patients (type, frequency, duration, intensity).",
+   "a": [
+    "Type: Category A: aerobic (walking, cycling, swimming) + resistance  |  Category B: same as A  |  Category C: low-impact aerobic (walking, swimming) + resistance with caution",
+    "Frequency: Category A: 7 days/week  |  Category B: 5–7 days/week  |  Category C: 5–7 days/week",
+    "Intensity (max HR): Category A: 50–65% for 3–4 weeks, then up to 85%  |  Category B: 40–60% until evaluated, then up to 85%  |  Category C: 35–55% until evaluated, then up to 85%",
+    "Resistance: Category A: low weight, high repetitions, gradual progress  |  Category B: 3 sets × 12–15  |  Category C: 3 sets × 12–15",
+    "Duration (all): start 20–30 min, target 30–60 min/day, minimum 150 min/week.",
+    "Rules: do not hold your breath while lifting · max HR = 220 − age.",
+    "⁧ملحوظة: زي اللي فوق: عملي أكتر منه نظري.⁩"
+   ]
+  },
+  {
+   "q": "Define diabetes mellitus. What does the name mean?",
+   "a": [
+    "Definition: a chronic metabolic syndrome characterized by elevated blood glucose (hyperglycemia).",
+    "Defect: insulin is reduced and/or has impaired action (insulin resistance).",
+    "Diabetes: Greek: “siphon”, to pass through.",
+    "Mellitus: Latin: “sweet” (sweet urine).",
+    "Importance: one of the most common chronic diseases worldwide; 7th leading cause of death in the US."
+   ]
+  },
+  {
+   "q": "Mention the prevalence of diabetes and the age of onset of each type.",
+   "a": [
+    "Prevalence: 1 in 11 adults worldwide has diabetes; 90% of them have T2DM; 25% of Americans over 65 have T2DM (vs ~9% of the total US population).",
+    "Rising: 415 million adults in 2015 → 642 million expected in 2040; biggest rise in populations moving from low to middle income.",
+    "T1DM onset: peaks at 4–6 and 10–14 years; about 45% present before age 10.",
+    "T2DM onset: usually later in life, but rising in obese adolescents."
+   ]
+  },
+  {
+   "q": "Mention the types of diabetes.",
+   "a": [
+    "1. T1DM: defective insulin secretion; children and adolescents.",
+    "2. T2DM: defective insulin action; middle-aged and older adults.",
+    "3. MODY: maturity-onset diabetes of the young.",
+    "4. LADA: latent autoimmune diabetes of adults.",
+    "5. Gestational: appears during pregnancy.",
+    "6. Secondary: endocrinopathies, steroid use, etc.",
+    "Exceptions: MODY = type 2 picture in the young; LADA = type 1 (autoimmune) picture in adults.",
+    "⁧ملحوظة: اتقال في المحاضرة إن «Mention types of diabetes» سؤال سهل ممكن ييجي.⁩"
+   ]
+  },
+  {
+   "q": "Describe the role of the islets of Langerhans in blood glucose control.",
+   "a": [
+    "Beta (β) cells: synthesize, store and release insulin → lowers blood glucose (glucose enters the cells).",
+    "Alpha (α) cells: secrete glucagon → raises blood glucose (prevents hypoglycemia during fasting).",
+    "Imbalance: no balance between insulin and glucagon → glucose levels become inappropriately skewed."
+   ]
+  },
+  {
+   "q": "Explain the etiology (pathogenesis) of type 1 and type 2 diabetes, and the role of genetics.",
+   "a": [
+    "Type 1: autoimmune process → beta cells destroyed → absolute insulin deficiency. Viral trigger: coxsackie virus resembles the beta cell, so the immunity attacks both.",
+    "Type 2: obesity and aging → insulin resistance → imbalance of insulin level vs sensitivity; insidious onset → functional deficit of insulin.",
+    "Genetics: a critical risk factor in both types; stronger hereditary profile in T2DM: interplay of genetics and lifestyle, most patients have at least one parent with T2DM.",
+    "⁧ملحوظة: الـ coxsackie virus من شرح المحاضرة.⁩"
+   ]
+  },
+  {
+   "q": "Differentiate between type 1 and type 2 diabetes.",
+   "a": [
+    "Cause: Type 1: autoimmune → absolute insulin deficiency  |  Type 2: insulin resistance; insulin normal or high at first",
+    "Speed of onset: Type 1: rapid  |  Type 2: slow",
+    "Age: Type 1: younger (kids / teenagers)  |  Type 2: older",
+    "Weight: Type 1: normal or thin  |  Type 2: often overweight / obese",
+    "First signs: Type 1: DKA, weight loss  |  Type 2: fatigue, blurry vision",
+    "Family history: Type 1: weaker  |  Type 2: stronger",
+    "Treatment: Type 1: insulin needed immediately  |  Type 2: lifestyle → oral drugs → insulin if not controlled",
+    "⁧ملحوظة: اتقال في المحاضرة «لو جيتلك في الامتحان compare type ‎1‎ and type ‎2‎»، والسن الفاصل في الشرح ‎30‎ سنة. نقطة إن الأنسولين طبيعي أو عالي في النوع التاني من الشرح.⁩"
+   ]
+  },
+  {
+   "q": "Define gestational diabetes and explain its mechanism.",
+   "a": [
+    "Definition: diabetes that first manifests during pregnancy.",
+    "1. High hormone levels: progesterone, cortisol, prolactin, human placental lactogen and estrogen → affect beta-cell function and insulin sensitivity.",
+    "2. Excess proinsulin: may induce beta-cell stress.",
+    "After delivery: usually returns to normal; some cases continue as T2DM.",
+    "⁧ملحوظة: سطر «After delivery» من شرح المحاضرة.⁩"
+   ]
+  },
+  {
+   "q": "Mention the secondary causes of diabetes.",
+   "a": [
+    "Acromegaly.",
+    "Cushing syndrome.",
+    "Glucagonoma (glucagon-secreting islet tumor).",
+    "Hyperthyroidism.",
+    "Hyperaldosteronism.",
+    "Idiopathic hemochromatosis: iron deposits destroy beta cells.",
+    "Steroid use."
+   ]
+  },
+  {
+   "q": "Mention the modifiable and non-modifiable risk factors of diabetes.",
+   "a": [
+    "Modifiable: 1) obesity and overweight (abdominal fat ↑ insulin resistance) · 2) sedentary lifestyle (less ability to regulate blood sugar) · 3) unhealthy diet (processed foods, sugary drinks, unhealthy fats) · 4) smoking and alcohol · 5) past gestational diabetes · 6) PCOS.",
+    "Non-modifiable: 1) family history (one parent ↑ the risk) · 2) age (T2DM risk ↑ after 45) · 3) ethnicity: African, Hispanic, Native American, South Asian · 4) genetics: certain gene mutations."
+   ]
+  },
+  {
+   "q": "Describe the lipid profile in diabetes.",
+   "a": [
+    "Total cholesterol: commonly elevated.",
+    "Triglycerides: elevated.",
+    "HDL cholesterol: low.",
+    "LDL cholesterol: may or may not be elevated."
+   ]
+  },
+  {
+   "q": "Mention the signs and symptoms of diabetes and explain the three “polys”.",
+   "a": [
+    "Symptoms: polyuria, polydipsia, polyphagia, weight loss, fatigue, blurred vision, fast heart rate.",
+    "Polyuria (frequent urination): high blood glucose passes into the urine and draws water with it.",
+    "Polydipsia (excessive thirst): water loss stimulates the thirst center.",
+    "Polyphagia (excessive hunger): glucose cannot enter the cells, so they are starved.",
+    "Weight loss and fatigue: the body breaks down fat and muscle protein for energy.",
+    "⁧ملحوظة: تفسير الأعراض من شرح المحاضرة.⁩"
+   ]
+  },
+  {
+   "q": "Compare between the symptoms more common in type 1 and in type 2 diabetes.",
+   "a": [
+    "Type 1 (hits hard and fast): rapid, unexplained weight loss  |  Type 2 (creeps in slowly): mild or no symptoms for years (found on routine tests)",
+    "Type 1 (hits hard and fast): fruity-smelling breath (ketones)  |  Type 2 (creeps in slowly): tingling / numbness in hands and feet (neuropathy)",
+    "Type 1 (hits hard and fast): nausea, vomiting, abdominal pain  |  Type 2 (creeps in slowly): recurring infections (yeast, urinary tract)",
+    "Type 1 (hits hard and fast): DKA, often how it is diagnosed  |  Type 2 (creeps in slowly): dark, velvety skin patches (acanthosis nigricans)",
+    "Type 1 (hits hard and fast): mood changes or irritability in kids  |  Type 2 (creeps in slowly): obesity and signs of metabolic syndrome",
+    "N.B: type 1 often needs hospitalization if not caught early; in type 2 complications may already exist at diagnosis."
+   ]
+  },
+  {
+   "q": "How is diabetes diagnosed (case history and physical examination)?",
+   "a": [
+    "Case history: 1) symptoms: polydipsia, polyphagia, polyuria · 2) age of the patient · 3) family history, especially for T2DM.",
+    "Physical examination: 1) vital signs · 2) funduscopic examination · 3) vascular and neurologic examinations · 4) foot assessment.",
+    "Then: laboratory tests."
+   ]
+  },
+  {
+   "q": "Mention the laboratory tests of diabetes with the normal, prediabetes and diabetes values.",
+   "a": [
+    "Fasting blood glucose (≥ 8 h): Normal: 70–100 mg/dL  |  Prediabetes: 100–125 mg/dL  |  Diabetes: ≥ 126 mg/dL (confirm with 2nd test)",
+    "OGTT (75 g glucose, 2 h): Normal: < 140 mg/dL  |  Prediabetes: 140–199 mg/dL  |  Diabetes: ≥ 200 mg/dL",
+    "HbA1c (average 2–3 months): Normal: < 5.7%  |  Prediabetes: 5.7–6.4%  |  Diabetes: ≥ 6.5%",
+    "Random blood sugar: Diabetes: ≥ 200 mg/dL + symptoms",
+    "Symptoms with random sugar: thirst, polyuria, weight loss.",
+    "⁧ملحوظة: اتقال في المحاضرة احفظ الأرقام دي طول عمرك.⁩"
+   ]
+  },
+  {
+   "q": "Mention the acute complications of diabetes.",
+   "a": [
+    "1. Hypoglycemia: too much insulin or oral drugs, too little food, more activity.",
+    "2. Diabetic ketoacidosis: not enough insulin → the liver breaks down fat → ketone acids; common in type 1.",
+    "3. Diabetic coma: hyperglycemic or hypoglycemic."
+   ]
+  },
+  {
+   "q": "Mention the chronic complications of diabetes.",
+   "a": [
+    "Microvascular: neuropathy, retinopathy, nephropathy.",
+    "Macrovascular: cardiovascular disease: angina, myocardial infarction.",
+    "Diabetic foot: neuropathy + poor circulation + infection.",
+    "Prevention: control glucose, blood pressure and cholesterol."
+   ]
+  },
+  {
+   "q": "Outline the management of diabetes mellitus.",
+   "a": [
+    "Lifestyle changes: 1) nutrition (diet) · 2) physical activity · 3) stress management · 4) smoking cessation.",
+    "Medications: insulin injections, oral anti-diabetic drugs.",
+    "Throughout: monitor blood glucose regularly."
+   ]
+  },
+  {
+   "q": "Diabetic foot: mention its causes, consequences and prevention.",
+   "a": [
+    "Result of: 1) neuropathy (no sensation, so injuries pass unnoticed) · 2) poor circulation (peripheral artery disease) · 3) infection.",
+    "Can lead to: poor wound healing, ulcers, infections, amputation.",
+    "Prevention: control glucose, blood pressure and cholesterol; proper footwear; inspect feet daily and after exercise.",
+    "Wagner grades: 0 intact skin · 1 superficial ulcer · 2 deep ulcer to tendon or bone · 3 abscess or osteomyelitis · 4 localized gangrene · 5 gangrene of the whole foot.",
+    "⁧ملحوظة: درجات Wagner من محاضرة Diabetic foot (إنترنال ميديسن)، مش من المحاضرة دي.⁩"
+   ]
+  },
+  {
+   "q": "Compare between the pharmacological management of type 1 and type 2 diabetes.",
+   "a": [
+    "Type 1: insulin therapy: 2 injections/day of short- and intermediate-acting insulin, before breakfast and the evening meal.",
+    "Type 2: oral hypoglycemic drugs or insulin; if not controlled with oral drugs → insulin is recommended (about 20% of cases).",
+    "Order in type 2: lifestyle modification first → + oral drugs → + insulin.",
+    "⁧ملحوظة: الترتيب ونسبة الـ ‎20%‎ من شرح المحاضرة. أسماء الأدوية وأنواع الأنسولين مش مطلوبة.⁩"
+   ]
+  },
+  {
+   "q": "How do you treat hypoglycemia?",
+   "a": [
+    "Definition: glucose < 70 mg/dL.",
+    "51–70 mg/dL: take 10–15 g of fast-acting carbohydrate → retest after 15 min → repeat as needed.",
+    "≤ 50 mg/dL: take 20–30 g of fast-acting carbohydrate.",
+    "Once glucose > 70: give an appropriate insulin dose to cover the carbohydrate at the next meal."
+   ]
+  },
+  {
+   "q": "Mention the target glycemic control in a diabetic patient.",
+   "a": [
+    "HbA1c: < 7%.",
+    "Pre-prandial: 80–120 mg/dL.",
+    "Post-prandial: 140–180 mg/dL.",
+    "Bedtime: 100–140 mg/dL."
+   ]
+  },
+  {
+   "q": "What are the goals of medical nutritional therapy, and how do you maintain optimal glucose?",
+   "a": [
+    "Goals: 1) maintain optimal blood glucose · 2) control body weight · 3) delay acute and chronic complications · 4) improve quality of life.",
+    "Maintain glucose by: 1) ↑ adherence to the meal plan · 2) adjust insulin dose to meal size and content · 3) regulate food and/or insulin in response to hypo/hyperglycemia · 4) regulate them before physical activity · 5) manage weight changes."
+   ]
+  },
+  {
+   "q": "Describe the nutritional assessment of a diabetic patient.",
+   "a": [
+    "Medical history: symptoms of nutritional deficiency.",
+    "Dietary history: food frequency, intolerance, allergy.",
+    "Physical examination: BMI, waist/hip ratio.",
+    "Investigation: body composition analysis."
+   ]
+  },
+  {
+   "q": "Describe the steps of meal planning in diabetes.",
+   "a": [
+    "Step 1: calculate BMI → underweight, normal, overweight or obese.",
+    "Step 2: daily caloric needs = BMR × physical activity factor.",
+    "Step 3: daily CHO (g) = 45–55% of calories ÷ 4 (1 g CHO = 4 kcal).",
+    "Step 4: convert grams of CHO to serving units using the food exchange table.",
+    "Step 5 · T2DM: adjust the oral hypoglycemic drugs to the target glycemic control.",
+    "Step 5 · T1DM: determine the total daily short-acting insulin (1 IU metabolizes 10–15 g CHO) and adjust pre- and post-prandial doses."
+   ]
+  },
+  {
+   "q": "Compare between the acute and chronic effects of exercise in diabetes.",
+   "a": [
+    "Acute effect: ↑ GLUT-4 in the cell membrane → more glucose uptake even with low insulin · more intensity → more carbohydrate used → glucose falls · prolonged exercise: uptake is maintained by free fatty acid metabolism · hypoglycemic effect lasts up to 72 hours.",
+    "Chronic effect: 1) ↑ insulin sensitivity · 2) ↑ skeletal muscle responsiveness to insulin · 3) ↑ glycogen synthesis · 4) ↑ capacity of fat oxidation · 5) weight loss · 6) ↓ LDL cholesterol."
+   ]
+  },
+  {
+   "q": "Mention the composition of the diet and the role of the glycemic index.",
+   "a": [
+    "Carbohydrates: 45–55%, mostly complex; avoid concentrated sweets and simple sugars.",
+    "Fat: 30% of total calories.",
+    "Protein: 20% of calories, or 0.8 g/kg.",
+    "Fibers: 15–30 g/day (fruits, vegetables) → prevent diarrhea and constipation.",
+    "Glycemic index: the rise in blood glucose after 50 g of carbohydrate compared with a reference food (glucose); the same amount of CHO does not have the same effect.",
+    "Low (choose most often): Value: 0–55  |  Examples: non-starchy vegetables, lentils, chickpeas, beans, soybeans, nuts, apple, apricot, plum, quinoa, yogurt, milk",
+    "Medium (less often): Value: 56–69  |  Examples: ripe banana, grapes, kiwi, pineapple, raisins, beets, corn, brown rice",
+    "High (least often): Value: ≥ 70  |  Examples: white rice, white bread, naan, potato, watermelon, corn flakes"
+   ]
+  },
+  {
+   "q": "Discuss diet control in obese and non-obese diabetic patients.",
+   "a": [
+    "Rule: diet control is essential in all types of diabetes.",
+    "Obese · weight-reducing diet: daily deficit of 500 kcal; may cause loss of lean body mass, especially in the elderly.",
+    "Non-obese · weight-maintenance diet: high in carbohydrate and low in fat.",
+    "N.B: combine diet restriction with exercise; keep nutrients, vitamins and minerals sufficient."
+   ]
+  },
+  {
+   "q": "Mention the benefits of regular physical exercise in diabetes.",
+   "a": [
+    "Improves the response to insulin.",
+    "Lowers blood glucose levels.",
+    "Lowers blood pressure and cholesterol.",
+    "Controls weight.",
+    "Reduces the risk of diabetes complications."
+   ]
+  },
+  {
+   "q": "Exercise in type 1 diabetes: what determines the blood glucose response?",
+   "a": [
+    "Principle: balance insulin doses with food and activity.",
+    "1. Starting glucose: blood glucose level before the activity.",
+    "2. Intensity: how hard the activity is.",
+    "3. Duration: how long you are active.",
+    "4. Insulin changes: insulin doses."
+   ]
+  },
+  {
+   "q": "Why is combined aerobic and resistance exercise best in diabetes?",
+   "a": [
+    "Both lower glucose, but the combination has the greatest effect.",
+    "Resistance exercise builds skeletal muscle mass → better glucose uptake by muscle.",
+    "Together: better lipid metabolism → ↓ LDL without ↓ HDL."
+   ]
+  },
+  {
+   "q": "Write the exercise prescription for a diabetic patient.",
+   "a": [
+    "Aerobic: ≥ 150 min/week, 3–5 days/week, moderate to vigorous (up to 85% of max HR).",
+    "Resistance: 2–3 days/week, moderate to vigorous.",
+    "Session: warm-up 5–10 min → exercise → cool-down 5–10 min."
+   ]
+  },
+  {
+   "q": "When is exercise contraindicated in type 1 diabetes? Mention the precautions of exercise.",
+   "a": [
+    "Contraindicated if: 1) glucose  240 mg/dL · 3) ketones present in urine.",
+    "Timing: 1 hour after a light meal or 2 hours after a heavy meal.",
+    "Precautions: 1) warm up and cool down · 2) check pulse before, during and after · 3) measure glucose before exercise, mainly in T1DM · 4) adjust medication dose and insulin to the level of exercise · 5) avoid extreme heat or cold · 6) proper footwear, inspect feet daily and after exercise · 7) maintain fluid intake."
+   ]
+  }
+ ]
+}

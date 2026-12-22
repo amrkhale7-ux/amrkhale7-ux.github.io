@@ -152,6 +152,24 @@
         {
           "part": "important",
           "kind": "summary",
+          "title_en": "Doctor Exam Hints",
+          "title_ar": "",
+          "file": "/files/Doctor_Exam_Hints_Cardio_oyka.pdf",
+          "pages": 11,
+          "added": "2026-12-22"
+        },
+        {
+          "part": "important",
+          "kind": "summary",
+          "title_en": "All Expected Written Questions",
+          "title_ar": "",
+          "file": "/files/PT_Cardiopulmonary_Written_Exam_oyka.pdf",
+          "pages": 32,
+          "added": "2026-12-22"
+        },
+        {
+          "part": "important",
+          "kind": "summary",
           "title_en": "Written Exam Questions",
           "title_ar": "",
           "file": "/files/Cardio_Written_Questions_oyka.pdf",
@@ -243,6 +261,15 @@
           "file": "/files/Geriatric_Care_Outline_oyka.pdf",
           "pages": 4,
           "added": "2026-12-19"
+        },
+        {
+          "part": "lectures",
+          "kind": "explain",
+          "title_en": "Balance and Falling in Elderly",
+          "title_ar": "",
+          "file": "/files/Balance_and_Falling_in_Elderly_oyka.pdf",
+          "pages": 57,
+          "added": "2026-12-22"
         },
         {
           "part": "lectures",
@@ -368,6 +395,24 @@
           "title_ar": "",
           "file": "/files/Constipation_Outline_oyka.pdf",
           "pages": 6,
+          "added": "2026-12-22"
+        },
+        {
+          "part": "important",
+          "kind": "summary",
+          "title_en": "Doctor Exam Hints",
+          "title_ar": "",
+          "file": "/files/Doctor_Exam_Hints_Internal_oyka.pdf",
+          "pages": 10,
+          "added": "2026-12-22"
+        },
+        {
+          "part": "important",
+          "kind": "summary",
+          "title_en": "All Expected Written Questions",
+          "title_ar": "",
+          "file": "/files/PT_Internal_and_Geriatric_Written_Exam_oyka.pdf",
+          "pages": 33,
           "added": "2026-12-22"
         },
         {

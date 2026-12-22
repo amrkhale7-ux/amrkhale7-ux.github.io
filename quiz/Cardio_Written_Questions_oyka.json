@@ -1,0 +1,225 @@
+{
+ "mcq": [],
+ "written": [
+  {
+   "q": "Mention the types of alveolar cells and the function of each.",
+   "a": [
+    "Type I pneumocytes: form the structure of the alveolar wall and do the gas exchange.",
+    "Type II pneumocytes: surfactant production and repair of the alveolar wall.",
+    "Alveolar macrophages: immune defense: engulf any foreign particles and protect the lung.",
+    "Respiratory unit: respiratory bronchioles → alveolar ducts → antrum → alveolar sacs → alveoli (about 700 million) exchanging O₂ and CO₂.",
+    "⁧ملحوظة: اتسأل كمان «function of surfactant»، وملفات الدكتور بتقول «Surfactant production and repair» بس، من غير وظايف الـ surfactant.⁩"
+   ]
+  },
+  {
+   "q": "Mention the four events of respiration.",
+   "a": [
+    "1. Pulmonary ventilation: exchange of gases between the lungs and the atmosphere (air moves in and out of the airways and alveoli).",
+    "2. External respiration: exchange of gases between the alveoli and the pulmonary capillaries (O₂ into the blood, CO₂ out).",
+    "3. Internal respiration: exchange of gases between the systemic capillaries and the tissue cells.",
+    "4. Cell respiration: metabolic process in the mitochondria where cells break down glucose in the presence of O₂ to produce ATP (energy), CO₂ and water.",
+    "All are coordinated by the nervous system and chemical control to maintain homeostasis."
+   ]
+  },
+  {
+   "q": "Mention the muscles of inspiration and their effect on the thoracic cavity.",
+   "a": [
+    "Primary inspiratory: diaphragm (with the external intercostals).",
+    "Accessory inspiratory: sternomastoid, scaleni, anterior serrati, elevators of the scapula and pectorals → used in deep / forced inspiration (exercise, pulmonary disease) → more expansion of the thorax.",
+    "1. Diaphragm contracts: flattens → ↑ thoracic cavity size in the superior–inferior dimension.",
+    "2. External intercostals contract: pull the ribs upwards and outwards → expand the lateral and antero-posterior dimensions.",
+    "3. Result: ↑ volume (about 0.5 L) → ↓ pulmonary pressure (−1 mmHg) → air rushes into the lungs to fill the alveoli.",
+    "N.B: inspiration is active; quiet expiration is passive (elastic recoil + diaphragm relaxes); forced expiration is active (abdominals + internal intercostals)."
+   ]
+  },
+  {
+   "q": "Define the lung volumes and capacities and give the formula of each.",
+   "a": [
+    "Lung volume: Tidal volume (TV)  |  Definition: air inhaled or exhaled during normal, resting breathing",
+    "Lung volume: Inspiratory reserve volume (IRV)  |  Definition: max air inhaled above a normal tidal inhalation",
+    "Lung volume: Expiratory reserve volume (ERV)  |  Definition: max air exhaled beyond a normal tidal exhalation",
+    "Lung volume: Residual volume (RV)  |  Definition: air remaining in the lungs after a maximum (forced) exhalation",
+    "Inspiratory capacity (IC): Definition: max air inhaled after a normal tidal exhalation  |  Formula: TV + IRV",
+    "Functional residual capacity (FRC): Definition: air left in the lungs after a normal, quiet exhalation  |  Formula: ERV + RV",
+    "Vital capacity (VC): Definition: max air exhaled after maximum inhalation  |  Formula: IRV + TV + ERV",
+    "Total lung capacity (TLC): Definition: total air in the lungs after maximum inhalation  |  Formula: VC + RV",
+    "Lung volumes are measured by spirometry or body plethysmography; capacities are combinations of 2 or more volumes."
+   ]
+  },
+  {
+   "q": "Mention the groups of respiratory centers.",
+   "a": [
+    "The respiratory centers are divided into 4 major groups: two in the medulla and two in the pons.",
+    "Dorsal respiratory group (DRG): medulla · the inspiratory centre: sets the basic rhythm of breathing.",
+    "Ventral respiratory group (VRG): medulla · includes the expiratory centre: internal intercostals and abdominal muscles → forceful exhalation.",
+    "Apneustic centre: pons · sends stimulatory impulses to the inspiratory area → prolongs inhalation → long, deep inhalation.",
+    "Pneumotaxic centre: pons · sends inhibitory impulses to the inspiratory area → turns off inspiration before the lungs become too full of air.",
+    "The two pontine centers together = the pontine respiratory group."
+   ]
+  },
+  {
+   "q": "Describe the medullary rhythmicity area.",
+   "a": [
+    "Function: controls the basic rhythm of respiration.",
+    "a. Inspiratory centre: establishes the basic rhythm; when its neurons fire, a burst of impulses travels along the phrenic and intercostal nerves → excites the diaphragm and external intercostals → inspiration.",
+    "b. Expiratory centre: impulses cause contraction of the internal intercostal and abdominal muscles → ↓ size of the thoracic cavity → forceful exhalation.",
+    "Control from the pons: the apneustic centre prolongs inspiration and the pneumotaxic centre turns it off."
+   ]
+  },
+  {
+   "q": "Describe the peripheral chemoreceptors.",
+   "a": [
+    "Location: carotid bodies (at the bifurcation of the carotid arteries) and aortic bodies (along the aortic arch).",
+    "Stimulus: specifically sensitive to low PaO₂ (hypoxia), high PaCO₂ and low arterial pH.",
+    "Mechanism: specialized glomus cells detect hypoxia and release neurotransmitters (e.g. ATP) → activate nerve fibers → signals to the respiratory center; they act much faster than the central receptors.",
+    "Function: the primary sensor for hypoxia, especially when PaO₂ < 70 mmHg."
+   ]
+  },
+  {
+   "q": "Explain the mechanisms of regulation of respiration.",
+   "a": [
+    "Meaning: control of the rate and depth of respiration according to physiologic demand, by neurons in the reticular formation of the medulla and pons (the medulla sets the rhythm).",
+    "Purpose: 1) keep constant O₂ and CO₂ in blood · 2) adjust O₂ supply to the metabolic demand · 3) regulate acid–base balance (pH).",
+    "1. Nervous regulation: the respiratory centers: DRG and VRG in the medulla, apneustic and pneumotaxic centers in the pons.",
+    "2. Chemical regulation: 3 factors: CO₂, H⁺ (pH) and O₂ in blood, sensed by the central and peripheral chemoreceptors.",
+    "CO₂ example: ↑ CO₂ → stimulates chemoreceptors → impulses to respiratory centers → ↑ rate and depth → ↑ alveolar ventilation → CO₂ expelled and its level falls.",
+    "H⁺ example: ↑ H⁺ stimulates the peripheral chemoreceptors; CO₂ crosses the blood-brain barrier, forms H⁺ that stimulates the central chemoreceptors → ↓ CO₂ → pH back to normal."
+   ]
+  },
+  {
+   "q": "Central chemoreceptors: where are they located, what stimulates them and what is their mechanism?",
+   "a": [
+    "Location: the ventral surface of the medulla oblongata in the brainstem.",
+    "Stimulus: changes in H⁺ (pH) in the CSF and brain interstitial fluid.",
+    "Mechanism: H⁺ cannot cross the blood-brain barrier, but CO₂ diffuses readily into the CSF → forms H₂CO₃ → dissociates into H⁺ + HCO₃⁻ → H⁺ stimulates the receptors → so they mainly monitor arterial PCO₂.",
+    "Function: responsible for about 70–80% of the increase in ventilation when arterial PCO₂ rises (hypercapnia).",
+    "⁧ملحوظة: مرة السؤال جه «chemoreceptors located, stimulation and mechanism» من غير ما يحدد، فحسبته على الـ central. ⚠ سلايد تاني في نفس المحاضرة بيقول إن الـ central مسؤولة عن ‎60–70%‎ من الاستجابة للـ CO₂.⁩"
+   ]
+  },
+  {
+   "q": "What happens when oxygen in the blood decreases?",
+   "a": [
+    "Chain: ↓ O₂ in blood → stimulates the peripheral chemoreceptors → impulses to respiratory centers → activation of the centers → ↑ rate and depth → ↑ alveolar ventilation → ↑ uptake of O₂ → ↑ O₂ level in blood.",
+    "Terms: hypoxemia = ↓ arterial O₂ tension in the blood; hypoxia = ↓ O₂ supply to the tissues and cells. Normal PaO₂ 80–100 mmHg, SaO₂ 95–98%.",
+    "Signs of hypoxemia: dyspnea, tachycardia, tachypnea, accessory muscle use, nasal flaring, cyanosis, irritability and confusion → coma.",
+    "⁧ملحوظة: السلسلة والتعريفات من سلايدات Physiology of respiration، والعلامات من محاضرة Respiratory Failure بتاعة د. هشام.⁩"
+   ]
+  },
+  {
+   "q": "Mention the types of muscle fibers.",
+   "a": [
+    "Skeletal muscle fibers differ in myoglobin, contraction speed (how fast myosin ATPase hydrolyzes ATP), metabolism and fatigue → 3 main types.",
+    "Name: Type I, SO: slow oxidative (slow twitch)  |  Type IIa, FOG: fast oxidative-glycolytic  |  Type IIb, FG: fast glycolytic",
+    "Colour: Type I, SO: dark red: much myoglobin, many capillaries  |  Type IIa, FOG: dark red; largest fibers  |  Type IIb, FG: white: low myoglobin and mitochondria",
+    "Energy: Type I, SO: aerobic: many large mitochondria  |  Type IIa, FOG: aerobic + glycolytic  |  Type IIb, FG: anaerobic: ATP fast but short",
+    "Speed / force: Type I, SO: slow; twitch 100–200 msec; small tension  |  Type IIa, FOG: fast; slightly less force than IIb  |  Type IIb, FG: fast; high power",
+    "Fatigue: Type I, SO: very resistant  |  Type IIa, FOG: moderately high resistance  |  Type IIb, FG: poor resistance",
+    "Used in: Type I, SO: posture, endurance: marathon, walking, jogging  |  Type IIa, FOG: 400–800 m, mile run, swimming, cycling  |  Type IIb, FG: short sprints (100 m), bursts of power",
+    "Fatigue rate: type I low → type IIa → type IIb high.",
+    "Slow oxidative example: maintaining posture and aerobic endurance activities such as running a marathon (also walking and jogging).",
+    "⁧ملحوظة: اتسأل مرة «Types of MS fiber» ومرة «Describe slow oxidative muscle fibers, example». والمثال من سلايدات الدكتور.⁩"
+   ]
+  },
+  {
+   "q": "What is the aim of nutritional intervention in COPD?",
+   "a": [
+    "Patients with chronic lung disease often lose weight → the program helps them avoid weight loss and maintain muscle mass.",
+    "Give adequate calories and protein to keep the muscles (including the respiratory muscles).",
+    "Emphasis on whole foods rich in antioxidants and fiber; limit simple carbohydrates and gas-producing foods.",
+    "Eat small, frequent meals and nutrient-dense foods.",
+    "Adequate hydration to thin mucus secretions.",
+    "A dietitian tailors the plan and may add supplements for specific deficiencies such as vitamin D."
+   ]
+  },
+  {
+   "q": "Define the heart, describe its position in the thoracic cavity and where the apex beat is heard.",
+   "a": [
+    "Definition: a hollow muscular pump about the size of a closed fist, weight 250–350 g, length about 12 cm base to apex.",
+    "Position: lies in the middle mediastinum behind the sternum, inside the pericardium; about two thirds lie to the left of the midline.",
+    "Orientation: base faces backwards and upwards; apex points forwards, downwards and to the left (formed by the left ventricle).",
+    "Apex beat: 5th left intercostal space, midclavicular line (same site as the mitral area)."
+   ]
+  },
+  {
+   "q": "Describe the normal ECG waves.",
+   "a": [
+    "P wave: atrial depolarization.",
+    "QRS complex: ventricular depolarization; atrial repolarization is hidden inside it.",
+    "T wave: ventricular repolarization.",
+    "Basics: paper speed 25 mm/s (one small box = 0.04 s); calibration 10 mm = 1 mV; normal rate 60–100 bpm.",
+    "Heart rate: 300 ÷ n large boxes, or 1500 ÷ n small boxes between two R waves;  100 = tachycardia."
+   ]
+  },
+  {
+   "q": "Name the four chambers of the heart and trace the path of blood through the heart.",
+   "a": [
+    "Chambers: 2 upper atria (right and left) and 2 lower ventricles (right and left), separated by the septum.",
+    "Right atrium: receives deoxygenated blood from the SVC, IVC and coronary sinus → tricuspid valve → right ventricle.",
+    "Right ventricle: pumps it through the pulmonary valve → pulmonary trunk and arteries → lungs (gas exchange).",
+    "Left atrium: receives oxygenated blood from the 4 pulmonary veins → mitral valve → left ventricle.",
+    "Left ventricle: pumps through the aortic valve → aorta → body; thickest wall (8–12 mm) because of high pressure (about 120 mmHg)."
+   ]
+  },
+  {
+   "q": "Describe the heart valves: site, type, cusps and mechanism.",
+   "a": [
+    "Tricuspid: Site: right atrium → right ventricle  |  Cusps: 3  |  Type: atrioventricular",
+    "Mitral: Site: left atrium → left ventricle  |  Cusps: 2  |  Type: atrioventricular",
+    "Pulmonary: Site: right ventricle → pulmonary trunk  |  Cusps: 3  |  Type: semilunar",
+    "Aortic: Site: left ventricle → aorta  |  Cusps: 3  |  Type: semilunar",
+    "Mechanism · AV valves: cusps (of the tricuspid and mitral) are tethered by chordae tendineae to the papillary muscles; the papillary muscles contract with the ventricle → when the valve is pushed in the reverse direction, the tension pulls the chordae (the \"ropes\") → keeps the cusps closed and prevents prolapse into the atrium; failure → regurgitation (e.g. mitral prolapse).",
+    "Mechanism · semilunar valves: no papillary muscles or chordae; they rely on their pocket-like shape, central fibrous nodules and passive back-pressure to seal shut.",
+    "Support: the cardiac skeleton has 4 fibrous rings, one holding each valve.",
+    "⁧ملحوظة: اتسأل «Valves site, types, cusps, mechanism» وكان عاوز الـ chordae tendineae في الميكانيزم (اتكتبت «chorda tympani»). شد الحبال ده من شرح الدكتور في المحاضرة.⁩"
+   ]
+  },
+  {
+   "q": "Mention the cardiac veins and where they drain.",
+   "a": [
+    "Great cardiac vein: runs with the LAD in the anterior interventricular groove → drains into the coronary sinus.",
+    "Middle cardiac vein: runs with the PDA in the posterior interventricular groove → drains into the coronary sinus.",
+    "Small cardiac vein: runs in the coronary (AV) groove.",
+    "Coronary sinus: the main vein on the posterior AV groove → opens into the right atrium."
+   ]
+  },
+  {
+   "q": "Describe three pericardial conditions.",
+   "a": [
+    "Pericarditis: inflammation of the pericardium → sharp chest pain, friction rub; pain eases on leaning forward.",
+    "Pericardial effusion: excess fluid in the pericardial cavity (normal fluid only 15–50 mL).",
+    "Cardiac tamponade: fluid collects rapidly and compresses the heart → hypotension, raised JVP, muffled heart sounds.",
+    "⁧ملحوظة: السؤال جه مكتوب «Prescription three pericardial conditions»، غالبًا قصده Describe، والتلاتة دول هما اللي في السلايدات.⁩"
+   ]
+  },
+  {
+   "q": "Describe the electrical (conduction) system of the heart.",
+   "a": [
+    "Properties of cardiac muscle: automaticity (SA node), excitability, conductivity (gap junctions + conduction system), contractility (Ca²⁺).",
+    "1. SA node: natural pacemaker, 60–100 bpm.",
+    "2. AV node: 40–60 bpm; delay of 0.1 s (the slowest part) → gives the ventricles time to fill.",
+    "3. Bundle of His: the only muscular link that crosses the cardiac skeleton from atria to ventricles.",
+    "4. Bundle branches: right and left, along the interventricular septum.",
+    "5. Purkinje fibres: in the ventricular walls, 20–40 bpm, the fastest conduction.",
+    "Result: impulses reach the apex first → ventricles contract from apex to base → coordinated contraction. On the ECG: P = atrial depolarization, QRS = ventricular depolarization, T = ventricular repolarization."
+   ]
+  },
+  {
+   "q": "What are the signs to stop exercise during cardiac rehabilitation?",
+   "a": [
+    "Stop exercise if: chest pain or severe dyspnea · dizziness, pallor or confusion · drop in SBP during effort more than 10 mmHg · new arrhythmia or ST changes · the patient asks to stop.",
+    "Termination of inpatient (phase I) exercise: 1) excessive fatigue · 2) new chest pain or arrhythmia · 3) peripheral circulatory insufficiency: pallor, cyanosis, marked exertional dyspnea, confusion, nausea, light-headedness · 4) inappropriate bradycardia or tachycardia for the intensity · 5) hypertensive response · 6) SBP drop > 10 mmHg.",
+    "Heart rate: HR rises above resting standing HR + 20 bpm (30 after surgery), or HR falls or fails to rise as intensity increases.",
+    "ECG: ST depression ≥ 1 mm or new ST elevation, sustained VT, frequent PVCs, new AF or high-grade AV block."
+   ]
+  },
+  {
+   "q": "What is the effect of exercise on blood pressure?",
+   "a": [
+    "Acute effect: aerobic exercise → BP drops right after a session (post-exercise hypotension) by 5–15 mmHg, mainly SBP; lasts up to 22 h; greater in hypertensive patients.",
+    "Chronic effect: regular aerobic exercise lowers resting SBP and DBP; resistance exercise lowers them less, by 3–5 mmHg.",
+    "How: 1) better endothelial function; 2) shear stress → ↑ NO → vasodilatation → ↓ resistance; 3) ↑ vessel length, diameter and new vessels; 4) ↑ arterial compliance; 5) ↓ sympathetic activity.",
+    "⁧ملحوظة: السؤال جه في ورقة الكارديو، والإجابة من محاضرة Hypertension بتاعة د. هشام (PT Internal).⁩"
+   ]
+  }
+ ]
+}

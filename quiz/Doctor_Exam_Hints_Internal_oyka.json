@@ -1,0 +1,156 @@
+{
+ "mcq": [],
+ "written": [
+  {
+   "q": "Compare between apple-shaped and pear-shaped obesity (types of obesity according to fat distribution).",
+   "a": [
+    "Excess fat: Apple-shaped (android): above the waist line  |  Pear-shaped: below the waist line",
+    "Fat type: Apple-shaped (android): excess visceral and subcutaneous fat  |  Pear-shaped: more commonly subcutaneous fat",
+    "Shape: Apple-shaped (android): abdominal girth bigger than the hips  |  Pear-shaped: waist relatively thinner, large hips",
+    "Risk: Apple-shaped (android): higher morbidity and mortality (metabolic syndrome)  |  Pear-shaped: less (e.g. knee and ankle osteoarthritis)",
+    "More common in: Apple-shaped (android): males  |  Pear-shaped: females",
+    "⁧ملحوظة: الصيغتين سؤال واحد وإجابته واحدة.⁩"
+   ]
+  },
+  {
+   "q": "Where are the feeding and satiety centers? What happens when each is activated or inhibited?",
+   "a": [
+    "Site: Feeding center: lateral nuclei of the hypothalamus  |  Satiety center: medial nuclei of the hypothalamus",
+    "Activation: Feeding center: hyperphagia  |  Satiety center: inhibits the feeding center",
+    "Inhibition: Feeding center: anorexia",
+    "⁧ملحوظة: الكلمة في التفريغ «سي كيو»، والأقرب إنها MCQ.⁩"
+   ]
+  },
+  {
+   "q": "Give an account on the long-term and short-term factors affecting food intake.",
+   "a": [
+    "Long-term 1 · Glucostatic theory: ↑ blood glucose → satiety; a drop has the opposite effect.",
+    "Long-term 2 · Lipostatic theory: adipose tissue releases leptin → signals the fat-store size to the brain → activates the satiety center and inhibits the feeding center.",
+    "Long-term 3 · Temperature: cold weather stimulates the feeding center; hot weather depresses it.",
+    "Short-term 1 · Psychological factors: subjective state may ↑ or ↓ feeding-center activation.",
+    "Short-term 2 · Taste receptors in the mouth: inhibit the feeding center.",
+    "Short-term 3 · Stomach fullness: inhibits the feeding center.",
+    "Short-term 4 · Food in the intestine: secretion of CCK and glucagon inhibits the feeding center."
+   ]
+  },
+  {
+   "q": "Mention the types of skin-fold thickness.",
+   "a": [
+    "Triceps.",
+    "Biceps.",
+    "Subscapular.",
+    "Supra-iliac.",
+    "Obese if: male > 40 mm · female > 50 mm."
+   ]
+  },
+  {
+   "q": "Mention the complications of obesity.",
+   "a": [
+    "1. Cardiovascular: stroke, coronary heart disease, hypertension.",
+    "2. Metabolic: type 2 diabetes, dyslipidemia.",
+    "3. Pulmonary: pulmonary disease, obstructive sleep apnea, hypoventilation syndrome.",
+    "4. Digestive: non-alcoholic fatty liver disease, gallbladder disease.",
+    "5. Cancers: breast, colon, uterus and others.",
+    "6. Joints: osteoarthritis (degenerative joint disease) and gout.",
+    "7. Gynecologic: abnormal menses, infertility, polycystic ovarian syndrome.",
+    "8. Others: idiopathic intracranial hypertension, cataracts, severe pancreatitis, phlebitis (venous stasis).",
+    "⁧ملحوظة: فكر في كل جهاز في الجسم بيتعب إزاي، وهتلاقي الإجابة طلعت لوحدها.⁩"
+   ]
+  },
+  {
+   "q": "Define obesity.",
+   "a": [
+    "Definition: an abnormal accumulation of body fat over the ideal body weight: > 25% in males and > 30% in females.",
+    "⁧ملحوظة: لازم كلمة fat تبقى موجودة في التعريف، مش الوزن بس.⁩"
+   ]
+  },
+  {
+   "q": "How do you calculate the calories for weight reduction?",
+   "a": [
+    "1. BMR (simple way): weight × 24 (1 kcal/kg/hour).",
+    "2. × activity factor: little or no exercise 1.2 · light 1.375 · moderate 1.55 · very active 1.725.",
+    "3. Subtract: 500–1000 kcal/day → loss of 0.5–1 kg/week.",
+    "⁧ملحوظة: دي الطريقة الأسهل، والمعادلة الطويلة في slide ‎35‎.⁩"
+   ]
+  },
+  {
+   "q": "Define hypertension and mention its grades according to severity.",
+   "a": [
+    "Definition: a sustained elevation of systemic arterial pressure: SBP ≥ 140 and/or DBP ≥ 90 mmHg.",
+    "Prehypertension (high normal): Systolic (mmHg): 130–139  |  Diastolic (mmHg): 85–89",
+    "Grade I (mild): Systolic (mmHg): 140–159  |  Diastolic (mmHg): 90–99",
+    "Grade II (moderate): Systolic (mmHg): 160–179  |  Diastolic (mmHg): 100–109",
+    "Grade III (severe): Systolic (mmHg): ≥ 180  |  Diastolic (mmHg): ≥ 110",
+    "⁧ملحوظة: عشان تحفظها: من درجة للتانية السيستوليك بيزيد ‎20‎ والدياستوليك بيزيد ‎10‎. وفي امتحان المحاضرة دي امشي على أرقامها هي، مش أرقام الميديسن.⁩"
+   ]
+  },
+  {
+   "q": "Short note on the complications of hypertension.",
+   "a": [
+    "Main mechanism: atherosclerosis (“hardening of arteries”): normal artery → plaque of fatty deposits that harden with age → narrowed artery; a plaque may detach as an embolus.",
+    "1. Cardiovascular: LVH, angina, MI, IHD, atherosclerosis and peripheral vascular disease.",
+    "2. Neurological: cerebrovascular hemorrhage or thrombosis (stroke).",
+    "3. Retinal: hemorrhage or vessel occlusion.",
+    "4. Renal: nephrosclerosis and renal failure.",
+    "Target organs: 4: heart, brain, kidney and eyes."
+   ]
+  },
+  {
+   "q": "How is hypertension diagnosed?",
+   "a": [
+    "Diagnosis: several elevated readings over several weeks (unless > 180/110).",
+    "1. Position: seated quietly for at least 5 minutes in a chair, feet on the floor, arm supported at heart level.",
+    "2. Cuff: appropriately sized: the bladder encircles at least 80% of the arm.",
+    "3. Repeat: at least 2 measurements.",
+    "4. Both arms: use the arm with the higher reading for later measurements.",
+    "White coat hypertension: BP rises from fear of doctors, so repeat in different situations."
+   ]
+  },
+  {
+   "q": "Compare between type 1 and type 2 diabetes.",
+   "a": [
+    "Cause: Type 1: autoimmune → absolute insulin deficiency  |  Type 2: insulin resistance; insulin normal or high at first",
+    "Speed of onset: Type 1: rapid  |  Type 2: slow",
+    "Age: Type 1: younger (kids / teenagers)  |  Type 2: older",
+    "Weight: Type 1: normal or thin  |  Type 2: often overweight / obese",
+    "First signs: Type 1: DKA, weight loss  |  Type 2: fatigue, blurry vision",
+    "Family history: Type 1: weaker  |  Type 2: stronger",
+    "Treatment: Type 1: insulin needed immediately  |  Type 2: lifestyle → oral drugs → insulin if not controlled"
+   ]
+  },
+  {
+   "q": "Mention the types of diabetes.",
+   "a": [
+    "1. T1DM: defective insulin secretion; children and adolescents.",
+    "2. T2DM: defective insulin action; middle-aged and older adults.",
+    "3. MODY: maturity-onset diabetes of the young.",
+    "4. LADA: latent autoimmune diabetes of adults.",
+    "5. Gestational: appears during pregnancy.",
+    "6. Secondary: endocrinopathies, steroid use, etc.",
+    "Exceptions: MODY = type 2 picture in the young; LADA = type 1 (autoimmune) picture in adults.",
+    "⁧ملحوظة: كلمة السؤال نفسها مش واضحة في التفريغ، والأقرب Mention أو Enumerate.⁩"
+   ]
+  },
+  {
+   "q": "Mention the laboratory tests of diabetes with their values.",
+   "a": [
+    "Fasting blood glucose (≥ 8 h): Normal: 70–100 mg/dL  |  Prediabetes: 100–125 mg/dL  |  Diabetes: ≥ 126 mg/dL (confirm with 2nd test)",
+    "OGTT (75 g glucose, 2 h): Normal: < 140 mg/dL  |  Prediabetes: 140–199 mg/dL  |  Diabetes: ≥ 200 mg/dL",
+    "HbA1c (average 2–3 months): Normal: < 5.7%  |  Prediabetes: 5.7–6.4%  |  Diabetes: ≥ 6.5%",
+    "Random blood sugar: Diabetes: ≥ 200 mg/dL + symptoms",
+    "Symptoms with random sugar: thirst, polyuria, weight loss.",
+    "⁧ملحوظة: التلاتة هم: fasting وpost-prandial (OGTT) وHbA‎1‎c. الـ random بيدي انطباع بس. ولو اتكتب impaired glucose tolerance يبقى القصد prediabetes.⁩"
+   ]
+  },
+  {
+   "q": "Discuss diet control in diabetes.",
+   "a": [
+    "Rule: diet control is essential in all types of diabetes.",
+    "Obese · weight-reducing diet: daily deficit of 500 kcal; may cause loss of lean body mass, especially in the elderly.",
+    "Non-obese · weight-maintenance diet: high in carbohydrate and low in fat.",
+    "N.B: combine diet restriction with exercise; keep nutrients, vitamins and minerals sufficient.",
+    "⁧ملحوظة: المقصود all types: كل الأنواع.⁩"
+   ]
+  }
+ ]
+}
