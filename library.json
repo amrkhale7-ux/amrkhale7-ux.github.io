@@ -273,6 +273,15 @@
         },
         {
           "part": "lectures",
+          "kind": "summary",
+          "title_en": "Balance and Falling in Elderly",
+          "title_ar": "",
+          "file": "/files/Balance_and_Falling_in_Elderly_Outline_oyka.pdf",
+          "pages": 10,
+          "added": "2026-12-22"
+        },
+        {
+          "part": "lectures",
           "kind": "explain",
           "title_en": "Physiotherapy Management of Balance Disorder in Old Age",
           "title_ar": "",
