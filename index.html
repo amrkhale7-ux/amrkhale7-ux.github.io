@@ -564,7 +564,7 @@ var o=null;try{o=sessionStorage.getItem('oyka_opn')}catch(e){}d.classList.add('p
 html.prep{background:#0b0a0c}html.prep.opn{background:#7a1f35}html.prep body{visibility:hidden!important}</style>
 <script>
 /* if this copy of the page is older than the published one, fetch the new one once */
-(function(V){try{fetch('/version.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{if(!j||!j.v||j.v===V)return;const k='oyka_rl_'+j.v;if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1');fetch(location.pathname,{cache:'reload'}).then(()=>location.reload(),()=>{})}).catch(()=>{})}catch(e){}})('202612231120');
+(function(V){try{fetch('/version.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{if(!j||!j.v||j.v===V)return;const k='oyka_rl_'+j.v;if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1');fetch(location.pathname,{cache:'reload'}).then(()=>location.reload(),()=>{})}).catch(()=>{})}catch(e){}})('202612231130');
 </script>
 <style>
 /* بنك الغلطات وامتحان شامل: كروت زي الخمسة اللي فوق، وزرار ابدأ ظاهر على الكارت دايماً */
@@ -880,7 +880,7 @@ window.__oykaScr=window.__oykaScr||{};
  addEventListener('hashchange',function(){seen=hs()});
  /* رجوع من غير ما الشاشة تتغير (قفلت ملف أو قايمة): رجّع نفس المكان */
  addEventListener('popstate',function(){var h=hs();if(h===seen){var v=window.__oykaScr[h];if(v!=null)setTimeout(function(){scrollTo(0,v)},0)}seen=h})})();
-function go(k,top,p,kd){if(k!=='all'&&window.oykaStage)window.oykaStage.drop();if($('q').value)$('q').value=''; /* leaving for a screen ends the search */const back=Date.now()-(window.__oykaBack||0)<300;document.documentElement.classList.toggle('navfwd',!back);if(window.oykaWave&&(k!==ft||(k==='all'?'':(p||''))!==fp))window.oykaWave.turn(back);ft=k;fp=k==='all'?'':(p||'');fk=fp&&fp!=='important'&&FIVE.includes(kd)?kd:'all';press($('types'),ft);press($('kinds'),fk);
+function go(k,top,p,kd){if(k!=='all'&&window.oykaStage)window.oykaStage.drop();if($('q').value)$('q').value=''; /* leaving for a screen ends the search */const back=Date.now()-(window.__oykaBack||0)<300;document.documentElement.classList.toggle('navfwd',!back);ft=k;fp=k==='all'?'':(p||'');fk=fp&&fp!=='important'&&FIVE.includes(kd)?kd:'all';press($('types'),ft);press($('kinds'),fk);
  const h=ft==='all'?'':'#s'+(+ft+1)+(fp?fp[0]:'')+(fk!=='all'?'-'+fk:'');if(location.hash!==h)window.oykaNav(h);
  /* الشريط مش بيتحرك لما شاشة تتفتح، فبنقرا مكانه قبل ما نغيّر الـ DOM: قراية واحدة على layout نضيف بدل ما نجبر المتصفح يعمل layout كامل بعد التغيير */
  const y=top!==false?document.querySelector('.intro').getBoundingClientRect().bottom+scrollY-(window.oykaStage?window.oykaStage.bar:0):0;
@@ -2516,7 +2516,6 @@ function screenChange(){
 var EDGE=24,edgeSwipe=0,swipedBack=0,instantUntil=0,backAt=0;
 function app(){return navigator.standalone===true}
 function instant(){return now()<instantUntil}
-window.oykaInstant=instant;
 function fromEdge(e){return e.pointerType==='touch'&&e.clientX<=EDGE&&app()}
 function mainEl(){return document.querySelector('body > main')||document.querySelector('main')}
 function topLayer(){
@@ -3514,10 +3513,9 @@ html.dark .icr .ti{background:#2c2c30;box-shadow:inset 0 0 0 1px rgba(255,255,25
 }
 </style>
 <style id="wave">
-/* Dec 23 · the opening and the wave between screens (fx/wave.js) */
+/* Dec 23 · the opening (fx/wave.js) */
 .wv{position:absolute;left:0;top:0;width:100%;height:100%;pointer-events:none}
 html:not(.stg) .wv{display:none}
-.wvx{position:fixed;inset:0;width:100%;height:100%;z-index:5;pointer-events:none;display:none}
 .wvo{position:absolute;inset:0;pointer-events:none}
 .wvo-m,.wvo-w{position:absolute;left:0;top:0;will-change:transform}
 .wvo-m svg,.wvo-w svg{display:block;width:100%;height:auto;overflow:visible}
@@ -3526,21 +3524,20 @@ html:not(.stg) .wv{display:none}
 html.opn .se-frame{background:#7a1f35}
 html.opn .se-logo{visibility:hidden}
 html.opn:not(.op2) :is(.se-over,.se-title,.se-hint,.se-c,.bnav){visibility:hidden!important}
-html.wvn #home:not([hidden]),html.wvn #list section[data-si]:not([hidden]){animation:xfade 280ms 150ms ease-out both}
 </style>
 <script>document.documentElement.classList.remove('prep')</script>
-<script defer src="fx/spark.js?v=202612231120"></script>
-<script defer src="fx/flip.js?v=202612231120"></script>
-<script defer src="fx/refine.js?v=202612231120"></script>
-<script defer src="fx/study.js?v=202612231120"></script>
-<script defer src="fx/keep-subject.js?v=202612231120"></script>
-<script defer src="fx/app-ui.js?v=202612231120"></script>
+<script defer src="fx/spark.js?v=202612231130"></script>
+<script defer src="fx/flip.js?v=202612231130"></script>
+<script defer src="fx/refine.js?v=202612231130"></script>
+<script defer src="fx/study.js?v=202612231130"></script>
+<script defer src="fx/keep-subject.js?v=202612231130"></script>
+<script defer src="fx/app-ui.js?v=202612231130"></script>
 <script defer src="vendor/gsap.min.js?v=3.15.1"></script>
 <script defer src="vendor/lenis.min.js?v=1.3.32"></script>
-<script defer src="fx/glass.js?v=202612231120"></script>
-<script defer src="fx/liquid-nav.js?v=202612231120"></script>
-<script defer src="fx/flow.js?v=202612231120"></script>
-<script defer src="fx/wave.js?v=202612231120"></script>
+<script defer src="fx/glass.js?v=202612231130"></script>
+<script defer src="fx/liquid-nav.js?v=202612231130"></script>
+<script defer src="fx/flow.js?v=202612231130"></script>
+<script defer src="fx/wave.js?v=202612231130"></script>
 <script defer src="fx/micro.js?v=202612210425"></script>
 <script defer src="fx/pull.js?v=202612210425"></script>
 </body>

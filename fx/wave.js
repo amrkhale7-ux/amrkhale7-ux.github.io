@@ -1,17 +1,14 @@
-/* oyka waves (Dec 23): the opening, and the wave that passes when moving between screens.
- * Our own drawing on a plain canvas. Everything here plays once and stops: nothing loops, and nothing runs with reduced motion.
- * 1 · opening: crest, then the word beside it, then ribbons sweep up and settle as the wavy foot of the logo screen.
- *     The whole of it shows once per visit; a refresh in the same visit gets only the ribbons. A touch, a key or a scroll hurries it.
- * 2 · turn: ribbons cross the screen diagonally, forward from the left, back from the right.
+/* oyka waves (Dec 23): the opening. Our own drawing on a plain canvas; it plays once and stops, and nothing runs with reduced motion.
+ * Crest, then the word beside it, then ribbons sweep up and settle as the wavy foot of the logo screen.
+ * The whole of it shows once per visit; a refresh in the same visit gets only the ribbons. A touch, a key or a scroll hurries it.
  * Styles: <style id="wave"> in index.html. */
 (function(){'use strict';
-const root=document.documentElement,RM=matchMedia('(prefers-reduced-motion: reduce)');
+const root=document.documentElement;
 const cl=v=>v<0?0:v>1?1:v,mix=(a,b,t)=>a+(b-a)*t,io=t=>t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2,out=t=>1-Math.pow(1-t,3.4),back=t=>1+2.2*Math.pow(t-1,3)+1.2*Math.pow(t-1,2);
 const seg=(t,a,b)=>cl((t-a)/(b-a));
 function fit(c,w,h,cap){const d=Math.min(devicePixelRatio||1,cap),W=Math.round(w*d),H=Math.round(h*d);if(c.width!==W||c.height!==H){c.width=W;c.height=H}const x=c.getContext('2d');x.setTransform(d,0,0,d,0,0);return x}
 const grad=(x,x0,y0,x1,y1,cs)=>{const g=x.createLinearGradient(x0,y0,x1,y1);cs.forEach((c,i)=>g.addColorStop(i/(cs.length-1),c));return g};
 
-/* ---------- 1 · the opening ---------- */
 const stage=document.querySelector('.se-stage'),frame=stage&&stage.querySelector('.se-frame');
 /* each ribbon runs from its own line down to the next one. s: waiting under the screen, m: the diagonal it passes through, e: where it rests (heights of the screen, 0 top) */
 const L=[
@@ -74,22 +71,5 @@ if(stage){addEventListener('resize',()=>{if(cv&&!root.classList.contains('opn'))
   const ask=document.querySelector('.nm-back.ask');
   if(ask&&root.classList.contains('stg')){const o=new MutationObserver(()=>{if(ask.isConnected)return;o.disconnect();open()});o.observe(document.body,{childList:true})}
   else requestAnimationFrame(open)}
-
-/* ---------- 2 · the wave between screens ---------- */
-const R=[ /* w: width, d: how late it starts, c: colours; the wide dark ones go first, the gold thread follows them */
- {w:.62,d:0,c:['#2a0a14','#5a1628'],a:.1,f:.2},{w:.44,d:.05,c:['#5a1628','#8d2741'],a:.13,f:1.5},{w:.05,d:.1,c:['#a87a26','#f0d692'],a:.12,f:1.9},{w:.2,d:.13,c:['#a53a55','#7a1f35'],a:.12,f:2.5}];
-let sw=null,sr=0;
-function sweep(rev){if(!sw){sw=document.createElement('canvas');sw.className='wvx';sw.setAttribute('aria-hidden','true');document.body.appendChild(sw)}
-  cancelAnimationFrame(sr);sw.style.display='block';const W=innerWidth,H=innerHeight,x=fit(sw,W,H,1.5),T=W<760?620:720,an=-.5,D=(W*Math.cos(an)+H*Math.sin(-an))/2,Y=(H*Math.cos(an)+W*Math.sin(-an))/2+20;let t0=0;
-  const fills=R.map(r=>r.c);
-  const frame=n=>{if(!t0)t0=n;const t=(n-t0)/T;x.clearRect(0,0,W,H);if(t>=1){sw.style.display='none';root.classList.remove('wvn');return}
-    x.save();x.translate(W/2,H/2);if(rev)x.scale(-1,1);x.rotate(an);
-    R.forEach((r,i)=>{const p=seg(t,r.d,r.d+.86),e=p*p*(3-2*p),w=r.w*D*(.45+.75*Math.sin(Math.PI*p)),am=r.a*D,cx=mix(-D*1.02-r.w*D-am,D*1.02+r.w*D+am,e);if(p<=0||p>=1)return;
-      const edge=(y,k)=>am*Math.sin(y/Y*1.9+r.f+k+e*1.6);x.beginPath();
-      for(let j=0;j<=22;j++){const y=-Y+2*Y*j/22;x.lineTo(cx+w/2+edge(y,.5),y)}for(let j=22;j>=0;j--){const y=-Y+2*Y*j/22;x.lineTo(cx-w/2+edge(y,0),y)}
-      x.closePath();x.fillStyle=grad(x,cx-w/2,-Y,cx+w/2,Y,fills[i]);x.fill()});
-    x.restore();sr=requestAnimationFrame(frame)};
-  sr=requestAnimationFrame(frame)}
-/* called by go() just before the screen changes. Safari's own swipe has already shown the way back, so nothing plays then */
-window.oykaWave={turn(back){if(RM.matches||document.hidden||(window.oykaInstant&&window.oykaInstant()))return;root.classList.add('wvn');sweep(back)}};
+window.oykaWave=1; /* tells the page its script arrived */
 })();
