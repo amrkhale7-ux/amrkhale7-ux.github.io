@@ -183,5 +183,10 @@
   "q": "/quiz/Internal_Written_Questions_oyka.json",
   "mcq": 0,
   "written": 37
+ },
+ "/files/PT_Cardio_Zatona_oyka.pdf": {
+  "q": "/quiz/PT_Cardio_Zatona_oyka.json",
+  "mcq": 0,
+  "written": 65
  }
 }

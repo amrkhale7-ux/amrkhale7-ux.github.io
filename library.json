@@ -170,6 +170,15 @@
         {
           "part": "important",
           "kind": "summary",
+          "title_en": "الزتونة",
+          "title_ar": "",
+          "file": "/files/PT_Cardio_Zatona_oyka.pdf",
+          "pages": 23,
+          "added": "2026-12-23"
+        },
+        {
+          "part": "important",
+          "kind": "summary",
           "title_en": "Written Exam Questions",
           "title_ar": "",
           "file": "/files/Cardio_Written_Questions_oyka.pdf",
