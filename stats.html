@@ -731,6 +731,45 @@ html.dark .trial{background:#b8892b}
   html.dark :where(.pnl,.kpi,.gate,.empty,.ps,.done div,.note,.ps .kp div,.rng button,.foot button,.ps .x,.gate input){background:#1c1c1e!important;-webkit-backdrop-filter:none;backdrop-filter:none}
 }
 </style>
+<style id="sections">
+/* Dec 23 · the board as sections: closed on entry, one open at a time. Phone and tablet: opens in place under its own bar.
+ * Laptop: cards while closed, then a list beside the open section */
+.sx-h{display:flex;align-items:center;gap:12px;width:100%;min-height:62px;padding:10px 16px;text-align:start;border:1px solid var(--cline);border-radius:14px;background:var(--card);color:var(--ink);font:inherit;cursor:pointer}
+.sx-h .t{flex:1;min-width:0;display:flex;flex-direction:column;gap:1px}
+.sx-h b{font:800 15px/1.45 var(--bf);color:#fff}
+.sx-h small{font:600 12.5px/1.5 var(--bf);color:var(--mute)}
+.sx-h svg{flex:none;width:20px;height:20px;fill:none;stroke:var(--gold);stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;transition:transform .2s ease-out}
+.sx-h:focus-visible,.more:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+html.dark .sx-h{--glass-frost:.4;background:linear-gradient(135deg,var(--gs-sh-a) 0%,transparent 42%,transparent 64%,var(--gs-sh-b) 100%),hsl(0 0% 100%/.13);
+  -webkit-backdrop-filter:blur(12px) saturate(1.4);backdrop-filter:blur(12px) saturate(1.4);box-shadow:inset 0 1px 0 0 var(--gs-hi),0 8px 24px rgba(0,0,0,.28)}
+@media(hover:hover){html.dark .sx-h:hover{border-color:var(--gold)!important}}
+html.dark .sx-h[aria-expanded=true]{background:linear-gradient(270deg,#7a1f35,#9b2f4a);border-color:transparent;-webkit-backdrop-filter:none;backdrop-filter:none}
+.sx-h[aria-expanded=true] small{color:#f5ecdd}
+.sx-p>.pnl:last-child{margin-bottom:0}
+.sx-p .two{margin-bottom:12px}.sx-p .two .pnl{margin:0}
+.sx-p .done div:nth-child(3):last-child{grid-column:1/-1}
+.sx-p .done b{direction:rtl}
+html.dark .sx-p :is(.done small,.note){color:#dcdce1}
+.feed .ic.vw{position:static;inset:auto;z-index:auto}
+.more{display:block;width:100%;min-height:44px;margin:8px 0 0;border:1px solid var(--cline);border-radius:12px;background:rgba(255,255,255,.07);color:#fff;font:700 13.5px var(--bf);cursor:pointer}
+@media(max-width:899px){
+ .sx{margin:0 0 9px}
+ .sx-h[aria-expanded=true]{position:sticky;top:6px;z-index:3}
+ .sx-h[aria-expanded=true] svg{transform:rotate(-90deg)}
+ .sx-p{padding:9px 0 8px}
+ .sx-p.one>.pnl>h2{display:none}
+}
+@media(min-width:900px){
+ .sxs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:0 0 14px}
+ .sx{display:contents}
+ .sxs:not(.on) .sx-h{min-height:104px;align-items:flex-end}
+ .sxs.on{grid-template-columns:290px minmax(0,1fr);grid-template-rows:repeat(var(--n),auto) 1fr;column-gap:16px;row-gap:8px}
+ .sxs.on .sx-h{grid-column:1}
+ .sxs.on .sx-p{grid-column:2;grid-row:1/span calc(var(--n) + 1)}
+}
+@media(prefers-reduced-motion:reduce){.sx-h svg{transition:none}}
+@media(prefers-reduced-transparency:reduce){html.dark .sx-h:not([aria-expanded=true]){background:#1c1c1e;-webkit-backdrop-filter:none;backdrop-filter:none}}
+</style>
 <script defer src="fx/lightning.js?v=202612211510"></script>
 </head>
 <body>
@@ -879,6 +918,26 @@ function openPerson(id,nm,row){
 function name(f){const s=String(f||'').split('/').pop().replace(/_oyka\.pdf$/,'').replace(/_/g,' ');return s||'ملف'}
 function bar(p,cls){return '<span class="sbar'+(cls||'')+'"><i style="width:'+Math.max(0,Math.min(100,Math.round(p)))+'%"></i></span>'}
 
+/* the sections: which one is open stays the same when the period changes */
+let OPEN='';
+const SHOW=12;
+const lst=h=>'<div class="lst">'+h+'</div>';
+function sect(id,title,fact,body,one){if(!body)return '';const on=OPEN===id;
+ return '<div class="sx"><button type="button" class="sx-h" id="h-'+id+'" data-s="'+id+'" aria-expanded="'+on+'" aria-controls="p-'+id+'"><span class="t"><b>'+title+'</b>'+(fact?'<small>'+esc(fact)+'</small>':'')+'</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>'+
+  '<div class="sx-p'+(one?' one':'')+'" id="p-'+id+'" role="region" aria-labelledby="h-'+id+'"'+(on?'':' hidden')+'>'+body+'</div></div>'}
+function openSect(id){const was=OPEN,h=$('h-'+id);if(!h)return;const y=h.getBoundingClientRect().top;
+ OPEN=was===id?'':id;
+ document.querySelectorAll('.sx-h').forEach(b=>{const on=b.dataset.s===OPEN;b.setAttribute('aria-expanded',on);$('p-'+b.dataset.s).hidden=!on});
+ document.querySelector('.sxs').classList.toggle('on',!!OPEN);
+ if(innerWidth>=900)return;
+ /* the bar he pressed stays under his finger, then moves up if the section would open below the screen */
+ scrollBy(0,h.getBoundingClientRect().top-y);
+ if(OPEN&&y>innerHeight*.4)scrollBy({top:h.getBoundingClientRect().top-10,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})}
+/* long lists start with the first few, the rest are one press away */
+function cutLists(){document.querySelectorAll('.sx-p .lst,.sx-p ul.feed').forEach(l=>{const k=[...l.children],rest=k.slice(SHOW);if(rest.length<3)return;
+ rest.forEach(x=>x.hidden=true);const b=document.createElement('button');b.type='button';b.className='more';b.textContent='اعرض الباقي ('+num(rest.length)+')';
+ b.onclick=()=>{rest.forEach(x=>x.hidden=false);b.remove()};l.after(b)})}
+
 function render(d){
  const t=d.totals||{};
  if(!t.opens){
@@ -906,10 +965,10 @@ function render(d){
  const ovList=Array.isArray(ov.list)?ov.list:[];
  const ovrows=ovList.map(x=>'<div class="row old"><span class="tt"><b>'+(x.name?esc(x.name):'بدون اسم')+'</b><small>'+(x.time?('اتسجل: '+shortTime(x.time)):'')+'</small></span><b class="num">—</b></div>').join('');
  const oldBlock=(ov.available===true)
-  ? (ovList.length?'<div class="sub"><b>قبل النظام</b><small>'+num(ov.total||ovList.length)+' زيارة من فورم التسجيل</small></div>'+ovrows:'')
+  ? (ovList.length?'<div class="sub"><b>قبل النظام</b><small>'+num(ov.total||ovList.length)+' زيارة من فورم التسجيل</small></div>'+lst(ovrows):'')
   : '<div class="sub"><b>قبل النظام</b></div><p class="note" style="margin:0">مش قادر أقرا شيت الفورم: '+esc(ov.reason||'مفيش شيت متسجل')+'</p>';
  const studentsPanel='<section class="pnl"><h2>الطلبة اللي سجلو<small>'+num(st.length)+' طالب</small></h2>'+
-  (st.length?strows:'<p class="note" style="margin:0">مفيش طلبة متسجلين لسه.</p>')+
+  (st.length?lst(strows):'<p class="note" style="margin:0">مفيش طلبة متسجلين لسه.</p>')+
   oldBlock+
   (st.some(x=>x.id)?'<p class="note" style="margin:12px 0 0">دوس على أي اسم تشوف كل اللي عمله: الشاشات اللي دخلها، الملفات وقعد فيها قد إيه، والتحميل.</p>':'')+'<p class="note" style="margin:12px 0 0">اتسجل = أول مرة اتفتح فيها ملف من الجهاز ده. الاسم هو اللي الطالب كتبه بنفسه، واللي مكتبش اسم بيظهر "بدون اسم" مع آخر ٤ حروف من الجهاز.</p></section>';
 
@@ -959,10 +1018,20 @@ function render(d){
   '</section>';
 
  $('view').innerHTML=
-  feedPanel+studentsPanel+numbersPanel+visitPanel+topPanel+readPanel+dlPanel+examPanel+likersPanel+
+  '<div class="sxs">'+
+  sect('feed','آخر نشاط',rc?'دوس على الاسم تشوف كل اللي عمله':'',feedPanel,1)+
+  sect('students','الطلبة اللي سجلو',num(st.length)+' طالب',studentsPanel,1)+
+  sect('visits','الأعداد والزيارات',num(t.files)+' ملف · '+num(t.students)+' طالب'+(vt?' · '+num(vt.visits)+' زيارة':''),numbersPanel+visitPanel)+
+  sect('top','أكتر الملفات اللي بتتفتح','عدد الفتحات',topPanel,1)+
+  sect('reading','الملفات اللي بيقعدوا فيها أكتر','الوقت كله · متوسط الطالب',readPanel,1)+
+  sect('downloads','أكتر الملفات اللي اتحملت',dw?num(dw.total)+' تحميل':'',dlPanel,1)+
+  sect('exams','الامتحانات',num(q.attempts)+' محاولة MCQ · '+num(w.attempts)+' جلسة Written',examPanel,1)+
+  sect('likes','أكتر اللي عملوا لايكات',lkOk?num(lkr.total||0)+' لايك · '+num(lkr.people||0)+' طالب':'',likersPanel,1)+'</div>'+
   '<div class="foot"><span>آخر تحديث: '+esc(String(d.generated||'').replace('T',' ').slice(0,16))+'</span><button type="button" id="out">اطلع من اللوحة</button></div>';
+ const box=document.querySelector('.sxs');box.style.setProperty('--n',box.children.length);box.classList.toggle('on',!!OPEN&&!!$('p-'+OPEN));cutLists();
  const stList=st;
- $('view').onclick=e=>{const w=e.target.closest('.who');if(w&&w.dataset.id){const r=stList.find(x=>x.id===w.dataset.id);openPerson(w.dataset.id,w.dataset.nm,r);return}
+ $('view').onclick=e=>{const s=e.target.closest('.sx-h');if(s){openSect(s.dataset.s);return}
+   const w=e.target.closest('.who');if(w&&w.dataset.id){const r=stList.find(x=>x.id===w.dataset.id);openPerson(w.dataset.id,w.dataset.nm,r);return}
    const r=e.target.closest('.row.tap');if(r){const x=stList[+r.dataset.i];openPerson(r.dataset.id,x&&x.name,x)}};
   $('view').onkeydown=e=>{if((e.key==='Enter'||e.key===' ')&&e.target.closest('.row.tap')){e.preventDefault();e.target.click()}};
  const out=$('out');if(out)out.onclick=()=>{try{localStorage.removeItem(LS)}catch(e){}location.search='';location.reload()};
