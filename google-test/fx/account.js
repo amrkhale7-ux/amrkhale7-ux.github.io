@@ -46,21 +46,25 @@ const say=s=>{st=s;document.dispatchEvent(new CustomEvent('oyka:account'))};
 async function token(a){if(a.t&&a.x-Date.now()>2*MIN)return a.t;const n=await T.token(a.r),c=acc();if(!c||c.u!==a.u)throw err('gone');Object.assign(c,n);js(ACC,c);return c.t}
 async function once(pull){const a=acc();if(!a)return;const tk=await token(a);let force=pull;
   for(let i=0;i<5;i++){const s=syn();let r=s.b,ut=s.ut;
-    if(force||!s.at||Date.now()-s.pt>PULL){const g=await T.get(a.u,tk);try{r=C.pick(JSON.parse(g.p)||{})}catch(e){throw err('refused')}ut=g.ut;s.pt=Date.now()}
+    if(force||!s.at||Date.now()-s.pt>PULL){const g=await T.get(a.u,tk);log('pull');try{r=C.pick(JSON.parse(g.p)||{})}catch(e){throw err('refused')}ut=g.ut;s.pt=Date.now()}
     const l0=read(),n=C.merge(s.b,l0,r),p=JSON.stringify(n);
     if(!eq(n,r)||(!ut&&C.has(n))){if(new TextEncoder().encode(p).length>LIMIT)throw err('big');
-      try{ut=await T.put(a.u,tk,p,ut)}catch(e){if(e.code!=='conflict')throw e;force=true;continue}}
+      try{ut=await T.put(a.u,tk,p,ut);log('push')}catch(e){if(e.code!=='conflict')throw e;force=true;continue}}
     /* the student may have marked something, or signed out, while this was on its way */
     const c=acc();if(!c||c.u!==a.u)return;const l1=read(),f=eq(l1,l0)?n:C.merge(l0,l1,n);
     const ok=write(f);js(SYN,{u:a.u,b:ok?n:s.b,ut:ok?ut:s.ut,at:Date.now(),pt:s.pt});
     if(!eq(f,l1))document.dispatchEvent(new CustomEvent('oyka:synced'));
     return}
   throw err('busy')}
-const locked=f=>navigator.locks?navigator.locks.request('oyka-sync',f):f();
+/* one tab at a time; but a tab the phone put to sleep in the middle must not hold the others up, the account refuses an outdated save anyway */
+const locked=f=>{if(!navigator.locks||!window.AbortController)return f();const ac=new AbortController(),t=setTimeout(()=>ac.abort(),4000);let got=false;
+  return navigator.locks.request('oyka-sync',{signal:ac.signal},()=>{got=true;clearTimeout(t);return f()}).catch(e=>{if(got)throw e;return f()})};
+/* the hidden test copy writes down what happened last, to show it in «ملفي» */
+const log=(k,v)=>{if(!window.oykaTestCopy)return;const l=jg('oyka_log')||{};l[k]=v===undefined?Date.now():v;js('oyka_log',l)};
 function sync(pull){if(!READY||!acc())return Promise.resolve(false);if(run)return pull?run.then(()=>sync(true)):run;
   if(navigator.onLine===false){say('off');return Promise.resolve(false)}
   say('busy');
-  return run=locked(()=>once(pull)).then(()=>{fails=0;next=0;say('ok');return true},e=>{fails++;next=Date.now()+Math.min(30,2**fails)*MIN;say(e.code==='auth'?'again':e.code==='big'?'big':e.code==='net'?'off':'late');return false}).finally(()=>{run=null})}
+  return run=locked(()=>once(pull)).then(()=>{fails=0;next=0;say('ok');return true},e=>{fails++;next=Date.now()+(e.code==='net'?Math.min(300,5*2**fails)*1e3:Math.min(30,2**fails)*MIN);log('err',[Date.now(),e.code||String(e).slice(0,60),String(e.m||'').slice(0,80)]);say(e.code==='auth'?'again':e.code==='big'?'big':e.code==='net'?'off':'late');return false}).finally(()=>{run=null})}
 /* A mark, a finished test or a saved question is saved within a second, because the student may pick up another device right away.
    The page number and the mistakes bank change all the time while studying, so they wait: five minutes, leaving the page, or the next quick save.
    An open page looks for news from other devices when the student comes back to it, every minute for the first five minutes, then every five;
@@ -69,11 +73,13 @@ const SLOW=/^oyka_(pg_|last$|wrong$)/;
 let hot=Date.now(),used=Date.now();
 const studying=()=>document.documentElement.classList.contains('rd')||!!document.querySelector('.nm.qs:not(.pf)');
 function news(){const s=syn();if(!s.at)return 2;const n=C.merge(s.b,read(),s.b);let k=0;for(const x of new Set([...Object.keys(n),...Object.keys(s.b)]))if(n[x]!==s.b[x])k=Math.max(k,SLOW.test(x)?1:2);return k}
-function tick(why){if(!READY||!acc()||st==='again'||run||Date.now()<next&&why!=='online')return;const now=Date.now(),s=syn(),n=news(),pull=now-s.pt;
-  if(why==='open'||why==='back'){hot=used=now;if(!studying()&&pull>(why==='open'?3e3:5e3))return sync(true);return n>1?sync():why==='open'&&say('ok')}
+function tick(why){if(!READY||!acc()||st==='again'||run)return;
+  /* waiting after a failure is for the page left alone. The student coming back, or a new mark, tries at once: closing the app cuts a save off half way */
+  if(Date.now()<next&&(why==='beat'||why==='hide'||why!=='online'&&st==='late'))return;const now=Date.now(),s=syn(),n=news(),pull=now-s.pt;
+  if(why==='open'||why==='back'){hot=used=now;if(!studying()&&pull>2e3)return sync(true);return n>1?sync():why==='open'&&say('ok')}
   if(n>1||n&&(why==='hide'||why==='online'||now-s.at>GAP))return sync();
-  if(why==='beat'&&!document.hidden&&!studying()&&now-used<15*MIN&&pull>(now-hot<5*MIN?55e3:GAP))return sync(true)}
-let sn=0;const soon=()=>{used=Date.now();if(!acc())return;clearTimeout(sn);sn=setTimeout(()=>run?soon():tick('mark'),700)};
+  if(why==='beat'&&!document.hidden&&!studying()&&now-used<15*MIN&&pull>(now-hot>5*MIN?GAP:document.querySelector('.nm.pf')?25e3:55e3))return sync(true)}
+let sn=0;const soon=()=>{used=Date.now();if(!acc())return;clearTimeout(sn);sn=setTimeout(()=>run?soon():tick('mark'),120)};
 
 /* ---------- in and out ---------- */
 const APPS=/FBAN|FBAV|Instagram|WhatsApp|Snapchat|TikTok|musical_ly|BytedanceWebview|Line\/|; wv\)/i;
@@ -121,6 +127,7 @@ function onAsk(d){const f=d.querySelector('form');if(!f||f.querySelector('.gbt')
 const ago=t=>{const m=Math.round((Date.now()-t)/MIN);return m<1?'دلوقتي':m<60?`من ${m===1?'دقيقة':m===2?'دقيقتين':m<=10?m+' دقايق':m+' دقيقة'}`:m<1440?`من ${(h=>h===1?'ساعة':h===2?'ساعتين':h<=10?h+' ساعات':h+' ساعة')(Math.round(m/60))}`:'من '+(d=>d===1?'يوم':d===2?'يومين':d<=10?d+' أيام':d+' يوم')(Math.round(m/1440))};
 function line(){const at=syn().at;return st==='busy'?'بيتحفظ…':st==='again'?'محتاج تدخل تاني عشان تقدمك يفضل يتحفظ.':st==='big'?'تقدمك أكبر من المساحة المتاحة. شيل شوية أسئلة محفوظة وهيتحفظ.':st==='off'||navigator.onLine===false?'مفيش نت. تقدمك على الجهاز، وهيتحفظ في حسابك أول ما النت يرجع.':st==='late'?'لسه ما اتحفظش في حسابك. هنجرّب تاني لوحدنا.':at?(dirty()?'فيه جديد هيتحفظ كمان شوية. آخر حفظ ':'محفوظ في حسابك. آخر حفظ ')+ago(at)+'.':'لسه ما اتحفظش.'}
 let out=false;
+function info(){if(!window.oykaTestCopy)return '';const l=jg('oyka_log')||{},h=t=>t?new Date(t).toLocaleTimeString('en-GB'):'-';return `<p dir="ltr" style="margin:10px 0 0;font:600 13px/1.7 ui-monospace,monospace;color:var(--mute);text-align:left">test ${esc(String(window.oykaTestCopy))}<br>sent ${h(l.push)} · got ${h(l.pull)}<br>error ${l.err?esc(h(l.err[0])+' '+l.err[1]+' '+l.err[2]):'-'}</p>`}
 function card(x){const a=acc();if(!x)return;
   if(!a){x.innerHTML=`<b>خلّي تقدمك معاك</b><p>ادخل بحساب جوجل وهتلاقي درجاتك واللي خلصته وأسئلتك المحفوظة ومكانك في الملفات على أي جهاز.</p><button type="button" class="gbt">${BTN}</button><p class="gms" role="alert"></p><small>بنحفظ اسمك وإيميلك وصورة حسابك وتقدمك. مفيش طالب تاني بيشوفهم. الدخول اختياري.</small>`;const b=x.querySelector('.gbt');b.onclick=()=>go(b,x.querySelector('.gms'));return}
   if(out){const off=navigator.onLine===false||st==='again';
@@ -128,7 +135,7 @@ function card(x){const a=acc();if(!x)return;
     x.querySelector('.gno').onclick=()=>{out=false;card(x)};
     x.querySelectorAll('[data-o]').forEach(b=>b.onclick=async()=>{x.querySelectorAll('button').forEach(y=>y.disabled=true);b.innerHTML=wait;const r=await signOut(b.dataset.o==='1');
       if(r==='full'){card(x);x.insertAdjacentHTML('beforeend','<p class="gms" role="alert">الجهاز مليان، فسبنا كل حاجة زي ما هي. اخرج وسيب تقدمك هنا.</p>');return}out=false;location.reload()});return}
-  x.innerHTML=`<b><bdi dir="ltr">${esc(a.e)}</bdi></b><p role="status">${line()}</p>${st==='again'?`<button type="button" class="gbt">${BTN}</button><p class="gms" role="alert"></p>`:''}<button type="button" class="gno gx">اخرج من الحساب</button>`;
+  x.innerHTML=`<b><bdi dir="ltr">${esc(a.e)}</bdi></b><p role="status">${line()}</p>${st==='again'?`<button type="button" class="gbt">${BTN}</button><p class="gms" role="alert"></p>`:''}<button type="button" class="gno gx">اخرج من الحساب</button>${info()}`;
   const b=x.querySelector('.gbt');if(b)b.onclick=()=>go(b,x.querySelector('.gms'));x.querySelector('.gx').onclick=()=>{out=true;card(x)}}
 const paint=()=>{if(!out)document.querySelectorAll('.nm.pf .acx').forEach(card)};
 const seen=n=>{if(n.nodeType!==1)return;if(n.classList.contains('ask'))onAsk(n);const x=n.querySelector&&n.querySelector('.nm.pf .acx');if(x){card(x);if(!redo)tick('back')}};
@@ -139,7 +146,7 @@ document.addEventListener('oyka:account',paint);
 window.oykaAcc.leave=()=>{out=true;const M=window.oykaMcqApi;if(M&&M.openProfile)M.openProfile()};
 addEventListener('online',()=>tick('online'));addEventListener('offline',()=>{if(acc())say('off')});
 document.addEventListener('visibilitychange',()=>tick(document.hidden?'hide':'back'));addEventListener('pagehide',()=>tick('hide'));
-setInterval(()=>tick('beat'),20000);addEventListener('focus',()=>tick('back'));addEventListener('scroll',()=>{used=Date.now()},{passive:true});
+setInterval(()=>tick('beat'),10000);addEventListener('pageshow',e=>{if(e.persisted)tick('back')});addEventListener('focus',()=>tick('back'));addEventListener('scroll',()=>{used=Date.now()},{passive:true});
 ['click','keyup'].forEach(n=>document.addEventListener(n,soon,true));
 /* another tab changed the progress or the account: this one must not write its old copy over it */
 let sT=0;addEventListener('storage',e=>{if(e.key===null||C.KEY.test(e.key)||e.key===ACC){clearTimeout(sT);sT=setTimeout(()=>{document.dispatchEvent(new CustomEvent('oyka:synced'));paint()},50)}});
