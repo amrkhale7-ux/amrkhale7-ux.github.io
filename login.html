@@ -33,24 +33,13 @@ button:hover,a.b:hover{background:#8d2741}button.s:hover{background:rgba(253,246
 </head>
 <body>
 <main id="m" aria-live="polite"><h1>بنجيب تقدمك</h1><div class="bar"><i></i></div></main>
-<script>/* test copy: its own storage and cookies, no service worker or saved files, and only Google sign-in may be called. Nothing reaches the sheet or the students' progress */
-(function(){var P='gt~',S=Storage.prototype,G=S.getItem,W=S.setItem,R=S.removeItem,K=S.key,N=Object.getOwnPropertyDescriptor(S,'length').get;
-function ks(s){var o=[],n=N.call(s);for(var i=0;i<n;i++){var k=K.call(s,i);if(k.indexOf(P)===0)o.push(k.slice(P.length))}return o}
-S.getItem=function(k){return G.call(this,P+k)};S.setItem=function(k,v){W.call(this,P+k,v)};S.removeItem=function(k){R.call(this,P+k)};S.key=function(i){var a=ks(this);return i<a.length?a[i]:null};S.clear=function(){var s=this;ks(s).forEach(function(k){R.call(s,P+k)})};
-Object.defineProperty(S,'length',{configurable:true,get:function(){return ks(this).length}});
-var C=Object.getOwnPropertyDescriptor(Document.prototype,'cookie');Object.defineProperty(document,'cookie',{configurable:true,get:function(){return C.get.call(document).split('; ').filter(function(c){return c.indexOf('gt_')===0}).map(function(c){return c.slice(3)}).join('; ')},set:function(v){C.set.call(document,'gt_'+v)}});
-var ca=window.caches;if(ca)setTimeout(function(){ca.keys().then(function(n){n.forEach(function(x){ca.open(x).then(function(c){c.keys().then(function(r){r.forEach(function(q){if(/^\/(google-test\/|login\.html)/.test(new URL(q.url).pathname))c.delete(q)})})})})}).catch(function(){})},4000);
-try{delete window.caches;delete WindowOrWorkerGlobalScope}catch(e){}try{Object.defineProperty(window,'caches',{value:undefined,configurable:true})}catch(e){}
-var F=window.fetch.bind(window),OK=/^(identitytoolkit|securetoken|firestore)\.googleapis\.com$/;window.fetch=function(u,o){if(typeof u==='string'&&!/^(\/|[a-z]+:)/i.test(u))u='/'+u;var x=new URL(typeof u==='string'?u:u.url,location.href);return x.origin===location.origin||OK.test(x.hostname)?F(u,o):Promise.reject(new TypeError('test copy'))};
-if(navigator.sendBeacon)navigator.sendBeacon=function(){return false};
-window.oykaTestCopy='135906';window.oykaFire={key:'AIzaSyCi2ZXjJ51tMk1iK15QHT8z8fwe5CoTWr0',project:'oyka-87d6e'}})();</script>
 <noscript>الدخول محتاج JavaScript.</noscript>
-<script src="/google-test/fx/account-core.js?v=t20261223135906"></script>
-<script src="/google-test/fx/account.js?v=t20261223135906"></script>
+<script src="/fx/account-core.js?v=202612231620"></script>
+<script src="/fx/account.js?v=202612231620"></script>
 <script>
 (function(){'use strict';
 const A=window.oykaAcc,m=document.getElementById('m'),href=location.href;
-const LOGO='<img class="lg" src="/google-test/logo-light.svg" alt="oyka">',esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const LOGO='<img class="lg" src="/logo-light.svg" alt="oyka">',esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 /* the address carries a one-time sign-in answer: out of the bar and the history at once */
 history.replaceState(null,'','/login.html');
 const show=h=>{m.innerHTML=LOGO+h},busy=t=>show(`<h1>${t}</h1><div class="bar"><i></i></div>`);
@@ -59,14 +48,13 @@ const ask=s=>new Promise(ok=>{const r=[];if(s.done)r.push(['خلصت',cnt(s.done
   show(`<h1>${s.name?`فيه تقدم هنا باسم «${esc(s.name)}»`:'فيه تقدم على الجهاز ده'}</h1><p>ده تقدمك انت؟</p>${r.length?`<ul>${r.map(x=>`<li><span>${x[0]}</span><b>${x[1]}</b></li>`).join('')}</ul>`:''}<button type="button" class="a" id="y">أيوه، ضيفه لحسابي</button><button type="button" class="s" id="n">لأ، ده بتاع حد تاني</button><p>لو مش بتاعك هنركنه على الجهاز من غير ما يتمسح.</p>`);
   const end=v=>{busy('بنجيب تقدمك');ok(v)};document.getElementById('y').onclick=()=>end(true);document.getElementById('n').onclick=()=>end(false)});
 const again=back=>{const b=document.getElementById('g');if(b)b.onclick=async()=>{b.disabled=true;try{await A.signIn()}catch(e){b.disabled=false;let p=document.getElementById('e');if(!p){p=document.createElement('p');p.id='e';p.setAttribute('role','alert');m.append(p)}p.textContent=A.why(e)}}};
-const home=(b,t)=>`<a class="b s" style="background:none;box-shadow:inset 0 0 0 1.5px rgba(253,246,236,.34)" href="${esc(b||'/google-test/')}">${t}</a>`;
-if(!A||!A.ready){location.replace('/google-test/');return}
+const home=(b,t)=>`<a class="b s" style="background:none;box-shadow:inset 0 0 0 1.5px rgba(253,246,236,.34)" href="${esc(b||'/')}">${t}</a>`;
+if(!A||!A.ready){location.replace('/');return}
 busy('بنجيب تقدمك');
-A.arrive(href,ask).then(b=>location.replace(b),e=>{const b=e.back||'/google-test/',c=e.code;
+A.arrive(href,ask).then(b=>location.replace(b),e=>{const b=e.back||'/',c=e.code;
   if(c==='cancel')show(`<h1>ما دخلتش</h1><p>وقفت الدخول من عند جوجل. تقدمك على الجهاز زي ما هو.</p><button type="button" class="a" id="g">جرّب تاني</button>${home(b,'كمّل من غير حساب')}`);
-  else if(c==='lost')show(`<h1>كمّل الدخول من هنا</h1><p>الدخول بدأ من مكان تاني. لو كنت فاتح oyka من الأيقونة اللي على شاشة الموبايل، ارجعلها وجرّب. أو ادخل من هنا.</p><button type="button" class="a" id="g">ادخل بحساب جوجل</button>${home('/google-test/','افتح oyka')}`);
+  else if(c==='lost')show(`<h1>كمّل الدخول من هنا</h1><p>الدخول بدأ من مكان تاني. لو كنت فاتح oyka من الأيقونة اللي على شاشة الموبايل، ارجعلها وجرّب. أو ادخل من هنا.</p><button type="button" class="a" id="g">ادخل بحساب جوجل</button>${home('/','افتح oyka')}`);
   else show(`<h1>الدخول ما كملش</h1><p>${c==='net'?'النت فصل في النص.':c==='full'?'الجهاز مليان، فمقدرناش نركن التقدم اللي عليه.':'حصلت مشكلة عند جوجل أو عندنا.'} تقدمك على الجهاز زي ما هو.</p><button type="button" class="a" id="g">جرّب تاني</button>${home(b,'كمّل من غير حساب')}`);
-  m.insertAdjacentHTML('beforeend','<p style="font-size:.8125rem;direction:ltr">test: '+esc(c||'?')+' '+esc(String(e.m||'').slice(0,160))+'</p>');
   again(b)});
 })();
 </script>

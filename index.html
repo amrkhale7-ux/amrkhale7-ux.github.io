@@ -564,7 +564,7 @@ var o=null;try{o=sessionStorage.getItem('oyka_opn')}catch(e){}d.classList.add('p
 html.prep{background:#0b0a0c}html.prep.opn{background:#7a1f35}html.prep body{visibility:hidden!important}</style>
 <script>
 /* if this copy of the page is older than the published one, fetch the new one once */
-(function(V){try{fetch('/version.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{if(!j||!j.v||j.v===V)return;const k='oyka_rl_'+j.v;if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1');fetch(location.pathname,{cache:'reload'}).then(()=>location.reload(),()=>{})}).catch(()=>{})}catch(e){}})('202612231600');
+(function(V){try{fetch('/version.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{if(!j||!j.v||j.v===V)return;const k='oyka_rl_'+j.v;if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1');fetch(location.pathname,{cache:'reload'}).then(()=>location.reload(),()=>{})}).catch(()=>{})}catch(e){}})('202612231620');
 </script>
 <style>
 /* بنك الغلطات وامتحان شامل: كروت زي الخمسة اللي فوق، وزرار ابدأ ظاهر على الكارت دايماً */
@@ -973,7 +973,7 @@ try{if(navigator.storage&&navigator.storage.persist&&!/firefox/i.test(navigator.
 const FORM='https://docs.google.com/forms/d/e/1FAIpQLSfmy7pYyxXunVhtR61ra5X3KtxFfQJO47aAr4AoTzJybTqzRg/formResponse',FIELD='entry.1594490971',KEY='oyka_name';
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 function hello(n){let t=document.querySelector('.hi');if(!t){t=document.createElement('span');t.className='hi';document.querySelector('.intro').appendChild(t)}
- t.innerHTML=`<span class="hn">أهلاً يا ${/^\s*(دكتور|دكتوره|دكتورة|د\s*[./]|dr\.?\s)/i.test(n)?'':'دكتور '}${esc(n)}<a href="#" id="notme">مش أنا؟</a></span><span class="du">اللهم لا سهل إلا ما جعلته سهلاً، وأنت تجعل الحزن إذا شئت سهلاً</span><span class="tm">ومتنساش تيم oyka من دعائك</span>`;document.getElementById('notme').onclick=e=>{e.preventDefault();try{localStorage.removeItem(KEY)}catch(e){}keep(KEY,'');t.remove();ask()}}
+ t.innerHTML=`<span class="hn">أهلاً يا ${/^\s*(دكتور|دكتوره|دكتورة|د\s*[./]|dr\.?\s)/i.test(n)?'':'دكتور '}${esc(n)}<a href="#" id="notme">مش أنا؟</a></span><span class="du">اللهم لا سهل إلا ما جعلته سهلاً، وأنت تجعل الحزن إذا شئت سهلاً</span><span class="tm">ومتنساش تيم oyka من دعائك</span>`;document.getElementById('notme').onclick=e=>{e.preventDefault();if(window.oykaAcc&&window.oykaAcc.on())return window.oykaAcc.leave();try{localStorage.removeItem(KEY)}catch(e){}keep(KEY,'');t.remove();ask()}}
 /* the name goes to Amr's form. With no internet it waits here and goes out the next time there is one */
 const DUE='oyka_name_due';
 function send(n){try{localStorage.setItem(DUE,n)}catch(e){}const body=new URLSearchParams();body.set(FIELD,n);
@@ -993,6 +993,8 @@ function ask(){const d=document.createElement('div');d.className='nm-back ask';d
   send(n);
   try{localStorage.setItem(KEY,n)}catch(e){}keep(KEY,n);free();hello(n)}}
 let n=null;try{n=localStorage.getItem(KEY)}catch(e){}n?hello(n):ask();
+/* the account brought a name from another device */
+document.addEventListener('oyka:synced',()=>{let v=null;try{v=localStorage.getItem(KEY)}catch(e){}if(v&&v!==n&&!window.oykaAsk){n=v;hello(v);if(window.oykaStage)window.oykaStage.name()}});
 })();
 </script>
 <script>
@@ -1135,7 +1137,9 @@ function exam(S,name){const e=(S.exams||[]).find(x=>norm(x.section)===norm(name)
  return {n,when,time:String(e.time||'').trim()}}
 /* done mark, kept on this device */
 const DK='oyka_done';
-let done=new Set();try{done=new Set(JSON.parse(ls.get(DK)||'[]'))}catch(e){}
+let done=new Set();const readDone=()=>{try{done=new Set(JSON.parse(ls.get(DK)||'[]'))}catch(e){}};readDone();
+/* progress came in from the account or another tab: read it again before the next tap writes over it */
+document.addEventListener('oyka:synced',()=>{readDone();paintDone();bank=readBank();paintX();document.dispatchEvent(new Event('oyka:saved'))});
 function paintDone(){document.querySelectorAll('.dn').forEach(b=>{const on=done.has(b.dataset.f);b.setAttribute('aria-pressed',on);b.querySelector('span').innerHTML=on?'<b>خلصته</b>':'<b><em>علّم إنك </em>خلصته<em class="q">؟</em></b>';const c=b.closest('.card');if(c)c.classList.toggle('done',on)});
  document.querySelectorAll('.sinfo').forEach(box=>{const sec=box.closest('section'),fs=[...new Set([...sec.querySelectorAll('.dn')].map(b=>b.dataset.f))];const pg=box.querySelector('.pg');
   if(!fs.length){if(pg)pg.remove();return}const k=fs.filter(f=>done.has(f)).length,pct=Math.round(k*100/fs.length);
@@ -1155,7 +1159,7 @@ function cheer(k,n){const p=k/n,nm=me()?' يا '+me():'';return p>=.9?'ممتا�
 function mm(s){s=Math.round(s/1000);return Math.floor(s/60)+':'+String(s%60).padStart(2,'0')}
 /* mistakes bank: wrong MCQ answers, kept on this device until answered right */
 const WK='oyka_wrong';
-let bank={};try{bank=JSON.parse(ls.get(WK)||'{}')||{}}catch(e){bank={}}
+const readBank=()=>{try{return JSON.parse(ls.get(WK)||'{}')||{}}catch(e){return {}}};let bank=readBank();
 function mark(f,j,right){const s=new Set(bank[f]||[]);right?s.delete(j):s.add(j);if(s.size)bank[f]=[...s].sort((a,b)=>a-b);else delete bank[f];ls.set(WK,JSON.stringify(bank));paintX()}
 const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const k=Math.floor(Math.random()*(i+1));[a[i],a[k]]=[a[k],a[i]]}return a};
 const items=(f,d)=>(d.mcq||[]).map((q,j)=>({...q,f,j}));
@@ -1251,6 +1255,7 @@ function picSheet(o){const [d]=sheet(`<div class="nm qs pic" role="dialog" aria-
 /* profile: what this visitor did on this device */
 const BBK=f=>'oyka_mcqb_'+f,frac=v=>{const m=/^(\d+)\/(\d+)$/.exec(v||'');return m&&+m[2]?[+m[1],+m[2]]:null};
 function saveBest(f,k,n,prev){const o=frac(ls.get(BBK(f)))||frac(prev);ls.set(BBK(f),!o||k/n>=o[0]/o[1]?k+'/'+n:o[0]+'/'+o[1])}
+const inAcc=()=>!!(window.oykaAcc&&window.oykaAcc.on());
 function openProfile(){const nm=me(),secs=window.oykaSecs||[],T={};
  document.querySelectorAll('.card').forEach(c=>{const b=c.querySelector('.dn'),h=c.querySelector('h3');if(b&&!T[b.dataset.f])T[b.dataset.f]=h?h.textContent.trim():b.dataset.f});
  let all=0,dn=0,rows='',soon=0;
@@ -1275,15 +1280,15 @@ function openProfile(){const nm=me(),secs=window.oykaSecs||[],T={};
  const trsec=!trl.length?(tr1?'<h3>درجاتك بتتحسن إزاي</h3><p class="lead">حل أي امتحان مرة تانية، وهتشوف هنا درجتك في كل مرة.</p>':''):'<h3>درجاتك بتتحسن إزاي</h3><p class="lead">كل نقطة مرة حليت فيها امتحان الملف.</p>'+trl.map(x=>{const a=x.a,f0=a[0],f1=a[a.length-1],df=Math.round(f1.k*f0.n/f1.n)-f0.k,fr=x.all>a.length?' في آخر '+a.length+' مرات':' من أول مرة';
   return `<div class="gr"><b>${t(x.f)}</b>${chart(x)}<p${a.length<2||df<=0?' class="s4f"':''}>${a.length<2?'حله تاني عشان تشوف اتحسنت ولا لأ':df>0?'زودت '+dg(df)+fr:df<0?'نقصت '+dg(-df)+fr+'، راجعه وحله تاني':'نفس الدرجة'+fr}</p></div>`}).join('');
  const [pd,pclose]=sheet(`<div class="nm qs pf" role="dialog" aria-modal="true" aria-label="ملفي"><button class="x" type="button" aria-label="قفل">×</button>
- <div class="av">${esc((nm.trim()[0]||'؟'))}</div><h2>${esc(nm||'ملفك')}</h2><p class="sub">ده ملفك في oyka، محفوظ على الجهاز ده</p>
+ <div class="av">${esc((nm.trim()[0]||'؟'))}</div><h2>${esc(nm||'ملفك')}</h2><p class="sub">${inAcc()?'ده ملفك في oyka، محفوظ في حسابك':'ده ملفك في oyka، محفوظ على الجهاز ده'}</p>${window.oykaAcc&&window.oykaAcc.ready?'<div class="acx"></div>':''}
  <div class="g"><div><b>${dn}<span> / ${all}</span></b><small>ملفات خلصتها</small></div>
  <div><b>${top?top.b[0]+'/'+top.b[1]:'–'}</b><small>أحسن درجة MCQ</small><em>${top?t(top.f):'لسه ما حليتش امتحان'}</em></div>
  <div><b>${sn}</b><small>${sn===1?'يوم مذاكرة':sn===2?'يومين ورا بعض':'أيام ورا بعض'}</small><em>${sb>1?'أطول سلسلة '+dd(sb):'افتح ملف كل يوم'}</em></div>
  <div><b>${sc.length}</b><small>امتحانات حليتها</small><em>${tests?'من '+tests:''}</em></div></div>
  ${wsec}${rows?`<h3>المواد</h3>${rows}`:''}${soon?`<p class="nt" style="margin-top:4px">${soon===1?'فيه مادة':soon===2?'فيه مادتين':'فيه '+soon+' مواد'} ملفاتها لسه جاية</p>`:''}
  ${trsec}${tsec}${sc.length?`<h3>درجاتك في MCQ</h3><ul class="ls">${sc.map(x=>`<li><span>${t(x.f)}${x.b[0]!==x.l[0]?`<small>آخر مرة ${x.l[0]}/${x.l[1]}</small>`:''}</span><b>${x.b[0]}/${x.b[1]}</b></li>`).join('')}</ul>`:''}
- <h3>انقل تقدمك لجهاز تاني</h3><p class="lead">درجاتك والملفات اللي خلصتها وبنك الغلطات محفوظين على الجهاز ده بس. تقدر تنقلهم لجهاز تاني بكود.</p><div class="mvb"><button type="button" class="rv al" data-mv="get">خد كود</button><button type="button" class="rv al" data-mv="put">عندي كود</button></div>
- <p class="nt">الأرقام دي بتتحسب من اللي عملته على الجهاز ده بس، ومحدش غيرك بيشوفها.</p></div>`);
+ ${inAcc()?'':`<h3>انقل تقدمك لجهاز تاني</h3><p class="lead">درجاتك والملفات اللي خلصتها وبنك الغلطات محفوظين على الجهاز ده بس. تقدر تنقلهم لجهاز تاني بكود.</p><div class="mvb"><button type="button" class="rv al" data-mv="get">خد كود</button><button type="button" class="rv al" data-mv="put">عندي كود</button></div>`}
+ <p class="nt">${inAcc()?'الأرقام دي من مذاكرتك على كل الأجهزة اللي دخلت منها، ومفيش طالب تاني بيشوفها.':'الأرقام دي بتتحسب من اللي عملته على الجهاز ده بس، ومحدش غيرك بيشوفها.'}</p></div>`);
  pd.addEventListener('click',e=>{const r=e.target.closest('[data-rv]'),k=e.target.closest('[data-bk]'),m=e.target.closest('[data-mv]');
   if(r){const f=r.dataset.rv;pclose();(bank[f]||[]).length?bankRun([f],t):openMcq(f,T[f]||t(f))}
   else if(k){pclose();bankRun(bkf,t)}
@@ -1543,7 +1548,7 @@ const SK='oyka_streak',lsg=k=>{try{return localStorage.getItem(k)}catch(e){retur
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const key=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
 const back=(d,n)=>{const x=new Date(d);x.setDate(x.getDate()-n);return x};
-let st={d:[],b:0};try{const s=JSON.parse(lsg(SK)||'null');if(s&&Array.isArray(s.d))st={d:s.d,b:+s.b||0}}catch(e){}
+let st={d:[],b:0};const readSt=()=>{st={d:[],b:0};try{const s=JSON.parse(lsg(SK)||'null');if(s&&Array.isArray(s.d))st={d:s.d,b:+s.b||0}}catch(e){}};readSt();document.addEventListener('oyka:synced',()=>{readSt();paint()});
 const dn=n=>n===1?'يوم واحد':n===2?'يومين':n<=10?n+' أيام':n+' يوم';
 const unit=n=>n<=1?'يوم':n===2?'يومين':n<=10?'أيام':'يوم';
 function run(){const has=new Set(st.d),t=new Date();let s=has.has(key(t))?0:1;if(!has.has(key(back(t,s))))return 0;let n=0;while(has.has(key(back(t,s+n))))n++;return n}
@@ -3532,18 +3537,41 @@ html.opn .se-logo{visibility:hidden}
 html.opn:not(.op2) :is(.se-over,.se-title,.se-hint,.se-c,.bnav){visibility:hidden!important}
 </style>
 <script>document.documentElement.classList.remove('prep');/* the name box could not take the cursor while the page was waiting */(function(){var i=document.querySelector('.ask input');if(i)setTimeout(function(){if(i.isConnected&&document.activeElement!==i)i.focus()},60)})()</script>
-<script defer src="fx/spark.js?v=202612231600"></script>
-<script defer src="fx/flip.js?v=202612231600"></script>
-<script defer src="fx/refine.js?v=202612231600"></script>
-<script defer src="fx/study.js?v=202612231600"></script>
-<script defer src="fx/keep-subject.js?v=202612231600"></script>
-<script defer src="fx/app-ui.js?v=202612231600"></script>
+<style id="account">
+/* Dec 23 · Google sign-in: on the name page, and the account card in «ملفي» */
+.gbt{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;min-height:52px;border-radius:16px;border:1.5px solid var(--bur);background:transparent;color:var(--burt);font:700 1rem var(--hm-body);cursor:pointer}
+.gbt:disabled{opacity:.7;cursor:default}.gbt .gi{width:20px;height:20px;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;transform:scaleX(-1)}
+.gcp{border:0;background:none;padding:6px 2px;color:inherit;font:700 1em var(--hm-body);text-decoration:underline;text-underline-offset:4px;cursor:pointer}
+.ask .gor{display:flex;align-items:center;gap:12px;margin:16px 0;color:#b9a7a3;font:400 .9375rem var(--hm-body)}.ask .gor:before,.ask .gor:after{content:"";flex:1;height:1px;background:rgba(253,246,236,.18)}
+.ask .gbt{min-height:58px;border-radius:18px;border-color:rgba(253,246,236,.34);color:#fdf6ec}.ask .gbt:hover{background:rgba(253,246,236,.08)}
+.ask .nm .gms{margin:10px 0 0;color:#f3d58a}.ask .nm .gms:empty{display:none}
+.ask .nm .gnt{margin:12px 0 0;font-size:.875rem;color:#b9a7a3}
+.pf .acx{margin:14px 0 18px;padding:16px;border-radius:16px;background:var(--w);border:1px solid var(--cline);text-align:start}
+.pf .acx b{display:block;font:700 1.0625rem/1.5 var(--hm-body);color:var(--ink);overflow-wrap:anywhere}
+.pf .acx p{margin:4px 0 12px;font:400 .9375rem/1.7 var(--hm-body);color:var(--ink)}
+.pf .acx .gms{margin:10px 0 0;color:var(--burt)}.pf .acx .gms:empty{display:none}
+.pf .acx small{display:block;margin-top:12px;font:400 .8125rem/1.7 var(--hm-body);color:var(--mute)}
+.pf .acx .rv{width:100%;min-height:48px;margin-top:8px;font-size:1rem}
+.pf .acx .gno{display:block;width:100%;min-height:44px;margin-top:6px;border:0;background:none;color:var(--mute);font:700 .9375rem var(--hm-body);cursor:pointer}
+.pf .acx .gx{width:auto;min-height:44px;margin:0;padding:0;text-decoration:underline;text-underline-offset:4px}
+html.dark .pf .acx .gbt{border-color:rgba(253,246,236,.34);color:#fdf6ec}
+.pf .acx .gbt:hover{background:color-mix(in srgb,var(--bur) 8%,transparent)}
+.gbt:focus-visible,.gcp:focus-visible,.acx button:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+</style>
+<script defer src="fx/account-core.js?v=202612231620"></script>
+<script defer src="fx/spark.js?v=202612231620"></script>
+<script defer src="fx/account.js?v=202612231620"></script>
+<script defer src="fx/flip.js?v=202612231620"></script>
+<script defer src="fx/refine.js?v=202612231620"></script>
+<script defer src="fx/study.js?v=202612231620"></script>
+<script defer src="fx/keep-subject.js?v=202612231620"></script>
+<script defer src="fx/app-ui.js?v=202612231620"></script>
 <script defer src="vendor/gsap.min.js?v=3.15.1"></script>
 <script defer src="vendor/lenis.min.js?v=1.3.32"></script>
-<script defer src="fx/glass.js?v=202612231600"></script>
-<script defer src="fx/liquid-nav.js?v=202612231600"></script>
-<script defer src="fx/flow.js?v=202612231600"></script>
-<script defer src="fx/wave.js?v=202612231600"></script>
+<script defer src="fx/glass.js?v=202612231620"></script>
+<script defer src="fx/liquid-nav.js?v=202612231620"></script>
+<script defer src="fx/flow.js?v=202612231620"></script>
+<script defer src="fx/wave.js?v=202612231620"></script>
 <script defer src="fx/micro.js?v=202612210425"></script>
 <script defer src="fx/pull.js?v=202612210425"></script>
 </body>

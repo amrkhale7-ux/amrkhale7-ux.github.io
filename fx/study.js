@@ -70,7 +70,7 @@ document.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest
  cont();const n=document.querySelector('#cont .ctx')||document.querySelector('#home .tile');if(n)n.focus({preventScroll:true})});
 document.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest('[data-run]');if(!b)return;const M=window.oykaMcqApi,w=where(b.dataset.run);if(M&&M.resume)M.resume(b.dataset.run,w?w.x.title_en:'')});
 let t=0;const soon=()=>{clearTimeout(t);t=setTimeout(cont,60)};
-['oyka:built','oyka:read','oyka:run','oyka:quiz'].forEach(n=>document.addEventListener(n,soon));
+['oyka:built','oyka:read','oyka:run','oyka:quiz','oyka:synced'].forEach(n=>document.addEventListener(n,soon));
 document.addEventListener('click',e=>{if(e.target.closest&&e.target.closest('.dn'))soon()});
 window.oykaStudy={find,norm,cont};
 if(window.oykaRender){const q=document.getElementById('q');if(q&&q.value)window.oykaRender();soon()}

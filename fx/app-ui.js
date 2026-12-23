@@ -71,6 +71,7 @@ new MutationObserver(ms=>ms.forEach(m=>m.addedNodes.forEach(n=>{if(n.nodeType!==
 const FAV='oyka_fav',SITE=(document.querySelector('link[rel=canonical]')||{}).href||location.origin+'/';
 const favs=()=>{const a=jget(FAV,[]);return Array.isArray(a)?a:[]};
 const paintFav=()=>{const s=new Set(favs());document.querySelectorAll('#list .bkm').forEach(b=>{const on=s.has(b.dataset.f);if(b.getAttribute('aria-pressed')!==String(on))b.setAttribute('aria-pressed',on)})};
+document.addEventListener('oyka:synced',paintFav);
 const titleOf=b=>{const h=b.closest('.card').querySelector('h3');return h?h.textContent.trim():''};
 const SPK={cb:['#ffffff','#b9cc7c'],shr1:['#5ee0a0','#ffffff'],lk:['#ff6b93','#ffffff'],bkm:['#f3d58a','#ffffff']};
 const spark=(b,k)=>{if(!window.oykaSparkOn)return;const dark=root.classList.contains('dark');window.oykaSparkOn(b.querySelector('.ti')||b,{colors:dark?SPK[k]:[{cb:'#4d5b29',shr1:'#1f8a55',lk:'#c02552',bkm:'#b8892b'}[k],'#b8892b'],radius:36,size:12})};
