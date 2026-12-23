@@ -564,7 +564,7 @@ var o=null;try{o=sessionStorage.getItem('oyka_opn')}catch(e){}d.classList.add('p
 html.prep{background:#0b0a0c}html.prep.opn{background:#7a1f35}html.prep body{visibility:hidden!important}</style>
 <script>
 /* if this copy of the page is older than the published one, fetch the new one once */
-(function(V){try{fetch('/version.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{if(!j||!j.v||j.v===V)return;const k='oyka_rl_'+j.v;if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1');fetch(location.pathname,{cache:'reload'}).then(()=>location.reload(),()=>{})}).catch(()=>{})}catch(e){}})('202612231130');
+(function(V){try{fetch('/version.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{if(!j||!j.v||j.v===V)return;const k='oyka_rl_'+j.v;if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1');fetch(location.pathname,{cache:'reload'}).then(()=>location.reload(),()=>{})}).catch(()=>{})}catch(e){}})('202612231145');
 </script>
 <style>
 /* بنك الغلطات وامتحان شامل: كروت زي الخمسة اللي فوق، وزرار ابدأ ظاهر على الكارت دايماً */
@@ -644,7 +644,7 @@ html.navfwd #home:not([hidden]),html.navfwd #list section[data-si]:not([hidden])
  <div class="hang r" aria-hidden="true"><b></b><i></i><b class="s"></b><span><svg viewBox="0 0 512 512"><use href="#g-sabres"/></svg></span></div>
 </header>
 <div class="intro wrap">
- <h1 id="heading">ملفات oyka للمذاكرة في مكان واحد</h1>
+ <h1 id="heading"><svg viewBox="0 0 870 288" role="img" aria-label="oyka"><use href="#logo"/></svg></h1>
  <p class="lead" id="lead"></p>
  <div class="stats" id="stats"></div>
 </div>
@@ -897,7 +897,7 @@ function build(){
  const logo=img?`<img src="${esc(img)}" alt="${esc(word)}">`:word.trim().toLowerCase()==='oyka'?LOGO:`<span class="lt">${esc(word)}</span>`;
  document.querySelectorAll('[data-logo]').forEach(e=>e.innerHTML=logo);
  $('tagline').textContent=$('tagf').textContent=B.tagline||'';$('tagline').hidden=!B.tagline;
- $('heading').textContent=H.heading||'';$('lead').textContent=H.lead||'';
+ $('lead').textContent=H.lead||'';
  $('q').placeholder=T.search_placeholder||'';
  $('empty').textContent=T.empty||'';
  $('footer').textContent=T.footer||'';
@@ -3512,6 +3512,10 @@ html.dark .icr .ti{background:#2c2c30;box-shadow:inset 0 0 0 1px rgba(255,255,25
   body.hasbnav .wrap{padding-right:max(18px,calc(126px - max(0px,(100vw - 1400px)/2)))}
 }
 </style>
+<style id="oyka-h">
+/* Dec 23 · the home heading is the word oyka only */
+.intro h1 svg{display:block;width:132px;height:auto;margin:0 auto}
+</style>
 <style id="wave">
 /* Dec 23 · the opening (fx/wave.js) */
 .wv{position:absolute;left:0;top:0;width:100%;height:100%;pointer-events:none}
@@ -3526,18 +3530,18 @@ html.opn .se-logo{visibility:hidden}
 html.opn:not(.op2) :is(.se-over,.se-title,.se-hint,.se-c,.bnav){visibility:hidden!important}
 </style>
 <script>document.documentElement.classList.remove('prep')</script>
-<script defer src="fx/spark.js?v=202612231130"></script>
-<script defer src="fx/flip.js?v=202612231130"></script>
-<script defer src="fx/refine.js?v=202612231130"></script>
-<script defer src="fx/study.js?v=202612231130"></script>
-<script defer src="fx/keep-subject.js?v=202612231130"></script>
-<script defer src="fx/app-ui.js?v=202612231130"></script>
+<script defer src="fx/spark.js?v=202612231145"></script>
+<script defer src="fx/flip.js?v=202612231145"></script>
+<script defer src="fx/refine.js?v=202612231145"></script>
+<script defer src="fx/study.js?v=202612231145"></script>
+<script defer src="fx/keep-subject.js?v=202612231145"></script>
+<script defer src="fx/app-ui.js?v=202612231145"></script>
 <script defer src="vendor/gsap.min.js?v=3.15.1"></script>
 <script defer src="vendor/lenis.min.js?v=1.3.32"></script>
-<script defer src="fx/glass.js?v=202612231130"></script>
-<script defer src="fx/liquid-nav.js?v=202612231130"></script>
-<script defer src="fx/flow.js?v=202612231130"></script>
-<script defer src="fx/wave.js?v=202612231130"></script>
+<script defer src="fx/glass.js?v=202612231145"></script>
+<script defer src="fx/liquid-nav.js?v=202612231145"></script>
+<script defer src="fx/flow.js?v=202612231145"></script>
+<script defer src="fx/wave.js?v=202612231145"></script>
 <script defer src="fx/micro.js?v=202612210425"></script>
 <script defer src="fx/pull.js?v=202612210425"></script>
 </body>
