@@ -190,7 +190,7 @@
     "Position: side of the body facing the wall, shoulder about 6 inches from it; arm raised 90° parallel to the floor, hand in a fist, trunk upright; mark the fist on a ruler on the wall.",
     "Reach: move the trunk and arm forward as far as possible without losing balance and without moving either foot; mark the end.",
     "Score: distance between the two marks (e.g. 25.5 − 8.5 = 17).",
-    "Results: 10 inches = minimal risk."
+    "Results: < 6 inches = high risk of falls · > 10 inches = minimal risk."
    ]
   },
   {
@@ -969,7 +969,7 @@
   {
    "q": "When is exercise contraindicated in type 1 diabetes? Mention the precautions of exercise.",
    "a": [
-    "Contraindicated if: 1) glucose  240 mg/dL · 3) ketones present in urine.",
+    "Contraindicated if: 1) glucose < 70 mg/dL · 2) glucose > 240 mg/dL · 3) ketones present in urine.",
     "Timing: 1 hour after a light meal or 2 hours after a heavy meal.",
     "Precautions: 1) warm up and cool down · 2) check pulse before, during and after · 3) measure glucose before exercise, mainly in T1DM · 4) adjust medication dose and insulin to the level of exercise · 5) avoid extreme heat or cold · 6) proper footwear, inspect feet daily and after exercise · 7) maintain fluid intake."
    ]

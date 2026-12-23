@@ -147,7 +147,7 @@
     "QRS complex: ventricular depolarization; atrial repolarization is hidden inside it.",
     "T wave: ventricular repolarization.",
     "Basics: paper speed 25 mm/s (one small box = 0.04 s); calibration 10 mm = 1 mV; normal rate 60–100 bpm.",
-    "Heart rate: 300 ÷ n large boxes, or 1500 ÷ n small boxes between two R waves;  100 = tachycardia."
+    "Heart rate: 300 ÷ n large boxes, or 1500 ÷ n small boxes between two R waves; < 60 = bradycardia, > 100 = tachycardia."
    ]
   },
   {
