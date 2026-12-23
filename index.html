@@ -564,7 +564,7 @@ var o=null;try{o=sessionStorage.getItem('oyka_opn')}catch(e){}d.classList.add('p
 html.prep{background:#0b0a0c}html.prep.opn{background:#7a1f35}html.prep body{visibility:hidden!important}</style>
 <script>
 /* if this copy of the page is older than the published one, fetch the new one once */
-(function(V){try{fetch('/version.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{if(!j||!j.v||j.v===V)return;const k='oyka_rl_'+j.v;if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1');fetch(location.pathname,{cache:'reload'}).then(()=>location.reload(),()=>{})}).catch(()=>{})}catch(e){}})('202612231450');
+(function(V){try{fetch('/version.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{if(!j||!j.v||j.v===V)return;const k='oyka_rl_'+j.v;if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1');fetch(location.pathname,{cache:'reload'}).then(()=>location.reload(),()=>{})}).catch(()=>{})}catch(e){}})('202612231500');
 </script>
 <style>
 /* بنك الغلطات وامتحان شامل: كروت زي الخمسة اللي فوق، وزرار ابدأ ظاهر على الكارت دايماً */
@@ -3529,19 +3529,19 @@ html.opn .se-frame{background:#7a1f35}
 html.opn .se-logo{visibility:hidden}
 html.opn:not(.op2) :is(.se-over,.se-title,.se-hint,.se-c,.bnav){visibility:hidden!important}
 </style>
-<script>document.documentElement.classList.remove('prep')</script>
-<script defer src="fx/spark.js?v=202612231450"></script>
-<script defer src="fx/flip.js?v=202612231450"></script>
-<script defer src="fx/refine.js?v=202612231450"></script>
-<script defer src="fx/study.js?v=202612231450"></script>
-<script defer src="fx/keep-subject.js?v=202612231450"></script>
-<script defer src="fx/app-ui.js?v=202612231450"></script>
+<script>document.documentElement.classList.remove('prep');/* the name box could not take the cursor while the page was waiting */(function(){var i=document.querySelector('.ask input');if(i)setTimeout(function(){if(i.isConnected&&document.activeElement!==i)i.focus()},60)})()</script>
+<script defer src="fx/spark.js?v=202612231500"></script>
+<script defer src="fx/flip.js?v=202612231500"></script>
+<script defer src="fx/refine.js?v=202612231500"></script>
+<script defer src="fx/study.js?v=202612231500"></script>
+<script defer src="fx/keep-subject.js?v=202612231500"></script>
+<script defer src="fx/app-ui.js?v=202612231500"></script>
 <script defer src="vendor/gsap.min.js?v=3.15.1"></script>
 <script defer src="vendor/lenis.min.js?v=1.3.32"></script>
-<script defer src="fx/glass.js?v=202612231450"></script>
-<script defer src="fx/liquid-nav.js?v=202612231450"></script>
-<script defer src="fx/flow.js?v=202612231450"></script>
-<script defer src="fx/wave.js?v=202612231450"></script>
+<script defer src="fx/glass.js?v=202612231500"></script>
+<script defer src="fx/liquid-nav.js?v=202612231500"></script>
+<script defer src="fx/flow.js?v=202612231500"></script>
+<script defer src="fx/wave.js?v=202612231500"></script>
 <script defer src="fx/micro.js?v=202612210425"></script>
 <script defer src="fx/pull.js?v=202612210425"></script>
 </body>
