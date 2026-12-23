@@ -15,10 +15,10 @@ const err=(code,x)=>Object.assign(new Error(code),{code},x);
 /* ---------- the network ---------- */
 const IDT='https://identitytoolkit.googleapis.com/v1/accounts:',DOC=`projects/${CFG.project}/databases/(default)/documents`,FS='https://firestore.googleapis.com/v1/'+DOC;
 async function call(u,o){let r,j=null;const ac=new AbortController(),t=setTimeout(()=>ac.abort(),20000);
-  try{r=await fetch(u,{...o,cache:'no-store',signal:ac.signal});j=await r.json().catch(()=>null)}catch(e){throw err('net')}finally{clearTimeout(t)}
+  try{const f=k=>fetch(u,{...o,cache:'no-store',signal:ac.signal,...(k?{keepalive:true}:{})}),k=o&&o.keep;if(o)delete o.keep;try{r=await f(k)}catch(e){if(!k||ac.signal.aborted)throw e;r=await f()}j=await r.json().catch(()=>null)}catch(e){throw err('net')}finally{clearTimeout(t)}
   if(!r.ok){const m=String(j&&j.error&&(j.error.status||'')+' '+(j.error.message||j.error)||'');throw err(r.status===404?'none':r.status===409||/FAILED_PRECONDITION|ALREADY_EXISTS|ABORTED/.test(m)?'conflict':r.status===401||/TOKEN_EXPIRED|USER_DISABLED|USER_NOT_FOUND|INVALID_REFRESH_TOKEN|UNAUTHENTICATED/.test(m)?'auth':r.status===429||r.status>=500?'busy':'refused',{m})}
   return j}
-const post=(u,b,h)=>call(u,{method:'POST',headers:{'content-type':'application/json',...h},body:JSON.stringify(b)});
+const post=(u,b,h)=>{const s=JSON.stringify(b);return call(u,{method:'POST',headers:{'content-type':'application/json',...h},body:s,keep:!!h&&s.length<2e4})};
 const T=window.oykaCloud||{
   start:back=>post(IDT+'createAuthUri?key='+CFG.key,{providerId:'google.com',continueUri:back,customParameter:{prompt:'select_account'}}).then(j=>({url:j.authUri,sid:j.sessionId})),
   finish:(href,sid)=>post(IDT+'signInWithIdp?key='+CFG.key,{requestUri:href,sessionId:sid,returnSecureToken:true}).then(j=>({u:j.localId,e:j.email||'',n:j.firstName||j.displayName||'',r:j.refreshToken,t:j.idToken,x:Date.now()+(+j.expiresIn||3600)*1000})),
@@ -61,11 +61,19 @@ function sync(pull){if(!READY||!acc())return Promise.resolve(false);if(run)retur
   if(navigator.onLine===false){say('off');return Promise.resolve(false)}
   say('busy');
   return run=locked(()=>once(pull)).then(()=>{fails=0;next=0;say('ok');return true},e=>{fails++;next=Date.now()+Math.min(30,2**fails)*MIN;say(e.code==='auth'?'again':e.code==='big'?'big':e.code==='net'?'off':'late');return false}).finally(()=>{run=null})}
-/* few calls on purpose, the free plan counts them: at most one save in five minutes while studying, and one on leaving */
-function tick(why){if(!READY||!acc()||st==='again'||run||Date.now()<next&&why!=='online')return;const s=syn(),age=Date.now()-s.at;
-  if(why==='open')return Date.now()-s.pt>2*MIN||dirty()?sync(Date.now()-s.pt>2*MIN):say('ok');
-  if(why==='hide'?age>2e4&&dirty():age>GAP&&dirty())return sync();
-  if(why!=='hide'&&!document.hidden&&Date.now()-s.pt>3*PULL)sync(true)}
+/* A mark, a finished test or a saved question is saved within a second, because the student may pick up another device right away.
+   The page number and the mistakes bank change all the time while studying, so they wait: five minutes, leaving the page, or the next quick save.
+   An open page looks for news from other devices when the student comes back to it, every minute for the first five minutes, then every five;
+   never with a file or a test open, and not when nobody has touched the page for a quarter of an hour. The free plan counts every call. */
+const SLOW=/^oyka_(pg_|last$|wrong$)/;
+let hot=Date.now(),used=Date.now();
+const studying=()=>document.documentElement.classList.contains('rd')||!!document.querySelector('.nm.qs:not(.pf)');
+function news(){const s=syn();if(!s.at)return 2;const n=C.merge(s.b,read(),s.b);let k=0;for(const x of new Set([...Object.keys(n),...Object.keys(s.b)]))if(n[x]!==s.b[x])k=Math.max(k,SLOW.test(x)?1:2);return k}
+function tick(why){if(!READY||!acc()||st==='again'||run||Date.now()<next&&why!=='online')return;const now=Date.now(),s=syn(),n=news(),pull=now-s.pt;
+  if(why==='open'||why==='back'){hot=used=now;if(!studying()&&pull>(why==='open'?3e3:5e3))return sync(true);return n>1?sync():why==='open'&&say('ok')}
+  if(n>1||n&&(why==='hide'||why==='online'||now-s.at>GAP))return sync();
+  if(why==='beat'&&!document.hidden&&!studying()&&now-used<15*MIN&&pull>(now-hot<5*MIN?55e3:GAP))return sync(true)}
+let sn=0;const soon=()=>{used=Date.now();if(!acc())return;clearTimeout(sn);sn=setTimeout(()=>run?soon():tick('mark'),700)};
 
 /* ---------- in and out ---------- */
 const APPS=/FBAN|FBAV|Instagram|WhatsApp|Snapchat|TikTok|musical_ly|BytedanceWebview|Line\/|; wv\)/i;
@@ -122,8 +130,8 @@ function card(x){const a=acc();if(!x)return;
       if(r==='full'){card(x);x.insertAdjacentHTML('beforeend','<p class="gms" role="alert">الجهاز مليان، فسبنا كل حاجة زي ما هي. اخرج وسيب تقدمك هنا.</p>');return}out=false;location.reload()});return}
   x.innerHTML=`<b><bdi dir="ltr">${esc(a.e)}</bdi></b><p role="status">${line()}</p>${st==='again'?`<button type="button" class="gbt">${BTN}</button><p class="gms" role="alert"></p>`:''}<button type="button" class="gno gx">اخرج من الحساب</button>`;
   const b=x.querySelector('.gbt');if(b)b.onclick=()=>go(b,x.querySelector('.gms'));x.querySelector('.gx').onclick=()=>{out=true;card(x)}}
-const paint=()=>{if(!out)card(document.querySelector('.nm.pf .acx'))};
-const seen=n=>{if(n.nodeType!==1)return;if(n.classList.contains('ask'))onAsk(n);const x=n.querySelector&&n.querySelector('.nm.pf .acx');if(x)card(x)};
+const paint=()=>{if(!out)document.querySelectorAll('.nm.pf .acx').forEach(card)};
+const seen=n=>{if(n.nodeType!==1)return;if(n.classList.contains('ask'))onAsk(n);const x=n.querySelector&&n.querySelector('.nm.pf .acx');if(x){card(x);if(!redo)tick('back')}};
 document.querySelectorAll('.nm-back').forEach(seen);
 new MutationObserver(ms=>ms.forEach(m=>{m.addedNodes.forEach(seen);m.removedNodes.forEach(n=>{if(n.querySelector&&n.querySelector('.acx'))out=false})})).observe(document.body,{childList:true});
 document.addEventListener('oyka:account',paint);
@@ -131,8 +139,12 @@ document.addEventListener('oyka:account',paint);
 window.oykaAcc.leave=()=>{out=true;const M=window.oykaMcqApi;if(M&&M.openProfile)M.openProfile()};
 addEventListener('online',()=>tick('online'));addEventListener('offline',()=>{if(acc())say('off')});
 document.addEventListener('visibilitychange',()=>tick(document.hidden?'hide':'back'));addEventListener('pagehide',()=>tick('hide'));
-setInterval(()=>tick('beat'),30000);
+setInterval(()=>tick('beat'),20000);addEventListener('focus',()=>tick('back'));addEventListener('scroll',()=>{used=Date.now()},{passive:true});
+['click','keyup'].forEach(n=>document.addEventListener(n,soon,true));
 /* another tab changed the progress or the account: this one must not write its old copy over it */
 let sT=0;addEventListener('storage',e=>{if(e.key===null||C.KEY.test(e.key)||e.key===ACC){clearTimeout(sT);sT=setTimeout(()=>{document.dispatchEvent(new CustomEvent('oyka:synced'));paint()},50)}});
+/* «ملفي» is open while news comes in: draw it again in place, so its numbers are not the old ones */
+let redo=false;document.addEventListener('oyka:synced',()=>{const o=document.querySelector('.nm.pf'),M=window.oykaMcqApi;if(!o||out||!M||o.querySelector('.mvb .mv'))return;
+  const old=o.closest('.nm-back'),y=[old.scrollTop,o.scrollTop];redo=true;M.openProfile();const n=[...document.querySelectorAll('.nm.pf')].pop(),nb=n.closest('.nm-back');nb.style.animation=n.style.animation='none';old.remove();document.body.style.overflow='hidden';nb.scrollTop=y[0];n.scrollTop=y[1];setTimeout(()=>{redo=false})});
 tick('open');
 })();
