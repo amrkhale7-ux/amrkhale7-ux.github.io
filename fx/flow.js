@@ -41,6 +41,7 @@ if(g&&!reduce){
   const intro=()=>{
     const home=document.getElementById('home');if(!home||home.hidden)return;
     /* the growing logo is the entrance now: only the bar comes in with it */
+    if(document.documentElement.classList.contains('opn'))return; /* the opening in wave.js brings everything in */
     if(document.documentElement.classList.contains('stg')){g.from('.se-stage',{opacity:0,duration:.6,ease:'power2.out',clearProps:'opacity'});g.from('.bnav',{opacity:0,duration:.5,delay:.2,clearProps:'opacity'});return} /* opened straight into a subject: no entrance */
     const tl=g.timeline({defaults:{ease:'power3.out',clearProps:'transform,opacity,filter'}});
     tl.from('.cover .mid',{opacity:0,y:-12,scale:.97,duration:.7})

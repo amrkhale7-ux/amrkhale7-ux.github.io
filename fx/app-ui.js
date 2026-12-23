@@ -30,7 +30,7 @@ const jget=(k,d)=>{try{return JSON.parse(get(k))||d}catch(e){return d}};
     lg.style.width=big+'px';lg.style.transform=`translate(-50%,-50%) translateY(${(cy-HH/2).toFixed(1)}px) scale(${k.toFixed(4)})`;
     ov.style.opacity=m1;ov.style.transform=`translate(-50%,-50%) translateY(${(cy+L/2+g+mh*k/2-HH/2).toFixed(1)}px) scale(${k.toFixed(4)})`;
     const c=Math.min(1,h*1.35/N).toFixed(4);cL.style.transform=cR.style.transform=`scale(${c})`;hg.forEach(n=>n.style.opacity=1-mv);
-    ln.style.opacity=ss(0,.1,out);ln.style.transform=`translateY(${(h-3).toFixed(1)}px)`;
+    const wv=window.oykaRide&&on?window.oykaRide(h,HH,out):0;ln.style.opacity=ss(0,.1,out)*(1-wv);ln.style.transform=`translateY(${(h-3).toFixed(1)}px)`;
     const gone=ss(0,.16,out);ti.style.opacity=hi.style.opacity=1-gone;ti.style.visibility=hi.style.visibility=gone>=1?'hidden':''}
   const tall=()=>cl(st.getBoundingClientRect().bottom,BAR,HH);
   /* Once it has shrunk it is over for this visit. Its empty space is taken out only when the scroll has come to rest and no finger is down, so the page never jumps;
@@ -54,7 +54,7 @@ const jget=(k,d)=>{try{return JSON.parse(get(k))||d}catch(e){return d}};
     root.classList.remove('stg');paint(BAR);const d=a.getBoundingClientRect().top-y0,at=Math.max(0,scrollY+d);const S=window.__oykaScr;if(S&&S['']!=null)S['']=Math.max(0,S['']+d);scrollTo(0,at)}
   /* laptop and tablet: the search box isn't sticky there, so when results shorten the page make sure the box is not left behind the header */
   const qi=$('q'),sp=$('strip');let qt=0;if(qi&&sp)qi.addEventListener('input',()=>{clearTimeout(qt);if(innerWidth<761)return;qt=setTimeout(()=>{const y=sp.getBoundingClientRect().top;if(y<BAR)scrollTo({top:Math.max(0,scrollY+y-BAR-8),behavior:'smooth'})},380)});
-  window.oykaStage={end,skip,drop,name,get bar(){return BAR},get on(){return on},get past(){return !on||scrollY>=end()-4}};
+  window.oykaStage={redo:onSize,end,skip,drop,name,get bar(){return BAR},get on(){return on},get past(){return !on||scrollY>=end()-4}};
 })();
 
 /* ---------- 2 · name screen: Swarm Cursor with a mouse, a spark under the finger on a phone ---------- */
