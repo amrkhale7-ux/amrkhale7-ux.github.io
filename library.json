@@ -648,7 +648,17 @@
       "name": "Public health",
       "description": "",
       "show": true,
-      "files": []
+      "files": [
+        {
+          "part": "important",
+          "kind": "summary",
+          "title_en": "Public Health Written Questions",
+          "title_ar": "",
+          "file": "/files/Public_Health_Written_Questions_oyka.pdf",
+          "pages": 9,
+          "added": "2026-12-27"
+        }
+      ]
     },
     {
       "name": "First aid",

@@ -188,5 +188,10 @@
   "q": "/quiz/PT_Cardio_Zatona_oyka.json",
   "mcq": 0,
   "written": 65
+ },
+ "/files/Public_Health_Written_Questions_oyka.pdf": {
+  "q": "/quiz/Public_Health_Written_Questions_oyka.json",
+  "mcq": 0,
+  "written": 18
  }
 }

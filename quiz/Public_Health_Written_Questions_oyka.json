@@ -1,0 +1,193 @@
+{
+ "mcq": [],
+ "written": [
+  {
+   "q": "Enumerate the specific measures of primary prevention.",
+   "a": [
+    "Artificial immunization.",
+    "Chemoprophylaxis.",
+    "⁧ملحوظة: دول الـ specific بس. الـ general measures حاجة تانية: sanitation للمية والقمامة والصرف والأكل، وأماكن الترفيه، والـ health education.⁩"
+   ]
+  },
+  {
+   "q": "Enumerate the quarantinable (international) diseases.",
+   "a": [
+    "Plague.",
+    "Yellow fever.",
+    "Cholera.",
+    "Smallpox.",
+    "⁧ملحوظة: متخلطهمش بـ Section I في عزل الحالات (سلايد ‎15‎): cholera, plague, anthrax, yellow fever. الـ anthrax هناك، والـ smallpox هنا.⁩"
+   ]
+  },
+  {
+   "q": "Enumerate the measures for controlling contacts.",
+   "a": [
+    "Enlistment: name, age, sex, occupation, address, work.",
+    "Examination.",
+    "Prevent contact with the case, for the benefit of both.",
+    "Put contacts under surveillance, segregation or isolation.",
+    "Laboratory examination in diseases having incubatory and contact carriers: excluded from work and examined until giving three consecutive negative results (food handlers, and school children for diphtheria).",
+    "Specific protection by immunization or chemoprophylaxis.",
+    "Health education.",
+    "Surveillance: medical supervision during the usual incubation period; examined every day, not segregated from activity (meningitis).",
+    "Segregation: exclusion from work in diseases having incubatory and contact carriers (diphtheria, streptococci), in children, teachers and food handlers.",
+    "Isolation: only in plague and pneumonic plague (10 days) and pneumonic anthrax (7 days), during the incubation period.",
+    "⁧ملحوظة: السبع نقط هما الإجابة، والتلات سطور اللي تحتهم شرح النقطة ‎4‎ لو حبيت تزود.⁩"
+   ]
+  },
+  {
+   "q": "Enumerate the community measures used in epidemics.",
+   "a": [
+    "Control of environment: superchlorination of water, food sanitation and fly control.",
+    "Health education.",
+    "Specific prevention: mass immunization and chemoprophylaxis.",
+    "Control measures: segregation in cases of cerebrospinal meningitis.",
+    "Epidemiological investigation, to trace the source and channels."
+   ]
+  },
+  {
+   "q": "Enumerate the measures for preventing hospital (nosocomial) infection.",
+   "a": [
+    "Sanitary hospital environment: sanitation of the environment surrounding the hospital.",
+    "Hospital personnel: pre-employment examination and sound health.",
+    "Sterilization and asepsis.",
+    "Vaccinations and chemoprophylaxis.",
+    "Administrative regulation.",
+    "Early case finding.",
+    "Prevention of cross infection: hospital design, isolated wards, isolated cubicles, precautions for personnel."
+   ]
+  },
+  {
+   "q": "Mention the features of the developing-country population pyramid.",
+   "a": [
+    "Broad base, due to high birth rate.",
+    "Becomes narrow as it gets higher and rapidly tapers, due to high age-specific mortality rates, especially in the young age group.",
+    "Short with a narrow top, due to a lower mean of life expectancy.",
+    "The age group 0–15 constitutes a big part of the pyramid.",
+    "⁧ملحوظة: اكتب السبب مع كل صفة: القاعدة من المواليد، والميل من الوفيات، والقمة من متوسط العمر.⁩"
+   ]
+  },
+  {
+   "q": "Mention the features of the developed-country population pyramid.",
+   "a": [
+    "Narrow base, due to a low birth rate.",
+    "Tapers gradually, due to lower age-specific death rate.",
+    "High with a flat top, due to a longer average of life expectancy; more people live to older ages.",
+    "The age group 0–15 constitutes a lower portion of the pyramid.",
+    "⁧ملحوظة: عكس الدول النامية في الأربع نقط بنفس الترتيب.⁩"
+   ]
+  },
+  {
+   "q": "Mention the uses of the population pyramid.",
+   "a": [
+    "Schools: estimate the number of schools required in future years, by predicting the number of children likely to enter school at five years of age.",
+    "Industry: know the future labor force, in terms of persons over 16 years of age.",
+    "National Insurance: estimate the number of people of pensionable age.",
+    "Comparative study of the pyramids of developed and developing countries.",
+    "⁧ملحوظة: السلايد كاتبة personable age، والمقصود من السياق pensionable يعني سن المعاش.⁩"
+   ]
+  },
+  {
+   "q": "Mention the types of census.",
+   "a": [
+    "Who is counted: De facto: all persons present in the area on the date of census  |  De jure: persons who usually reside in the area",
+    "Regardless of: De facto: nationality or usual residence  |  De jure: their actual location on the census date",
+    "Used in: De facto: Egypt and England  |  De jure: USA",
+    "Ease: De facto: much easier to apply",
+    "⁧ملحوظة: facto يعني موجود فعلاً ساعة العد، وjure يعني مقيم هنا حتى لو مسافر.⁩"
+   ]
+  },
+  {
+   "q": "Write short notes on prevalence and incidence rates.",
+   "a": [
+    "1. Prevalence rate: (total no. of cases (new and old) of a certain disease in a certain locality and period of time) ÷ (total no. of population at risk in the same locality and time) × 1,000",
+    "2. Incidence rate (attack rate): (total no. of new cases ONLY of a certain disease in a certain locality and period of time) ÷ (total no. of population at risk in the same locality and time) × 1,000",
+    "Cases counted: Prevalence: new + old  |  Incidence: new only",
+    "Used in: Prevalence: chronic diseases, characterized by accumulation of patients  |  Incidence: mainly acute diseases, characterized by short illness",
+    "Examples: Prevalence: bilharziasis, diabetes mellitus  |  Incidence: whooping cough, measles",
+    "Obtained by: Prevalence: survey study among the target population",
+    "⁧ملحوظة: المقام واحد في الاتنين. الفرق كله في البسط: جديد وقديم، ولا جديد بس.⁩"
+   ]
+  },
+  {
+   "q": "Write a short note on maternal mortality rate.",
+   "a": [
+    "Importance: a valuable index to measure the quality of maternity care.",
+    "Formula: (deaths of women due to causes associated with pregnancy, births and puerperium in a certain year and locality) ÷ (total number of live births in the same locality and year) × 100,000",
+    "In Egypt: 63 per 100,000 live births in 2006 → 33 in 2015 → 17 in 2023.",
+    "⁧ملحوظة: دي الوحيدة هنا اللي مضروبة في ‎100,000‎، والمقام live births مش عدد الستات.⁩"
+   ]
+  },
+  {
+   "q": "Define case fatality rate and mention its uses.",
+   "a": [
+    "Formula: (total deaths from a certain disease) ÷ (total cases of the same disease in the same period and same area) × 100",
+    "Measuring disease severity.",
+    "Comparing diseases lethality.",
+    "Assessing efficiency of management or treatment.",
+    "⁧ملحوظة: التلات نقط المرقمة هما الـ uses.⁩"
+   ]
+  },
+  {
+   "q": "Enumerate the types of random samples.",
+   "a": [
+    "Random sample: every individual in the population has an equal chance of appearing in the sample.",
+    "Simple random: list the target population from first to last, then select by a randomization technique (computer software, random number generator, randomization tables).",
+    "Stratified random: divide the population into strata (age, sex, occupation, socioeconomic status, residence), then draw a random sample from each stratum.",
+    "Systematic random: number the houses or individuals, choose the first one randomly, then every (n)th, e.g. 5th, 10th or 15th.",
+    "Cluster: identify confined groups (schoolchildren, industrial workers, camp members, households), choose certain clusters randomly and survey only the individuals within them.",
+    "Multi-stage random: for national or widespread studies; a random sample is drawn successively from each stage (governorates → cities and towns → districts and villages → families and individuals)."
+   ]
+  },
+  {
+   "q": "Enumerate the types of non-random samples.",
+   "a": [
+    "Non-random sample: chosen by the investigator’s own judgment and experience; not representative, so results cannot be generalized; only suitable for pilot studies.",
+    "Convenience (haphazard, accidental): chosen by relative ease of access, e.g. friends, co-workers, shoppers at a single mall.",
+    "Snowball: for populations that are inaccessible or hard to find, e.g. drug addicts; the first respondent refers an acquaintance, and so on.",
+    "Judgmental (purposive): the researcher chooses who would be appropriate; used when few people have expertise in the area, or the interest is a specific field or a small group."
+   ]
+  },
+  {
+   "q": "Mention the advantages of sampling.",
+   "a": [
+    "Saves time, effort and money, while giving the required data.",
+    "Allows fulfillment of work with limited resources (manpower, equipment and financing).",
+    "Decreases possible errors."
+   ]
+  },
+  {
+   "q": "Enumerate the steps of a survey study.",
+   "a": [
+    "Define the place of work, time and target population.",
+    "Determine the objectives of the study.",
+    "Prepare the requirements: team of work, equipment and apparatus, sheets of study (questionnaire), facilities (accommodation, transport), financing.",
+    "Approach the target population and community leaders, so they know the nature, objectives and benefits and become cooperative.",
+    "Execution: a pilot study on a small representative group first, to see how work will go on and test filling the sheet, then the fieldwork.",
+    "Collect the filled sheets, for analysis and presentation of the data.",
+    "Prepare a report: results, discussion, deductions and recommendations.",
+    "Apply the results to plan management of the disease or problem; then repeat the survey for evaluation.",
+    "⁧ملحوظة: امشي بترتيب الشغل نفسه: حدد، هدف، جهّز، كلّم الناس، نفّذ، اجمع، اكتب، طبّق.⁩"
+   ]
+  },
+  {
+   "q": "Classify the types of data.",
+   "a": [
+    "1. Qualitative · nominal: names only, e.g. races can be classified into white and black.",
+    "1. Qualitative · ordinal: classified in an organized order, e.g. severity of disease: mild, moderate, severe.",
+    "2. Quantitative · discrete: complete numbers without fractions, e.g. number of pupils per classroom, cases attending the outpatient clinic, health centers in each governorate.",
+    "2. Quantitative · continuous: measurements or readings that may have fractions, e.g. age, height, weight.",
+    "⁧ملحوظة: سلايد ‎31‎ فيها كمان «two types of data collection» وهما primary وsecondary. لو السؤال جه عن طرق الجمع تبقى إجابته سؤال ‎18‎.⁩"
+   ]
+  },
+  {
+   "q": "Differentiate between primary and secondary data.",
+   "a": [
+    "Source: Primary data: collected directly by the investigator or his colleagues, to achieve certain goals  |  Secondary data: already available as monthly or annual reports from medical records",
+    "Cost and time: Primary data: costly and time consuming  |  Secondary data: minimal cost",
+    "Accuracy and completeness: Primary data: most of the needed information, with accuracy and completeness  |  Secondary data: not always the information the investigators are looking for",
+    "Obtained from: Primary data: Experiment، Questionnaire، Observation، Interview  |  Secondary data: Review of literature، Official and non-official reports، Library approach"
+   ]
+  }
+ ]
+}
