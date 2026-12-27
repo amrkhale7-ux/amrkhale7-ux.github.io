@@ -213,5 +213,10 @@
   "q": "/quiz/Research_Methodology_oyka.json",
   "mcq": 30,
   "written": 0
+ },
+ "/files/Doctor_Focus_Questions_PT_Internal_oyka.pdf": {
+  "q": "/quiz/Doctor_Focus_Questions_PT_Internal_oyka.json",
+  "mcq": 91,
+  "written": 35
  }
 }

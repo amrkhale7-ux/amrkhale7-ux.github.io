@@ -1,0 +1,2193 @@
+{
+ "mcq": [
+  {
+   "q": "A small push from behind sways the patient forward. In the ankle strategy, the muscles contract in which order?",
+   "o": [
+    "Tibialis anterior → quadriceps → abdominals",
+    "Gastrocnemius → hamstrings → paraspinals",
+    "Abdominals → quadriceps → tibialis anterior",
+    "Paraspinals → hamstrings → gastrocnemius"
+   ],
+   "a": 1,
+   "x": {
+    "r": "الميل لقدام بيشغل العضلات اللي ورا، والبداية من تحت لفوق (distal to proximal).",
+    "w": [
+     "ده لما المريض يميل لورا، مش لقدام.",
+     "",
+     "البداية من فوق دي بتاعة الـ hip strategy.",
+     "ده الترتيب بالعكس، الـ ankle strategy بتبدأ من تحت (distal) لفوق."
+    ],
+    "p": "Management of Balance Disorder in Old Age · slide 35"
+   }
+  },
+  {
+   "q": "In the ankle strategy, a patient sways BACKWARD. Which muscle group is activated first?",
+   "o": [
+    "Tibialis anterior group",
+    "Gastrocnemius",
+    "Paraspinal muscles",
+    "Abdominal muscles"
+   ],
+   "a": 0,
+   "x": {
+    "r": "الميل لورا: tibialis anterior وبعدها quadriceps وبعدها abdominals.",
+    "w": [
+     "",
+     "دي أول عضلة لما الميل يبقى لقدام.",
+     "دي أول عضلة في الـ hip strategy لما الميل يبقى لورا.",
+     "دي آخر عضلة في الترتيب هنا، مش الأولى."
+    ],
+    "p": "Management of Balance Disorder in Old Age · slide 36"
+   }
+  },
+  {
+   "q": "Which pair is matched correctly?",
+   "o": [
+    "Hip strategy: distal to proximal",
+    "Ankle strategy: proximal to distal",
+    "Stepping strategy: no movement of the feet",
+    "Ankle strategy: distal to proximal"
+   ],
+   "a": 3,
+   "x": {
+    "r": "الـ ankle من تحت لفوق، والـ hip من فوق لتحت. دي أكتر نقطة بتتلخبط.",
+    "w": [
+     "الـ hip strategy بتبدأ من فوق لتحت (proximal to distal).",
+     "الـ ankle strategy بتبدأ من تحت لفوق.",
+     "الـ stepping أصلها إن المريض ياخد خطوة.",
+     ""
+    ],
+    "p": "Management of Balance Disorder in Old Age · slide 35, 38"
+   }
+  },
+  {
+   "q": "The metro stops suddenly and the passenger takes a quick step to avoid falling. This is the:",
+   "o": [
+    "Ankle strategy",
+    "Stepping strategy",
+    "Hip strategy",
+    "Vestibular strategy"
+   ],
+   "a": 1,
+   "x": {
+    "r": "القوة كبيرة وطلّعت الـ COM برا حدود الثبات، فلازم خطوة توسّع قاعدة الارتكاز.",
+    "w": [
+     "دي للخبطة الصغيرة، والرجل بتفضل ثابتة مكانها.",
+     "",
+     "دي ثني أو فرد سريع في الـ hip من غير ما تاخد خطوة.",
+     "مش من التلاتة اللي في المحاضرة."
+    ],
+    "p": "Management of Balance Disorder in Old Age · slide 40"
+   }
+  },
+  {
+   "q": "Arrange the strategies from the SMALLEST to the LARGEST perturbing force:",
+   "o": [
+    "Ankle → stepping → hip",
+    "Stepping → hip → ankle",
+    "Hip → ankle → stepping",
+    "Ankle → hip → stepping"
+   ],
+   "a": 3,
+   "x": {
+    "r": "كل ما القوة تزيد بتنقل من ankle لـ hip وبعدها stepping.",
+    "w": [
+     "الـ stepping لأكبر قوة، فتيجي في الآخر.",
+     "ده الترتيب من الأكبر للأصغر.",
+     "الـ ankle للخبطة الأصغر، فتيجي قبل الـ hip.",
+     ""
+    ],
+    "p": "Management of Balance Disorder in Old Age · slide 35, 37, 40"
+   }
+  },
+  {
+   "q": "A patient starts balance training while his cataract, sedative drugs and fear of falling are still untreated. The training is likely to be:",
+   "o": [
+    "Contraindicated for life",
+    "Effective only for static balance",
+    "Useless until the risk factors are managed",
+    "Fully effective, since exercise is the first line"
+   ],
+   "a": 2,
+   "x": {
+    "r": "لازم الـ risk factors تتعالج أو تتعدل الأول، وإلا الشغل كله يروح على الفاضي.",
+    "w": [
+     "التمارين مش ممنوعة، بس تيجي بعد ما الأسباب تتظبط.",
+     "مفيش حاجة في المحاضرة بتفصل الـ static هنا، المشكلة في السبب نفسه.",
+     "",
+     "أول خطوة هي الـ risk factors، والتمارين بعدها."
+    ],
+    "p": "Management of Balance Disorder in Old Age · slide 4–5"
+   }
+  },
+  {
+   "q": "The patient fell in the bathroom at night after tripping over a loose bathmat. This points to a(n):",
+   "o": [
+    "Musculoskeletal factor",
+    "Environmental factor",
+    "Sensory factor",
+    "Medication factor"
+   ],
+   "a": 1,
+   "x": {
+    "r": "كلمة at night يعني إضاءة ضعيفة، والـ bathmat سايبة: الاتنين من البيئة حواليه.",
+    "w": [
+     "ده خشونة الركبة مش المشاية.",
+     "",
+     "ضعف النظر هو الـ sensory، إنما النور والمشاية من البيت نفسه.",
+     "ده الـ diazepam مش المشاية."
+    ],
+    "p": "Management of Balance Disorder in Old Age · slide 3, 5"
+   }
+  },
+  {
+   "q": "A patient on an antihypertensive overdose keeps falling. The physiotherapist should:",
+   "o": [
+    "Write a report to the physician to review the dose",
+    "Halve the dose and follow up",
+    "Ignore it and continue the exercises",
+    "Stop the drug himself"
+   ],
+   "a": 0,
+   "x": {
+    "r": "إنت بتلاحظ وبتكتب report، والمتخصص هو اللي يحدد الجرعة.",
+    "w": [
+     "",
+     "برضه تعديل جرعة، ومش من حقك.",
+     "الدوا ممكن يكون هو سبب الوقوع، فلازم يتراجع.",
+     "تعديل الجرعة شغل الدكتور المتخصص مش شغلك."
+    ],
+    "p": "Management of Balance Disorder in Old Age · slide 4–5"
+   }
+  },
+  {
+   "q": "Static balance is made harder by narrowing the base of support. The correct order is:",
+   "o": [
+    "Semi-tandem → feet together → tandem → single leg",
+    "Feet together → semi-tandem → tandem → single leg",
+    "Tandem → feet together → single leg → semi-tandem",
+    "Single leg → tandem → semi-tandem → feet together"
+   ],
+   "a": 1,
+   "x": {
+    "r": "بنضيّق القاعدة واحدة واحدة لحد ما يقف على رجل واحدة.",
+    "w": [
+     "الـ feet together هو أول وضع.",
+     "",
+     "الـ feet together أسهل من الـ tandem فلازم ييجي قبله.",
+     "ده من الأصعب للأسهل."
+    ],
+    "p": "Management of Balance Disorder in Old Age · slide 18–19"
+   }
+  },
+  {
+   "q": "While training the stepping strategy on a treadmill, the patient should be:",
+   "o": [
+    "Left alone to build confidence",
+    "Asked to close his eyes from the start",
+    "Secured with a belt",
+    "Trained at a very high speed"
+   ],
+   "a": 2,
+   "x": {
+    "r": "السرعة بتزيد وتقل فجأة عشان ياخد خطوة، فلازم حماية من الوقوع.",
+    "w": [
+     "ممنوع تسيبه لوحده، هيقع.",
+     "ده يزود الخطر، وقفل العين بييجي في مرحلة متقدمة.",
+     "",
+     "السرعة بتتغير بالراحة عشان ميوقعش."
+    ],
+    "p": "Management of Balance Disorder in Old Age · slide 46"
+   }
+  },
+  {
+   "q": "The balance program should be planned for each patient separately because:",
+   "o": [
+    "The physician chooses the exercises",
+    "Every patient has different history and conditions",
+    "One fixed program suits all old patients",
+    "Old patients cannot exercise"
+   ],
+   "a": 1,
+   "x": {
+    "r": "كل مريض له history وأدوية ومشاكل مختلفة، فالبرنامج individualized.",
+    "w": [
+     "التمارين شغل الـ physiotherapist.",
+     "",
+     "مفيش برنامج ثابت يمشي على كل الناس.",
+     "بيتمرنوا عادي بس حسب حالتهم."
+    ],
+    "p": "Management of Balance Disorder in Old Age · slide 4"
+   }
+  },
+  {
+   "q": "Stimulation of the SATIETY center leads to:",
+   "o": [
+    "Inhibition of the feeding center",
+    "Increased appetite",
+    "Release of ghrelin",
+    "Hyperphagia"
+   ],
+   "a": 0,
+   "x": {
+    "r": "الاتنين عكس بعض: لما مركز الشبع يشتغل بيوقف مركز الأكل.",
+    "w": [
+     "",
+     "العكس، مركز الشبع بيوقف الأكل.",
+     "مش الأثر المذكور، الأثر هو تثبيط الـ feeding center.",
+     "دي من تنشيط الـ feeding center."
+    ],
+    "p": "Obesity · slide 10"
+   }
+  },
+  {
+   "q": "When the LATERAL hypothalamic nuclei are overactive, the patient has:",
+   "o": [
+    "No change in food intake",
+    "Early satiety",
+    "Hyperphagia",
+    "Anorexia"
+   ],
+   "a": 2,
+   "x": {
+    "r": "الـ lateral nuclei هي الـ feeding center، وتنشيطها يعني أكل كتير.",
+    "w": [
+     "المركز ده هو اللي بيتحكم في الأكل.",
+     "الشبع من الـ medial nuclei.",
+     "",
+     "دي من تثبيط الـ feeding center مش تنشيطه."
+    ],
+    "p": "Obesity · slide 10"
+   }
+  },
+  {
+   "q": "Which of these is a LONG-term factor of food intake?",
+   "o": [
+    "Psychological factors",
+    "Stomach fullness",
+    "Taste receptors in the mouth",
+    "Environmental temperature"
+   ],
+   "a": 3,
+   "x": {
+    "r": "الـ long-term تلاتة: glucostatic وlipostatic وtemperature.",
+    "w": [
+     "ده short-term.",
+     "ده short-term.",
+     "ده short-term.",
+     ""
+    ],
+    "p": "Obesity · slide 11–12"
+   }
+  },
+  {
+   "q": "A 45-year-old man has a waist of 112 cm with thin legs. His obesity is:",
+   "o": [
+    "Pear-shaped, with visceral fat",
+    "Apple-shaped, with visceral fat",
+    "Pear-shaped, with subcutaneous fat",
+    "Apple-shaped, with low medical risk"
+   ],
+   "a": 1,
+   "x": {
+    "r": "الدهون فوق خط الوسط، والوسط أكتر من 102 سم يبقى visceral وخطر أعلى.",
+    "w": [
+     "الـ pear تحت خط الوسط، والدهون فيها subcutaneous.",
+     "",
+     "الدهون هنا فوق الوسط مش تحته.",
+     "الـ apple هي الأخطر."
+    ],
+    "p": "Obesity · slide 25–26"
+   }
+  },
+  {
+   "q": "The complication MOST expected in a pear-shaped woman is:",
+   "o": [
+    "Coronary heart disease",
+    "Type 2 diabetes",
+    "Metabolic syndrome",
+    "Knee osteoarthritis"
+   ],
+   "a": 3,
+   "x": {
+    "r": "الدهون تحت الوسط وsubcutaneous، فالمشكلة غالبًا في المفاصل اللي شايلة الوزن.",
+    "w": [
+     "الخطر ده أعلى في الـ apple.",
+     "مرتبط أكتر بالـ visceral fat.",
+     "دي أكتر في الـ apple بسبب الـ visceral fat.",
+     ""
+    ],
+    "p": "Obesity · slide 26"
+   }
+  },
+  {
+   "q": "In a FEMALE, skin-fold thickness indicates fat accumulation when it is more than:",
+   "o": [
+    "40 mm",
+    "88 mm",
+    "50 mm",
+    "30 mm"
+   ],
+   "a": 2,
+   "x": {
+    "r": "40 mm في الرجالة و50 mm في الستات.",
+    "w": [
+     "ده رقم الرجالة.",
+     "88 سم ده محيط الوسط في الستات.",
+     "",
+     "مش الرقم، في الستات 50."
+    ],
+    "p": "Obesity · slide 29"
+   }
+  },
+  {
+   "q": "A bodybuilder has a BMI of 41. He is NOT considered obese because:",
+   "o": [
+    "His weight is muscle, not excess fat",
+    "BMI is only used for children",
+    "BMI 41 is within normal",
+    "His height was not measured"
+   ],
+   "a": 0,
+   "x": {
+    "r": "السمنة تعريفها دهون زيادة مش وزن زيادة، والـ BMI مش بيفرّق بين العضل والدهن.",
+    "w": [
+     "",
+     "بيتستخدم للكبار، والأطفال ليهم charts.",
+     "النورمال من ‎18.5‎ لـ ‎24.9‎.",
+     "الـ BMI أصلًا محسوب بالطول."
+    ],
+    "p": "Obesity · slide 3, 22"
+   }
+  },
+  {
+   "q": "Using 1 kcal/kg/hour, the basal metabolic rate of an 80-kg patient is:",
+   "o": [
+    "2304 kcal/day",
+    "800 kcal/day",
+    "1920 kcal/day",
+    "2400 kcal/day"
+   ],
+   "a": 2,
+   "x": {
+    "r": "‎80 × 24‎ ساعة = 1920.",
+    "w": [
+     "ده بعد الضرب في activity factor ‎1.2‎.",
+     "ده ‎80 × 10‎، والمفروض × 24 ساعة.",
+     "",
+     "ده لمريض وزنه 100 كيلو."
+    ],
+    "p": "Obesity · slide 34"
+   }
+  },
+  {
+   "q": "A patient needs 2400 kcal/day to keep his weight. For weight reduction he is given:",
+   "o": [
+    "1400–1900 kcal/day",
+    "2900–3400 kcal/day",
+    "500–1000 kcal/day",
+    "2400 kcal/day"
+   ],
+   "a": 0,
+   "x": {
+    "r": "بنطرح من 500 لـ 1000 من الاحتياج اليومي.",
+    "w": [
+     "",
+     "ده يزوّد الوزن.",
+     "ده اللي بيتطرح مش اللي بياخده.",
+     "ده يثبّت الوزن مش ينزّله."
+    ],
+    "p": "Obesity · slide 34, 36"
+   }
+  },
+  {
+   "q": "A man weighs 70 kg and is 1.72 m tall. His BMI is about:",
+   "o": [
+    "28.5 kg/m² (overweight)",
+    "40.7 kg/m² (obesity class III)",
+    "17.9 kg/m² (underweight)",
+    "23.7 kg/m² (normal)"
+   ],
+   "a": 3,
+   "x": {
+    "r": "الطول بالمتر وتربّعه: ‎1.72 × 1.72 = 2.96‎، و‎70 ÷ 2.96 = 23.7‎.",
+    "w": [
+     "الحساب غلط: 70 ÷ (‎1.72 × 1.72‎).",
+     "كده قسمت على الطول من غير ما تربّعه.",
+     "الحساب غلط: ‎70 ÷ 2.96‎ تقريبًا ‎23.7‎.",
+     ""
+    ],
+    "p": "Obesity · slide 20–21"
+   }
+  },
+  {
+   "q": "When calories in equal calories out, body weight will:",
+   "o": [
+    "Change only in females",
+    "Stay fixed",
+    "Decrease",
+    "Increase"
+   ],
+   "a": 1,
+   "x": {
+    "r": "الميزان متساوي يبقى الوزن ثابت، وعلاجك كله لعب على الكفتين.",
+    "w": [
+     "القاعدة واحدة في الاتنين.",
+     "",
+     "يقل لو الخارج أكتر من الداخل.",
+     "يزيد لو الداخل أكتر من الخارج."
+    ],
+    "p": "Obesity · slide 3, 7"
+   }
+  },
+  {
+   "q": "Slow eating with good mastication helps the obese patient because it:",
+   "o": [
+    "Gives leptin and taste receptors time to act",
+    "Blocks lipase",
+    "Raises the BMR to double",
+    "Stimulates the feeding center"
+   ],
+   "a": 0,
+   "x": {
+    "r": "الـ leptin بياخد وقت لحد ما يطلع، واللي بياكل بسرعة بيخلّص قبل ما يشبع.",
+    "w": [
+     "",
+     "ده شغل الـ orlistat.",
+     "مفيش كلام عن كده في المحاضرة.",
+     "العكس، بيساعد مركز الشبع."
+    ],
+    "p": "Obesity · slide 11–12, 40"
+   }
+  },
+  {
+   "q": "Weight should be lost gradually because rapid loss may cause:",
+   "o": [
+    "Increased leptin release",
+    "Gallstones and muscle loss",
+    "Higher bone density",
+    "Hyperplasia of fat cells"
+   ],
+   "a": 1,
+   "x": {
+    "r": "التخسيس السريع: gallstones وnausea وfatigue وheadache وconstipation وmuscle loss.",
+    "w": [
+     "مش من الأعراض المذكورة.",
+     "",
+     "مش من الأعراض المذكورة.",
+     "دي من زيادة الأكل مش من التخسيس."
+    ],
+    "p": "Obesity · slide 38"
+   }
+  },
+  {
+   "q": "Which treatment stays with the patient at EVERY level of the obesity pyramid?",
+   "o": [
+    "Liposuction",
+    "Orlistat",
+    "Bariatric surgery",
+    "Lifestyle modification"
+   ],
+   "a": 3,
+   "x": {
+    "r": "الدايت والتمارين والسلوك ثابتين، والأدوية والجراحة إضافة عليهم.",
+    "w": [
+     "مبقتش مستخدمة زي الأول بسبب مضاعفاتها.",
+     "الأدوية بتضاف لما الـ BMI يعلى.",
+     "دي لآخر مرحلة بس.",
+     ""
+    ],
+    "p": "Obesity · slide 32–33"
+   }
+  },
+  {
+   "q": "A pregnant woman asks for a weight-loss program now. You should:",
+   "o": [
+    "Start severe calorie restriction",
+    "Give orlistat only",
+    "Start a low-carb diet",
+    "Postpone it until after delivery"
+   ],
+   "a": 3,
+   "x": {
+    "r": "الحمل من موانع التخسيس، والبرنامج يبدأ بعد الولادة وظبط الرضاعة.",
+    "w": [
+     "ده خطر حتى على الشخص العادي.",
+     "برضه ممنوع، التخسيس كله بيتأجل.",
+     "الحمل contraindication للتخسيس.",
+     ""
+    ],
+    "p": "Obesity · slide 45"
+   }
+  },
+  {
+   "q": "A patient has a blood pressure of 146/94 mmHg. This is:",
+   "o": [
+    "Grade I (mild) hypertension",
+    "Grade II (moderate) hypertension",
+    "Grade III (severe) hypertension",
+    "Prehypertension"
+   ],
+   "a": 0,
+   "x": {
+    "r": "Grade I: السيستوليك ‎140–159‎ والدياستوليك ‎90–99‎.",
+    "w": [
+     "",
+     "دي من ‎160/100‎.",
+     "دي من ‎180/110‎.",
+     "دي لحد ‎139/89‎ بس."
+    ],
+    "p": "Hypertension · slide 4"
+   }
+  },
+  {
+   "q": "A blood pressure of 172/104 mmHg is classified as:",
+   "o": [
+    "Grade III (severe)",
+    "Prehypertension",
+    "Grade I (mild)",
+    "Grade II (moderate)"
+   ],
+   "a": 3,
+   "x": {
+    "r": "Grade II: السيستوليك ‎160–179‎ والدياستوليك ‎100–109‎.",
+    "w": [
+     "دي بتبدأ من ‎180/110‎.",
+     "دي لحد ‎139/89‎.",
+     "دي بتخلص عند ‎159/99‎.",
+     ""
+    ],
+    "p": "Hypertension · slide 4"
+   }
+  },
+  {
+   "q": "From one grade of hypertension to the next, the limits rise by:",
+   "o": [
+    "20 systolic and 20 diastolic",
+    "10 systolic and 20 diastolic",
+    "20 systolic and 10 diastolic",
+    "10 systolic and 10 diastolic"
+   ],
+   "a": 2,
+   "x": {
+    "r": "140 ← 160 ← 180 للسيستوليك، و90 ← 100 ← 110 للدياستوليك.",
+    "w": [
+     "الدياستوليك بيزيد 10 بس.",
+     "مقلوبة، الـ 20 للسيستوليك.",
+     "",
+     "السيستوليك بيزيد 20."
+    ],
+    "p": "Hypertension · slide 4"
+   }
+  },
+  {
+   "q": "A RENAL complication of hypertension is:",
+   "o": [
+    "Cerebral thrombosis",
+    "Left ventricular hypertrophy",
+    "Retinal hemorrhage",
+    "Nephrosclerosis"
+   ],
+   "a": 3,
+   "x": {
+    "r": "الكلى: nephrosclerosis وبعدها renal failure.",
+    "w": [
+     "دي على المخ.",
+     "دي على القلب.",
+     "دي على العين.",
+     ""
+    ],
+    "p": "Hypertension · slide 15"
+   }
+  },
+  {
+   "q": "A nervous patient has a single reading of 142/92 mmHg. The best step is to:",
+   "o": [
+    "Start drugs for life immediately",
+    "Tell him he is normal and discharge",
+    "Send him to the emergency room",
+    "Repeat the reading in different situations"
+   ],
+   "a": 3,
+   "x": {
+    "r": "التشخيص محتاج أكتر من قراءة عالية في أوقات مختلفة.",
+    "w": [
+     "قراءة واحدة مش كفاية للتشخيص.",
+     "لازم يتأكد الأول.",
+     "دي للأرقام الشديدة زي ‎180/110‎.",
+     ""
+    ],
+    "p": "Hypertension · slide 17"
+   }
+  },
+  {
+   "q": "A patient whose pressure rises only when he sees a doctor has:",
+   "o": [
+    "Post-exercise hypotension",
+    "Secondary hypertension",
+    "White coat hypertension",
+    "Malignant hypertension"
+   ],
+   "a": 2,
+   "x": {
+    "r": "الرهبة من الدكتور بترفع الضغط، فبنعيد القياس في موقف تاني.",
+    "w": [
+     "ده نزول ضغط بعد التمرين.",
+     "دي ليها مرض معين مسببها.",
+     "",
+     "مفيش كلام عنها هنا، والحالة دي بسبب الخوف."
+    ],
+    "p": "Hypertension · slide 17"
+   }
+  },
+  {
+   "q": "A patient arrives with 185/115 mmHg. You should:",
+   "o": [
+    "Start aerobic exercise to lower it",
+    "Refer him to hospital now",
+    "Ask him to come back tomorrow",
+    "Repeat the reading next month"
+   ],
+   "a": 1,
+   "x": {
+    "r": "من ‎180/110‎ مش محتاج تستنى قراءات تانية، ده مستشفى على طول.",
+    "w": [
+     "مفيش تمارين في الأرقام دي.",
+     "",
+     "ممكن يحصل نزيف في المخ وهو مروّح.",
+     "ده مستوى خطر ميستناش."
+    ],
+    "p": "Hypertension · slide 4, 17"
+   }
+  },
+  {
+   "q": "Hypertensive EMERGENCY differs from urgency by the presence of:",
+   "o": [
+    "A family history",
+    "Headache only",
+    "Target-organ damage",
+    "A higher patient age"
+   ],
+   "a": 2,
+   "x": {
+    "r": "الاتنين يروحوا المستشفى، والفرق هل في عضو اتأثر ولا لأ.",
+    "w": [
+     "ده عامل في الـ primary مش فرق بينهم.",
+     "الصداع ممكن ييجي في الاتنين.",
+     "",
+     "السن مش هو الفرق."
+    ],
+    "p": "Hypertension · slide 17"
+   }
+  },
+  {
+   "q": "Hypertension is called the “silent killer” because:",
+   "o": [
+    "It affects speech",
+    "Most patients have no symptoms",
+    "It only occurs during sleep",
+    "It never causes complications"
+   ],
+   "a": 1,
+   "x": {
+    "r": "معظم الحالات بتتكتشف بالصدفة، وممكن تيجي بمضاعفة على طول.",
+    "w": [
+     "مالهاش علاقة بالكلام.",
+     "",
+     "مش مرتبط بالنوم.",
+     "مضاعفاته كتيرة وخطيرة."
+    ],
+    "p": "Hypertension · slide 16"
+   }
+  },
+  {
+   "q": "If total peripheral resistance rises, blood pressure stays normal only if:",
+   "o": [
+    "Heart rate rises",
+    "Aldosterone rises",
+    "Cardiac output falls",
+    "Stroke volume rises"
+   ],
+   "a": 2,
+   "x": {
+    "r": "BP = CO × TPR، فأي زيادة في طرف لازم يقابلها نقص في التاني.",
+    "w": [
+     "ده يزود الـ CO فيعلى الضغط أكتر.",
+     "بيحبس صوديوم ومية فيعلى الضغط.",
+     "",
+     "ده برضه يزود الـ CO."
+    ],
+    "p": "Hypertension · slide 7"
+   }
+  },
+  {
+   "q": "In lifestyle modification, which pair should be STOPPED completely?",
+   "o": [
+    "Smoking and alcohol",
+    "Fruits and vegetables",
+    "Fat and sodium",
+    "Weight and sodium"
+   ],
+   "a": 0,
+   "x": {
+    "r": "بنقلل 3: الوزن والصوديوم والدهون. وبنوقف 2: التدخين والكحول.",
+    "w": [
+     "",
+     "دول بنزودهم.",
+     "دول بنقللهم.",
+     "دول بنقللهم مش بنمنعهم."
+    ],
+    "p": "Hypertension · slide 20"
+   }
+  },
+  {
+   "q": "A grade III hypertensive patient asks to start exercise today. The correct answer is:",
+   "o": [
+    "Not suitable for exercise now",
+    "Exercise is safe in all grades",
+    "Start vigorous aerobic exercise",
+    "Start heavy resistance exercise"
+   ],
+   "a": 0,
+   "x": {
+    "r": "التمارين موصى بيها في الـ prehypertension وgrade 1 وgrade 2.",
+    "w": [
+     "",
+     "التمارين موصى بيها في grade 1 و2.",
+     "ده خطر عليه.",
+     "ده خطر عليه، والـ resistance أصلًا مش التمرين الأساسي."
+    ],
+    "p": "Hypertension · slide 21"
+   }
+  },
+  {
+   "q": "Which are the three recent techniques for lowering blood pressure in the lecture?",
+   "o": [
+    "Isometric training, stretching, cryotherapy",
+    "Cupping, dry needling, breathing exercise",
+    "Leg massage, hot packs, sauna",
+    "Head and neck trigger-point massage, leg trigger-point compression, breathing exercise"
+   ],
+   "a": 3,
+   "x": {
+    "r": "التلاتة بيزودوا الـ parasympathetic فالضغط ينزل.",
+    "w": [
+     "مش في المحاضرة.",
+     "الـ cupping والـ needling مش في المحاضرة.",
+     "مش في المحاضرة.",
+     ""
+    ],
+    "p": "Hypertension · slide 28"
+   }
+  },
+  {
+   "q": "In the lipid profile, which value is protective when it is HIGH?",
+   "o": [
+    "Triglycerides",
+    "Total cholesterol",
+    "LDL",
+    "HDL"
+   ],
+   "a": 3,
+   "x": {
+    "r": "الـ HDL هو المفيد، كل ما يزيد أحسن.",
+    "w": [
+     "كل ما تقل أحسن.",
+     "ارتفاعه ضار.",
+     "ده الضار.",
+     ""
+    ],
+    "p": "Hypertension · slide 18"
+   }
+  },
+  {
+   "q": "Which component of the vascular system drains excess interstitial fluid and shares in immunity?",
+   "o": [
+    "Lymphatics and lymph nodes",
+    "Arteries",
+    "Deep veins",
+    "Capillary valves"
+   ],
+   "a": 0,
+   "x": {
+    "r": "المكونات: arteries وveins وlymphatics، وكل واحد له وظيفة.",
+    "w": [
+     "",
+     "بتشيل الدم المؤكسد من القلب للجسم.",
+     "بترجّع الدم للقلب.",
+     "مش من المكونات التلاتة."
+    ],
+    "p": "Peripheral Vascular Examination · slide 4"
+   }
+  },
+  {
+   "q": "To feel the femoral pulse, the examiner presses deeply:",
+   "o": [
+    "Behind the medial malleolus",
+    "Medial to the biceps tendon",
+    "Lateral to the extensor hallucis longus",
+    "Below the inguinal ligament, midway"
+   ],
+   "a": 3,
+   "x": {
+    "r": "تحت الـ inguinal ligament في النص بين الـ symphysis pubis والـ ASIS، والرجل مفتوحة شوية.",
+    "w": [
+     "ده الـ posterior tibial.",
+     "ده الـ brachial.",
+     "ده الـ dorsalis pedis.",
+     ""
+    ],
+    "p": "Peripheral Vascular Examination · slide 24"
+   }
+  },
+  {
+   "q": "Your patient has a swollen, red, hot and tender calf. The safest action is to:",
+   "o": [
+    "Apply a hot pack and continue",
+    "Stop, write suspected DVT and refer for Doppler",
+    "Massage the calf to reduce the swelling",
+    "Start active ankle exercises at once"
+   ],
+   "a": 1,
+   "x": {
+    "r": "دي علامات اشتباه DVT، فبتوقف وتسجّل الاشتباه وتحوّل على duplex.",
+    "w": [
+     "مش بيعالج السبب وبيضيع وقت.",
+     "",
+     "ممكن الجلطة تتحرك وتبقى قاتلة.",
+     "نفس الخطر، لازم يتأكد التشخيص الأول."
+    ],
+    "p": "Peripheral Vascular Examination · slide 3, 34, 52"
+   }
+  },
+  {
+   "q": "Which finding does NOT fit deep vein thrombosis?",
+   "o": [
+    "Cold, pale skin",
+    "Swelling of one leg",
+    "Redness and hotness",
+    "Calf tenderness"
+   ],
+   "a": 0,
+   "x": {
+    "r": "البرودة والشحوب علامات ischemia، إنما الـ DVT: swelling وredness وhotness وtenderness.",
+    "w": [
+     "",
+     "من علاماته.",
+     "من علاماته.",
+     "من علاماته، وبنكشفها بالـ calf tender test."
+    ],
+    "p": "Peripheral Vascular Examination · slide 8, 11, 52"
+   }
+  },
+  {
+   "q": "Both carotid pulses are never palpated at the same time because it may cause:",
+   "o": [
+    "DVT in the neck",
+    "A false ABI reading",
+    "Syncope from reduced brain perfusion",
+    "Permanent hypertension"
+   ],
+   "a": 2,
+   "x": {
+    "r": "الاتنين مع بعض بيقللوا الدم اللي رايح للمخ، فالمريض ممكن يغمى عليه.",
+    "w": [
+     "مش ده السبب.",
+     "الـ ABI من الكاحل والدراع.",
+     "",
+     "مش ده السبب."
+    ],
+    "p": "Peripheral Vascular Examination · slide 22"
+   }
+  },
+  {
+   "q": "A turbulent-flow sound heard over a PERIPHERAL artery is called a:",
+   "o": [
+    "Bruit",
+    "Crepitus",
+    "Murmur",
+    "Thrill"
+   ],
+   "a": 0,
+   "x": {
+    "r": "على القلب murmur، وعلى الشريان bruit، وبالإيد thrill.",
+    "w": [
+     "",
+     "مالهاش علاقة بالدم.",
+     "دي نفس الفكرة بس على القلب.",
+     "دي بتتحس بالإيد مش بالسماعة."
+    ],
+    "p": "Peripheral Vascular Examination · slide 30"
+   }
+  },
+  {
+   "q": "The dorsalis pedis pulse is felt:",
+   "o": [
+    "Medial to the extensor hallucis longus tendon",
+    "Between the first and second metacarpals",
+    "In the web space between the first two toes",
+    "Lateral to the extensor hallucis longus tendon"
+   ],
+   "a": 3,
+   "x": {
+    "r": "بين الـ metatarsal الأول والتاني، على الناحية الـ lateral من الـ tendon.",
+    "w": [
+     "المكان lateral للـ tendon.",
+     "الـ metacarpals في الإيد.",
+     "ده غلط شائع، ارجع لورا على العضم.",
+     ""
+    ],
+    "p": "Peripheral Vascular Examination · slide 28"
+   }
+  },
+  {
+   "q": "A pulse assessment always includes three factors:",
+   "o": [
+    "Rate, rhythm and strength",
+    "Strength, scars and ulcers",
+    "Rate, color and temperature",
+    "Rhythm, pain and edema"
+   ],
+   "a": 0,
+   "x": {
+    "r": "العدد في الدقيقة، والانتظام، والقوة (volume).",
+    "w": [
+     "",
+     "دي من الـ inspection.",
+     "اللون والحرارة من الـ inspection والـ palpation.",
+     "الألم والـ edema مش من تقييم النبض."
+    ],
+    "p": "Peripheral Vascular Examination · slide 18"
+   }
+  },
+  {
+   "q": "A pulse that is palpable but weaker than expected is graded:",
+   "o": [
+    "4+",
+    "1+",
+    "2+",
+    "0"
+   ],
+   "a": 1,
+   "x": {
+    "r": "0 غايب، 1+ ضعيف، 2+ نورمال، 3+ زايد، 4+ bounding.",
+    "w": [
+     "ده bounding.",
+     "",
+     "ده النورمال.",
+     "ده مش محسوس خالص."
+    ],
+    "p": "Peripheral Vascular Examination · slide 19"
+   }
+  },
+  {
+   "q": "On inspection, a black toe suggests:",
+   "o": [
+    "Early ischemia",
+    "Peripheral cyanosis",
+    "Gangrene",
+    "Cellulitis"
+   ],
+   "a": 2,
+   "x": {
+    "r": "اللون أول حاجة بتشوفها: شاحب ischemia، أحمر inflammation، أزرق cyanosis، أسود gangrene.",
+    "w": [
+     "دي بتبقى شاحبة.",
+     "دي بتبقى زرقا.",
+     "",
+     "دي بتبقى حمرا."
+    ],
+    "p": "Peripheral Vascular Examination · slide 8"
+   }
+  },
+  {
+   "q": "To know whether bluish fingertips are central cyanosis, you should inspect the:",
+   "o": [
+    "Toenails only",
+    "Tongue and inner lips",
+    "Palm creases",
+    "Knee skin"
+   ],
+   "a": 1,
+   "x": {
+    "r": "لو الأغشية المخاطية زرقا يبقى central، غالبًا مشكلة قلب أو رئة.",
+    "w": [
+     "دي أطراف زيها زي الصوابع.",
+     "",
+     "مش بتفرّق.",
+     "مش بتفرّق."
+    ],
+    "p": "Peripheral Vascular Examination · slide 8"
+   }
+  },
+  {
+   "q": "While running your hand down the limb, the skin suddenly turns cold at mid-leg. The obstruction is:",
+   "o": [
+    "In the superficial veins",
+    "Distal to the cold area",
+    "Proximal to the cold area",
+    "In the opposite limb"
+   ],
+   "a": 2,
+   "x": {
+    "r": "نزول الحرارة بسيط وطبيعي وإنت نازل، إنما نزول مفاجئ يعني انسداد فوق المكان ده.",
+    "w": [
+     "ده فحص شرايين.",
+     "الدم اتقطع قبل المكان البارد مش بعده.",
+     "",
+     "الطرف التاني للمقارنة بس."
+    ],
+    "p": "Peripheral Vascular Examination · slide 14–15, 31"
+   }
+  },
+  {
+   "q": "In the 5 Ps of ischemia, coldness of the limb is called:",
+   "o": [
+    "Paresthesia",
+    "Pallor",
+    "Poikilothermia",
+    "Pulselessness"
+   ],
+   "a": 2,
+   "x": {
+    "r": "الخمسة: pain وpallor وpulselessness وparesthesia وpoikilothermia.",
+    "w": [
+     "دي تأثر الإحساس.",
+     "دي الشحوب.",
+     "",
+     "دي غياب النبض."
+    ],
+    "p": "Peripheral Vascular Examination · slide 16"
+   }
+  },
+  {
+   "q": "A scar along the calf together with a midline sternal scar suggests previous:",
+   "o": [
+    "Compartment release",
+    "Coronary artery bypass graft",
+    "Hip replacement",
+    "Varicose vein injection"
+   ],
+   "a": 1,
+   "x": {
+    "r": "الـ graft بيتاخد من الـ saphenous vein في الرجل، والصدر بيتفتح من النص.",
+    "w": [
+     "ده جرح في الرجل بس.",
+     "",
+     "مكان الجرح مختلف.",
+     "مش بيسيب جرح على الـ sternum."
+    ],
+    "p": "Peripheral Vascular Examination · slide 9, 11"
+   }
+  },
+  {
+   "q": "For a patient after a car accident, the investigation that also shows soft tissue and bone injury is:",
+   "o": [
+    "CT angiography",
+    "Capillary refill time",
+    "Ankle-brachial index",
+    "Color Doppler ultrasound"
+   ],
+   "a": 0,
+   "x": {
+    "r": "الـ CTA مفيد في الـ trauma لأنه بيوري الـ soft tissue والعضم مع الشرايين.",
+    "w": [
+     "",
+     "ده فحص إكلينيكي.",
+     "ده قياس ضغط مش تصوير.",
+     "ده للأوردة والـ DVT والـ PAD."
+    ],
+    "p": "Peripheral Vascular Examination · slide 34"
+   }
+  },
+  {
+   "q": "In the comparison of type 1 and type 2 diabetes, the insulin level in EARLY type 2 is usually:",
+   "o": [
+    "Absolutely deficient",
+    "Low because of autoimmune attack",
+    "Normal or high",
+    "Zero from birth"
+   ],
+   "a": 2,
+   "x": {
+    "r": "الـ beta cells شغالة وبتفرز، بس المستقبلات مش بترد، فممكن تفرز أكتر كمان.",
+    "w": [
+     "دي في type 1.",
+     "الـ autoimmune في type 1.",
+     "",
+     "مش بتحصل في type 2."
+    ],
+    "p": "Diabetes Mellitus Part 1 · slide 12, 21"
+   }
+  },
+  {
+   "q": "A 12-year-old thin child lost weight quickly and has ketones. Which row fits his diabetes?",
+   "o": [
+    "Rapid onset, needs insulin immediately",
+    "Slow onset, usually obese",
+    "Rapid onset, treated with oral drugs only",
+    "Slow onset, starts with lifestyle only"
+   ],
+   "a": 0,
+   "x": {
+    "r": "سن صغير ووزن نازل وketones يعني type 1.",
+    "w": [
+     "",
+     "ده type 2.",
+     "type 1 لازم أنسولين.",
+     "ده type 2."
+    ],
+    "p": "Diabetes Mellitus Part 1 · slide 19, 21"
+   }
+  },
+  {
+   "q": "A 17-year-old obese boy has the picture of type 2 diabetes. This type is called:",
+   "o": [
+    "LADA",
+    "Secondary diabetes",
+    "Gestational diabetes",
+    "MODY"
+   ],
+   "a": 3,
+   "x": {
+    "r": "MODY هو type 2 لما ييجي في السن الصغير.",
+    "w": [
+     "ده العكس: صورة type 1 في الكبار.",
+     "ده بسبب مرض أو دوا زي الكورتيزون.",
+     "ده مع الحمل.",
+     ""
+    ],
+    "p": "Diabetes Mellitus Part 1 · slide 8"
+   }
+  },
+  {
+   "q": "A 45-year-old man has autoimmune destruction of his beta cells. This type is called:",
+   "o": [
+    "Type 2 diabetes",
+    "MODY",
+    "LADA",
+    "Gestational diabetes"
+   ],
+   "a": 2,
+   "x": {
+    "r": "الـ autoimmune أصله في السن الصغير، ولما يتأخر للكبار يبقى LADA.",
+    "w": [
+     "سببه resistance مش autoimmune.",
+     "ده صورة type 2 في الصغيرين.",
+     "",
+     "ده مع الحمل."
+    ],
+    "p": "Diabetes Mellitus Part 1 · slide 8"
+   }
+  },
+  {
+   "q": "A fasting blood glucose of 118 mg/dL means:",
+   "o": [
+    "Diabetes",
+    "Prediabetes",
+    "Hypoglycemia",
+    "Normal"
+   ],
+   "a": 1,
+   "x": {
+    "r": "من 100 لـ 125 يبقى prediabetes.",
+    "w": [
+     "السكر من 126.",
+     "",
+     "دي أقل من 70.",
+     "النورمال أقل من 100."
+    ],
+    "p": "Diabetes Mellitus Part 1 · slide 23"
+   }
+  },
+  {
+   "q": "Two hours after 75 g glucose, the blood glucose is 210 mg/dL. The result is:",
+   "o": [
+    "Prediabetes",
+    "Diabetes",
+    "Not diagnostic",
+    "Normal"
+   ],
+   "a": 1,
+   "x": {
+    "r": "200 أو أكتر بعد ساعتين يبقى سكر.",
+    "w": [
+     "دي من 140 لـ 199.",
+     "",
+     "ده من التحاليل اللي بتشخّص.",
+     "النورمال أقل من 140."
+    ],
+    "p": "Diabetes Mellitus Part 1 · slide 23"
+   }
+  },
+  {
+   "q": "An HbA1c of 6.1% is:",
+   "o": [
+    "Prediabetes",
+    "Normal",
+    "Impossible in adults",
+    "Diabetes"
+   ],
+   "a": 0,
+   "x": {
+    "r": "من ‎5.7‎ لـ ‎6.4%‎ يبقى prediabetes.",
+    "w": [
+     "",
+     "النورمال أقل من ‎5.7%‎.",
+     "رقم عادي جدًا.",
+     "السكر من ‎6.5%‎."
+    ],
+    "p": "Diabetes Mellitus Part 1 · slide 23"
+   }
+  },
+  {
+   "q": "A patient controlled his diet for two days only before the tests. Which test will still show his real control?",
+   "o": [
+    "Random blood sugar",
+    "Two-hour glucose",
+    "HbA1c",
+    "Fasting blood glucose"
+   ],
+   "a": 2,
+   "x": {
+    "r": "بيقيس متوسط آخر شهرين أو تلاتة.",
+    "w": [
+     "عشوائي وبيتغير حسب الأكل.",
+     "بيتأثر باليومين دول.",
+     "",
+     "بيتأثر باليومين دول."
+    ],
+    "p": "Diabetes Mellitus Part 1 · slide 23"
+   }
+  },
+  {
+   "q": "A patient ate a big meal of his own choice, then did the two-hour glucose test. The mistake is that he should have taken:",
+   "o": [
+    "No food for two days",
+    "75 g glucose, then tested after 2 hours",
+    "Any meal, then tested after 30 minutes",
+    "Insulin before the test"
+   ],
+   "a": 1,
+   "x": {
+    "r": "التحليل بيشوف الجسم هيتصرف إزاي في 75 جرام جلوكوز بالظبط.",
+    "w": [
+     "المطلوب صيام 8 ساعات للـ fasting بس.",
+     "",
+     "لا الأكل مفتوح ولا الوقت نص ساعة.",
+     "ده يغيّر النتيجة."
+    ],
+    "p": "Diabetes Mellitus Part 1 · slide 23"
+   }
+  },
+  {
+   "q": "In a report, “impaired glucose tolerance” means:",
+   "o": [
+    "Type 1 diabetes",
+    "Prediabetes",
+    "Normal glucose",
+    "Hypoglycemia"
+   ],
+   "a": 1,
+   "x": {
+    "r": "نفس المرحلة باسم تاني في الكتب والتقارير.",
+    "w": [
+     "ده سكر فعلًا مش مرحلة قبله.",
+     "",
+     "ده أعلى من النورمال.",
+     "ده نزول السكر."
+    ],
+    "p": "Diabetes Mellitus Part 1 · slide 23"
+   }
+  },
+  {
+   "q": "Which symptom comes first and explains the excessive thirst?",
+   "o": [
+    "Polyphagia",
+    "Blurred vision",
+    "Polyuria",
+    "Fatigue"
+   ],
+   "a": 2,
+   "x": {
+    "r": "الجلوكوز الزايد بينزل في البول وبيسحب مية معاه، فالجسم يعطش.",
+    "w": [
+     "دي بسبب جوع الخلية.",
+     "دي من المضاعفات.",
+     "",
+     "دي من تكسير البروتين وقلة الطاقة."
+    ],
+    "p": "Diabetes Mellitus Part 1 · slide 18"
+   }
+  },
+  {
+   "q": "A diabetic patient eats a lot but stays hungry because:",
+   "o": [
+    "His blood glucose is low",
+    "The feeding center is damaged",
+    "Glucose cannot enter the cells",
+    "He lost his taste receptors"
+   ],
+   "a": 2,
+   "x": {
+    "r": "برا الخلية hyperglycemia وجوه الخلية جوع.",
+    "w": [
+     "الجلوكوز في الدم عالي، والقلة جوه الخلية.",
+     "مفيش كلام عن كده.",
+     "",
+     "مش السبب."
+    ],
+    "p": "Diabetes Mellitus Part 1 · slide 18"
+   }
+  },
+  {
+   "q": "Numbness in a “glove and stocking” distribution is due to:",
+   "o": [
+    "Peripheral neuropathy",
+    "Nephropathy",
+    "Angina",
+    "Retinopathy"
+   ],
+   "a": 0,
+   "x": {
+    "r": "الأعصاب الطرفية بتتأثر، فالإيدين والرجلين مبيحسوش كويس.",
+    "w": [
+     "",
+     "دي في الكلى.",
+     "دي في القلب.",
+     "دي في العين."
+    ],
+    "p": "Diabetes Mellitus Part 1 · slide 20, 26"
+   }
+  },
+  {
+   "q": "Which is a MICROVASCULAR complication of diabetes?",
+   "o": [
+    "Stroke",
+    "Myocardial infarction",
+    "Angina",
+    "Nephropathy"
+   ],
+   "a": 3,
+   "x": {
+    "r": "الصغيرة: neuropathy وretinopathy وnephropathy.",
+    "w": [
+     "دي من الأوعية الكبيرة.",
+     "دي macrovascular.",
+     "دي macrovascular.",
+     ""
+    ],
+    "p": "Diabetes Mellitus Part 1 · slide 26"
+   }
+  },
+  {
+   "q": "A type 2 patient takes his tablets regularly but eats anything he likes. His glucose will:",
+   "o": [
+    "Stay uncontrolled",
+    "Not be affected by food",
+    "Be controlled by the tablets alone",
+    "Fall below 70 every day"
+   ],
+   "a": 0,
+   "x": {
+    "r": "الدايت أساسي في كل الأنواع، سواء على أقراص أو أنسولين.",
+    "w": [
+     "",
+     "الأكل هو أهم عامل.",
+     "الدوا لوحده من غير دايت مالوش لازمة.",
+     "مفيش سبب لكده مع أكل كتير."
+    ],
+    "p": "Diabetes Mellitus Part 2 · slide 28, 40"
+   }
+  },
+  {
+   "q": "The correct order of treatment in type 2 diabetes is:",
+   "o": [
+    "Lifestyle → oral drugs → insulin",
+    "Oral drugs → insulin → lifestyle",
+    "Insulin → oral drugs → lifestyle",
+    "Insulin only from the first day"
+   ],
+   "a": 0,
+   "x": {
+    "r": "نبدأ بالـ lifestyle، ومنفعش نضيف أقراص، ومنفعش نضيف أنسولين.",
+    "w": [
+     "",
+     "الـ lifestyle هو الأول.",
+     "الأنسولين آخر خطوة في type 2.",
+     "ده type 1."
+    ],
+    "p": "Diabetes Mellitus Part 2 · slide 28–29"
+   }
+  },
+  {
+   "q": "The term “non-insulin-dependent” was dropped for type 2 because:",
+   "o": [
+    "All patients need insulin at once",
+    "About 20% of patients need insulin",
+    "No patient ever needs insulin",
+    "It is an autoimmune disease"
+   ],
+   "a": 1,
+   "x": {
+    "r": "حوالي ‎20%‎ من الحالات بتوصل للأنسولين، فالاسم بقى غلط.",
+    "w": [
+     "‎20%‎ بس، مش الكل.",
+     "",
+     "العكس، في ناس بتحتاجه.",
+     "ده type 1."
+    ],
+    "p": "Diabetes Mellitus Part 2 · slide 29"
+   }
+  },
+  {
+   "q": "A patient took his insulin dose and then skipped his meal. He is at risk of:",
+   "o": [
+    "Hypoglycemia",
+    "Hypertension",
+    "Diabetic ketoacidosis",
+    "Hyperglycemia"
+   ],
+   "a": 0,
+   "x": {
+    "r": "أنسولين من غير أكل، أو مجهود كبير، بينزل السكر تحت 70.",
+    "w": [
+     "",
+     "مش ده الخطر المباشر.",
+     "دي من نقص الأنسولين مش زيادته.",
+     "الأنسولين من غير أكل بينزّل السكر."
+    ],
+    "p": "Diabetes Mellitus Part 2 · slide 25, 32"
+   }
+  },
+  {
+   "q": "A meal contains 60 g of carbohydrate. The insulin needed to cover it is about:",
+   "o": [
+    "1–2 units",
+    "60 units",
+    "10–15 units",
+    "4–6 units"
+   ],
+   "a": 3,
+   "x": {
+    "r": "كل وحدة بتغطي ‎10–15‎ جرام: ‎60 ÷ 15 = 4‎، و‎60 ÷ 10 = 6‎.",
+    "w": [
+     "دي تغطي ‎10–30‎ جرام بس.",
+     "مش وحدة لكل جرام.",
+     "‎10–15‎ ده عدد الجرامات لكل وحدة.",
+     ""
+    ],
+    "p": "Diabetes Mellitus Part 2 · slide 38"
+   }
+  },
+  {
+   "q": "A patient needs 3000 kcal/day with 50% from carbohydrate. This equals:",
+   "o": [
+    "375 g of carbohydrate",
+    "750 g of carbohydrate",
+    "160 g of carbohydrate",
+    "1500 g of carbohydrate"
+   ],
+   "a": 0,
+   "x": {
+    "r": "‎50%‎ من ‎3000 = 1500‎ سعر، و‎1500 ÷ 4 = 375‎ جرام.",
+    "w": [
+     "",
+     "نسيت تاخد ‎50%‎ الأول.",
+     "كده قسمت على سعرات الدهون.",
+     "1500 دي سعرات، لسه هتتقسم على 4."
+    ],
+    "p": "Diabetes Mellitus Part 2 · slide 37"
+   }
+  },
+  {
+   "q": "A food with a glycemic index of 62 is classified as:",
+   "o": [
+    "Zero effect",
+    "High",
+    "Low",
+    "Medium"
+   ],
+   "a": 3,
+   "x": {
+    "r": "Low لحد 55، medium من 56 لـ 69، high من 70.",
+    "w": [
+     "كل أكل فيه كربوهيدرات ليه تأثير.",
+     "ده من 70.",
+     "ده لحد 55.",
+     ""
+    ],
+    "p": "Diabetes Mellitus Part 2 · slide 41"
+   }
+  },
+  {
+   "q": "A normal-weight diabetic patient needs a diet for weight MAINTENANCE. You should:",
+   "o": [
+    "Give his full daily needs with no subtraction",
+    "Add 1000 kcal/day",
+    "Subtract 1000 kcal/day",
+    "Subtract 500 kcal/day"
+   ],
+   "a": 0,
+   "x": {
+    "r": "الطرح للي عايز يخس، واللي وزنه مظبوط ياخد احتياجه كله.",
+    "w": [
+     "",
+     "ده يزود الوزن.",
+     "ده للتخسيس بس.",
+     "ده للتخسيس بس."
+    ],
+    "p": "Diabetes Mellitus Part 2 · slide 37, 40"
+   }
+  },
+  {
+   "q": "The weekly 150 minutes of aerobic exercise should be:",
+   "o": [
+    "Done in one day",
+    "Done every 2 weeks",
+    "Divided over 3–5 days",
+    "Replaced by resistance exercise"
+   ],
+   "a": 2,
+   "x": {
+    "r": "150 دقيقة مقسمة على 3 لـ 5 أيام.",
+    "w": [
+     "مش مرة واحدة في الأسبوع.",
+     "المدة دي لكل أسبوع.",
+     "",
+     "الـ resistance يومين لتلاتة بجانب الـ aerobic."
+    ],
+    "p": "Diabetes Mellitus Part 2 · slide 49"
+   }
+  },
+  {
+   "q": "A type 1 patient has a glucose of 260 mg/dL and ketones in urine. Exercise today is:",
+   "o": [
+    "Contraindicated",
+    "Allowed if the warm-up is long",
+    "Allowed for resistance only",
+    "Recommended to lower the glucose"
+   ],
+   "a": 0,
+   "x": {
+    "r": "المانع: أقل من 70، أو أكتر من 240، أو ketones في البول.",
+    "w": [
+     "",
+     "الـ warm-up مش بيلغي المانع.",
+     "المنع لأي تمرين.",
+     "فوق 240 أو مع ketones ممنوع."
+    ],
+    "p": "Diabetes Mellitus Part 2 · slide 51"
+   }
+  },
+  {
+   "q": "After a HEAVY meal, a diabetic patient should wait before exercise for:",
+   "o": [
+    "1 hour",
+    "10 minutes",
+    "2 hours",
+    "8 hours"
+   ],
+   "a": 2,
+   "x": {
+    "r": "ساعة بعد الأكلة الخفيفة، وساعتين بعد التقيلة.",
+    "w": [
+     "ده بعد الأكلة الخفيفة.",
+     "وقت قليل جدًا.",
+     "",
+     "ده صيام التحليل."
+    ],
+    "p": "Diabetes Mellitus Part 2 · slide 51"
+   }
+  },
+  {
+   "q": "A 72-year-old bed-bound man on oxycodone passes stool twice in 10 days. His constipation is:",
+   "o": [
+    "Not constipation",
+    "Primary, slow transit",
+    "Primary, normal transit",
+    "Secondary"
+   ],
+   "a": 3,
+   "x": {
+    "r": "في سبب خارجي واضح: opioid وقلة حركة.",
+    "w": [
+     "مرتين في 10 أيام أقل من 3 في الأسبوع.",
+     "الـ primary من غير سبب ظاهر.",
+     "في سبب واضح: دوا وقلة حركة.",
+     ""
+    ],
+    "p": "Constipation · slide 18, 25"
+   }
+  },
+  {
+   "q": "A 29-year-old woman eats enough fiber, goes to the toilet daily, but strains every time. The type is:",
+   "o": [
+    "Neurogenic bowel",
+    "Normal transit",
+    "Secondary",
+    "Slow transit"
+   ],
+   "a": 1,
+   "x": {
+    "r": "بتدخل كل يوم يعني الـ rate سليم، والمشكلة صعوبة وhard stool.",
+    "w": [
+     "مفيش إصابة أعصاب.",
+     "",
+     "مفيش دوا ولا مرض.",
+     "هنا الـ rate نفسه بيقل."
+    ],
+    "p": "Constipation · slide 16–17"
+   }
+  },
+  {
+   "q": "To separate normal transit from slow transit constipation, look first at the:",
+   "o": [
+    "Amount of caffeine",
+    "Rate of bowel movements",
+    "Color of the stool",
+    "Age of the patient"
+   ],
+   "a": 1,
+   "x": {
+    "r": "في الـ normal transit الـ rate سليم، وفي الـ slow transit متأثر.",
+    "w": [
+     "ده عامل خطر مش فرق.",
+     "",
+     "مش بيفرّق بينهم.",
+     "مش هو الفرق."
+    ],
+    "p": "Constipation · slide 17"
+   }
+  },
+  {
+   "q": "In outlet constipation, the main fault is:",
+   "o": [
+    "Too little water in the diet",
+    "The colon moves stool too slowly",
+    "Pelvic floor and sphincter contract instead of relaxing",
+    "A normal rate with hard stool"
+   ],
+   "a": 2,
+   "x": {
+    "r": "مفيش coordination: العضلة اللي المفروض تفك بتشد.",
+    "w": [
+     "ده سبب secondary.",
+     "ده slow transit.",
+     "",
+     "ده normal transit."
+    ],
+    "p": "Constipation · slide 17"
+   }
+  },
+  {
+   "q": "A patient in an unsuitable place delays defecation by contracting the:",
+   "o": [
+    "Cecum",
+    "External anal sphincter",
+    "Diaphragm",
+    "Internal anal sphincter"
+   ],
+   "a": 1,
+   "x": {
+    "r": "الـ external هو الـ voluntary، والـ internal involuntary.",
+    "w": [
+     "مالوش دور في القرار ده.",
+     "",
+     "ده بيساعد في الدفع مش المنع.",
+     "ده involuntary، مش بتتحكم فيه."
+    ],
+    "p": "Constipation · slide 6, 8, 11"
+   }
+  },
+  {
+   "q": "After a spinal cord injury, loss of voluntary sphincter control causes:",
+   "o": [
+    "Higher fiber need",
+    "Diarrhea",
+    "Incontinence",
+    "Stronger external sphincter"
+   ],
+   "a": 2,
+   "x": {
+    "r": "الشخص بيفقد التحكم في الـ external sphincter، واسمها incontinence.",
+    "w": [
+     "مش النتيجة.",
+     "ده لفظ غلط هنا، المشكلة في التحكم مش في الـ stool.",
+     "",
+     "العكس."
+    ],
+    "p": "Constipation · slide 12"
+   }
+  },
+  {
+   "q": "Ignoring the urge to defecate again and again leads in the long run to:",
+   "o": [
+    "Stronger defecation reflex",
+    "Better colon motility",
+    "Fecal softening",
+    "Constipation"
+   ],
+   "a": 3,
+   "x": {
+    "r": "المية بتتسحب أكتر من الـ stool وتبقى صعبة.",
+    "w": [
+     "الـ reflex بيضعف مع التجاهل.",
+     "العكس.",
+     "المية بتتسحب أكتر فيبقى أنشف.",
+     ""
+    ],
+    "p": "Constipation · slide 24, 49"
+   }
+  },
+  {
+   "q": "Which finding in a constipated patient is a RED FLAG that needs further testing?",
+   "o": [
+    "Passing stool once daily",
+    "Low fiber intake",
+    "Mild bloating",
+    "Blood in the stool"
+   ],
+   "a": 3,
+   "x": {
+    "r": "الدم ممكن يكون fissure أو cancer، فلازم نتأكد بالمنظار.",
+    "w": [
+     "ده نورمال.",
+     "ده سبب شائع مش خطر.",
+     "عرض عادي.",
+     ""
+    ],
+    "p": "Constipation · slide 44"
+   }
+  },
+  {
+   "q": "A new patient with simple constipation should start with:",
+   "o": [
+    "Colonoscopy",
+    "Fiber, fluids, exercise and toilet habits",
+    "Stimulant laxatives daily",
+    "Surgery"
+   ],
+   "a": 1,
+   "x": {
+    "r": "نبدأ non-pharmacological، والـ laxative آخر حل وبجرعة قليلة.",
+    "w": [
+     "دي للـ red flags.",
+     "",
+     "بتعمل dependency وrebound constipation.",
+     "مش من خطوات العلاج هنا."
+    ],
+    "p": "Constipation · slide 45–48, 50"
+   }
+  },
+  {
+   "q": "A foot stool that raises the knees helps defecation because it:",
+   "o": [
+    "Absorbs water from the colon",
+    "Closes the external sphincter",
+    "Straightens the anorectal angle",
+    "Slows peristalsis"
+   ],
+   "a": 2,
+   "x": {
+    "r": "وضع الـ squatting بيفرد زاوية الـ 90 درجة فالخروج يبقى أسهل.",
+    "w": [
+     "ده يخلي الـ stool ناشف.",
+     "ده يمنع الخروج.",
+     "",
+     "ده يزود المشكلة."
+    ],
+    "p": "Constipation · slide 7"
+   }
+  },
+  {
+   "q": "A person who passes stool 4 times a week without difficulty is:",
+   "o": [
+    "In need of laxatives",
+    "In need of a colon transit study",
+    "Constipated",
+    "Normal"
+   ],
+   "a": 3,
+   "x": {
+    "r": "النورمال من 3 مرات في اليوم لـ 3 مرات في الأسبوع، وبيختلف من شخص لشخص.",
+    "w": [
+     "مفيش مشكلة أصلًا.",
+     "دي للحالات الشديدة.",
+     "الحد أقل من 3 في الأسبوع.",
+     ""
+    ],
+    "p": "Constipation · slide 3, 45"
+   }
+  }
+ ],
+ "written": [
+  {
+   "q": "Mention the risk factors in the case and how you manage each one.",
+   "a": [
+    "1. Fear of falling: falling phobia → inactivity → muscle weakness; needs psychological care.",
+    "2. Knee osteoarthritis: antalgic gait + affected joint proprioceptors; treat the pain.",
+    "3. Sedative drug (diazepam): report to the physician to modify it.",
+    "4. Environment: poor light and loose bathmat: modify the home.",
+    "5. Vision: 20/100 and cataract: refer to the ophthalmologist.",
+    "6. Shoes: improper size: use a proper size.",
+    "⁧ملحوظة: طريقة التعامل مع كل سبب من الشرح.⁩"
+   ]
+  },
+  {
+   "q": "Compare between the ankle, hip and stepping strategies.",
+   "a": [
+    "Force: Ankle: small perturbation, quiet stance  |  Hip: rapid / large perturbation  |  Stepping: largest: COM beyond the limits of stability",
+    "Sequence: Ankle: distal → proximal  |  Hip: proximal → distal  |  Stepping: a step enlarges the base of support",
+    "Forward sway: Ankle: gastrocnemius → hamstrings → paraspinals  |  Hip: abdominals → quadriceps  |  Stepping: forward step",
+    "Backward sway: Ankle: tibialis anterior → quadriceps → abdominals  |  Hip: paraspinals → hamstrings  |  Stepping: backward step",
+    "⁧ملحوظة: الجزء اللي قال عليه بييجي كتير هو ترتيب العضلات في كل اتجاه. الكلمة في التفريغ «س»، والأقرب إنها MCQ.⁩"
+   ]
+  },
+  {
+   "q": "Describe the progression of static balance exercises.",
+   "a": [
+    "Base of support: feet together → semi-tandem → tandem → single leg.",
+    "Surface: hard surface first, then soft surface.",
+    "On each surface: 1) hold the balance · 2) move one arm then both · 3) eyes open then closed · 4) external perturbation by the therapist · 5) throw and catch a ball.",
+    "Time: start with 10 s hold, increase up to 60 s."
+   ]
+  },
+  {
+   "q": "How do you train the patient on each motor strategy?",
+   "a": [
+    "General: gradually increase the sway in different directions on a firm stable surface.",
+    "Ankle strategy: stand on one leg with the trunk erect.",
+    "Hip strategy: walk on a balance board or a line; tandem stance and single leg stance with trunk bending.",
+    "Stepping strategy: treadmill with sudden stop and start or changing speed."
+   ]
+  },
+  {
+   "q": "Compare between apple-shaped and pear-shaped obesity (types of obesity according to fat distribution).",
+   "a": [
+    "Excess fat: Apple-shaped (android): above the waist line  |  Pear-shaped: below the waist line",
+    "Fat type: Apple-shaped (android): excess visceral and subcutaneous fat  |  Pear-shaped: more commonly subcutaneous fat",
+    "Shape: Apple-shaped (android): abdominal girth bigger than the hips  |  Pear-shaped: waist relatively thinner, large hips",
+    "Risk: Apple-shaped (android): higher morbidity and mortality (metabolic syndrome)  |  Pear-shaped: less (e.g. knee and ankle osteoarthritis)",
+    "More common in: Apple-shaped (android): males  |  Pear-shaped: females",
+    "⁧ملحوظة: الصيغتين سؤال واحد وإجابته واحدة.⁩"
+   ]
+  },
+  {
+   "q": "Give an account on the long-term and short-term factors affecting food intake.",
+   "a": [
+    "Long-term 1 · Glucostatic theory: ↑ blood glucose → satiety; a drop has the opposite effect.",
+    "Long-term 2 · Lipostatic theory: adipose tissue releases leptin → signals the fat-store size to the brain → activates the satiety center and inhibits the feeding center.",
+    "Long-term 3 · Temperature: cold weather stimulates the feeding center; hot weather depresses it.",
+    "Short-term 1 · Psychological factors: subjective state may ↑ or ↓ feeding-center activation.",
+    "Short-term 2 · Taste receptors in the mouth: inhibit the feeding center.",
+    "Short-term 3 · Stomach fullness: inhibits the feeding center.",
+    "Short-term 4 · Food in the intestine: secretion of CCK and glucagon inhibits the feeding center."
+   ]
+  },
+  {
+   "q": "Mention the types of skin-fold thickness.",
+   "a": [
+    "Triceps.",
+    "Biceps.",
+    "Subscapular.",
+    "Supra-iliac.",
+    "Obese if: male > 40 mm · female > 50 mm."
+   ]
+  },
+  {
+   "q": "Where are the feeding and satiety centers? What happens when each is activated or inhibited?",
+   "a": [
+    "Site: Feeding center: lateral nuclei of the hypothalamus  |  Satiety center: medial nuclei of the hypothalamus",
+    "Activation: Feeding center: hyperphagia  |  Satiety center: inhibits the feeding center",
+    "Inhibition: Feeding center: anorexia",
+    "⁧ملحوظة: الكلمة في التفريغ «سي كيو»، والأقرب إنها MCQ.⁩"
+   ]
+  },
+  {
+   "q": "How do you calculate the calories for weight reduction?",
+   "a": [
+    "1. BMR (simple way): weight × 24 (1 kcal/kg/hour).",
+    "2. × activity factor: little or no exercise 1.2 · light 1.375 · moderate 1.55 · very active 1.725.",
+    "3. Subtract: 500–1000 kcal/day → loss of 0.5–1 kg/week.",
+    "⁧ملحوظة: دي الطريقة الأسهل، والمعادلة الطويلة في slide ‎35‎.⁩"
+   ]
+  },
+  {
+   "q": "Mention the complications of obesity.",
+   "a": [
+    "1. Cardiovascular: stroke, coronary heart disease, hypertension.",
+    "2. Metabolic: type 2 diabetes, dyslipidemia.",
+    "3. Pulmonary: pulmonary disease, obstructive sleep apnea, hypoventilation syndrome.",
+    "4. Digestive: non-alcoholic fatty liver disease, gallbladder disease.",
+    "5. Cancers: breast, colon, uterus and others.",
+    "6. Joints: osteoarthritis (degenerative joint disease) and gout.",
+    "7. Gynecologic: abnormal menses, infertility, polycystic ovarian syndrome.",
+    "8. Others: idiopathic intracranial hypertension, cataracts, severe pancreatitis, phlebitis (venous stasis).",
+    "⁧ملحوظة: فكر في كل جهاز في الجسم بيتعب إزاي، وهتلاقي الإجابة طلعت لوحدها.⁩"
+   ]
+  },
+  {
+   "q": "Define obesity.",
+   "a": [
+    "Definition: an abnormal accumulation of body fat over the ideal body weight: > 25% in males and > 30% in females.",
+    "⁧ملحوظة: لازم كلمة fat تبقى موجودة في التعريف، مش الوزن بس.⁩"
+   ]
+  },
+  {
+   "q": "Define hypertension and mention its grades according to severity.",
+   "a": [
+    "Definition: a sustained elevation of systemic arterial pressure: SBP ≥ 140 and/or DBP ≥ 90 mmHg.",
+    "Prehypertension (high normal): Systolic (mmHg): 130–139  |  Diastolic (mmHg): 85–89",
+    "Grade I (mild): Systolic (mmHg): 140–159  |  Diastolic (mmHg): 90–99",
+    "Grade II (moderate): Systolic (mmHg): 160–179  |  Diastolic (mmHg): 100–109",
+    "Grade III (severe): Systolic (mmHg): ≥ 180  |  Diastolic (mmHg): ≥ 110",
+    "⁧ملحوظة: عشان تحفظها: من درجة للتانية السيستوليك بيزيد ‎20‎ والدياستوليك بيزيد ‎10‎. وفي امتحان المحاضرة دي امشي على أرقامها هي، مش أرقام الميديسن.⁩"
+   ]
+  },
+  {
+   "q": "Short note on the complications of hypertension.",
+   "a": [
+    "Main mechanism: atherosclerosis (“hardening of arteries”): normal artery → plaque of fatty deposits that harden with age → narrowed artery; a plaque may detach as an embolus.",
+    "1. Cardiovascular: LVH, angina, MI, IHD, atherosclerosis and peripheral vascular disease.",
+    "2. Neurological: cerebrovascular hemorrhage or thrombosis (stroke).",
+    "3. Retinal: hemorrhage or vessel occlusion.",
+    "4. Renal: nephrosclerosis and renal failure.",
+    "Target organs: 4: heart, brain, kidney and eyes."
+   ]
+  },
+  {
+   "q": "How is hypertension diagnosed?",
+   "a": [
+    "Diagnosis: several elevated readings over several weeks (unless > 180/110).",
+    "1. Position: seated quietly for at least 5 minutes in a chair, feet on the floor, arm supported at heart level.",
+    "2. Cuff: appropriately sized: the bladder encircles at least 80% of the arm.",
+    "3. Repeat: at least 2 measurements.",
+    "4. Both arms: use the arm with the higher reading for later measurements.",
+    "White coat hypertension: BP rises from fear of doctors, so repeat in different situations."
+   ]
+  },
+  {
+   "q": "Mention the lifestyle modifications for a hypertensive patient.",
+   "a": [
+    "1. Weight loss: ↓ BP by 5–20 mmHg per 10 kg.",
+    "2. Diet modification: ↑ fruits, vegetables, fat-free milk and milk products.",
+    "3. Limit alcohol",
+    "4. Stop smoking",
+    "5. Reduce sodium: no more than 2.4 g/day.",
+    "6. Reduce fats: less saturated fat and cholesterol.",
+    "7. Adequate minerals: potassium (90 mmol/d), calcium and magnesium."
+   ]
+  },
+  {
+   "q": "Write a short note on the components of the vascular system.",
+   "a": [
+    "1. Arteries: carry oxygenated blood from the heart to the body (except the pulmonary artery).",
+    "2. Veins: carry deoxygenated blood back to the right side of the heart (except the pulmonary veins). Deep leg veins carry 90% of venous return; superficial: great saphenous, small saphenous and communicating.",
+    "3. Lymphatics and lymph nodes: drain excess interstitial fluid back to the circulation and share in immunity. Palpable nodes: cervical, supraclavicular, axillary, arm and leg.",
+    "⁧ملحوظة: لازم مع كل مكوّن تكتب وظيفته. الوظايف من الشرح والأرقام من السلايد.⁩"
+   ]
+  },
+  {
+   "q": "How do you palpate the femoral pulse?",
+   "a": [
+    "Position: cover the genitalia and slightly abduct the thigh (open-book position).",
+    "Site: below the inguinal ligament, midway between symphysis pubis and ASIS.",
+    "Technique: press deeply with two hands, one on top of the other.",
+    "Record: volume: 0 absent, 1+ decreased, 2+ normal; repeat on the other side.",
+    "Compare: timing with the radial pulse: normally simultaneous.",
+    "⁧ملحوظة: اتقال إنه سؤال عملي، بس المكان نفسه اتسأل عليه كذا مرة في الشرح.⁩"
+   ]
+  },
+  {
+   "q": "Mention the signs of DVT and what you do when you suspect it.",
+   "a": [
+    "Signs: 1) swelling · 2) redness · 3) hotness · 4) tenderness on pressing the calf.",
+    "Test: calf tender test: press the calf against the tibia; pain on slight pressure is positive.",
+    "Action: do not treat the limb; write suspected DVT in the file and refer for color Doppler ultrasound.",
+    "Why: moving the limb may move the clot to a vital organ.",
+    "⁧ملحوظة: خطوة التحويل والسبب من الشرح.⁩"
+   ]
+  },
+  {
+   "q": "Mention the signs of limb ischemia (the 5 Ps).",
+   "a": [
+    "Pain.",
+    "Pallor.",
+    "Pulselessness.",
+    "Paresthesia.",
+    "Poikilothermia (coldness)."
+   ]
+  },
+  {
+   "q": "How do you assess and grade the peripheral pulse?",
+   "a": [
+    "Three factors: rate (60–100/min), rhythm (regular or not) and strength.",
+    "0: Meaning: absent, unable to palpate",
+    "1+: Meaning: diminished, weaker than expected",
+    "2+: Meaning: normal",
+    "3+: Meaning: increased",
+    "4+: Meaning: bounding",
+    "Compare: always with the other limb.",
+    "⁧ملحوظة: النبض الطبيعي ‎60–100‎ من الشرح.⁩"
+   ]
+  },
+  {
+   "q": "What does the color of the limb tell you on inspection?",
+   "a": [
+    "Pale: ischemia.",
+    "Shiny skin: peripheral arterial disease.",
+    "Red (erythema): cellulitis, inflammation or rash.",
+    "Blue: peripheral cyanosis (fingertips); check the tongue and lips for central cyanosis.",
+    "Black: gangrene or pre-gangrene.",
+    "⁧ملحوظة: التفرقة بالـ tongue والشفايف من الشرح.⁩"
+   ]
+  },
+  {
+   "q": "Explain the three “polys” of diabetes.",
+   "a": [
+    "1. Polyuria: high blood glucose passes into the urine and draws water with it.",
+    "2. Polydipsia: the water loss stimulates the thirst center.",
+    "3. Polyphagia: glucose cannot enter the cells, so they are starved.",
+    "⁧ملحوظة: التفسير من الشرح، والأعراض نفسها في السلايد.⁩"
+   ]
+  },
+  {
+   "q": "Compare between type 1 and type 2 diabetes.",
+   "a": [
+    "Cause: Type 1: autoimmune → absolute insulin deficiency  |  Type 2: insulin resistance; insulin normal or high at first",
+    "Speed of onset: Type 1: rapid  |  Type 2: slow",
+    "Age: Type 1: younger (kids / teenagers)  |  Type 2: older",
+    "Weight: Type 1: normal or thin  |  Type 2: often overweight / obese",
+    "First signs: Type 1: DKA, weight loss  |  Type 2: fatigue, blurry vision",
+    "Family history: Type 1: weaker  |  Type 2: stronger",
+    "Treatment: Type 1: insulin needed immediately  |  Type 2: lifestyle → oral drugs → insulin if not controlled"
+   ]
+  },
+  {
+   "q": "Mention the types of diabetes.",
+   "a": [
+    "1. T1DM: defective insulin secretion; children and adolescents.",
+    "2. T2DM: defective insulin action; middle-aged and older adults.",
+    "3. MODY: maturity-onset diabetes of the young.",
+    "4. LADA: latent autoimmune diabetes of adults.",
+    "5. Gestational: appears during pregnancy.",
+    "6. Secondary: endocrinopathies, steroid use, etc.",
+    "Exceptions: MODY = type 2 picture in the young; LADA = type 1 (autoimmune) picture in adults.",
+    "⁧ملحوظة: كلمة السؤال نفسها مش واضحة في التفريغ، والأقرب Mention أو Enumerate.⁩"
+   ]
+  },
+  {
+   "q": "Mention the laboratory tests of diabetes with their values.",
+   "a": [
+    "Fasting blood glucose (≥ 8 h): Normal: 70–100 mg/dL  |  Prediabetes: 100–125 mg/dL  |  Diabetes: ≥ 126 mg/dL (confirm with 2nd test)",
+    "OGTT (75 g glucose, 2 h): Normal: < 140 mg/dL  |  Prediabetes: 140–199 mg/dL  |  Diabetes: ≥ 200 mg/dL",
+    "HbA1c (average 2–3 months): Normal: < 5.7%  |  Prediabetes: 5.7–6.4%  |  Diabetes: ≥ 6.5%",
+    "Random blood sugar: Diabetes: ≥ 200 mg/dL + symptoms",
+    "Symptoms with random sugar: thirst, polyuria, weight loss.",
+    "⁧ملحوظة: التلاتة هم: fasting وpost-prandial (OGTT) وHbA‎1‎c. الـ random بيدي انطباع بس. ولو اتكتب impaired glucose tolerance يبقى القصد prediabetes.⁩"
+   ]
+  },
+  {
+   "q": "Mention the chronic complications of diabetes.",
+   "a": [
+    "Microvascular: neuropathy, retinopathy, nephropathy.",
+    "Macrovascular: cardiovascular disease: angina, myocardial infarction.",
+    "Diabetic foot: neuropathy + poor circulation + infection.",
+    "Prevention: control glucose, blood pressure and cholesterol."
+   ]
+  },
+  {
+   "q": "Discuss diet control in diabetes.",
+   "a": [
+    "Rule: diet control is essential in all types of diabetes.",
+    "Obese · weight-reducing diet: daily deficit of 500 kcal; may cause loss of lean body mass, especially in the elderly.",
+    "Non-obese · weight-maintenance diet: high in carbohydrate and low in fat.",
+    "N.B: combine diet restriction with exercise; keep nutrients, vitamins and minerals sufficient.",
+    "⁧ملحوظة: المقصود all types: كل الأنواع.⁩"
+   ]
+  },
+  {
+   "q": "Outline the steps of managing type 2 diabetes in order.",
+   "a": [
+    "1. Lifestyle modification: nutrition, physical activity, stress management, smoking cessation.",
+    "2. Add oral drugs: if lifestyle alone does not control the glucose.",
+    "3. Add insulin: if both fail; needed in about 20% of cases.",
+    "Throughout: regular monitoring of blood glucose.",
+    "Compare: type 1 takes insulin from the start.",
+    "⁧ملحوظة: نسبة الـ ‎20%‎ من الشرح.⁩"
+   ]
+  },
+  {
+   "q": "Describe the exercise prescription in diabetes and when exercise is contraindicated.",
+   "a": [
+    "Aerobic: ≥ 150 min/week over 3–5 days.",
+    "Resistance: 2–3 days/week.",
+    "Session: warm-up → exercise → cool-down, and monitor the pulse.",
+    "Contraindicated if: glucose < 70 or > 240 mg/dL, or ketones in urine.",
+    "Timing: 1 hour after a light meal, 2 hours after a heavy meal."
+   ]
+  },
+  {
+   "q": "What is the glycemic index? Mention its categories.",
+   "a": [
+    "Definition: the rise in blood glucose after 50 g of carbohydrate compared with glucose as a reference.",
+    "Low: 0–55.",
+    "Medium: 56–69.",
+    "High: ≥ 70.",
+    "Use: choose low or medium foods to keep the glucose steady; high ones are for hypoglycemia.",
+    "⁧ملحوظة: سطر الاستخدام من الشرح.⁩"
+   ]
+  },
+  {
+   "q": "Compare between the three types of primary constipation.",
+   "a": [
+    "Rate: Normal transit: normal  |  Slow transit: decreased  |  Outlet: difficult evacuation",
+    "Cause: Normal transit: no obvious cause; hard stool  |  Slow transit: sluggish colon, delayed movement  |  Outlet: pelvic floor and/or sphincter incoordination",
+    "Picture: Normal transit: difficulty, hard stool, pain or bloating  |  Slow transit: stool stays longer, water is absorbed  |  Outlet: muscles contract instead of relaxing",
+    "Note: Normal transit: most common  |  Outlet: = pelvic floor dysfunction",
+    "⁧ملحوظة: السؤال بييجي حالة، والمطلوب تحدد النوع. ابدأ بالـ rate، ولو في دوا أو مرض يبقى secondary.⁩"
+   ]
+  },
+  {
+   "q": "Define constipation.",
+   "a": [
+    "Definition: a symptom in which you may have:",
+    "fewer than 3 bowel movements a week.",
+    "stools that are hard, dry or lumpy.",
+    "stools that are difficult or painful to pass.",
+    "a feeling that not all stool has passed."
+   ]
+  },
+  {
+   "q": "Describe the control of the two anal sphincters and the steps of defecation.",
+   "a": [
+    "Internal sphincter: smooth muscle, involuntary; relaxed by parasympathetic nerves.",
+    "External sphincter: skeletal muscle, voluntary; pudendal nerve.",
+    "1. Filling: stool enters and stretches the rectum.",
+    "2. Signal: pelvic nerves → spinal cord → brain (the urge).",
+    "3. Internal relaxation: happens by reflex.",
+    "4. Decision: suitable place: external sphincter relaxes and abdominal pressure rises; unsuitable: it contracts to postpone."
+   ]
+  },
+  {
+   "q": "When does a constipated patient need extensive testing, and what are the tests?",
+   "a": [
+    "Needed in: 1) severe symptoms · 2) sudden change in number or consistency · 3) blood in the stool · 4) older adults.",
+    "Tests: 1) colorectal transit study · 2) anorectal manometry · 3) barium enema X-ray.",
+    "Basic tests: blood and thyroid tests, serum calcium."
+   ]
+  },
+  {
+   "q": "Outline the non-pharmacological management of constipation.",
+   "a": [
+    "Fiber-rich diet: fruits, vegetables, whole grain, bran.",
+    "Plenty of fluids: about 8 glasses a day.",
+    "Regular exercise, and strengthening of weak abdominal muscles.",
+    "Enough undisturbed toilet time; do not ignore the urge.",
+    "Squatting position (foot stool) to straighten the anorectal angle.",
+    "Laxatives are the last resort, under supervision."
+   ]
+  }
+ ]
+}

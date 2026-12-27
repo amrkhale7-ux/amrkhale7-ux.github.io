@@ -418,6 +418,15 @@
         {
           "part": "important",
           "kind": "summary",
+          "title_en": "أسئلة ركز عليها الدكتور",
+          "title_ar": "",
+          "file": "/files/Doctor_Focus_Questions_PT_Internal_oyka.pdf",
+          "pages": 32,
+          "added": "2026-12-27"
+        },
+        {
+          "part": "important",
+          "kind": "summary",
           "title_en": "Doctor Exam Hints",
           "title_ar": "",
           "file": "/files/Doctor_Exam_Hints_Internal_oyka.pdf",
