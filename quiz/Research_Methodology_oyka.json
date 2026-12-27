@@ -1,0 +1,605 @@
+{
+ "mcq": [
+  {
+   "q": "Research that aims at finding a solution for an immediate problem faced by society is:",
+   "o": [
+    "Analytical research",
+    "Exploratory research",
+    "Applied research",
+    "Descriptive research"
+   ],
+   "a": 2,
+   "x": {
+    "r": "بيحل مشكلة موجودة دلوقتي.",
+    "w": [
+     "ده بيحلل معلومات متاحة وينقدها.",
+     "ده بيطلع أفكار جديدة.",
+     "",
+     "ده بيوصف الوضع بس."
+    ],
+    "p": "Research & Its Types"
+   }
+  },
+  {
+   "q": "The main aim of exploratory research is to:",
+   "o": [
+    "Generate new ideas",
+    "Test hypotheses in a laboratory",
+    "Report past and present happenings",
+    "Critically evaluate available information"
+   ],
+   "a": 0,
+   "x": {
+    "r": "وكمان يزود معرفة الباحث بالمشكلة.",
+    "w": [
+     "",
+     "ده الـ experimental.",
+     "ده الـ descriptive.",
+     "ده الـ analytical."
+    ],
+    "p": "Research & Its Types"
+   }
+  },
+  {
+   "q": "Which type of research is a simple report of happenings, both past and present?",
+   "o": [
+    "Applied research",
+    "Experimental research",
+    "Exploratory research",
+    "Descriptive research"
+   ],
+   "a": 3,
+   "x": {
+    "r": "بيبيّن وضع المشاكل الموجودة.",
+    "w": [
+     "هدفه حل لمشكلة.",
+     "محتاج تجربة معملية.",
+     "هدفه أفكار جديدة وفروض.",
+     ""
+    ],
+    "p": "Research & Its Types"
+   }
+  },
+  {
+   "q": "Which step comes directly after selection of the research problem?",
+   "o": [
+    "Sampling",
+    "Literature review",
+    "Preparing the research design",
+    "Data collection"
+   ],
+   "a": 1,
+   "x": {
+    "r": "نشوف اللي قبلنا كتبوا إيه، وبعدها الفرض.",
+    "w": [
+     "دي الخطوة رقم 5.",
+     "",
+     "دي الخطوة رقم 4.",
+     "دي الخطوة رقم 6."
+    ],
+    "p": "Research Process: Overview"
+   }
+  },
+  {
+   "q": "The last step of the research process is:",
+   "o": [
+    "Preparation of the report",
+    "Data analysis",
+    "Hypothesis testing",
+    "Generalization"
+   ],
+   "a": 0,
+   "x": {
+    "r": "بيكتب فيه الباحث اللي عمله.",
+    "w": [
+     "",
+     "دي رقم 7.",
+     "دي رقم 8.",
+     "دي رقم 9."
+    ],
+    "p": "Research Process: Overview"
+   }
+  },
+  {
+   "q": "The research problem should be all of the following EXCEPT:",
+   "o": [
+    "Practical",
+    "Feasible",
+    "Ethically acceptable",
+    "Politically rejected"
+   ],
+   "a": 3,
+   "x": {
+    "r": "المطلوب العكس: politically acceptable.",
+    "w": [
+     "من الشروط.",
+     "من الشروط.",
+     "من الشروط.",
+     ""
+    ],
+    "p": "Steps 1 to 4"
+   }
+  },
+  {
+   "q": "Which step narrows down the area of research and keeps the researcher on the right path?",
+   "o": [
+    "Literature review",
+    "Making the hypothesis",
+    "Preparation of the report",
+    "Data analysis"
+   ],
+   "a": 1,
+   "x": {
+    "r": "توقع محدد يخليك متتوهش.",
+    "w": [
+     "دي قراءة اللي اتكتب قبل كده.",
+     "",
+     "دي آخر خطوة.",
+     "دي بعد جمع البيانات."
+    ],
+    "p": "Steps 1 to 4"
+   }
+  },
+  {
+   "q": "The type of research design depends on:",
+   "o": [
+    "The number of library books",
+    "The length of the report",
+    "The nature and purpose of the study",
+    "The result of hypothesis testing"
+   ],
+   "a": 2,
+   "x": {
+    "r": "مكتوبة كده في السلايد.",
+    "w": [
+     "مالهاش علاقة بنوع التصميم.",
+     "التقرير بييجي في الآخر.",
+     "",
+     "الاختبار بعد التصميم مش قبله."
+    ],
+    "p": "Steps 1 to 4"
+   }
+  },
+  {
+   "q": "The three areas that every study requires to be defined are:",
+   "o": [
+    "Cost, team and equipment",
+    "Sample, report and theory",
+    "Age, sex and occupation",
+    "Aim, time of event and group"
+   ],
+   "a": 3,
+   "x": {
+    "r": "ليه، وإمتى، وعلى مين.",
+    "w": [
+     "دي متطلبات الـ survey.",
+     "دي خطوات مش أساس التصنيف.",
+     "دي أمثلة على الـ strata.",
+     ""
+    ],
+    "p": "Study Designs by Aim"
+   }
+  },
+  {
+   "q": "Asking why Japanese women have a lower prevalence of breast cancer than European women needs a study that is:",
+   "o": [
+    "Analytical",
+    "Descriptive",
+    "Experimental",
+    "Exploratory"
+   ],
+   "a": 0,
+   "x": {
+    "r": "بيسأل how أو why.",
+    "w": [
+     "",
+     "ده بيوصف الوضع من غير ليه.",
+     "مفيش تدخّل هنا.",
+     "ده نوع بحث مش من التلات أهداف للدراسة."
+    ],
+    "p": "Study Designs by Aim"
+   }
+  },
+  {
+   "q": "Testing whether extending outpatient service time improves its quality is an example of:",
+   "o": [
+    "Descriptive study",
+    "Experimental (intervention) study",
+    "Cross-sectional study",
+    "Case-control study"
+   ],
+   "a": 1,
+   "x": {
+    "r": "الباحث غيّر حاجة وشاف النتيجة.",
+    "w": [
+     "مفيش فيه تغيير.",
+     "",
+     "ده تصنيف بالوقت.",
+     "ده تصنيف بالمجموعة."
+    ],
+    "p": "Study Designs by Aim"
+   }
+  },
+  {
+   "q": "A study to find the best treatment regimen is known as a:",
+   "o": [
+    "Pilot study",
+    "Panel study",
+    "Clinical trial",
+    "National survey"
+   ],
+   "a": 2,
+   "x": {
+    "r": "مسموح بيه لأن الهدف أحسن علاج.",
+    "w": [
+     "دي تجربة صغيرة قبل الشغل الأساسي.",
+     "ده اسم للـ longitudinal.",
+     "",
+     "ده مسح على مستوى البلد."
+    ],
+    "p": "Experimental Studies & Clinical Trials"
+   }
+  },
+  {
+   "q": "Intervention should NOT be done when:",
+   "o": [
+    "A harmful effect is expected",
+    "Two treatments are compared",
+    "The sample is random",
+    "The best treatment is unknown"
+   ],
+   "a": 0,
+   "x": {
+    "r": "مينفعش نضر الناس عشان البحث.",
+    "w": [
+     "",
+     "ده الـ clinical trial ومسموح.",
+     "العينة العشوائية ميزة.",
+     "ده بالظبط سبب الـ clinical trial."
+    ],
+    "p": "Experimental Studies & Clinical Trials"
+   }
+  },
+  {
+   "q": "A single-time recording of events, such as the proportion of children with diarrhea, is a:",
+   "o": [
+    "Longitudinal study",
+    "Retrospective study",
+    "Cross-sectional study",
+    "Prospective study"
+   ],
+   "a": 2,
+   "x": {
+    "r": "صورة واحدة في وقت واحد.",
+    "w": [
+     "ده متابعة متكررة.",
+     "ده بيرجع للماضي.",
+     "",
+     "ده بيربط بالمستقبل."
+    ],
+    "p": "Study Designs by Time"
+   }
+  },
+  {
+   "q": "Relating the present condition of a diabetic patient to fatty diets consumed in previous years is a:",
+   "o": [
+    "Prospective study",
+    "Cross-sectional study",
+    "Experimental study",
+    "Retrospective study"
+   ],
+   "a": 3,
+   "x": {
+    "r": "الحاضر مربوط بعوامل في الماضي.",
+    "w": [
+     "ده قدام مش ورا.",
+     "ده وقت واحد بس.",
+     "مفيش تدخّل.",
+     ""
+    ],
+    "p": "Study Designs by Time"
+   }
+  },
+  {
+   "q": "A panel study is another name for the:",
+   "o": [
+    "Cross-sectional study",
+    "Longitudinal study",
+    "Case-control study",
+    "Pilot study"
+   ],
+   "a": 1,
+   "x": {
+    "r": "نفس العينة بملاحظات متكررة.",
+    "w": [
+     "مرة واحدة بس.",
+     "",
+     "مجموعتين بنقارنهم.",
+     "تجربة على مجموعة صغيرة."
+    ],
+    "p": "Study Designs by Time"
+   }
+  },
+  {
+   "q": "Studying the cure rate of diarrhea using oral dehydration solution is an example of a:",
+   "o": [
+    "Prospective study",
+    "Retrospective study",
+    "Cross-sectional study",
+    "Cohort by birth"
+   ],
+   "a": 0,
+   "x": {
+    "r": "بنربط الحاضر ببيانات في المستقبل.",
+    "w": [
+     "",
+     "ده للماضي.",
+     "محتاجين وقت يعدي عشان نشوف الشفا.",
+     "دي مجموعة اتولدت في نفس السنة."
+    ],
+    "p": "Study Designs by Time"
+   }
+  },
+  {
+   "q": "In a case-control study, how many control individuals are usually taken for each case?",
+   "o": [
+    "None",
+    "Two or three",
+    "Exactly one",
+    "Ten"
+   ],
+   "a": 1,
+   "x": {
+    "r": "عشان الـ one-to-one match صعب.",
+    "w": [
+     "من غير controls مفيش مقارنة.",
+     "",
+     "صعب تلاقي اتنين متطابقين.",
+     "مش مكتوب في المحاضرة."
+    ],
+    "p": "Study Designs by Group"
+   }
+  },
+  {
+   "q": "Studying goitre among a group who lives away from the sea is an example of a:",
+   "o": [
+    "Case-control study",
+    "Clinical trial",
+    "Snowball sample",
+    "Cohort study"
+   ],
+   "a": 3,
+   "x": {
+    "r": "مجموعة بيجمعها شيء مشترك.",
+    "w": [
+     "ده محتاج مجموعتين.",
+     "مفيش علاج بيتجرب.",
+     "دي طريقة عينة مش تصميم دراسة.",
+     ""
+    ],
+    "p": "Study Designs by Group"
+   }
+  },
+  {
+   "q": "An advantage of sampling is that it:",
+   "o": [
+    "Increases possible errors",
+    "Covers every individual in the population",
+    "Allows the work to be done with limited resources",
+    "Needs more equipment and financing"
+   ],
+   "a": 2,
+   "x": {
+    "r": "وبتوفر وقت ومجهود وفلوس وبتقلل الأخطاء.",
+    "w": [
+     "العكس، بتقللها.",
+     "العينة جزء من الناس.",
+     "",
+     "العكس، بتوفر."
+    ],
+    "p": "Sampling: Advantages & Size"
+   }
+  },
+  {
+   "q": "The lower the prevalence of the disease, the required sample size becomes:",
+   "o": [
+    "Smaller",
+    "Unchanged",
+    "Zero",
+    "Larger"
+   ],
+   "a": 3,
+   "x": {
+    "r": "عشان نلاقي عدد كفاية من الحالات.",
+    "w": [
+     "ده لما الـ prevalence تبقى عالية.",
+     "الـ prevalence من عوامل الحجم.",
+     "مفيش دراسة من غير عينة.",
+     ""
+    ],
+    "p": "Sampling: Advantages & Size"
+   }
+  },
+  {
+   "q": "Dividing the target population by age or sex, then drawing a random sample from each group, gives a:",
+   "o": [
+    "Stratified random sample",
+    "Cluster sample",
+    "Systematic random sample",
+    "Simple random sample"
+   ],
+   "a": 0,
+   "x": {
+    "r": "بناخد من كل stratum.",
+    "w": [
+     "",
+     "ده بياخد مجموعات معينة بس.",
+     "ده كل رقم n.",
+     "ده من غير تقسيم."
+    ],
+    "p": "Random Samples"
+   }
+  },
+  {
+   "q": "Choosing the first house randomly, then every 10th house, is a:",
+   "o": [
+    "Multi-stage random sample",
+    "Systematic random sample",
+    "Convenience sample",
+    "Stratified random sample"
+   ],
+   "a": 1,
+   "x": {
+    "r": "أول واحد بالحظ والباقي بمسافة ثابتة.",
+    "w": [
+     "ده على مراحل من المحافظة للأسرة.",
+     "",
+     "ده الأسهل وصولاً ومش عشوائي.",
+     "ده محتاج تقسيم strata."
+    ],
+    "p": "Random Samples"
+   }
+  },
+  {
+   "q": "Which random sample is suitable for national studies, starting from the governorates?",
+   "o": [
+    "Simple random sample",
+    "Cluster sample",
+    "Multi-stage random sample",
+    "Judgmental sample"
+   ],
+   "a": 2,
+   "x": {
+    "r": "محافظات، ومدن، وقرى، وأسر.",
+    "w": [
+     "صعب تعمل قايمة بالبلد كلها.",
+     "ده لمجموعات مقفولة زي المدارس.",
+     "",
+     "مش عشوائي أصلاً."
+    ],
+    "p": "Random Samples"
+   }
+  },
+  {
+   "q": "To reach hard-to-find populations, such as drug addicts, the best sampling method is:",
+   "o": [
+    "Convenience sampling",
+    "Systematic random sampling",
+    "Judgmental sampling",
+    "Snowball sampling"
+   ],
+   "a": 3,
+   "x": {
+    "r": "كل واحد بيدلك على اللي يعرفه.",
+    "w": [
+     "ده للي سهل توصلهم.",
+     "محتاج قايمة بالأفراد.",
+     "ده لاختيار ناس عندها خبرة.",
+     ""
+    ],
+    "p": "Non-random Samples"
+   }
+  },
+  {
+   "q": "Results of non-random samples cannot be generalized because the sample is:",
+   "o": [
+    "Too expensive",
+    "Always too large",
+    "Not representative",
+    "Chosen by equal chance"
+   ],
+   "a": 2,
+   "x": {
+    "r": "ولذلك تنفع لـ pilot studies بس.",
+    "w": [
+     "التكلفة مش السبب.",
+     "الحجم مش السبب.",
+     "",
+     "ده تعريف الـ random."
+    ],
+    "p": "Non-random Samples"
+   }
+  },
+  {
+   "q": "Which is a source of secondary data?",
+   "o": [
+    "Questionnaire",
+    "Official and non-official reports",
+    "Interview",
+    "Observation"
+   ],
+   "a": 1,
+   "x": {
+    "r": "بيانات جاهزة حد جمعها قبلك.",
+    "w": [
+     "من الـ primary.",
+     "",
+     "من الـ primary.",
+     "من الـ primary."
+    ],
+    "p": "Data Collection"
+   }
+  },
+  {
+   "q": "Severity of disease recorded as mild, moderate or severe is which type of data?",
+   "o": [
+    "Qualitative ordinal",
+    "Qualitative nominal",
+    "Quantitative discrete",
+    "Quantitative continuous"
+   ],
+   "a": 0,
+   "x": {
+    "r": "كلام وله ترتيب.",
+    "w": [
+     "",
+     "ده من غير ترتيب، زي الـ races.",
+     "دي أرقام صحيحة.",
+     "دي أرقام فيها كسور."
+    ],
+    "p": "Types of Data"
+   }
+  },
+  {
+   "q": "Research with no hypothesis, where the researcher depends on a theory, ends in:",
+   "o": [
+    "Generalization",
+    "Interpretation",
+    "Hypothesis rejection",
+    "Randomization"
+   ],
+   "a": 1,
+   "x": {
+    "r": "مفيش فرض يتعمم.",
+    "w": [
+     "ده لما الفرض يتقبل.",
+     "",
+     "مفيش فرض أصلاً يترفض.",
+     "دي طريقة اختيار عينة."
+    ],
+    "p": "Steps 7 to 10"
+   }
+  },
+  {
+   "q": "In a survey, the pilot study is carried out to:",
+   "o": [
+    "See how work will go on and test filling the sheet",
+    "Replace the fieldwork",
+    "Publish the final recommendations",
+    "Evaluate the results after application"
+   ],
+   "a": 0,
+   "x": {
+    "r": "على مجموعة صغيرة قبل الـ fieldwork.",
+    "w": [
+     "",
+     "دي قبله مش بداله.",
+     "دي في التقرير.",
+     "ده بإعادة الـ survey في الآخر."
+    ],
+    "p": "Survey Study"
+   }
+  }
+ ],
+ "written": []
+}

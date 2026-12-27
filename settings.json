@@ -119,6 +119,13 @@
   "news": [
     {
       "date": "2026-12-27",
+      "title": "محاضرات Public health الأربعة",
+      "text": "نزل شرح Prevention of infectious diseases وDemography وVital rates وResearch methodology، ومع كل محاضرة 30 سؤال اختيار.",
+      "link": "",
+      "show": true
+    },
+    {
+      "date": "2026-12-27",
       "title": "أسئلة الريتن المحلولة في Public health",
       "text": "في Important points بتاعة Public health نزل ملف فيه 18 سؤال ريتن بإجاباتهم من سلايدات المحاضرات، ومعاه كروت Written تذاكر منها.",
       "link": "",

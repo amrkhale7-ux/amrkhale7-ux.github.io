@@ -1,0 +1,605 @@
+{
+ "mcq": [
+  {
+   "q": "Prevention of the emergence of risk factors in populations where they have not yet appeared is called:",
+   "o": [
+    "Primary prevention",
+    "Secondary prevention",
+    "Tertiary prevention",
+    "Primordial prevention"
+   ],
+   "a": 3,
+   "x": {
+    "r": "كلمة السر إن عامل الخطر نفسه لسه مظهرش.",
+    "w": [
+     "دي بتمنع المرض، وعامل الخطر ممكن يكون موجود.",
+     "دي بعد ما المرض يبدأ، بتشخيص مبكر وعلاج.",
+     "دي لتقليل العجز بعد ما الضرر حصل.",
+     ""
+    ],
+    "p": "Primordial Prevention"
+   }
+  },
+  {
+   "q": "In primordial prevention, efforts are mainly directed towards:",
+   "o": [
+    "Discouraging children from adopting harmful lifestyles",
+    "Early diagnosis of hypertension in adults",
+    "Rehabilitation of disabled patients",
+    "Isolation of infectious cases"
+   ],
+   "a": 0,
+   "x": {
+    "r": "العادات بتتكوّن في الطفولة، فبنبدأ من هناك.",
+    "w": [
+     "",
+     "التشخيص المبكر secondary prevention.",
+     "ده tertiary prevention.",
+     "ده من control of cases مش من الـ primordial."
+    ],
+    "p": "Primordial Prevention"
+   }
+  },
+  {
+   "q": "The interventions of primordial prevention are:",
+   "o": [
+    "Early diagnosis and prompt treatment",
+    "Disability limitation and rehabilitation",
+    "Health promotion and specific protection",
+    "Individual education and mass education"
+   ],
+   "a": 3,
+   "x": {
+    "r": "زي ما الرسمة في المحاضرة كاتبة قدام الـ primordial.",
+    "w": [
+     "دول بتوع الـ secondary.",
+     "دول بتوع الـ tertiary.",
+     "دول بتوع الـ primary.",
+     ""
+    ],
+    "p": "Levels of Prevention"
+   }
+  },
+  {
+   "q": "Action taken prior to the onset of disease, which removes the possibility that it will ever occur, is:",
+   "o": [
+    "Secondary prevention",
+    "Primary prevention",
+    "Tertiary prevention",
+    "Disease elimination"
+   ],
+   "a": 1,
+   "x": {
+    "r": "prior to the onset يعني قبل ما المرض يبدأ.",
+    "w": [
+     "دي بتوقف مرض بدأ فعلاً في أوله.",
+     "",
+     "دي بتقلل العجز بعد المرض.",
+     "ده قطع انتقال المرض من منطقة، مش مستوى وقاية."
+    ],
+    "p": "Primary Prevention"
+   }
+  },
+  {
+   "q": "Which of the following is a specific measure of primary prevention?",
+   "o": [
+    "Chemoprophylaxis",
+    "Food sanitation",
+    "Health education",
+    "Availability of recreation facilities"
+   ],
+   "a": 0,
+   "x": {
+    "r": "الـ specific اتنين بس: artificial immunization وchemoprophylaxis.",
+    "w": [
+     "",
+     "ده general measure.",
+     "ده general measure.",
+     "ده كمان general measure."
+    ],
+    "p": "Primary Prevention"
+   }
+  },
+  {
+   "q": "All of the following are quarantinable diseases EXCEPT:",
+   "o": [
+    "Plague",
+    "Measles",
+    "Cholera",
+    "Yellow fever"
+   ],
+   "a": 1,
+   "x": {
+    "r": "الـ measles مش من الأربعة، ده في Section III.",
+    "w": [
+     "من الأربعة الـ quarantinable.",
+     "",
+     "من الأربعة الـ quarantinable.",
+     "من الأربعة الـ quarantinable."
+    ],
+    "p": "Primary Prevention"
+   }
+  },
+  {
+   "q": "Refuse and sewage sanitation is considered:",
+   "o": [
+    "A specific measure of primary prevention",
+    "A measure of secondary prevention",
+    "An international measure",
+    "A general measure of primary prevention"
+   ],
+   "a": 3,
+   "x": {
+    "r": "الـ sanitation بأنواعه من الـ general measures.",
+    "w": [
+     "الـ specific تطعيم ودوا وقائي بس.",
+     "الـ secondary تشخيص مبكر وعلاج.",
+     "الـ international للأمراض الـ quarantinable.",
+     ""
+    ],
+    "p": "Primary Prevention"
+   }
+  },
+  {
+   "q": "The level of prevention that takes place during the early phases of pathogenesis and includes activities that limit the progression of disease is:",
+   "o": [
+    "Primordial",
+    "Primary",
+    "Secondary",
+    "Tertiary"
+   ],
+   "a": 2,
+   "x": {
+    "r": "بتوقف المرض في الـ incipient stage. السؤال ده من سلايدات المحاضرة.",
+    "w": [
+     "قبل ما عامل الخطر يظهر أصلاً.",
+     "قبل ما المرض يبدأ، مش في أوله.",
+     "",
+     "بعد ما الضرر حصل، لتقليل العجز."
+    ],
+    "p": "Secondary & Tertiary Prevention"
+   }
+  },
+  {
+   "q": "The implementation of health education programs is an example of:",
+   "o": [
+    "Primary prevention",
+    "Secondary prevention",
+    "Tertiary prevention",
+    "Disease eradication"
+   ],
+   "a": 0,
+   "x": {
+    "r": "الـ health education مكتوب في الـ general measures بتاعة الـ primary. السؤال ده من سلايدات المحاضرة.",
+    "w": [
+     "",
+     "الـ secondary تشخيص مبكر وعلاج.",
+     "الـ tertiary تقليل عجز وتأهيل.",
+     "ده إنهاء المسبب نفسه، مش مستوى وقاية."
+    ],
+    "p": "Primary Prevention"
+   }
+  },
+  {
+   "q": "Tertiary prevention includes:",
+   "o": [
+    "Early diagnosis and proper treatment",
+    "Immunization and chemoprophylaxis",
+    "Notification and isolation",
+    "Disability limitation and rehabilitation"
+   ],
+   "a": 3,
+   "x": {
+    "r": "المرض ساب أثر، فبنقلل العجز ونأهّل.",
+    "w": [
+     "دول secondary.",
+     "دول specific measures في الـ primary.",
+     "دول من control of cases.",
+     ""
+    ],
+    "p": "Secondary & Tertiary Prevention"
+   }
+  },
+  {
+   "q": "Reducing transmission to such a low level that the disease ceases to be a public health problem describes:",
+   "o": [
+    "Control",
+    "Elimination",
+    "Eradication",
+    "Segregation"
+   ],
+   "a": 0,
+   "x": {
+    "r": "low level يعني لسه موجود بس قليل.",
+    "w": [
+     "",
+     "في الـ elimination الانتقال اتقطع ومفيش حالات.",
+     "في الـ eradication المسبب نفسه انتهى.",
+     "ده منع المخالط من الشغل."
+    ],
+    "p": "Control, Elimination & Eradication"
+   }
+  },
+  {
+   "q": "In disease elimination:",
+   "o": [
+    "The infectious agent is exterminated all over the world",
+    "There are no reported cases but the agent is not necessarily eliminated",
+    "Transmission continues at a low level",
+    "There is no reservoir of infection"
+   ],
+   "a": 1,
+   "x": {
+    "r": "ده الفرق الأساسي بينه وبين الـ eradication.",
+    "w": [
+     "ده تعريف الـ eradication.",
+     "",
+     "ده الـ control.",
+     "غياب الـ reservoir في الـ eradication."
+    ],
+    "p": "Control, Elimination & Eradication"
+   }
+  },
+  {
+   "q": "The only disease that has been eradicated to date is:",
+   "o": [
+    "Poliomyelitis",
+    "Measles",
+    "Smallpox",
+    "Diphtheria"
+   ],
+   "a": 2,
+   "x": {
+    "r": "المرض الوحيد اللي اتقضى عليه نهائي.",
+    "w": [
+     "مثال على الـ elimination من مناطق.",
+     "مثال على الـ elimination من مناطق.",
+     "",
+     "مثال على الـ elimination من مناطق."
+    ],
+    "p": "Control, Elimination & Eradication"
+   }
+  },
+  {
+   "q": "Regional elimination of a disease is considered:",
+   "o": [
+    "An important precursor of eradication",
+    "A step that comes after eradication",
+    "The same as disease control",
+    "A form of tertiary prevention"
+   ],
+   "a": 0,
+   "x": {
+    "r": "بنقضي عليه منطقة منطقة لحد ما نوصل للـ eradication.",
+    "w": [
+     "",
+     "الترتيب control ثم elimination ثم eradication.",
+     "الـ control لسه فيه انتقال قليل.",
+     "ملوش علاقة بتقليل العجز."
+    ],
+    "p": "Control, Elimination & Eradication"
+   }
+  },
+  {
+   "q": "Applied prevention, as a part of control, is directed to:",
+   "o": [
+    "Sources, vehicles and vectors",
+    "Disabled patients only",
+    "Contacts, susceptible people and the community",
+    "Rodents and stray dogs"
+   ],
+   "a": 2,
+   "x": {
+    "r": "الـ applied prevention بيحمي الناس.",
+    "w": [
+     "دول هدف الـ combat of disease.",
+     "دول محتاجين rehabilitation.",
+     "",
+     "دول eradication في control of reservoir."
+    ],
+    "p": "Control Measures & Reservoir"
+   }
+  },
+  {
+   "q": "Which of the following is eradicated as a part of control of the animal reservoir?",
+   "o": [
+    "Farm animals",
+    "Food handlers",
+    "Slaughtering houses",
+    "Rodents"
+   ],
+   "a": 3,
+   "x": {
+    "r": "الـ eradication للـ rodents والـ stray dogs.",
+    "w": [
+     "الحيوانات دي بنتحكم فيها برعاية وتطعيم.",
+     "دول ناس، ممكن يكونوا contacts.",
+     "دي بنعملها sanitation مش eradication.",
+     ""
+    ],
+    "p": "Control Measures & Reservoir"
+   }
+  },
+  {
+   "q": "Infectious diseases must be notified to the local health office within:",
+   "o": [
+    "12 hours",
+    "24 hours",
+    "48 hours",
+    "72 hours"
+   ],
+   "a": 1,
+   "x": {
+    "r": "التبليغ إجباري وفي خلال يوم واحد.",
+    "w": [
+     "أقصر من المكتوب.",
+     "",
+     "أطول من المكتوب.",
+     "أطول من المكتوب."
+    ],
+    "p": "Control of Cases"
+   }
+  },
+  {
+   "q": "A patient with cholera is isolated:",
+   "o": [
+    "Obligatorily in a quarantine or fever hospital",
+    "At home without approval",
+    "At home after approval of the health office",
+    "According to his own choice"
+   ],
+   "a": 0,
+   "x": {
+    "r": "الـ cholera في Section I، وعزله إجباري في أماكن خاصة.",
+    "w": [
+     "",
+     "مفيش عزل منزلي في Section I.",
+     "ده Section II زي الـ hepatitis.",
+     "حرية الاختيار في Section III."
+    ],
+    "p": "Control of Cases"
+   }
+  },
+  {
+   "q": "Which disease can be isolated at home only after approval of the health office?",
+   "o": [
+    "Plague",
+    "Poliomyelitis",
+    "Anthrax",
+    "Mumps"
+   ],
+   "a": 1,
+   "x": {
+    "r": "الـ polio والـ infective hepatitis هما Section II.",
+    "w": [
+     "Section I، عزله إجباري.",
+     "",
+     "Section I، عزله إجباري.",
+     "Section III، المريض حر يختار."
+    ],
+    "p": "Control of Cases"
+   }
+  },
+  {
+   "q": "Cases of Section III are characterized by:",
+   "o": [
+    "Obligatory isolation in special places",
+    "No need for notification",
+    "Free choice of the place of isolation",
+    "Isolation of all their contacts"
+   ],
+   "a": 2,
+   "x": {
+    "r": "الحالة تختار البيت أو المستشفى حسب التمريض المتاح.",
+    "w": [
+     "ده Section I.",
+     "التبليغ إجباري للأمراض المعدية عموماً.",
+     "",
+     "عزل المخالطين للـ plague والـ anthrax بس."
+    ],
+    "p": "Control of Cases"
+   }
+  },
+  {
+   "q": "Cessation of infectivity is confirmed by:",
+   "o": [
+    "One negative result",
+    "Disappearance of fever only",
+    "Two negative results a month apart",
+    "Three consecutive negative bacteriological results"
+   ],
+   "a": 3,
+   "x": {
+    "r": "تلات عينات سلبية ورا بعض من stool أو throat وnose swabs.",
+    "w": [
+     "عينة واحدة ممكن تطلع سلبية بالغلط.",
+     "التحسن الإكلينيكي لوحده مش دليل إن العدوى وقفت.",
+     "المكتوب تلاتة ومتتاليين.",
+     ""
+    ],
+    "p": "Control of Cases"
+   }
+  },
+  {
+   "q": "Terminal disinfection is:",
+   "o": [
+    "Done during illness by the nursing staff",
+    "Done after cure or death by the local health office",
+    "Done before isolation of the case",
+    "A type of specific therapy"
+   ],
+   "a": 1,
+   "x": {
+    "r": "terminal يعني في الآخر، للمكان ومحتوياته.",
+    "w": [
+     "ده الـ concurrent disinfection.",
+     "",
+     "التطهير بييجي بعد العزل.",
+     "ده تطهير مش علاج."
+    ],
+    "p": "Control of Cases"
+   }
+  },
+  {
+   "q": "The aim of follow up of cases is to:",
+   "o": [
+    "Trace the source of the epidemic",
+    "Enlist the contacts",
+    "Give the patient permission to leave",
+    "Spot early manifestations of relapses"
+   ],
+   "a": 3,
+   "x": {
+    "r": "نلحق أي رجوع للمرض بدري، ونتأكد من الشفا.",
+    "w": [
+     "ده الـ epidemiological investigation.",
+     "ده أول خطوة في control of contacts.",
+     "ده الـ release.",
+     ""
+    ],
+    "p": "Control of Cases"
+   }
+  },
+  {
+   "q": "Segregation of contact means:",
+   "o": [
+    "Contact is isolated",
+    "Contacts are isolated with concurrent disinfection",
+    "Contact is excluded from school",
+    "Supervision of contact"
+   ],
+   "a": 2,
+   "x": {
+    "r": "الـ segregation يعني يتمنع من الشغل أو المدرسة. السؤال ده من سلايدات المحاضرة.",
+    "w": [
+     "العزل حاجة تانية، وللـ plague والـ anthrax بس.",
+     "ده عزل برضه مش segregation.",
+     "",
+     "الإشراف الطبي اسمه surveillance."
+    ],
+    "p": "Control of Contacts"
+   }
+  },
+  {
+   "q": "Surveillance of contacts means:",
+   "o": [
+    "Medical supervision during the incubation period without segregation from activity",
+    "Exclusion from work until three negative results",
+    "Complete isolation in a fever hospital",
+    "Mass immunization of the community"
+   ],
+   "a": 0,
+   "x": {
+    "r": "بيتكشف عليه كل يوم وهو عايش حياته عادي.",
+    "w": [
+     "",
+     "ده الـ segregation.",
+     "ده isolation مش surveillance.",
+     "ده من إجراءات الوباء."
+    ],
+    "p": "Control of Contacts"
+   }
+  },
+  {
+   "q": "Contacts of pneumonic plague are isolated for:",
+   "o": [
+    "3 days",
+    "7 days",
+    "10 days",
+    "14 days"
+   ],
+   "a": 2,
+   "x": {
+    "r": "مدة الـ incubation period بتاعته 10 أيام.",
+    "w": [
+     "الرقم 3 بتاع عدد العينات السلبية.",
+     "دي مدة الـ pneumonic anthrax.",
+     "",
+     "مش مكتوبة في المحاضرة."
+    ],
+    "p": "Control of Contacts"
+   }
+  },
+  {
+   "q": "Which is a community measure used in epidemics?",
+   "o": [
+    "Enlistment of contacts",
+    "Superchlorination of water",
+    "Release of cases",
+    "Pre-employment examination"
+   ],
+   "a": 1,
+   "x": {
+    "r": "ده من control of environment وقت الوباء.",
+    "w": [
+     "ده من control of contacts.",
+     "",
+     "ده من control of cases.",
+     "ده من الوقاية من عدوى المستشفيات."
+    ],
+    "p": "Community Measures in Epidemics"
+   }
+  },
+  {
+   "q": "In epidemics, epidemiological investigation is done to:",
+   "o": [
+    "Treat the complications of cases",
+    "Register the release of cases",
+    "Trace the source and channels of infection",
+    "Design isolated wards"
+   ],
+   "a": 2,
+   "x": {
+    "r": "ندوّر العدوى بدأت منين وماشية إزاي.",
+    "w": [
+     "ده جزء من الـ treatment.",
+     "ده من خطوات control of cases.",
+     "",
+     "ده من منع الـ cross infection في المستشفى."
+    ],
+    "p": "Community Measures in Epidemics"
+   }
+  },
+  {
+   "q": "Nosocomial infection is an infection acquired:",
+   "o": [
+    "At home before admission",
+    "From animals only",
+    "Only by health care personnel",
+    "In the hospital by patients or visitors"
+   ],
+   "a": 3,
+   "x": {
+    "r": "بتحصل جوه المستشفى للمريض أو للزائر.",
+    "w": [
+     "لازم تتاخد جوه المستشفى.",
+     "المصدر ممكن يكون مريض أو موظف أو زائر أو vector.",
+     "التعريف ذاكر المحجوزين والزوار.",
+     ""
+    ],
+    "p": "Hospital (Nosocomial) Infection"
+   }
+  },
+  {
+   "q": "Isolated wards and isolated cubicles are used for:",
+   "o": [
+    "Administrative regulation",
+    "Early case finding",
+    "Prevention of cross infection",
+    "Sterilization and asepsis"
+   ],
+   "a": 2,
+   "x": {
+    "r": "مع الـ hospital design واحتياطات الموظفين.",
+    "w": [
+     "دي نقطة منفصلة في القايمة.",
+     "دي نقطة منفصلة عن الفصل بين المرضى.",
+     "",
+     "ده تعقيم مش فصل مرضى."
+    ],
+    "p": "Hospital (Nosocomial) Infection"
+   }
+  }
+ ],
+ "written": []
+}

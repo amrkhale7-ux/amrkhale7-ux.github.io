@@ -650,6 +650,42 @@
       "show": true,
       "files": [
         {
+          "part": "lectures",
+          "kind": "explain",
+          "title_en": "Prevention of Infectious Diseases",
+          "title_ar": "",
+          "file": "/files/Prevention_of_Infectious_Diseases_oyka.pdf",
+          "pages": 27,
+          "added": "2026-12-27"
+        },
+        {
+          "part": "lectures",
+          "kind": "explain",
+          "title_en": "Demography",
+          "title_ar": "",
+          "file": "/files/Demography_oyka.pdf",
+          "pages": 22,
+          "added": "2026-12-27"
+        },
+        {
+          "part": "lectures",
+          "kind": "explain",
+          "title_en": "Vital Rates",
+          "title_ar": "",
+          "file": "/files/Vital_Rates_oyka.pdf",
+          "pages": 21,
+          "added": "2026-12-27"
+        },
+        {
+          "part": "lectures",
+          "kind": "explain",
+          "title_en": "Research Methodology",
+          "title_ar": "",
+          "file": "/files/Research_Methodology_oyka.pdf",
+          "pages": 27,
+          "added": "2026-12-27"
+        },
+        {
           "part": "important",
           "kind": "summary",
           "title_en": "Public Health Written Questions",

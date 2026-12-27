@@ -1,0 +1,605 @@
+{
+ "mcq": [
+  {
+   "q": "Relating two variables to each other, such as male to female 105/100, is a:",
+   "o": [
+    "Proportion",
+    "Rate",
+    "Percentage",
+    "Ratio"
+   ],
+   "a": 3,
+   "x": {
+    "r": "مقارنة بين حاجتين، والبسط مش جزء من المقام.",
+    "w": [
+     "في الـ proportion البسط جزء من المقام.",
+     "الـ rate لازم فيه وقت.",
+     "مفيش هنا جزء من كل في 100.",
+     ""
+    ],
+    "p": "Ratio, Proportion & Rate"
+   }
+  },
+  {
+   "q": "In a proportion, the numerator is:",
+   "o": [
+    "A part of the denominator",
+    "Always larger than the denominator",
+    "Unrelated to the denominator",
+    "Always the number of deaths"
+   ],
+   "a": 0,
+   "x": {
+    "r": "ودي اللي بتفرّقه عن الـ ratio العادي.",
+    "w": [
+     "",
+     "البسط جزء منه فمش هيبقى أكبر.",
+     "ده ممكن في الـ ratio.",
+     "البسط ممكن يكون أي حاجة."
+    ],
+    "p": "Ratio, Proportion & Rate"
+   }
+  },
+  {
+   "q": "If there are 105 males and 100 females, the proportion of males is:",
+   "o": [
+    "48.8%",
+    "50%",
+    "51.2%",
+    "105%"
+   ],
+   "a": 2,
+   "x": {
+    "r": "105 على (100+105) في 100.",
+    "w": [
+     "دي نسبة الستات.",
+     "العددين مش متساويين.",
+     "",
+     "ده ratio مكتوب غلط كنسبة مئوية."
+    ],
+    "p": "Ratio, Proportion & Rate"
+   }
+  },
+  {
+   "q": "What distinguishes a rate from a proportion?",
+   "o": [
+    "It has no denominator",
+    "It relates two unrelated variables",
+    "It is never multiplied by a constant",
+    "It includes time in the calculation"
+   ],
+   "a": 3,
+   "x": {
+    "r": "الـ rate هو proportion زائد وقت محدد.",
+    "w": [
+     "كل rate ليه مقام.",
+     "ده أقرب للـ ratio.",
+     "بيتضرب في 100 أو ‎1,000‎ أو ‎100,000‎.",
+     ""
+    ],
+    "p": "Ratio, Proportion & Rate"
+   }
+  },
+  {
+   "q": "The numerator of the prevalence rate is:",
+   "o": [
+    "New cases only",
+    "Deaths from the disease",
+    "New and old cases of the disease",
+    "Population at risk"
+   ],
+   "a": 2,
+   "x": {
+    "r": "كل الحالات الموجودة.",
+    "w": [
+     "ده الـ incidence.",
+     "ده الـ case fatality.",
+     "",
+     "ده المقام."
+    ],
+    "p": "Morbidity Rates"
+   }
+  },
+  {
+   "q": "The attack rate is another name for:",
+   "o": [
+    "Incidence rate",
+    "Prevalence rate",
+    "Case fatality rate",
+    "Crude death rate"
+   ],
+   "a": 0,
+   "x": {
+    "r": "السلايد كاتباهم مع بعض.",
+    "w": [
+     "",
+     "ده الجديد والقديم.",
+     "ده وفيات على حالات.",
+     "ده كل الوفيات على السكان."
+    ],
+    "p": "Morbidity Rates"
+   }
+  },
+  {
+   "q": "Prevalence rate is mainly used for:",
+   "o": [
+    "Acute diseases with short illness",
+    "Chronic diseases with accumulation of patients",
+    "Causes of maternal death",
+    "Measuring disease severity"
+   ],
+   "a": 1,
+   "x": {
+    "r": "زي الـ bilharziasis والـ diabetes.",
+    "w": [
+     "دول بالـ incidence.",
+     "",
+     "ده الـ maternal mortality.",
+     "ده استخدام الـ case fatality."
+    ],
+    "p": "Morbidity Rates"
+   }
+  },
+  {
+   "q": "Which disease is best studied by the incidence rate?",
+   "o": [
+    "Diabetes mellitus",
+    "Bilharziasis",
+    "Any chronic disease",
+    "Whooping cough"
+   ],
+   "a": 3,
+   "x": {
+    "r": "مرض حاد ومدته قصيرة.",
+    "w": [
+     "مزمن، يبقى prevalence.",
+     "مرضاه بيتجمعوا، يبقى prevalence.",
+     "المزمن بالـ prevalence.",
+     ""
+    ],
+    "p": "Morbidity Rates"
+   }
+  },
+  {
+   "q": "Prevalence of a disease among a target population is usually obtained by:",
+   "o": [
+    "Death certificates",
+    "A survey study",
+    "The population census",
+    "The birth register"
+   ],
+   "a": 1,
+   "x": {
+    "r": "عشان نعد كل الحالات الموجودة.",
+    "w": [
+     "مش مكتوبة، ودي للوفيات.",
+     "",
+     "الـ census للسكان وبياناتهم.",
+     "ده للمواليد."
+    ],
+    "p": "Morbidity Rates"
+   }
+  },
+  {
+   "q": "The denominator of the crude death rate is:",
+   "o": [
+    "Total live births",
+    "Total cases of the disease",
+    "Total deaths",
+    "Mid-year total population"
+   ],
+   "a": 3,
+   "x": {
+    "r": "عدد السكان في نص السنة.",
+    "w": [
+     "ده مقام الـ infant والـ maternal mortality.",
+     "ده مقام الـ case fatality.",
+     "ده مقام الـ proportional mortality.",
+     ""
+    ],
+    "p": "Crude Death Rate"
+   }
+  },
+  {
+   "q": "The crude death rate in Egypt in 1989 was, per 1,000:",
+   "o": [
+    "5.5",
+    "5.9",
+    "6.1",
+    "7.7"
+   ],
+   "a": 3,
+   "x": {
+    "r": "وبعدها قل لـ ‎6.1‎ في 2006 و‎5.9‎ في 2016.",
+    "w": [
+     "ده في 2024.",
+     "ده في 2016.",
+     "ده في 2006.",
+     ""
+    ],
+    "p": "Crude Death Rate"
+   }
+  },
+  {
+   "q": "When total number of deaths due to measles is presented in relation to the total cases of measles, it is best labeled as:",
+   "o": [
+    "Cause specific death rate",
+    "Prevalence rate",
+    "Case fatality rate",
+    "Proportional mortality"
+   ],
+   "a": 2,
+   "x": {
+    "r": "وفيات على حالات نفس المرض. السؤال ده من سلايدات المحاضرة.",
+    "w": [
+     "ده بيتنسب للسكان مش للحالات.",
+     "ده حالات مش وفيات.",
+     "",
+     "مقامه كل الوفيات."
+    ],
+    "p": "Case Fatality & Proportional Mortality"
+   }
+  },
+  {
+   "q": "Which is a use of the case fatality rate?",
+   "o": [
+    "Assessing efficiency of treatment",
+    "Measuring quality of maternity care",
+    "Estimating the number of schools",
+    "Measuring community development"
+   ],
+   "a": 0,
+   "x": {
+    "r": "مع قياس شدة المرض ومقارنة الـ lethality.",
+    "w": [
+     "",
+     "ده الـ maternal mortality.",
+     "ده من استخدامات الهرم السكاني.",
+     "ده الـ infant mortality."
+    ],
+    "p": "Case Fatality & Proportional Mortality"
+   }
+  },
+  {
+   "q": "Deaths from a specified cause over total deaths in the same area and year is the:",
+   "o": [
+    "Case fatality rate",
+    "Crude death rate",
+    "Proportional mortality rate",
+    "Age-specific mortality rate"
+   ],
+   "a": 2,
+   "x": {
+    "r": "نصيب السبب ده من كل الوفيات.",
+    "w": [
+     "مقامه حالات المرض.",
+     "بسطه كل الوفيات ومقامه السكان.",
+     "",
+     "ده لسن معين مش سبب."
+    ],
+    "p": "Case Fatality & Proportional Mortality"
+   }
+  },
+  {
+   "q": "Both case fatality and proportional mortality rates are multiplied by:",
+   "o": [
+    "100",
+    "1,000",
+    "10,000",
+    "100,000"
+   ],
+   "a": 0,
+   "x": {
+    "r": "الاتنين دول بس في المعدلات اللي في 100.",
+    "w": [
+     "",
+     "ده لأغلب المعدلات التانية.",
+     "مش مستخدم في المحاضرة.",
+     "ده للـ maternal mortality."
+    ],
+    "p": "Case Fatality & Proportional Mortality"
+   }
+  },
+  {
+   "q": "The denominator of the infant mortality rate is:",
+   "o": [
+    "Mid-year total population",
+    "Live births in the same area and year",
+    "Population of the same age group",
+    "Total deaths"
+   ],
+   "a": 1,
+   "x": {
+    "r": "المواليد الأحياء مش عدد السكان.",
+    "w": [
+     "ده للـ crude death rate.",
+     "",
+     "ده للـ age-specific mortality.",
+     "ده للـ proportional mortality."
+    ],
+    "p": "Age-specific & Infant Mortality"
+   }
+  },
+  {
+   "q": "Infant mortality counts deaths of children below:",
+   "o": [
+    "1 year",
+    "2 years",
+    "5 years",
+    "15 years"
+   ],
+   "a": 0,
+   "x": {
+    "r": "infant يعني أقل من سنة.",
+    "w": [
+     "",
+     "أكبر من التعريف.",
+     "أكبر من التعريف.",
+     "ده حد الإعالة في الـ dependency ratio."
+    ],
+    "p": "Age-specific & Infant Mortality"
+   }
+  },
+  {
+   "q": "The rate considered a “sensitive index” of health development of the community is:",
+   "o": [
+    "Crude birth rate",
+    "Case fatality rate",
+    "Total fertility rate",
+    "Infant mortality rate"
+   ],
+   "a": 3,
+   "x": {
+    "r": "مكتوبة نصاً في السلايد.",
+    "w": [
+     "بيقيس المواليد.",
+     "بيقيس شدة المرض.",
+     "بيقيس عدد الأطفال لكل ست.",
+     ""
+    ],
+    "p": "Age-specific & Infant Mortality"
+   }
+  },
+  {
+   "q": "In the age-specific mortality rate, the numerator and denominator must belong to:",
+   "o": [
+    "The same disease",
+    "The same family",
+    "The same age group",
+    "Different years"
+   ],
+   "a": 2,
+   "x": {
+    "r": "وفيات سن معين على سكان نفس السن.",
+    "w": [
+     "ده في الـ case fatality.",
+     "مش شرط في أي معدل هنا.",
+     "",
+     "لازم نفس السنة ونفس المكان."
+    ],
+    "p": "Age-specific & Infant Mortality"
+   }
+  },
+  {
+   "q": "Maternal mortality rate is expressed in terms of:",
+   "o": [
+    "Per 100,000 live births",
+    "Per 1,000 births",
+    "Per 100,000 pregnancy",
+    "Per 1,000 live births"
+   ],
+   "a": 0,
+   "x": {
+    "r": "السؤال ده من سلايدات المحاضرة.",
+    "w": [
+     "",
+     "الضرب في ‎100,000‎، والمقام live births.",
+     "المقام live births مش حالات الحمل.",
+     "ده الـ infant mortality."
+    ],
+    "p": "Maternal Mortality Rate"
+   }
+  },
+  {
+   "q": "The maternal mortality rate is a valuable index to measure:",
+   "o": [
+    "Severity of infectious diseases",
+    "Quality of maternity care",
+    "Efficiency of census taking",
+    "Growth of the population"
+   ],
+   "a": 1,
+   "x": {
+    "r": "كل ما الرعاية تتحسن الرقم يقل.",
+    "w": [
+     "ده الـ case fatality.",
+     "",
+     "مالوش علاقة بالتعداد.",
+     "ده الـ natural increase."
+    ],
+    "p": "Maternal Mortality Rate"
+   }
+  },
+  {
+   "q": "The numerator of maternal mortality includes deaths associated with all EXCEPT:",
+   "o": [
+    "Infancy",
+    "Pregnancy",
+    "Births",
+    "Puerperium"
+   ],
+   "a": 0,
+   "x": {
+    "r": "وفيات الرضّع في الـ infant mortality.",
+    "w": [
+     "",
+     "داخلة في التعريف.",
+     "داخلة في التعريف.",
+     "النفاس داخل في التعريف."
+    ],
+    "p": "Maternal Mortality Rate"
+   }
+  },
+  {
+   "q": "When total number of live births are expressed against the total population at a given place and during a given period, we are referring to:",
+   "o": [
+    "General fertility rate",
+    "Crude birth rate",
+    "Total fertility rate",
+    "Fecundity rate"
+   ],
+   "a": 1,
+   "x": {
+    "r": "المقام كل السكان. السؤال ده من سلايدات المحاضرة.",
+    "w": [
+     "مقامه الستات في سن الإنجاب.",
+     "",
+     "ده مجموع السبع معدلات.",
+     "مقامه المتزوجات."
+    ],
+    "p": "Crude Birth & General Fertility"
+   }
+  },
+  {
+   "q": "The denominator of the general fertility rate is:",
+   "o": [
+    "Married females only",
+    "Total population of all ages",
+    "Females in the child-bearing period",
+    "Total live births"
+   ],
+   "a": 2,
+   "x": {
+    "r": "كل الستات في السن ده، متزوجات أو لأ.",
+    "w": [
+     "ده الـ fecundity rate.",
+     "ده الـ crude birth rate.",
+     "",
+     "دي البسط هنا."
+    ],
+    "p": "Crude Birth & General Fertility"
+   }
+  },
+  {
+   "q": "Fecundity rate differs from general fertility rate in that its denominator is:",
+   "o": [
+    "Females of all ages",
+    "Mid-year total population",
+    "Women in one age group",
+    "Married females in the child-bearing period"
+   ],
+   "a": 3,
+   "x": {
+    "r": "الفرق كلمة married.",
+    "w": [
+     "المقام محدد بسن الإنجاب.",
+     "ده للـ crude death rate.",
+     "ده للـ age-specific fertility.",
+     ""
+    ],
+    "p": "Fecundity & Age-specific Fertility"
+   }
+  },
+  {
+   "q": "The number of age-specific fertility rates is:",
+   "o": [
+    "5",
+    "7",
+    "10",
+    "15"
+   ],
+   "a": 1,
+   "x": {
+    "r": "‎15–49‎ مقسومين كل خمس سنين.",
+    "w": [
+     "الـ 5 طول كل مجموعة بالسنين.",
+     "",
+     "مش عدد المجموعات.",
+     "ده بداية سن الإنجاب."
+    ],
+    "p": "Fecundity & Age-specific Fertility"
+   }
+  },
+  {
+   "q": "Total fertility rate is computed by:",
+   "o": [
+    "Summing the seven age-specific fertility rates",
+    "Subtracting deaths from births",
+    "Dividing live births by the total population",
+    "Dividing deaths by live births"
+   ],
+   "a": 0,
+   "x": {
+    "r": "مجموع السبعة لنفس السنة.",
+    "w": [
+     "",
+     "ده الـ natural increase.",
+     "ده الـ crude birth rate.",
+     "ده زي الـ infant mortality."
+    ],
+    "p": "Total Fertility Rate"
+   }
+  },
+  {
+   "q": "The total fertility rate represents:",
+   "o": [
+    "Number of live births per 1,000 population",
+    "Number of married females in the community",
+    "Number of women who died in pregnancy",
+    "Number of children born to a woman by the end of her childbearing years"
+   ],
+   "a": 3,
+   "x": {
+    "r": "بافتراض الأرقام الحالية ثابتة.",
+    "w": [
+     "ده الـ crude birth rate.",
+     "ده جزء من مقام الـ fecundity.",
+     "ده بسط الـ maternal mortality.",
+     ""
+    ],
+    "p": "Total Fertility Rate"
+   }
+  },
+  {
+   "q": "The total fertility rate of Egypt in 2016 was, in births per woman:",
+   "o": [
+    "2.34",
+    "3.2",
+    "3.3",
+    "6.5"
+   ],
+   "a": 2,
+   "x": {
+    "r": "نزل من ‎6.5‎ في 1967.",
+    "w": [
+     "ده في 2025.",
+     "ده في 2021.",
+     "",
+     "ده في 1967."
+    ],
+    "p": "Total Fertility Rate"
+   }
+  },
+  {
+   "q": "If the crude birth rate is 35 and the crude death rate is 15 per 1,000, natural increase is:",
+   "o": [
+    "15 per 1,000",
+    "20 per 1,000",
+    "35 per 1,000",
+    "50 per 1,000"
+   ],
+   "a": 1,
+   "x": {
+    "r": "35 ناقص 15، وده مثال 1970.",
+    "w": [
+     "ده الـ crude death rate.",
+     "",
+     "ده الـ crude birth rate.",
+     "ده جمع والمفروض طرح."
+    ],
+    "p": "Natural Increase in Egypt"
+   }
+  }
+ ],
+ "written": []
+}

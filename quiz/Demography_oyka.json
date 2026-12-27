@@ -1,0 +1,605 @@
+{
+ "mcq": [
+  {
+   "q": "Medical statistics is discussed under all of the following subjects EXCEPT:",
+   "o": [
+    "Demography",
+    "Health education",
+    "Vital statistics",
+    "Statistical methods"
+   ],
+   "a": 1,
+   "x": {
+    "r": "الموضوعات تلاتة: demography وvital statistics وstatistical methods.",
+    "w": [
+     "ده أول موضوع: دراسة السكان.",
+     "",
+     "ده تاني موضوع: مؤشرات المواليد والمرض والوفاة.",
+     "ده تالت موضوع: طرق الدراسات الإحصائية."
+    ],
+    "p": "Medical Statistics"
+   }
+  },
+  {
+   "q": "The branch concerned with the indices of fertility, morbidity and mortality is:",
+   "o": [
+    "Vital statistics",
+    "Demography",
+    "Census",
+    "Statistical methods"
+   ],
+   "a": 0,
+   "x": {
+    "r": "دي الأحداث الحيوية اللي بتحصل للناس.",
+    "w": [
+     "",
+     "دي بتدرس السكان نفسهم.",
+     "ده عدّ السكان، مش فرع من الإحصاء.",
+     "دي طرق الدراسة مش المؤشرات."
+    ],
+    "p": "Medical Statistics"
+   }
+  },
+  {
+   "q": "The word “demos” in demography means:",
+   "o": [
+    "Picture",
+    "Disease",
+    "Number",
+    "Population"
+   ],
+   "a": 3,
+   "x": {
+    "r": "demos يعني سكان وgraphy يعني صورة.",
+    "w": [
+     "ده معنى graphy.",
+     "مالهاش علاقة بمعنى الكلمة.",
+     "المحاضرة مترجمة demos بـ population.",
+     ""
+    ],
+    "p": "What is Demography?"
+   }
+  },
+  {
+   "q": "Demographic data are useful in public health planning because they help to:",
+   "o": [
+    "Decide how many health units are needed and how to distribute them",
+    "Diagnose individual patients",
+    "Choose the drug of a certain disease",
+    "Sterilize hospital articles"
+   ],
+   "a": 0,
+   "x": {
+    "r": "من أسئلة التخطيط: كام وحدة، وتتوزع فين، ومين يشتغل.",
+    "w": [
+     "",
+     "الـ demography عن السكان مش عن مريض واحد.",
+     "ده علاج مش تخطيط سكاني.",
+     "ده من منع العدوى."
+    ],
+    "p": "What is Demography?"
+   }
+  },
+  {
+   "q": "The population pyramid represents the structure of the population by:",
+   "o": [
+    "Income and education",
+    "Age and sex",
+    "Religion and nationality",
+    "Occupation and residence"
+   ],
+   "a": 1,
+   "x": {
+    "r": "كل طبقة سن، والرجالة ناحية والستات ناحية.",
+    "w": [
+     "دي بيانات بتتجمع في الـ census.",
+     "",
+     "دي كمان من بيانات الـ census.",
+     "مش أساس رسم الهرم."
+    ],
+    "p": "Population Pyramid"
+   }
+  },
+  {
+   "q": "In a population pyramid, females are usually represented:",
+   "o": [
+    "On the left side",
+    "At the base only",
+    "At the top only",
+    "On the right side"
+   ],
+   "a": 3,
+   "x": {
+    "r": "الرجالة شمال والستات يمين.",
+    "w": [
+     "الشمال للرجالة.",
+     "القاعدة للأطفال من الجنسين.",
+     "القمة لكبار السن من الجنسين.",
+     ""
+    ],
+    "p": "Population Pyramid"
+   }
+  },
+  {
+   "q": "The base of the population pyramid represents:",
+   "o": [
+    "Young dependants",
+    "Old dependants",
+    "The economically active group",
+    "The labor force over 16 years"
+   ],
+   "a": 0,
+   "x": {
+    "r": "تحت خالص أصغر سن.",
+    "w": [
+     "",
+     "دول في القمة.",
+     "دول في النص.",
+     "دول فوق القاعدة."
+    ],
+    "p": "Population Pyramid"
+   }
+  },
+  {
+   "q": "Each bar in a population pyramid usually represents an age band of:",
+   "o": [
+    "1 year",
+    "10 years",
+    "5 years",
+    "15 years"
+   ],
+   "a": 2,
+   "x": {
+    "r": "الطبقة الواحدة خمس سنين زي ‎0–4‎ و‎5–9‎.",
+    "w": [
+     "أقل من المستخدم.",
+     "الـ 10 بتاعة تكرار الـ census.",
+     "",
+     "الـ 15 حد سن الإعالة."
+    ],
+    "p": "Population Pyramid"
+   }
+  },
+  {
+   "q": "The broad base of the pyramid of developing countries is due to:",
+   "o": [
+    "Low death rate",
+    "High birth rate",
+    "Long life expectancy",
+    "Hiring of foreign labour"
+   ],
+   "a": 1,
+   "x": {
+    "r": "القاعدة العريضة سببها مواليد كتير.",
+    "w": [
+     "الوفيات بتأثر على ميل الهرم مش القاعدة.",
+     "",
+     "دي بتخلي القمة عالية.",
+     "ده حل للدول قاعدتها ضيقة."
+    ],
+    "p": "Developing & Developed Countries"
+   }
+  },
+  {
+   "q": "The pyramid of developing countries is short with a narrow top due to:",
+   "o": [
+    "High birth rate",
+    "Low birth rate",
+    "Census every 10 years",
+    "Lower mean of life expectancy"
+   ],
+   "a": 3,
+   "x": {
+    "r": "متوسط العمر قليل فقليل اللي بيوصل لسن كبير.",
+    "w": [
+     "ده سبب القاعدة العريضة.",
+     "ده سبب القاعدة الضيقة في الدول المتقدمة.",
+     "ميعاد التعداد مالوش علاقة بالشكل.",
+     ""
+    ],
+    "p": "Developing & Developed Countries"
+   }
+  },
+  {
+   "q": "Which is a feature of the developed countries pyramid?",
+   "o": [
+    "High with a flat top",
+    "Broad base",
+    "Rapid tapering",
+    "Age group 0–15 forms a big part"
+   ],
+   "a": 0,
+   "x": {
+    "r": "عمر أطول فناس أكتر بتوصل لسن كبير.",
+    "w": [
+     "",
+     "ده للدول النامية.",
+     "ده للدول النامية بسبب الوفيات العالية.",
+     "في المتقدمة الجزء ده أقل."
+    ],
+    "p": "Developing & Developed Countries"
+   }
+  },
+  {
+   "q": "The pyramid of developed countries tapers gradually because of:",
+   "o": [
+    "Higher age-specific mortality",
+    "Lower age-specific death rate",
+    "Higher birth rate",
+    "Shorter life expectancy"
+   ],
+   "a": 1,
+   "x": {
+    "r": "وفيات أقل في كل سن فالطبقات بتقل بالراحة.",
+    "w": [
+     "ده بيخليه يضيق بسرعة.",
+     "",
+     "ده بيوسّع القاعدة.",
+     "ده بيقصّر الهرم."
+    ],
+    "p": "Developing & Developed Countries"
+   }
+  },
+  {
+   "q": "A broad base population pyramid means that the country needs to:",
+   "o": [
+    "Encourage more births",
+    "Hire foreign labour",
+    "Build more homes and schools",
+    "Focus only on care of the aged"
+   ],
+   "a": 2,
+   "x": {
+    "r": "أطفال كتير يعني محتاجين بيوت ومدارس.",
+    "w": [
+     "ده لصاحبة القاعدة الضيقة.",
+     "ده لصاحبة القاعدة الضيقة.",
+     "",
+     "كبار السن مش الأغلبية هنا."
+    ],
+    "p": "Importance of Population Pyramids"
+   }
+  },
+  {
+   "q": "Working out incentives to encourage more births is suitable for countries with:",
+   "o": [
+    "A broad based pyramid",
+    "A narrow based pyramid",
+    "A high birth rate",
+    "Many young dependents"
+   ],
+   "a": 1,
+   "x": {
+    "r": "المواليد قليلة فبنشجع عليها.",
+    "w": [
+     "دي محتاجة birth control.",
+     "",
+     "المواليد أصلاً كتير.",
+     "ده وصف القاعدة العريضة."
+    ],
+    "p": "Importance of Population Pyramids"
+   }
+  },
+  {
+   "q": "Birth control campaigns are indicated when the population pyramid has:",
+   "o": [
+    "A narrow base",
+    "A flat top",
+    "A broad base",
+    "Equal age groups"
+   ],
+   "a": 2,
+   "x": {
+    "r": "عشان نقلل المواليد العالية.",
+    "w": [
+     "هنا بنشجع الولادة.",
+     "القمة بتدل على طول العمر.",
+     "",
+     "ده شكل الدول الغنية بمواليد قليلة."
+    ],
+    "p": "Importance of Population Pyramids"
+   }
+  },
+  {
+   "q": "For estimating the future labor force, industry needs to know the number of persons over:",
+   "o": [
+    "5 years",
+    "15 years",
+    "16 years",
+    "65 years"
+   ],
+   "a": 2,
+   "x": {
+    "r": "سوق العمل من فوق 16 سنة.",
+    "w": [
+     "ده سن دخول المدرسة.",
+     "ده حد الإعالة في الـ dependency ratio.",
+     "",
+     "ده سن كبار السن."
+    ],
+    "p": "Uses of the Population Pyramid"
+   }
+  },
+  {
+   "q": "All of the following are uses of the population pyramid EXCEPT:",
+   "o": [
+    "Diagnosis of infectious diseases",
+    "Estimating the number of schools required",
+    "Estimating people of pensionable age",
+    "Comparing developed and developing countries"
+   ],
+   "a": 0,
+   "x": {
+    "r": "الهرم بيستخدم في التخطيط والمقارنة مش التشخيص.",
+    "w": [
+     "",
+     "ده أول استخدام.",
+     "ده لأغراض الـ National Insurance.",
+     "دي الدراسة المقارنة."
+    ],
+    "p": "Uses of the Population Pyramid"
+   }
+  },
+  {
+   "q": "A pyramid with a high birth rate and a high death rate is typical of:",
+   "o": [
+    "Richer parts of the world",
+    "Countries with an ageing population",
+    "Countries with equal age groups",
+    "Poorer parts of the world"
+   ],
+   "a": 3,
+   "x": {
+    "r": "دي الـ LEDCs في السلايد.",
+    "w": [
+     "دول مواليدهم ووفياتهم قليلة.",
+     "دول مواليدهم بتقل.",
+     "ده شكل الـ MEDCs.",
+     ""
+    ],
+    "p": "Reading Three Pyramids"
+   }
+  },
+  {
+   "q": "When the birth rate keeps decreasing in a richer country, in the future:",
+   "o": [
+    "Elderly people will make up the largest section of the population",
+    "Children will make up the largest section",
+    "The base of the pyramid will become broad",
+    "The population will double quickly"
+   ],
+   "a": 0,
+   "x": {
+    "r": "الشباب بيكبروا ومفيش أطفال كفاية وراهم.",
+    "w": [
+     "",
+     "المواليد بتقل فالأطفال هيقلوا.",
+     "القاعدة هتبقى أضيق.",
+     "المواليد القليلة بتبطّأ الزيادة."
+    ],
+    "p": "Reading Three Pyramids"
+   }
+  },
+  {
+   "q": "The number of years necessary for the population to be doubled at a given growth rate is:",
+   "o": [
+    "Life expectancy",
+    "Inter-censal period",
+    "Dependency ratio",
+    "Doubling time"
+   ],
+   "a": 3,
+   "x": {
+    "r": "تعريف مباشر من السلايد.",
+    "w": [
+     "ده متوسط العمر عند الولادة.",
+     "دي المدة بين تعدادين.",
+     "دي نسبة مش مدة.",
+     ""
+    ],
+    "p": "Doubling Time, Dependency & Life Expectancy"
+   }
+  },
+  {
+   "q": "The dependency ratio relates dependents to:",
+   "o": [
+    "The total live births",
+    "The total number of females",
+    "The economically productive age group",
+    "The number of schools"
+   ],
+   "a": 2,
+   "x": {
+    "r": "المقام هو السن المنتج ‎15–64‎.",
+    "w": [
+     "دي مقام معدلات زي الـ infant mortality.",
+     "مش داخلة في الـ dependency ratio.",
+     "",
+     "ده استخدام من استخدامات الهرم."
+    ],
+    "p": "Doubling Time, Dependency & Life Expectancy"
+   }
+  },
+  {
+   "q": "Dependents in the dependency ratio are persons:",
+   "o": [
+    "Between 15 and 64 years",
+    "Below 15 and above 65 years",
+    "Below 5 years only",
+    "Above 65 years only"
+   ],
+   "a": 1,
+   "x": {
+    "r": "الأطفال وكبار السن مع بعض.",
+    "w": [
+     "دول السن المنتج، في المقام.",
+     "",
+     "ناقص باقي الأطفال وكبار السن.",
+     "ناقص الأطفال تحت 15."
+    ],
+    "p": "Doubling Time, Dependency & Life Expectancy"
+   }
+  },
+  {
+   "q": "Life expectancy at birth for females in 2020 was:",
+   "o": [
+    "52.7 years",
+    "57.7 years",
+    "69.6 years",
+    "74.1 years"
+   ],
+   "a": 3,
+   "x": {
+    "r": "زاد من ‎57.7‎ في 1976.",
+    "w": [
+     "ده للرجالة في 1976.",
+     "ده للستات في 1976.",
+     "ده للرجالة في 2020.",
+     ""
+    ],
+    "p": "Doubling Time, Dependency & Life Expectancy"
+   }
+  },
+  {
+   "q": "Population census is usually repeated every:",
+   "o": [
+    "1 year",
+    "5 years",
+    "10 years",
+    "20 years"
+   ],
+   "a": 2,
+   "x": {
+    "r": "بيتكرر دورياً كل 10 سنين عادةً.",
+    "w": [
+     "كل سنة بنقدّر بالـ natural increase بس.",
+     "الـ 5 طول الطبقة في الهرم.",
+     "",
+     "أطول من المكتوب."
+    ],
+    "p": "Population Census"
+   }
+  },
+  {
+   "q": "In Egypt the census is done in April or September because:",
+   "o": [
+    "There is least mobilization of population",
+    "It is the season of summer vacations",
+    "It is the time of pilgrimage",
+    "National ceremonies are held then"
+   ],
+   "a": 0,
+   "x": {
+    "r": "الناس مستقرة في بيوتها.",
+    "w": [
+     "",
+     "الإجازات من الأوقات اللي نتجنبها.",
+     "الحج من الأوقات اللي نتجنبها.",
+     "الاحتفالات بتحرّك الناس فبنتجنبها."
+    ],
+    "p": "Population Census"
+   }
+  },
+  {
+   "q": "Census sheets are filled in by:",
+   "o": [
+    "Physicians only",
+    "The head of family or trained persons",
+    "School children",
+    "Health sanitarians only"
+   ],
+   "a": 1,
+   "x": {
+    "r": "زي ما مكتوب في السلايد.",
+    "w": [
+     "مش شغل الدكاترة.",
+     "",
+     "مش مذكورين.",
+     "دول مسؤولين عن surveillance المخالطين."
+    ],
+    "p": "Population Census"
+   }
+  },
+  {
+   "q": "Counting all persons in the area where they are present on the date of census is:",
+   "o": [
+    "De jure census",
+    "Inter-censal estimation",
+    "Systematic sampling",
+    "De facto census"
+   ],
+   "a": 3,
+   "x": {
+    "r": "facto يعني الموجود فعلاً.",
+    "w": [
+     "ده حسب محل الإقامة المعتاد.",
+     "ده حساب بين تعدادين.",
+     "ده نوع عينة مش تعداد.",
+     ""
+    ],
+    "p": "Types of Census"
+   }
+  },
+  {
+   "q": "De jure census is used in:",
+   "o": [
+    "Egypt",
+    "England",
+    "USA",
+    "Egypt and England"
+   ],
+   "a": 2,
+   "x": {
+    "r": "أمريكا بتعد حسب الإقامة المعتادة.",
+    "w": [
+     "مصر بتستخدم الـ de facto.",
+     "إنجلترا بتستخدم الـ de facto.",
+     "",
+     "الاتنين de facto."
+    ],
+    "p": "Types of Census"
+   }
+  },
+  {
+   "q": "Natural increase is the difference between:",
+   "o": [
+    "Males and females",
+    "Immigration and emigration",
+    "De facto and de jure counts",
+    "Births and deaths"
+   ],
+   "a": 3,
+   "x": {
+    "r": "مواليد ناقص وفيات.",
+    "w": [
+     "ده مقارنة نوع مش زيادة.",
+     "دي هجرة، والـ natural increase مواليد ووفيات بس.",
+     "دول نوعين تعداد.",
+     ""
+    ],
+    "p": "Inter-censal Estimation"
+   }
+  },
+  {
+   "q": "The last census was 26 million and natural increase in the same year was 600,000. The population is:",
+   "o": [
+    "25,400,000",
+    "26,060,000",
+    "26,600,000",
+    "32,000,000"
+   ],
+   "a": 2,
+   "x": {
+    "r": "بنجمع الاتنين: 26 مليون + 600 ألف.",
+    "w": [
+     "ده طرح، والمفروض جمع.",
+     "دي زيادة 60 ألف بس.",
+     "",
+     "دي زيادة 6 مليون."
+    ],
+    "p": "Inter-censal Estimation"
+   }
+  }
+ ],
+ "written": []
+}

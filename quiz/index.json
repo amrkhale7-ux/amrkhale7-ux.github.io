@@ -193,5 +193,25 @@
   "q": "/quiz/Public_Health_Written_Questions_oyka.json",
   "mcq": 0,
   "written": 18
+ },
+ "/files/Prevention_of_Infectious_Diseases_oyka.pdf": {
+  "q": "/quiz/Prevention_of_Infectious_Diseases_oyka.json",
+  "mcq": 30,
+  "written": 0
+ },
+ "/files/Demography_oyka.pdf": {
+  "q": "/quiz/Demography_oyka.json",
+  "mcq": 30,
+  "written": 0
+ },
+ "/files/Vital_Rates_oyka.pdf": {
+  "q": "/quiz/Vital_Rates_oyka.json",
+  "mcq": 30,
+  "written": 0
+ },
+ "/files/Research_Methodology_oyka.pdf": {
+  "q": "/quiz/Research_Methodology_oyka.json",
+  "mcq": 30,
+  "written": 0
  }
 }
