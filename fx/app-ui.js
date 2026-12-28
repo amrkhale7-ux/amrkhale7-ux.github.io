@@ -10,14 +10,15 @@ const jget=(k,d)=>{try{return JSON.parse(get(k))||d}catch(e){return d}};
 
 /* ---------- 1 · the logo screen: big when the site opens, shrinks with the scroll, then stays small until a refresh ---------- */
 (function(){const st=$('stage');if(!st)return;
-  const q=s=>st.querySelector(s),stage=q('.se-stage'),lg=q('.se-logo'),ti=q('.se-title'),hi=q('.se-hint'),ov=q('.se-over'),cL=q('.se-c.l'),cR=q('.se-c.r'),ln=q('.se-line'),mk=q('.se-mark'),intro=document.querySelector('.intro'),hg=st.querySelectorAll('.hang');
+  const q=s=>st.querySelector(s),stage=q('.se-stage'),lg=q('.se-logo'),ti=q('.se-title'),hi=q('.se-hint'),ov=q('.se-over'),cL=q('.se-c.l'),cR=q('.se-c.r'),ln=q('.se-line'),mk=q('.se-mark'),sd=q('.se-snd'),intro=document.querySelector('.intro'),hg=st.querySelectorAll('.hang');
   const cl=(v,a,b)=>v<a?a:v>b?b:v,ss=(a,b,x)=>{const t=cl((x-a)/(b-a),0,1);return t*t*(3-2*t)},mix=(a,b,t)=>a+(b-a)*t;
-  let W=0,HH=0,BAR=0,N=215,mh=48,big=300,lh=100,K0=1,MID=0,raf=0,on=root.classList.contains('stg'),small=false,fingers=0,rest=0,gliding=false;
-  function measure(){W=stage.clientWidth;HH=stage.clientHeight;N=innerWidth>760?215:112;mh=ov.offsetHeight||48;BAR=parseFloat(getComputedStyle(root).getPropertyValue('--sb'))||0;
-    big=Math.min(W*(W<600?.86:.74),860);lh=big*.331;
-    /* logo, ornament and greeting are one group, always between the top edge and «انزل لتحت», however short the screen is; a wide logo also stays under the two hanging medals */
-    const tH=ti.offsetHeight||42,top=hi.offsetTop||HH,all=lh+24+mh,far=W-2*(N>200?240:106),low=N>200?192:78;let gt=12;
-    for(K0=1;K0>.2;K0-=.02){const g=all*K0+26+tH;gt=(top-g)/2;if(big*K0>far)gt=Math.max(gt,low-lh*K0*.22);if(gt>=12&&gt+g<=top-14)break}
+  let W=0,HH=0,BAR=0,N=215,mh=48,big=300,lh=100,K0=1,MID=0,sw=0,raf=0,on=root.classList.contains('stg'),small=false,fingers=0,rest=0,gliding=false;
+  function measure(){W=stage.clientWidth;HH=stage.clientHeight;N=innerWidth>760?215:112;BAR=parseFloat(getComputedStyle(root).getPropertyValue('--sb'))||0;
+    /* the seal leads, the word sits under it */
+    mh=Math.min(W*(W<600?.64:.42),HH*.4,380);big=Math.min(mh*1.02,W*.6);lh=big*.331;ov.style.height=mh+'px';sw=0;
+    /* seal, word and greeting are one group, always between the top edge and «انزل لتحت», however short the screen is; a wide seal also stays under the two hanging medals */
+    const tH=ti.offsetHeight||42,top=hi.offsetTop||HH,all=mh+22+lh,far=W-2*(N>200?240:106),low=N>200?192:78;let gt=12;
+    for(K0=1;K0>.2;K0-=.02){const g=all*K0+26+tH;gt=(top-g)/2;if(mh*K0>far)gt=Math.max(gt,low-mh*K0*.3);if(gt>=12&&gt+g<=top-14)break}
     MID=Math.max(12,gt)+all*K0/2;
     ti.style.transform=`translateY(${(MID+all*K0/2+26).toFixed(1)}px)`}
   /* h: how tall the logo screen still is, from the whole screen down to the thin header */
@@ -25,13 +26,16 @@ const jget=(k,d)=>{try{return JSON.parse(get(k))||d}catch(e){return d}};
     /* the page under the logo comes in once it is clear of the bottom bar, not cut in half behind it */
     if(intro)intro.style.opacity=on?ss(70,190,HH-h):'';
     stage.style.clipPath=`inset(0 0 ${(HH-h).toFixed(1)}px 0)`;
-    const m1=1-ss(.56,.72,out),room=lh+(24+mh)*m1,k=Math.min(K0,h*mix(.7,.6,out)/room),L=lh*k,g=24*k,all=L+(g+mh*k)*m1,mid=h/2+(MID-HH/2)*(1-ss(0,.35,out)),cy=mid-all/2+L/2;
-    const mv=mk.firstElementChild?ss(.74,.9,out):0,mr=mv?+mk.querySelector('[data-r]').dataset.r:1,mh2=Math.min(h-9,W*.86/mr);lg.style.opacity=1-ss(.62,.77,mk.firstElementChild?out:0);mk.style.visibility=mv?'visible':'hidden';mk.style.opacity=mv;if(mv){mk.style.height=mh2.toFixed(1)+'px';mk.style.width=(mh2*mr).toFixed(1)+'px';mk.style.transform=`translate(-50%,-50%) translateY(${((h-3)/2).toFixed(1)}px)`}
-    lg.style.width=big+'px';lg.style.transform=`translate(-50%,-50%) translateY(${(cy-HH/2).toFixed(1)}px) scale(${k.toFixed(4)})`;
-    ov.style.opacity=m1;ov.style.transform=`translate(-50%,-50%) translateY(${(cy+L/2+g+mh*k/2-HH/2).toFixed(1)}px) scale(${k.toFixed(4)})`;
+    /* the word leaves first; the seal keeps shrinking until it is the mark of the thin header */
+    const m1=1-ss(.3,.52,out),S=Math.min(mh*K0,h*mix(.66,(BAR-8)/Math.max(1,BAR),ss(.35,1,out))),k=S/mh,L=lh*k,g=22*k,all=S+(g+L)*m1,mid=h/2+(MID-HH/2)*(1-ss(0,.35,out))-1.5*ss(.8,1,out),cy=mid-all/2+S/2;
+    const mv=ss(.74,.9,out),mr=+mk.dataset.r||1,mh2=Math.min(h-9,W*.86/mr);mk.style.visibility=mv?'visible':'hidden';mk.style.opacity=mv;if(mv){mk.style.height=mh2.toFixed(1)+'px';mk.style.width=(mh2*mr).toFixed(1)+'px';mk.style.transform=`translate(-50%,-50%) translateY(${((h-3)/2).toFixed(1)}px)`}
+    lg.style.opacity=m1;lg.style.visibility=m1?'':'hidden';lg.style.width=big+'px';lg.style.transform=`translate(-50%,-50%) translateY(${(cy+S/2+g+L/2-HH/2).toFixed(1)}px) scale(${k.toFixed(4)})`;
+    /* at rest in the header it is drawn at its real size, so it stays sharp */
+    const base=out>=.999?S:mh;if(sw!==base){sw=base;ov.style.width=ov.style.height=base.toFixed(2)+'px'}
+    ov.style.transform=`translate(-50%,-50%) translateY(${(cy-HH/2).toFixed(1)}px) scale(${(S/base).toFixed(4)})`;
     const c=Math.min(1,h*1.35/N).toFixed(4);cL.style.transform=cR.style.transform=`scale(${c})`;hg.forEach(n=>n.style.opacity=1-mv);
     const wv=window.oykaRide&&on?window.oykaRide(h,HH,out):0;ln.style.opacity=ss(0,.1,out)*(1-wv);ln.style.transform=`translateY(${(h-3).toFixed(1)}px)`;
-    const gone=ss(0,.16,out);ti.style.opacity=hi.style.opacity=1-gone;ti.style.visibility=hi.style.visibility=gone>=1?'hidden':''}
+    const gone=ss(0,.16,out);ti.style.opacity=hi.style.opacity=1-gone;ti.style.visibility=hi.style.visibility=gone>=1?'hidden':'';if(sd){sd.style.opacity=1-gone;sd.style.visibility=gone>=1?'hidden':''}}
   const tall=()=>cl(st.getBoundingClientRect().bottom,BAR,HH);
   /* Once it has shrunk it is over for this visit. Its empty space is taken out only when the scroll has come to rest and no finger is down, so the page never jumps;
      stopping halfway finishes the shrink by itself. If the scroll turns back up before that, it stays small and the space goes at once. */

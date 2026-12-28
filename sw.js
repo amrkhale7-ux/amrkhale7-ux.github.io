@@ -7,7 +7,7 @@
    - admin, CMS, stats and version.json are left alone; calls to Google (analytics, comments) are not touched */
 const APP='oyka-app-v2',FILES='oyka-files-v1',FONTS='oyka-fonts-v1',KEEP=[APP,FILES,FONTS];
 /* small on purpose, so the worker is ready within a second or two; pdf.js and the rest come with the page's warm list */
-const CORE=['/','/manifest.webmanifest?v=3','/favicon.svg','/icon-192.png?v=3','/apple-touch-icon.png?v=3','/settings.json','/library.json'];
+const CORE=['/','/manifest.webmanifest?v=4','/favicon.svg?v=4','/icon-192.png?v=4','/apple-touch-icon.png?v=4','/settings.json','/library.json'];
 const SKIP=/^\/(admin|cms|stats)(\/|\.html|$)|^\/(version\.json|cms-config\.yml|sw\.js|login\.html)$/;
 const WAIT=4000;
 

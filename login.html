@@ -7,7 +7,7 @@
 <meta name="referrer" content="no-referrer">
 <meta name="theme-color" content="#0b0507">
 <title>الدخول · oyka</title>
-<link rel="icon" href="/favicon.svg">
+<link rel="icon" href="/favicon.svg?v=4">
 <style>
 /* same look as the name page: dark in both themes */
 *{box-sizing:border-box}
@@ -39,7 +39,7 @@ button:hover,a.b:hover{background:#8d2741}button.s:hover{background:rgba(253,246
 <script>
 (function(){'use strict';
 const A=window.oykaAcc,m=document.getElementById('m'),href=location.href;
-const LOGO='<img class="lg" src="/logo-light.svg" alt="oyka">',esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const LOGO='<img src="/seal.svg" alt="" width="104" height="104" style="display:block;margin:0 auto 14px"><img class="lg" src="/logo-light.svg" alt="oyka">',esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 /* the address carries a one-time sign-in answer: out of the bar and the history at once */
 history.replaceState(null,'','/login.html');
 const show=h=>{m.innerHTML=LOGO+h},busy=t=>show(`<h1>${t}</h1><div class="bar"><i></i></div>`);
