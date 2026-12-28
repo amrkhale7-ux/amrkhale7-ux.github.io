@@ -91,7 +91,7 @@ function fly(x,s,q){const E=window.oykaEagle;if(!E)return;const P=E.P2,{W,H,to,q
 /* ---------- its call ---------- */
 const snd={ac:null,buf:null,raw:null,ok:false,
   on(){try{return localStorage.getItem('oyka_snd')!=='0'}catch(e){return true}},
-  get(){if(!this.raw&&this.on())this.raw=fetch('/fx/eagle.mp3?v=202612281800').then(r=>r.ok?r.arrayBuffer():null).catch(()=>null);return this.raw},
+  get(){if(!this.raw&&this.on())this.raw=fetch('/fx/eagle.mp3?v=202612282300').then(r=>r.ok?r.arrayBuffer():null).catch(()=>null);return this.raw},
   /* called from inside a touch, a click or a key: the only moment a browser lets sound start */
   wake(){if(!this.on())return;try{this.ac=this.ac||new(window.AudioContext||window.webkitAudioContext)();if(this.ac.state!=='running')this.ac.resume();this.ok=true;if(!this.buf&&this.get())this.get().then(b=>b&&!this.buf?new Promise((y,n)=>{const p=this.ac.decodeAudioData(b.slice(0),y,n);if(p&&p.catch)p.catch(()=>{})}):this.buf).then(b=>{this.buf=b;if(this.next){const f=this.next;this.next=null;f()}}).catch(()=>{})}catch(e){}},
   play(at,len,vol){if(!this.ok||!this.on())return;if(!this.buf){if(at===0)this.next=()=>{if(root.classList.contains('opn'))this.play(at,len,vol)};return}try{const n=this.ac.createBufferSource(),g=this.ac.createGain();n.buffer=this.buf;g.gain.value=vol;n.connect(g);g.connect(this.ac.destination);n.start(0,at,len)}catch(e){}},
@@ -118,13 +118,15 @@ function open(){
   function end(){if(stop)return;stop=true;cancelAnimationFrame(raf);off();show();root.classList.remove('opn','op2');if(ops){ops.remove();ops=null}draw(1,1);tell();snd.end();try{sessionStorage.setItem('oyka_opn','1')}catch(e){}}
   /* by the clock: a phone that misses a frame lands on the right moment, it never plays slower. Only a real stall (a tab left behind) is not made up for */
   function tick(n){if(stop)return;const d=last?Math.min(400,n-last):0;last=n;t+=d*rate;if(t>=T||!root.classList.contains('stg'))return end();
-    paint();raf=requestAnimationFrame(tick)}
+    try{paint()}catch(e){return end()}raf=requestAnimationFrame(tick)}
   const inBtn=e=>e.target&&e.target.closest&&e.target.closest('button');
   const tap=e=>{if(inBtn(e))return;if(!full||!snd.on()||taps++){rate=6;return}snd.wake();snd.cry();rate=1.7},hurry=e=>{if(e.type==='keydown'&&inBtn(e))return;rate=6},moved=()=>{if(scrollY>2)end()},
     /* the sound button: off stops it at once, on is itself a touch, so it calls */
     press=e=>{if(!full||!e.target.closest||!e.target.closest('.se-snd'))return;if(snd.on()){snd.cried=false;snd.wake();snd.cry()}else snd.end()},size=()=>{place();paint()},H1=[['pointerup',tap],['keydown',hurry],['wheel',hurry],['scroll',moved],['resize',size],['click',press]];
   function off(){H1.forEach(([k,f])=>removeEventListener(k,f))}
-  place();H1.forEach(([k,f])=>addEventListener(k,f,{passive:true}));paint();
+  place();H1.forEach(([k,f])=>addEventListener(k,f,{passive:true}));
+  setTimeout(end,T+6000);
+  try{paint()}catch(e){return end()}
   /* it takes off when the page behind it has finished building and the phone is keeping up: two calm frames in a row, and never later than a second */
   const calm=()=>{let from=0,p=0,ok=0;const f=n=>{if(stop)return;from=from||n;const l=document.getElementById('list'),built=!l||!l.querySelector('.mo-fl');ok=p&&n-p<24&&built?ok+1:0;p=n;if(ok>1||n-from>1000||taps){raf=requestAnimationFrame(tick)}else raf=requestAnimationFrame(f)};raf=requestAnimationFrame(f)};
   if(full)calm();else raf=requestAnimationFrame(tick);
