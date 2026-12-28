@@ -564,7 +564,7 @@ var o=null;try{o=sessionStorage.getItem('oyka_opn')}catch(e){}d.classList.add('p
 html.prep{background:#0b0a0c}html.prep.opn{background:#7a1f35}html.prep body{visibility:hidden!important}</style>
 <script>
 /* if this copy of the page is older than the published one, fetch the new one once */
-(function(V){try{fetch('/version.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{if(!j||!j.v||j.v===V)return;const k='oyka_rl_'+j.v;if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1');fetch(location.pathname,{cache:'reload'}).then(()=>location.reload(),()=>{})}).catch(()=>{})}catch(e){}})('202612271930');
+(function(V){try{fetch('/version.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{if(!j||!j.v||j.v===V)return;const k='oyka_rl_'+j.v;if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1');fetch(location.pathname,{cache:'reload'}).then(()=>location.reload(),()=>{})}).catch(()=>{})}catch(e){}})('202612281000');
 </script>
 <style>
 /* بنك الغلطات وامتحان شامل: كروت زي الخمسة اللي فوق، وزرار ابدأ ظاهر على الكارت دايماً */
@@ -899,7 +899,7 @@ function build(){
  $('tagline').textContent=$('tagf').textContent=B.tagline||'';$('tagline').hidden=!B.tagline;
  $('lead').textContent=H.lead||'';
  $('q').placeholder=T.search_placeholder||'';
- $('empty').textContent=T.empty||'';
+ $('empty').innerHTML='<i class="art a-big" data-art="17" aria-hidden="true"></i>'+esc(T.empty||'');
  $('footer').textContent=T.footer||'';
  const secs=(L.sections||[]).filter(s=>s&&s.show!==false&&String(s.name||'').trim());window.oykaSecs=secs;window.oykaMeta=smeta;window.oykaIco=sico;
  announce(S.announcement,secs);
@@ -1156,6 +1156,7 @@ const L4='ABCD';
 const GRD='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.5"/></svg>',FLG='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 21V4"/><path d="M5 4h11l-2 4 2 4H5" fill="currentColor" fill-opacity=".25"/></svg>';
 const bestKey=f=>'oyka_mcq_'+f;
 function cheer(k,n){const p=k/n,nm=me()?' يا '+me():'';return p>=.9?'ممتاز'+nm:p>=.7?'كويس أوي'+nm:p>=.5?'محتاج مراجعة بسيطة'+nm:'راجع الملف تاني وجرّب'+nm}
+const gradeArt=(k,n)=>{const p=n?k/n:0;return `<i class="art a-big" data-art="${p===1?40:p>=.7?21:p>=.5?38:18}" aria-hidden="true"></i>`};
 function mm(s){s=Math.round(s/1000);return Math.floor(s/60)+':'+String(s%60).padStart(2,'0')}
 /* mistakes bank: wrong MCQ answers, kept on this device until answered right */
 const WK='oyka_wrong';
@@ -1170,19 +1171,19 @@ function readRun(rk){let r=null;try{r=JSON.parse(ls.get(RUN+rk)||'null')}catch(e
 function dropRun(rk){try{localStorage.removeItem(RUN+rk)}catch(e){}document.dispatchEvent(new Event('oyka:run'))}
 /* one MCQ runner for a file test, the mistakes bank and the mixed exam */
 function runMcq(title,sub,get,opt={}){
- const [d]=sheet(`<div class="nm qs" role="dialog" aria-modal="true" aria-label="${esc(sub)}"><button class="x" type="button" aria-label="قفل">×</button><h2>${esc(title)}</h2><p class="sub">${esc(sub)}</p><div class="body"><p class="sub"><span class="mo-fl"><span class="w">بيحمّل</span><i aria-hidden="true">.</i><i aria-hidden="true">.</i><i aria-hidden="true">.</i></span></p></div></div>`);
+ const [d]=sheet(`<div class="nm qs" role="dialog" aria-modal="true" aria-label="${esc(sub)}"><button class="x" type="button" aria-label="قفل">×</button><h2>${esc(title)}</h2><p class="sub">${esc(sub)}</p><div class="body"><i class="art a-ld" data-art="36" aria-hidden="true"></i><p class="sub ldt"><span class="mo-fl"><span class="w">بيحمّل</span><i aria-hidden="true">.</i><i aria-hidden="true">.</i><i aria-hidden="true">.</i></span></p></div></div>`);
  const body=d.querySelector('.body');
  const RK=opt.rk||'';
  const take=()=>{const rs=RK&&readRun(RK);if(!rs)return get();return (opt.pool||get)().then(p=>{const m=new Map(p.map(q=>[q.f+'|'+q.j,q])),R=rs.o.map(o=>{const q=m.get(o[0]+'|'+o[1]);return q&&q.q.length===o[2]?q:null});
   if(R.some(q=>!q)){dropRun(RK);return opt.pool?get():p}R.rs=rs;return R})};
  take().then(Q0=>{if(!Q0.length){body.innerHTML=`<p class="sub">${esc(opt.empty||'مفيش أسئلة هنا.')}</p>`;return}
-  let Q=Q0,i=0,ans=[],rm=[],t0=Date.now(),pal=false,fl=new Set(),bk=false;
+  let Q=Q0,i=0,ans=[],rm=[],t0=Date.now(),pal=false,fl=new Set(),bk=false,now=-1;
   if(Q0.rs){const r=Q0.rs;ans=r.a.map(x=>x===null?undefined:x);i=Math.max(0,Math.min(Q.length-1,+r.i||0));t0=Date.now()-(+r.el||0);fl=new Set(r.fl||[]);bk=true}
   const keepRun=()=>{if(!RK||!ans.some(x=>x!==undefined))return;ls.set(RUN+RK,JSON.stringify({o:Q.map(q=>[q.f,q.j,q.q.length]),a:Array.from(Q,(_,k)=>ans[k]===undefined?null:ans[k]),i,el:Date.now()-t0,fl:[...fl],d:Date.now(),t:title}));document.dispatchEvent(new Event('oyka:run'))};const SV=window.oykaSave;const tick=setInterval(()=>{if(!d.isConnected){clearInterval(tick);return}const c=d.querySelector('.stw b');if(c)c.textContent=clock(Date.now()-t0)},1000);
   function show(){const q=Q[i],a=ans[i],got=a!==undefined;keepRun();
-   body.innerHTML=`<span class="pb"><i style="width:${Math.round(ans.filter(x=>x!==undefined).length*100/Q.length)}%"></i></span><div class="nqt"><span class="nqn">سؤال <b>${i+1}</b> من ${Q.length}</span><span class="stw" title="الوقت من أول الامتحان">${SWI}<b>${clock(Date.now()-t0)}</b></span>${sndBtn(1)}</div>${bk?`<div class="rsb"><span>كمّلنا من مكانك، وإجاباتك زي ما هي</span><button type="button" class="rsn">من الأول</button></div>`:''}<div class="qtl"><button type="button" class="qtb pal${pal?' on':''}" aria-expanded="${pal}">${GRD}<span>كل الأسئلة</span></button><button type="button" class="qtb flg${fl.has(i)?' on':''}" aria-pressed="${fl.has(i)}">${FLG}<span>${fl.has(i)?'متعلّم عليه':'مش متأكد'}</span></button>${SV?SV.btn({k:'m|'+q.f+'|'+q.j,t:'m',f:q.f,j:q.j,q:q.q,ti:opt.from&&opt.from[q.f]||title}):''}</div>${pal?palHtml():''}${opt.from&&opt.from[q.f]?`<p class="sub nqf">من ملف ${esc(opt.from[q.f])}</p>`:''}<p class="qq nqq">${esc(q.q)}</p>${q.o.map((o,k)=>`<button type="button" class="op${got&&k===q.a?' right':''}${got&&k===a&&a!==q.a?' wrong':''}" data-k="${k}"${got?' disabled':''}><i>${L4[k]}</i><span>${esc(o)}</span></button>`).join('')}<p class="fbk${got?(a===q.a?' y':' n'):''}"${got?'':' hidden'}>${got?(a===q.a?'صح ✓':'غلط، الإجابة الصح '+L4[q.a]):''}</p>${got&&a!==q.a&&q.x&&q.x.w&&q.x.w[a]?`<div class="qex"><b>ليه ${L4[a]} غلط؟</b><p>${esc(q.x.w[a])}</p>${q.x.r?`<b class="y">والصح ${L4[q.a]} لأن</b><p>${esc(q.x.r)}</p>`:''}${q.x.p?`<span class="src">من الملف: ${esc(q.x.p)}</span>`:''}</div>`:''}${rm[i]==='ask'?`<div class="wkb"><span>جاوبتها صح. تشيلها من بنك الغلطات؟</span><div><button type="button" class="ok wkr">شيلها</button><button type="button" class="ok alt wkk">سيبها</button></div></div>`:rm[i]?`<p class="wkn">${rm[i]==='out'?'اتشالت من بنك الغلطات':'لسه في بنك الغلطات'}</p>`:''}<div class="qnav"><button type="button" class="ok alt pvq"${i?'':' disabled'}>السابق</button><button type="button" class="ok nx">${i+1<Q.length?'التالي':'شوف نتيجتك'}</button></div>`;
+   body.innerHTML=`<span class="pb"><i style="width:${Math.round(ans.filter(x=>x!==undefined).length*100/Q.length)}%"></i></span><div class="nqt"><span class="nqn">سؤال <b>${i+1}</b> من ${Q.length}</span><span class="stw" title="الوقت من أول الامتحان">${SWI}<b>${clock(Date.now()-t0)}</b></span>${sndBtn(1)}</div>${bk?`<div class="rsb"><span>كمّلنا من مكانك، وإجاباتك زي ما هي</span><button type="button" class="rsn">من الأول</button></div>`:''}<div class="qtl"><button type="button" class="qtb pal${pal?' on':''}" aria-expanded="${pal}">${GRD}<span>كل الأسئلة</span></button><button type="button" class="qtb flg${fl.has(i)?' on':''}" aria-pressed="${fl.has(i)}">${FLG}<span>${fl.has(i)?'متعلّم عليه':'مش متأكد'}</span></button>${SV?SV.btn({k:'m|'+q.f+'|'+q.j,t:'m',f:q.f,j:q.j,q:q.q,ti:opt.from&&opt.from[q.f]||title}):''}</div>${pal?palHtml():''}${opt.from&&opt.from[q.f]?`<p class="sub nqf">من ملف ${esc(opt.from[q.f])}</p>`:''}<p class="qq nqq">${esc(q.q)}</p>${q.o.map((o,k)=>`<button type="button" class="op${got&&k===q.a?' right':''}${got&&k===a&&a!==q.a?' wrong':''}" data-k="${k}"${got?' disabled':''}><i>${L4[k]}</i><span>${esc(o)}</span></button>`).join('')}<p class="fbk${got?(a===q.a?' y':' n'):''}"${got?'':' hidden'}>${got&&now===i&&a===q.a?'<i class="art a-ok" data-art="22F" aria-hidden="true"></i>':''}${got?(a===q.a?'صح ✓':'غلط، الإجابة الصح '+L4[q.a]):''}</p>${got&&a!==q.a&&q.x&&q.x.w&&q.x.w[a]?`<div class="qex"><b>ليه ${L4[a]} غلط؟</b><p>${esc(q.x.w[a])}</p>${q.x.r?`<b class="y">والصح ${L4[q.a]} لأن</b><p>${esc(q.x.r)}</p>`:''}${q.x.p?`<span class="src">من الملف: ${esc(q.x.p)}</span>`:''}</div>`:''}${rm[i]==='ask'?`<div class="wkb"><span>جاوبتها صح. تشيلها من بنك الغلطات؟</span><div><button type="button" class="ok wkr">شيلها</button><button type="button" class="ok alt wkk">سيبها</button></div></div>`:rm[i]?`<p class="wkn">${rm[i]==='out'?'اتشالت من بنك الغلطات':'لسه في بنك الغلطات'}</p>`:''}<div class="qnav"><button type="button" class="ok alt pvq"${i?'':' disabled'}>السابق</button><button type="button" class="ok nx">${i+1<Q.length?'التالي':'شوف نتيجتك'}</button></div>`;
    const rn=body.querySelector('.rsn');if(rn)rn.onclick=()=>{dropRun(RK);get().then(n=>{if(!n.length)return;Q=n;i=0;ans=[];rm=[];t0=Date.now();fl=new Set();pal=false;bk=false;show()})};
-   body.querySelectorAll('.op').forEach(b=>b.onclick=()=>{const k=+b.dataset.k;ans[i]=k;bk=false;beep(k===q.a);if(k===q.a&&(bank[q.f]||[]).includes(q.j))rm[i]='ask';else mark(q.f,q.j,k===q.a);show();if(k===q.a&&window.oykaSparkOn)window.oykaSparkOn(body.querySelector('.op.right>i'),{radius:52,size:18,count:12});body.querySelector('.nx').focus()});
+   body.querySelectorAll('.op').forEach(b=>b.onclick=()=>{const k=+b.dataset.k;ans[i]=k;bk=false;beep(k===q.a);if(k===q.a&&(bank[q.f]||[]).includes(q.j))rm[i]='ask';else mark(q.f,q.j,k===q.a);now=i;show();now=-1;if(k===q.a&&window.oykaSparkOn)window.oykaSparkOn(body.querySelector('.op.right>i'),{radius:52,size:18,count:12});body.querySelector('.nx').focus()});
    const wr=body.querySelector('.wkr');if(wr)wr.onclick=()=>{mark(q.f,q.j,true);rm[i]='out';show()};
    const wk=body.querySelector('.wkk');if(wk)wk.onclick=()=>{rm[i]='keep';show()};
    body.querySelector('.pvq').onclick=()=>{if(i){i--;show()}};
@@ -1194,13 +1195,13 @@ function runMcq(title,sub,get,opt={}){
    if(opt.f&&window.oykaTrack)window.oykaTrack('quiz',{file:opt.f,total:Q.length,correct:k});
    if(opt.f)saveBest(opt.f,k,Q.length,opt.best?ls.get(opt.best):null);if(opt.best)ls.set(opt.best,k+'/'+Q.length);paintBest();
    const pend=Q.map((q,j)=>rm[j]==='ask'?q:null).filter(Boolean),left=opt.bankLeft?opt.bankLeft():null,secs=Math.round((Date.now()-t0)/1000),tb=opt.f&&!skip?timeBox(opt.f,secs,k,Q.length):'';
-   body.innerHTML=`<div class="score"><b>${k} <span>/ ${Q.length}</span></b><p>${esc(cheer(k,Q.length))}</p></div><div class="cells"><div><b>${k}</b><small>صح</small></div><div><b>${Q.length-k-skip}</b><small>غلط</small></div><div><b>${skip?skip:tm}</b><small>${skip?'ما اتحلش':'دقيقة'}</small></div></div>${pend.length?`<div class="wkb wka"><span>${pend.length===1?'سؤال واحد جاوبته':pend.length+' أسئلة جاوبتهم'} صح ولسه في بنك الغلطات</span><div><button type="button" class="ok wkr">${pend.length===1?'شيله':'شيلهم'}</button></div></div>`:''}${fl.size?`<div class="flb"><span>علّمت على ${fl.size===1?'سؤال واحد':fl.size===2?'سؤالين':fl.size+' أسئلة'} إنك مش متأكد منه${fl.size>1?'م':''}</span><button type="button" class="ok alt fqr">راجعهم</button></div>`:''}${left!==null?`<p class="sub" style="text-align:center">${left?'فاضل في بنك الغلطات '+left+' سؤال':'بنك الغلطات فاضي، كده أتقنتهم كلهم'}</p>`:''}${tb}<button type="button" class="shr">${PICI}<span>اعمل صورة للنتيجة</span></button><small class="shrn">صورة طولية مقاس الستوري، تشاركها أو تنزلها على موبايلك</small><div class="qrw">${k<Q.length?'<button type="button" class="ok alt rvw">راجع الغلط</button>':''}${left===0?'':`<button type="button" class="ok again">${opt.again||'حل تاني'}</button>`}</div><ul class="rv" hidden></ul>`;
+   body.innerHTML=`${gradeArt(k,Q.length)}<div class="score"><b>${k} <span>/ ${Q.length}</span></b><p>${esc(cheer(k,Q.length))}</p></div><div class="cells"><div><b>${k}</b><small>صح</small></div><div><b>${Q.length-k-skip}</b><small>غلط</small></div><div><b>${skip?skip:tm}</b><small>${skip?'ما اتحلش':'دقيقة'}</small></div></div>${pend.length?`<div class="wkb wka"><span>${pend.length===1?'سؤال واحد جاوبته':pend.length+' أسئلة جاوبتهم'} صح ولسه في بنك الغلطات</span><div><button type="button" class="ok wkr">${pend.length===1?'شيله':'شيلهم'}</button></div></div>`:''}${fl.size?`<div class="flb"><span>علّمت على ${fl.size===1?'سؤال واحد':fl.size===2?'سؤالين':fl.size+' أسئلة'} إنك مش متأكد منه${fl.size>1?'م':''}</span><button type="button" class="ok alt fqr">راجعهم</button></div>`:''}${left!==null?`<p class="sub" style="text-align:center">${left?'فاضل في بنك الغلطات '+left+' سؤال':'بنك الغلطات فاضي، كده أتقنتهم كلهم'}</p>`:''}${tb}<button type="button" class="shr">${PICI}<span>اعمل صورة للنتيجة</span></button><small class="shrn">صورة طولية مقاس الستوري، تشاركها أو تنزلها على موبايلك</small><div class="qrw">${k<Q.length?'<button type="button" class="ok alt rvw">راجع الغلط</button>':''}${left===0?'':`<button type="button" class="ok again">${opt.again||'حل تاني'}</button>`}</div><ul class="rv" hidden></ul>`;
    body.querySelector('.shr').onclick=()=>picSheet({k,n:Q.length,wrong:Q.length-k-skip,secs,cheer:cheer(k,Q.length),title,top:opt.f?'امتحان MCQ'+(opt.sec?' · '+opt.sec:''):sub});
    const wa=body.querySelector('.wka .wkr');if(wa)wa.onclick=()=>{pend.forEach(q=>mark(q.f,q.j,true));Q.forEach((q,j)=>{if(rm[j]==='ask')rm[j]='out'});result()};
-   const ag=body.querySelector('.again');if(ag)ag.onclick=()=>{if(opt.reload){body.innerHTML='<p class="sub"><span class="mo-fl"><span class="w">بيحمّل</span><i aria-hidden="true">.</i><i aria-hidden="true">.</i><i aria-hidden="true">.</i></span></p>';get().then(n=>{if(!n.length){body.innerHTML=`<p class="sub">${esc(opt.empty||'مفيش أسئلة هنا.')}</p>`;return}Q=n;i=0;ans=[];rm=[];t0=Date.now();fl=new Set();pal=false;show()})}else{i=0;ans=[];rm=[];t0=Date.now();fl=new Set();pal=false;show()}};
+   const ag=body.querySelector('.again');if(ag)ag.onclick=()=>{if(opt.reload){body.innerHTML='<i class="art a-ld" data-art="36" aria-hidden="true"></i><p class="sub ldt"><span class="mo-fl"><span class="w">بيحمّل</span><i aria-hidden="true">.</i><i aria-hidden="true">.</i><i aria-hidden="true">.</i></span></p>';get().then(n=>{if(!n.length){body.innerHTML=`<p class="sub">${esc(opt.empty||'مفيش أسئلة هنا.')}</p>`;return}Q=n;i=0;ans=[];rm=[];t0=Date.now();fl=new Set();pal=false;show()})}else{i=0;ans=[];rm=[];t0=Date.now();fl=new Set();pal=false;show()}};
    const fr=body.querySelector('.fqr');if(fr)fr.onclick=()=>{const ul=body.querySelector('.rv');ul.innerHTML=[...fl].sort((x,y)=>x-y).map(j=>{const q=Q[j];return `<li><b>${j+1}. ${esc(q.q)}</b>${ans[j]===undefined?'<span class="s">ما اتحلش</span>':`<span class="${ans[j]===q.a?'y':'n'}">${L4[ans[j]]}. ${esc(q.o[ans[j]])}</span>`}${ans[j]===q.a?'':`<br><span class="y">${L4[q.a]}. ${esc(q.o[q.a])}</span>`}</li>`}).join('');ul.hidden=false;fr.remove()};
    const r=body.querySelector('.rvw');if(r)r.onclick=()=>{const ul=body.querySelector('.rv');ul.innerHTML=Q.map((q,j)=>ans[j]===q.a?'':`<li><b>${j+1}. ${esc(q.q)}</b>${ans[j]===undefined?'<span class="s">ما اتحلش</span>':`<span class="n">${L4[ans[j]]}. ${esc(q.o[ans[j]])}</span>`}<br><span class="y">${L4[q.a]}. ${esc(q.o[q.a])}</span></li>`).join('');ul.hidden=false;r.remove()}}
-  show()}).catch(()=>{body.innerHTML='<p class="sub">الأسئلة مش بتحمّل دلوقتي، جرّب تاني.</p>'})}
+  show()}).catch(()=>{body.innerHTML='<i class="art a-big" data-art="19" aria-hidden="true"></i><p class="sub">الأسئلة مش بتحمّل دلوقتي، جرّب تاني.</p>'})}
 /* light sound on MCQ answers, can be switched off; kept on this device */
 const SNK='oyka_snd',sndOn=()=>ls.get(SNK)!=='0';let AC=null;
 const SPK='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4z" fill="currentColor"/><path d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13"/></svg>';
@@ -1281,9 +1282,9 @@ function openProfile(){const nm=me(),secs=window.oykaSecs||[],T={};
   return `<div class="gr"><b>${t(x.f)}</b>${chart(x)}<p${a.length<2||df<=0?' class="s4f"':''}>${a.length<2?'حله تاني عشان تشوف اتحسنت ولا لأ':df>0?'زودت '+dg(df)+fr:df<0?'نقصت '+dg(-df)+fr+'، راجعه وحله تاني':'نفس الدرجة'+fr}</p></div>`}).join('');
  const [pd,pclose]=sheet(`<div class="nm qs pf" role="dialog" aria-modal="true" aria-label="ملفي"><button class="x" type="button" aria-label="قفل">×</button>
  <div class="av">${esc((nm.trim()[0]||'؟'))}</div><h2>${esc(nm||'ملفك')}</h2><p class="sub">${inAcc()?'ده ملفك في oyka، محفوظ في حسابك':'ده ملفك في oyka، محفوظ على الجهاز ده'}</p>${window.oykaAcc&&window.oykaAcc.ready?'<div class="acx"></div>':''}
- <div class="g"><div><b>${dn}<span> / ${all}</span></b><small>ملفات خلصتها</small></div>
+ <div class="g"><div><i class="art a-pf p1" data-art="33" aria-hidden="true"></i><b>${dn}<span> / ${all}</span></b><small>ملفات خلصتها</small></div>
  <div><b>${top?top.b[0]+'/'+top.b[1]:'–'}</b><small>أحسن درجة MCQ</small><em>${top?t(top.f):'لسه ما حليتش امتحان'}</em></div>
- <div><b>${sn}</b><small>${sn===1?'يوم مذاكرة':sn===2?'يومين ورا بعض':'أيام ورا بعض'}</small><em>${sb>1?'أطول سلسلة '+dd(sb):'افتح ملف كل يوم'}</em></div>
+ <div><i class="art a-pf p2" data-art="20" aria-hidden="true"></i><b>${sn}</b><small>${sn===1?'يوم مذاكرة':sn===2?'يومين ورا بعض':'أيام ورا بعض'}</small><em>${sb>1?'أطول سلسلة '+dd(sb):'افتح ملف كل يوم'}</em></div>
  <div><b>${sc.length}</b><small>امتحانات حليتها</small><em>${tests?'من '+tests:''}</em></div></div>
  ${wsec}${rows?`<h3>المواد</h3>${rows}`:''}${soon?`<p class="nt" style="margin-top:4px">${soon===1?'فيه مادة':soon===2?'فيه مادتين':'فيه '+soon+' مواد'} ملفاتها لسه جاية</p>`:''}
  ${trsec}${tsec}${sc.length?`<h3>درجاتك في MCQ</h3><ul class="ls">${sc.map(x=>`<li><span>${t(x.f)}${x.b[0]!==x.l[0]?`<small>آخر مرة ${x.l[0]}/${x.l[1]}</small>`:''}</span><b>${x.b[0]}/${x.b[1]}</b></li>`).join('')}</ul>`:''}
@@ -1354,7 +1355,7 @@ function paintX(){document.querySelectorAll('.qrow.x[data-x="mistakes"]').forEac
   r.classList.toggle('off',!n);r.querySelector('.go').textContent=n?'حلهم':'فاضي';const sm=r.closest('.kb').querySelector('.kh small');sm.textContent=n||''})}
 document.addEventListener('click',e=>{const r=e.target.closest('.qrow.x,.kc.xc');if(!r)return;e.preventDefault();r.dataset.x==='mixed'?openMixed(+r.dataset.n):openBank(+r.dataset.n)});
 function openCards(f,title){
- const [d]=sheet(`<div class="nm qs" role="dialog" aria-modal="true" aria-label="أسئلة Written"><button class="x" type="button" aria-label="قفل">×</button><h2>${esc(title)}</h2><p class="sub">أسئلة Written</p><div class="body"><p class="sub"><span class="mo-fl"><span class="w">بيحمّل</span><i aria-hidden="true">.</i><i aria-hidden="true">.</i><i aria-hidden="true">.</i></span></p></div></div>`);
+ const [d]=sheet(`<div class="nm qs" role="dialog" aria-modal="true" aria-label="أسئلة Written"><button class="x" type="button" aria-label="قفل">×</button><h2>${esc(title)}</h2><p class="sub">أسئلة Written</p><div class="body"><i class="art a-ld" data-art="36" aria-hidden="true"></i><p class="sub ldt"><span class="mo-fl"><span class="w">بيحمّل</span><i aria-hidden="true">.</i><i aria-hidden="true">.</i><i aria-hidden="true">.</i></span></p></div></div>`);
  const body=d.querySelector('.body');
  load(f).then(data=>{const all=(data.written||[]).map((w,j)=>({...w,j}));let Q=all,i=0,flip=false,known=new Set();
   function show(){const q=Q[i];
@@ -1365,10 +1366,10 @@ function openCards(f,title){
    body.querySelector('.no').onclick=()=>nx(false);body.querySelector('.yes').onclick=()=>nx(true)}
   function end(){const k=Q.filter(q=>known.has(q.j)).length,left=Q.filter(q=>!known.has(q.j));
    if(window.oykaTrack)window.oykaTrack('written',{file:f,total:Q.length,known:k});
-   body.innerHTML=`<div class="score"><b>${k} <span>/ ${Q.length}</span></b><p>${k===Q.length?'حافظ الكروت كلها'+(me()?' يا '+esc(me()):''):'عرفت '+k+' من '+Q.length+' كارت'}</p></div><div class="qrw">${left.length?'<button type="button" class="ok alt lft">راجع اللي لسه ('+left.length+')</button>':''}<button type="button" class="ok again">من الأول</button></div>`;
+   body.innerHTML=`<i class="art a-big" data-art="37" aria-hidden="true"></i><div class="score"><b>${k} <span>/ ${Q.length}</span></b><p>${k===Q.length?'حافظ الكروت كلها'+(me()?' يا '+esc(me()):''):'عرفت '+k+' من '+Q.length+' كارت'}</p></div><div class="qrw">${left.length?'<button type="button" class="ok alt lft">راجع اللي لسه ('+left.length+')</button>':''}<button type="button" class="ok again">من الأول</button></div>`;
    body.querySelector('.again').onclick=()=>{Q=all;i=0;flip=false;known=new Set();show()};
    const l=body.querySelector('.lft');if(l)l.onclick=()=>{Q=left;i=0;flip=false;show()}}
-  show()}).catch(()=>{body.innerHTML='<p class="sub">الأسئلة مش بتحمّل دلوقتي، جرّب تاني.</p>'})}
+  show()}).catch(()=>{body.innerHTML='<i class="art a-big" data-art="19" aria-hidden="true"></i><p class="sub">الأسئلة مش بتحمّل دلوقتي، جرّب تاني.</p>'})}
 function paintBest(){document.querySelectorAll('.qrow[data-m="mcq"]').forEach(r=>{const b=ls.get(bestKey(r.dataset.f)),s=r.querySelector('small');s.textContent=QI[r.dataset.f].mcq+' سؤال'+(b?' · آخر نتيجة '+b:'')})}
 window.oykaMcqApi={runs,resume,readRun,run:runMcq,load,items,openMcq,openProfile,QI,bestKey,ls};
 document.addEventListener('click',e=>{const b=e.target.closest('[data-m][data-f]');if(!b||!QI[b.dataset.f])return;const t=b.dataset.t||'';b.dataset.m==='mcq'?openMcq(b.dataset.f,t):openCards(b.dataset.f,t)});
@@ -1449,8 +1450,8 @@ function close(fromPop){if(!cur)return;const c=cur;cur=null;document.documentEle
 addEventListener('popstate',()=>{if(!(history.state&&history.state.oykaView))close(true)});
 async function open(url,title){if(cur)close();
  const el=document.createElement('div');el.className='vw';el.setAttribute('role','dialog');el.setAttribute('aria-modal','true');el.setAttribute('aria-label',title);
- const fb=`<p class="vw-msg">الملف ما اتفتحش هنا.</p><p class="vw-msg"><a class="btn" href="${esc(url)}" target="_blank" rel="noopener">افتحه في المتصفح</a></p>`;
- el.innerHTML=`<div class="vw-top"><button type="button" class="vx" aria-label="قفل">×</button><h2>${esc(title)}</h2><button type="button" class="vn" aria-expanded="false" title="روح لصفحة" hidden></button><button type="button" class="wa" data-wa="${esc(location.origin+url)}" data-t="${esc(title)}" aria-label="شارك على واتساب">↗</button><button type="button" class="zo" aria-label="صغّر">−</button><button type="button" class="zi" aria-label="كبّر">+</button></div><div class="vw-sc"><p class="vw-msg"><span class="mo-fl"><span class="w">بيفتح</span><span class="w">الملف</span><i aria-hidden="true">.</i><i aria-hidden="true">.</i><i aria-hidden="true">.</i></span></p></div>`;
+ const fb=`<i class="art a-big a-fb" data-art="19" aria-hidden="true"></i><p class="vw-msg">الملف ما اتفتحش هنا.</p><p class="vw-msg"><a class="btn" href="${esc(url)}" target="_blank" rel="noopener">افتحه في المتصفح</a></p>`;
+ el.innerHTML=`<div class="vw-top"><button type="button" class="vx" aria-label="قفل">×</button><h2>${esc(title)}</h2><button type="button" class="vn" aria-expanded="false" title="روح لصفحة" hidden></button><button type="button" class="wa" data-wa="${esc(location.origin+url)}" data-t="${esc(title)}" aria-label="شارك على واتساب">↗</button><button type="button" class="zo" aria-label="صغّر">−</button><button type="button" class="zi" aria-label="كبّر">+</button></div><div class="vw-sc"><i class="art a-ld" data-art="36" aria-hidden="true"></i><p class="vw-msg"><span class="mo-fl"><span class="w">بيفتح</span><span class="w">الملف</span><i aria-hidden="true">.</i><i aria-hidden="true">.</i><i aria-hidden="true">.</i></span></p></div>`;
  const slow=setTimeout(()=>{const m=el.querySelector('.vw-sc .vw-msg');if(m&&cur&&cur.el===el&&!el.querySelector('.vw-pg'))m.insertAdjacentHTML('afterend',`<p class="vw-msg"><a class="btn" href="${esc(url)}" target="_blank" rel="noopener">بياخد وقت؟ افتحه في المتصفح</a></p>`)},15000);
  el.addEventListener('contextmenu',e=>e.preventDefault());
  document.body.appendChild(el);document.body.style.overflow='hidden';document.documentElement.classList.add('rd');
@@ -1533,7 +1534,7 @@ async function open(url,title){if(cur)close();
   let rw=0,cw=sc.clientWidth;const onSize=()=>{clearTimeout(rw);rw=setTimeout(()=>{if(cur!==c||!sc.clientWidth||Math.abs(sc.clientWidth-cw)<4)return;cw=sc.clientWidth;const n=c.n||1;twClose();rezoom(c.zoom);goTo(n);where()},180)};
   addEventListener('resize',onSize);c.off=()=>{clearTimeout(rw);removeEventListener('resize',onSize)};
   el.querySelector('.zi').onclick=()=>rezoom(c.zoom+.5);el.querySelector('.zo').onclick=()=>rezoom(c.zoom-.5);
- clearTimeout(slow)}catch(e){clearTimeout(slow);if(c.rf){c.rf.end();c.rf=null}if(cur===c)sc.innerHTML=navigator.onLine===false?'<p class="vw-msg">الملف ده مش محفوظ على جهازك لسه.</p><p class="vw-msg">افتحه مرة وإنت متصل بالنت، وبعد كده هيفتح من غير نت.</p>':fb}}
+ clearTimeout(slow)}catch(e){clearTimeout(slow);if(c.rf){c.rf.end();c.rf=null}if(cur===c)sc.innerHTML=navigator.onLine===false?'<i class="art a-big a-fb" data-art="19" aria-hidden="true"></i><p class="vw-msg">الملف ده مش محفوظ على جهازك لسه.</p><p class="vw-msg">افتحه مرة وإنت متصل بالنت، وبعد كده هيفتح من غير نت.</p>':fb}}
 document.addEventListener('click',e=>{const a=e.target.closest('a[data-view]');if(!a)return;e.preventDefault();const card=a.closest('.card');
  const sec=card&&card.closest('section')&&card.closest('section').querySelector('.sh h2');
  if(window.oykaTrack)window.oykaTrack('open',{file:a.dataset.view,section:sec?sec.textContent.trim():''});
@@ -1684,7 +1685,7 @@ function openDeck(sub,i){const d=(CM[sub]||[])[i];if(!d)return;
   bx.querySelector('.no').onclick=()=>nx(false);bx.querySelector('.yes').onclick=()=>nx(true);
   el.querySelector('.qs').scrollTop=0}
  function end(){const n=Q.filter(c=>known.has(c.j)).length,left=Q.filter(c=>!known.has(c.j));
-  bx.innerHTML=`<div class="score"><b>${n} <span>/ ${Q.length}</span></b><p>${n===Q.length?'حافظ التجميعة كلها':'عرفت '+n+' من '+Q.length+' كارت'}</p></div><div class="qrw">${left.length?'<button type="button" class="ok alt lft">راجع اللي لسه ('+left.length+')</button>':''}<button type="button" class="ok again">من الأول</button></div>`;
+  bx.innerHTML=`<i class="art a-big" data-art="16" aria-hidden="true"></i><div class="score"><b>${n} <span>/ ${Q.length}</span></b><p>${n===Q.length?'حافظ التجميعة كلها':'عرفت '+n+' من '+Q.length+' كارت'}</p></div><div class="qrw">${left.length?'<button type="button" class="ok alt lft">راجع اللي لسه ('+left.length+')</button>':''}<button type="button" class="ok again">من الأول</button></div>`;
   bx.querySelector('.again').onclick=()=>{Q=all;k=0;flip=false;known=new Set();show()};
   const l=bx.querySelector('.lft');if(l)l.onclick=()=>{Q=left;k=0;flip=false;show()}}
  show()}
@@ -1886,7 +1887,7 @@ function openSaved(){let flt='all';
  const body=d.querySelector('.body');
  function draw(){const all=SV.all(),m=all.filter(x=>x.t==='m'),list=flt==='all'?all:all.filter(x=>x.t===flt);
   d.querySelector('.sub').textContent=all.length?(all.length===1?'سؤال واحد':all.length===2?'سؤالين':all.length+' سؤال')+' حفظتهم على الموبايل ده':'';
-  if(!all.length){body.innerHTML=`<div class="svz">${SV.STAR}<p>لسه ما حفظتش أي سؤال.<br>دوس «احفظ» على أي سؤال MCQ أو كارت، وهتلاقيه هنا.</p></div>`;return}
+  if(!all.length){body.innerHTML=`<div class="svz"><i class="art a-big" data-art="17" aria-hidden="true"></i><p>لسه ما حفظتش أي سؤال.<br>دوس «احفظ» على أي سؤال MCQ أو كارت، وهتلاقيه هنا.</p></div>`;return}
   const cnt=t=>all.filter(x=>x.t===t).length;
   body.innerHTML=`<div class="svl">${[['all','الكل',all.length],['m','MCQ',cnt('m')],['w','Written',cnt('w')],['c','تجميعات',cnt('c')]].filter(x=>x[0]==='all'||x[2]).map(([k,t,n])=>`<button type="button" data-fl="${k}" aria-pressed="${flt===k}">${t} ${n}</button>`).join('')}</div>${m.length&&(flt==='all'||flt==='m')?`<button type="button" class="ok svgo">حل الـ MCQ المحفوظة (${m.length})</button>`:''}`+
    list.map(x=>`<div class="svr" data-k="${esc(x.k)}"><button type="button" class="h"><span class="tg ${x.t}">${x.t==='m'?'MCQ':x.t==='w'?'Written':'تجميعة'}</span><span class="tx"><b>${esc(x.q)}</b><small>${esc(x.ti||'')}</small></span></button></div>`).join('');
@@ -3137,7 +3138,7 @@ if('serviceWorker' in navigator)navigator.serviceWorker.addEventListener('messag
  if(!asked&&navigator.storage&&navigator.storage.persist&&!/Firefox/i.test(navigator.userAgent)){asked=true;navigator.storage.persist().catch(()=>{})}});
 let box,tm;
 function note(t){if(!box){box=document.createElement('div');box.className='ofl';box.setAttribute('role','status');box.onclick=()=>box.classList.remove('on');document.body.appendChild(box)}
- box.textContent=t;void box.offsetWidth;box.classList.add('on');clearTimeout(tm);tm=setTimeout(()=>box.classList.remove('on'),6000)}
+ box.innerHTML='<i class="art a-of" data-art="19" aria-hidden="true"></i><span></span>';box.lastChild.textContent=t;void box.offsetWidth;box.classList.add('on');clearTimeout(tm);tm=setTimeout(()=>box.classList.remove('on'),6000)}
 const off=()=>note('مفيش نت دلوقتي. الملفات اللي عليها علامة صح ✓ بتفتح عادي.');
 addEventListener('offline',off);addEventListener('online',()=>{if(box)box.classList.remove('on')});
 if(navigator.onLine===false)addEventListener('load',()=>setTimeout(off,900));
@@ -3558,20 +3559,40 @@ html.dark .pf .acx .gbt{border-color:rgba(253,246,236,.34);color:#fdf6ec}
 .pf .acx .gbt:hover{background:color-mix(in srgb,var(--bur) 8%,transparent)}
 .gbt:focus-visible,.gcp:focus-visible,.acx button:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
 </style>
-<script defer src="fx/account-core.js?v=202612271930"></script>
-<script defer src="fx/spark.js?v=202612271930"></script>
-<script defer src="fx/account.js?v=202612271930"></script>
-<script defer src="fx/flip.js?v=202612271930"></script>
-<script defer src="fx/refine.js?v=202612271930"></script>
-<script defer src="fx/study.js?v=202612271930"></script>
-<script defer src="fx/keep-subject.js?v=202612271930"></script>
-<script defer src="fx/app-ui.js?v=202612271930"></script>
+<style id="art">
+/* the drawings: size, how many times each plays (--an), and nothing shown while empty */
+.art{display:block;flex:none;width:64px;aspect-ratio:1;margin:0 auto;pointer-events:none;font-style:normal}
+.art:empty{display:none}
+.art svg{display:block;direction:ltr;width:100%!important;height:100%!important;margin:0!important;overflow:visible}
+.art.still svg *{animation:none!important}
+.a-big{width:clamp(96px,26vw,124px);margin:2px auto 4px;--an:2}
+.a-ld{width:96px;margin:14px auto 0;--an:infinite;opacity:0;animation:art-in .3s ease-out .35s forwards}
+.a-ld+.ldt{text-align:center!important}.vw-sc>.a-ld{margin-top:18vh}.a-ld+.vw-msg{padding-top:10px}.vw-sc>.a-fb{margin-top:12vh}.a-fb+.vw-msg{padding-top:10px;padding-bottom:10px}
+@keyframes art-in{to{opacity:1}}
+.fbk:has(>.art){display:flex;align-items:center;gap:8px}
+.a-ok{width:56px;margin:0;--an:1}
+.pf .g .a-pf{width:44px;margin:0 auto 4px}.a-pf.p1{--an:1}.a-pf.p2{--an:2;--ad:5.8s}
+.ofl:has(>.art){display:flex;align-items:center;gap:10px;text-align:start}
+.a-of{width:44px;margin:0;--an:1}
+.dn .a-dn{width:30px;margin:-4px 0;--an:1}.dn:has(>.a-dn)>.bl{display:none}
+@media (max-height:560px){.a-big{width:80px}}
+</style>
+<script defer src="fx/account-core.js?v=202612281000"></script>
+<script defer src="fx/spark.js?v=202612281000"></script>
+<script defer src="fx/account.js?v=202612281000"></script>
+<script defer src="fx/flip.js?v=202612281000"></script>
+<script defer src="fx/refine.js?v=202612281000"></script>
+<script defer src="fx/study.js?v=202612281000"></script>
+<script defer src="fx/art-set.js?v=202612281000"></script>
+<script defer src="fx/art.js?v=202612281000"></script>
+<script defer src="fx/keep-subject.js?v=202612281000"></script>
+<script defer src="fx/app-ui.js?v=202612281000"></script>
 <script defer src="vendor/gsap.min.js?v=3.15.1"></script>
 <script defer src="vendor/lenis.min.js?v=1.3.32"></script>
-<script defer src="fx/glass.js?v=202612271930"></script>
-<script defer src="fx/liquid-nav.js?v=202612271930"></script>
-<script defer src="fx/flow.js?v=202612271930"></script>
-<script defer src="fx/wave.js?v=202612271930"></script>
+<script defer src="fx/glass.js?v=202612281000"></script>
+<script defer src="fx/liquid-nav.js?v=202612281000"></script>
+<script defer src="fx/flow.js?v=202612281000"></script>
+<script defer src="fx/wave.js?v=202612281000"></script>
 <script defer src="fx/micro.js?v=202612210425"></script>
 <script defer src="fx/pull.js?v=202612210425"></script>
 </body>
