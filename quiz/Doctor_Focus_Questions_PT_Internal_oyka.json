@@ -1819,6 +1819,286 @@
     ],
     "p": "Constipation · slide 3, 45"
    }
+  },
+  {
+   "q": "An elderly man is standing and somebody bumps into his shoulder without warning. He recovers without falling. This type of balance is:",
+   "o": [
+    "Proactive balance",
+    "Reactive balance",
+    "Steady state balance",
+    "Anticipatory postural control"
+   ],
+   "a": 1,
+   "x": {
+    "r": "الـ reactive رد فعل على خبطة مش متوقعة، والشخص بيرجع يتزن بعدها.",
+    "w": [
+     "دي بتجهّز الجسم قبل ما الحركة تحصل، وهنا الخبطة جت فجأة.",
+     "",
+     "دي إنه يفضل ثابت وهو واقف أو قاعد، من غير خبطة.",
+     "ده للحركة المتوقعة، وهنا ماكانش متوقع."
+    ],
+    "p": "Balance and Falling in Elderly · slide 4"
+   }
+  },
+  {
+   "q": "What is the difference between reactive and proactive balance?",
+   "o": [
+    "Proactive follows an unexpected perturbation, reactive is activated in advance",
+    "Reactive is only in sitting, proactive is only in standing",
+    "Reactive follows an unexpected perturbation, proactive is activated in advance",
+    "Reactive needs vision only, proactive needs hearing only"
+   ],
+   "a": 2,
+   "x": {
+    "r": "الـ reactive لحاجة مش متوقعة، والـ proactive لحاجة متوقعة وبتجهّز لها قبلها.",
+    "w": [
+     "ده العكس بالظبط.",
+     "الفرق في التوقع مش في الوضع.",
+     "",
+     "الفرق في التوقع، والاتنين محتاجين نفس الأجهزة."
+    ],
+    "p": "Balance and Falling in Elderly · slide 4"
+   }
+  },
+  {
+   "q": "Which of these is an EXTRINSIC risk factor of falling?",
+   "o": [
+    "Slippery or wet surface",
+    "Cataract",
+    "Hypotension",
+    "Falling phobia"
+   ],
+   "a": 0,
+   "x": {
+    "r": "الـ extrinsic حاجة من بره الجسم زي الأرض والنور والجزمة.",
+    "w": [
+     "",
+     "ده intrinsic (physiological) لأنه في العين نفسها.",
+     "ده intrinsic (pathological) من أمراض القلب والأوعية.",
+     "ده intrinsic (psychological)."
+    ],
+    "p": "Balance and Falling in Elderly · slides 22, 23, 24"
+   }
+  },
+  {
+   "q": "Which drug group is NOT in the list of medications associated with falls?",
+   "o": [
+    "Diuretics",
+    "Tricyclic antidepressants",
+    "Antipsychotics",
+    "Lipase inhibitors"
+   ],
+   "a": 3,
+   "x": {
+    "r": "القايمة خمسة: diuretics وantihypertensives وsedatives/hypnotics وantipsychotics وtricyclic antidepressants.",
+    "w": [
+     "موجودة في القايمة.",
+     "موجودة في القايمة.",
+     "موجودة في القايمة.",
+     ""
+    ],
+    "p": "Balance and Falling in Elderly · slide 25"
+   }
+  },
+  {
+   "q": "When the line of gravity falls outside the base of support, the person is:",
+   "o": [
+    "In steady state balance",
+    "Liable to fall",
+    "More stable",
+    "Using proactive balance"
+   ],
+   "a": 1,
+   "x": {
+    "r": "الاتزان معناه إن الـ LOG يفضل جوه الـ BOS.",
+    "w": [
+     "الثبات لما الخط يبقى جوه القاعدة.",
+     "",
+     "العكس، كده بيفقد الاتزان.",
+     "ده نوع من الاتزان، مش نتيجة خروج الخط بره."
+    ],
+    "p": "Balance and Falling in Elderly · slide 3"
+   }
+  },
+  {
+   "q": "To stand on one leg without falling, the person should:",
+   "o": [
+    "Shift the body so the line of gravity passes within the standing foot",
+    "Keep the line of gravity midway between the two feet",
+    "Close the eyes to use proprioception",
+    "Keep the trunk still and only lift the other leg"
+   ],
+   "a": 0,
+   "x": {
+    "r": "القاعدة بقت رجل واحدة، فلازم الـ LOG يعدي جواها.",
+    "w": [
+     "",
+     "كده الخط هيقع بره القاعدة، لأن فيه رجل مرفوعة.",
+     "ده بيشيل الـ vision ويصعّب الاتزان.",
+     "لازم يميل بجسمه الأول عشان الخط يعدي جوه القاعدة."
+    ],
+    "p": "Balance and Falling in Elderly · slide 3"
+   }
+  },
+  {
+   "q": "Which part of the balance system integrates the information and sends the order?",
+   "o": [
+    "Visual system",
+    "Vestibular system",
+    "Skeletal muscles",
+    "Central nervous system"
+   ],
+   "a": 3,
+   "x": {
+    "r": "الـ sensory بيجمع، والـ CNS بيربط ويقرر، والـ motor بينفذ.",
+    "w": [
+     "دي بتجمع المعلومات وتبعتها بس.",
+     "من الـ sensory، بيجمع معلومات عن حركة الراس.",
+     "دول بينفذوا الأمر.",
+     ""
+    ],
+    "p": "Balance and Falling in Elderly · slides 7, 8"
+   }
+  },
+  {
+   "q": "The muscle spindle works in the:",
+   "o": [
+    "Sensing of tension in the tendon",
+    "Sensing of angular acceleration of the head",
+    "Stretch reflex",
+    "Drawing of the spatial map of the environment"
+   ],
+   "a": 2,
+   "x": {
+    "r": "لما العضلة تتشد زيادة، الـ spindle يخليها تنقبض. الـ Golgi هو المسؤول عن الـ tension.",
+    "w": [
+     "ده شغل الـ Golgi tendon organ.",
+     "ده شغل الـ semicircular canals.",
+     "",
+     "ده شغل الـ vision."
+    ],
+    "p": "Balance and Falling in Elderly · slides 11, 13, 16"
+   }
+  },
+  {
+   "q": "An old woman trips on the stairs because she cannot tell where each step ends. She has lost:",
+   "o": [
+    "Joint position sense",
+    "Edge contrast sensitivity",
+    "Accommodation",
+    "Vestibulo-ocular reflex"
+   ],
+   "a": 1,
+   "x": {
+    "r": "ضعف تمييز الحواف بيخليها تتكعبل في السلالم والأرصفة.",
+    "w": [
+     "ده proprioception، والمشكلة هنا في النظر.",
+     "",
+     "دي ضبط النظر للقريب والبعيد، مش تمييز حافة السلمة.",
+     "ده بيثبت النظر والراس بتتحرك."
+    ],
+    "p": "Balance and Falling in Elderly · slides 12, 13"
+   }
+  },
+  {
+   "q": "A patient with Parkinsonism falls over small obstacles mainly because of:",
+   "o": [
+    "Acute bleeding",
+    "Hypoglycemia",
+    "Loss of hearing",
+    "Shuffling gait with limited flexion"
+   ],
+   "a": 3,
+   "x": {
+    "r": "بيزحلق رجله على الأرض ومش بيرفعها كفاية، فأي حاجة قدامه توقعه.",
+    "w": [
+     "دي من أسباب الـ GIT مش الـ Parkinsonism.",
+     "ده سبب metabolic.",
+     "ده physiological ومالوش علاقة برفع الرجل.",
+     ""
+    ],
+    "p": "Balance and Falling in Elderly · slides 22, 23"
+   }
+  },
+  {
+   "q": "After one fall, an old man is afraid and stops moving. The result is:",
+   "o": [
+    "Inactivity, which increases the risk of falling again",
+    "Rest, which protects him from falling",
+    "Better proactive balance",
+    "No change in the risk"
+   ],
+   "a": 0,
+   "x": {
+    "r": "وقعة، بعدها خوف، بعدها قلة حركة، بعدها خطر أكتر: دايرة.",
+    "w": [
+     "",
+     "قلة الحركة بتزود الخطر مش بتقلله.",
+     "مفيش تدريب، فالاتزان بيضعف.",
+     "الخطر بيزيد وبيدخل في دايرة."
+    ],
+    "p": "Balance and Falling in Elderly · slides 23, 24"
+   }
+  },
+  {
+   "q": "When should an old patient take his sedative drug?",
+   "o": [
+    "One hour before walking outside",
+    "In the morning before exercise",
+    "Directly before sleep",
+    "Directly after getting out of bed"
+   ],
+   "a": 2,
+   "x": {
+    "r": "لو خده واتحرك هيقع، فلازم ينام على طول بعده.",
+    "w": [
+     "هيمشي والدوا شغال فيقع.",
+     "هيتحرك وهو نعسان.",
+     "",
+     "ده وقت حركة مش نوم."
+    ],
+    "p": "Balance and Falling in Elderly · slide 25"
+   }
+  },
+  {
+   "q": "A cane should end with a rubber tip in order to:",
+   "o": [
+    "Make the cane longer",
+    "Increase the weight of the cane",
+    "Treat muscle weakness",
+    "Reduce the shearing force, so it does not slip"
+   ],
+   "a": 3,
+   "x": {
+    "r": "قطعة المطاط في آخر العصاية بتمنعها تتزحلق.",
+    "w": [
+     "الطول بيتظبط على جسم المريض، مش بالمطاط.",
+     "الوزن مش هو الفكرة.",
+     "العصاية بتساعد بس، مش بتعالج.",
+     ""
+    ],
+    "p": "Balance and Falling in Elderly · slide 24"
+   }
+  },
+  {
+   "q": "An old woman is bedridden after a hip fracture. Which complication can lead to infection and toxemia?",
+   "o": [
+    "Muscle weakness",
+    "Bed sores",
+    "Falling phobia",
+    "Delayed reaction"
+   ],
+   "a": 1,
+   "x": {
+    "r": "الـ bed sores لو ماتعالجتش كويس بتعمل infection وtoxemia، وقال خطيرة جدًا.",
+    "w": [
+     "بتحصل من الرقدة، بس مش بتعمل toxemia.",
+     "",
+     "ده عامل نفسي.",
+     "ده من السن، مش من الرقدة."
+    ],
+    "p": "Balance and Falling in Elderly · slide 6"
+   }
   }
  ],
  "written": [
@@ -2187,6 +2467,79 @@
     "Enough undisturbed toilet time; do not ignore the urge.",
     "Squatting position (foot stool) to straighten the anorectal angle.",
     "Laxatives are the last resort, under supervision."
+   ]
+  },
+  {
+   "q": "Compare between reactive and proactive balance.",
+   "a": [
+    "Meaning: Reactive: recovering from a perturbation  |  Proactive (anticipatory): activating balance in advance",
+    "Perturbation: Reactive: unexpected  |  Proactive (anticipatory): predicted",
+    "Example: Reactive: somebody bumps into you while standing  |  Proactive (anticipatory): voluntary movements, or tilting on a balance board",
+    "⁧ملحوظة: مثال الخبطة ومثال الـ balance board من الشرح.⁩"
+   ]
+  },
+  {
+   "q": "Mention the extrinsic risk factors of falling in elderly.",
+   "a": [
+    "Environmental",
+    "uneven surfaces",
+    "obstacles, stairs, curbs",
+    "poor lighting, sudden changes in lighting",
+    "slippery or wet surfaces",
+    "poor footwear",
+    "poorly fitted clothes and assistive devices for walking",
+    "Behavioral: inactivity, alcohol intake, risky behaviors such as standing on a chair",
+    "⁧ملحوظة: طريقته: تخيّل نفسك ماشي في الشارع أو طالع السلم، إيه اللي ممكن يوقعك؟⁩"
+   ]
+  },
+  {
+   "q": "Mention the medications associated with falls, and your role as a physiotherapist.",
+   "a": [
+    "diuretics",
+    "antihypertensives",
+    "sedatives / hypnotics",
+    "antipsychotics",
+    "tricyclic antidepressants",
+    "Your role: take the drug history and refer the patient to the physician to adjust the dose or change the drug",
+    "⁧ملحوظة: دورك مع الدوا من الشرح.⁩"
+   ]
+  },
+  {
+   "q": "Define balance, line of gravity and base of support, and mention the types of balance.",
+   "a": [
+    "Balance: the ability to maintain the line of gravity within the base of support",
+    "Line of gravity: the vertical line passing through the center of gravity",
+    "Base of support: the area between the feet; one foot only in single leg stance",
+    "Types",
+    "Steady state (static): stable position in standing or sitting",
+    "Reactive: recovering from an unexpected perturbation",
+    "Proactive (anticipatory): activating balance in advance",
+    "⁧ملحوظة: تعريف الـ LOG والـ BOS من الشرح. وزوّد في الشرح الـ dynamic: الاتزان وإنت بتتحرك أو بتمشي.⁩"
+   ]
+  },
+  {
+   "q": "Describe the components of the balance system.",
+   "a": [
+    "1. Sensory system: collects the information",
+    "Vision: spatial map of the environment",
+    "Vestibular: position and movements of the head",
+    "Proprioception: joint position and movement (muscle spindles, Golgi tendon organs, joint mechanoreceptors)",
+    "2. Central nervous system: integrates the sensory input and generates the motor command",
+    "3. Motor system: muscle strength, endurance and flexibility; carries out the command",
+    "⁧ملحوظة: شبّهها بجهاز مخابرات بيبعت لغرفة العمليات، وهي بتدي الأمر للـ motor.⁩"
+   ]
+  },
+  {
+   "q": "Mention the intrinsic risk factors of falling in elderly.",
+   "a": [
+    "Physiological: vision (dark adaptation, cataracts), hearing problems, postural reflexes",
+    "Pathological",
+    "Neurological: parkinsonism, seizures, stroke, dementia",
+    "Cardiovascular: myocardial infarction, hypotension",
+    "Metabolic: hypoglycemia, anaemia, hypokalemia",
+    "GIT: acute bleeding",
+    "Musculoskeletal: muscle weakness, osteoarthritis, lower limb pain",
+    "Psychological: depression and falling phobia"
    ]
   }
  ]

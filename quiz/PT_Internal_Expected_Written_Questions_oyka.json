@@ -1,0 +1,452 @@
+{
+ "mcq": [],
+ "written": [
+  {
+   "q": "Compare between type 1 and type 2 diabetes.",
+   "a": [
+    "Cause: Type 1: autoimmune destruction of beta cells → absolute insulin deficiency  |  Type 2: insulin resistance; insulin may be normal or high at first",
+    "Age of onset: Type 1: younger, below 30 years  |  Type 2: older, above 30 years",
+    "Speed of onset: Type 1: rapid  |  Type 2: slow",
+    "Body weight: Type 1: normal or thin  |  Type 2: often overweight or obese",
+    "First signs: Type 1: diabetic ketoacidosis, weight loss  |  Type 2: fatigue, blurry vision",
+    "Family history: Type 1: weaker  |  Type 2: stronger",
+    "Treatment: Type 1: insulin, needed immediately  |  Type 2: lifestyle, then oral drugs, then insulin if not controlled (about 20% of cases)",
+    "⁧ملحوظة: الدكتور قال ممكن ييجي: Compare⁩"
+   ]
+  },
+  {
+   "q": "Mention the types of diabetes.",
+   "a": [
+    "Type 1 (T1DM): defective insulin secretion; children and adolescents",
+    "Type 2 (T2DM): defective insulin action; middle-aged and older adults",
+    "MODY: maturity-onset diabetes of the young (type 2 picture in the young)",
+    "LADA: latent autoimmune diabetes of adults (type 1 picture in adults)",
+    "Gestational: appears during pregnancy",
+    "Secondary: endocrinopathies, steroid use",
+    "⁧ملحوظة: الدكتور قال ممكن ييجي: سؤال سهل⁩"
+   ]
+  },
+  {
+   "q": "Mention the signs and symptoms of diabetes.",
+   "a": [
+    "Polyuria: frequent urination",
+    "Polydipsia: excessive thirst",
+    "Polyphagia: excessive hunger",
+    "weight loss",
+    "fatigue",
+    "blurred vision",
+    "fast heart rate",
+    "⁧ملحوظة: الدكتور ركّز عليه⁩"
+   ]
+  },
+  {
+   "q": "Mention the laboratory tests of diabetes with their values.",
+   "a": [
+    "Fasting blood glucose (≥ 8 h): Normal: 70–100 mg/dL  |  Prediabetes: 100–125 mg/dL  |  Diabetes: ≥ 126 mg/dL (confirm with 2nd test)",
+    "OGTT (75 g glucose, after 2 h): Normal: < 140 mg/dL  |  Prediabetes: 140–199 mg/dL  |  Diabetes: ≥ 200 mg/dL",
+    "HbA1c (average of 2–3 months): Normal: < 5.7%  |  Prediabetes: 5.7–6.4%  |  Diabetes: ≥ 6.5%",
+    "Random blood sugar: Normal: –  |  Prediabetes: –  |  Diabetes: ≥ 200 mg/dL + symptoms",
+    "⁧ملحوظة: الدكتور ركّز عليه: احفظ الأرقام طول عمرك⁩"
+   ]
+  },
+  {
+   "q": "Mention the chronic complications of diabetes, with a short note on diabetic foot.",
+   "a": [
+    "Microvascular: neuropathy, retinopathy, nephropathy",
+    "Macrovascular: cardiovascular disease (angina, myocardial infarction)",
+    "Diabetic foot results from: neuropathy, poor circulation (peripheral artery disease) and infection",
+    "It can lead to: poor wound healing, ulcers, infections, amputation",
+    "Prevention: control glucose, blood pressure and cholesterol; proper footwear; inspect the feet daily",
+    "⁧ملحوظة: الدكتور ركّز عليه⁩"
+   ]
+  },
+  {
+   "q": "Discuss diet control in diabetes: composition of the diet and glycemic index.",
+   "a": [
+    "Rule: diet control is essential in all types of diabetes",
+    "Carbohydrates: 45–55%, mostly complex; avoid concentrated sweets and simple sugars",
+    "Fat: 30% of total calories",
+    "Protein: 20% of calories, or 0.8 g/kg",
+    "Fibers: 15–30 g/day (fruits, vegetables), prevent diarrhea and constipation",
+    "Obese patient: weight-reducing diet, daily deficit of 500 kcal",
+    "Non-obese patient: weight-maintenance diet, high in carbohydrate and low in fat",
+    "Glycemic index: the rise in blood glucose after 50 g of carbohydrate, compared with a reference food (glucose)",
+    "Low, choose most often: Value: 0–55  |  Examples: lentils, beans, apple, milk",
+    "Medium, less often: Value: 56–69  |  Examples: ripe banana, grapes, brown rice",
+    "High, least often: Value: ≥ 70  |  Examples: white rice, white bread, potato",
+    "⁧ملحوظة: الدكتور ركّز عليه: مهم جدًا⁩"
+   ]
+  },
+  {
+   "q": "Mention the modifiable and non-modifiable risk factors of diabetes.",
+   "a": [
+    "Modifiable",
+    "obesity and overweight (abdominal fat increases insulin resistance)",
+    "sedentary lifestyle",
+    "unhealthy diet: processed foods, sugary drinks, unhealthy fats",
+    "smoking and alcohol",
+    "past gestational diabetes",
+    "polycystic ovary syndrome (PCOS)",
+    "Non-modifiable",
+    "family history",
+    "age: the risk of type 2 increases after 45 years",
+    "ethnicity: African, Hispanic, Native American, South Asian",
+    "genetics: certain gene mutations"
+   ]
+  },
+  {
+   "q": "Define gestational diabetes and explain its mechanism.",
+   "a": [
+    "Definition: diabetes that first manifests during pregnancy",
+    "High hormone levels: progesterone, cortisol, prolactin, human placental lactogen, estrogen → affect beta-cell function and insulin sensitivity",
+    "Excess proinsulin: may induce beta-cell stress"
+   ]
+  },
+  {
+   "q": "How is food intake regulated? Give an account on the long-term and short-term factors.",
+   "a": [
+    "Site: Feeding center: lateral nuclei of the hypothalamus  |  Satiety center: medial nuclei of the hypothalamus",
+    "Activation: Feeding center: hyperphagia  |  Satiety center: inhibits the feeding center",
+    "Inhibition: Feeding center: anorexia  |  Satiety center: –",
+    "Long-term factors",
+    "Glucostatic theory: a rise in blood glucose increases satiety; a drop has the opposite effect",
+    "Lipostatic theory: adipose tissue releases leptin → activates the satiety center and inhibits the feeding center",
+    "Temperature: cold weather stimulates the feeding center; hot weather depresses it",
+    "Short-term factors",
+    "Psychological factors: may increase or decrease feeding-center activation",
+    "Taste receptors in the mouth inhibit the feeding center",
+    "Stomach fullness inhibits the feeding center",
+    "Food in the intestine: cholecystokinin (CCK) and glucagon inhibit the feeding center",
+    "⁧ملحوظة: الدكتور قال ممكن ييجي: Give account أو Short note⁩"
+   ]
+  },
+  {
+   "q": "Mention the complications of obesity.",
+   "a": [
+    "Cardiovascular: stroke, coronary heart disease, hypertension",
+    "Metabolic: type 2 diabetes, dyslipidemia",
+    "Pulmonary: pulmonary disease, obstructive sleep apnea, hypoventilation syndrome",
+    "Digestive: non-alcoholic fatty liver disease, gallbladder disease, severe pancreatitis",
+    "Cancers: breast, colon, uterus",
+    "Joints: osteoarthritis and gout",
+    "Gynecologic: abnormal menses, infertility, polycystic ovarian syndrome",
+    "Others: idiopathic intracranial hypertension, cataracts, phlebitis (venous stasis)",
+    "⁧ملحوظة: الدكتور قال ممكن ييجي⁩"
+   ]
+  },
+  {
+   "q": "Compare between apple-shaped and pear-shaped obesity (types of obesity according to fat distribution).",
+   "a": [
+    "Excess fat: Apple-shaped (android): above the waist line  |  Pear-shaped: below the waist line",
+    "Type of fat: Apple-shaped (android): excess visceral and subcutaneous fat  |  Pear-shaped: more commonly subcutaneous fat",
+    "Shape: Apple-shaped (android): abdominal girth bigger than the hips  |  Pear-shaped: waist relatively thinner, large hips",
+    "Medical risk: Apple-shaped (android): higher morbidity and mortality (metabolic syndrome)  |  Pear-shaped: less (knee and ankle osteoarthritis)",
+    "More common in: Apple-shaped (android): males  |  Pear-shaped: females",
+    "⁧ملحوظة: الدكتور قال ممكن ييجي: Compare⁩"
+   ]
+  },
+  {
+   "q": "Mention the types (sites) of skin-fold thickness.",
+   "a": [
+    "triceps skin fold",
+    "biceps skin fold",
+    "subscapular skin fold",
+    "supra-iliac skin fold",
+    "Obesity if: male > 40 mm, female > 50 mm",
+    "⁧ملحوظة: الدكتور قال ممكن ييجي: Mention بـ ‎5‎ درجات⁩"
+   ]
+  },
+  {
+   "q": "Mention the contraindications of obesity treatment.",
+   "a": [
+    "active cancer",
+    "eating disorders (anorexia nervosa, bulimia)",
+    "pregnancy",
+    "any severe or terminal illness",
+    "⁧ملحوظة: الدكتور ركّز عليه⁩"
+   ]
+  },
+  {
+   "q": "Mention the types of diet for weight reduction and the side effects of calorie restriction.",
+   "a": [
+    "Fat: Low-fat diet: below 20%  |  Low-carb diet: normal",
+    "Protein: Low-fat diet: high  |  Low-carb diet: high",
+    "Carbohydrate: Low-fat diet: normal  |  Low-carb diet: below 50%",
+    "Side effects of calorie restriction",
+    "Gallstones: the liver secretes extra cholesterol into bile",
+    "Nausea: too few nutrients, very little carbohydrate and sodium",
+    "Fatigue: blood sugar drops, so energy drops",
+    "Headache: low blood glucose",
+    "Constipation: reduced daily carbohydrates and fibers",
+    "Muscle loss: the body uses muscle tissue for energy",
+    "⁧ملحوظة: الدكتور ركّز عليه⁩"
+   ]
+  },
+  {
+   "q": "Explain the treatment of obesity and lifestyle modification.",
+   "a": [
+    "Treatment: Lifestyle modification  |  When: BMI ≥ 25, and in all approaches",
+    "Treatment: Pharmacotherapy  |  When: BMI ≥ 27 with comorbidity, or > 30",
+    "Treatment: Bariatric surgery  |  When: BMI ≥ 35 with comorbidity, or > 40",
+    "Lifestyle modification",
+    "Diet: BMR × activity factor, then reduce 500–1000 kcal/day → loss of 0.5–1 kg/week",
+    "Exercise: aerobic 30–60 minutes, 5–7 times/week; resistance is added cautiously after the aerobic goal",
+    "Behavior modification: no eating between meals, always eat at the table, no other activities while eating, eat slowly",
+    "⁧ملحوظة: الدكتور ركّز عليه⁩"
+   ]
+  },
+  {
+   "q": "Define BMI, mention its classification and its limitation.",
+   "a": [
+    "Formula: BMI = weight (kg) ÷ height² (m²)",
+    "BMI (kg/m²): < 18.5  |  Classification: Underweight",
+    "BMI (kg/m²): 18.5–24.9  |  Classification: Normal",
+    "BMI (kg/m²): 25.0–29.9  |  Classification: Overweight",
+    "BMI (kg/m²): 30.0–34.9  |  Classification: Obesity class I",
+    "BMI (kg/m²): 35.0–39.9  |  Classification: Obesity class II",
+    "BMI (kg/m²): ≥ 40  |  Classification: Obesity class III",
+    "Limitation: overestimates fatness in muscular people (athletes): the BMI is high because of muscle mass, not fat",
+    "⁧ملحوظة: الدكتور ركّز عليه⁩"
+   ]
+  },
+  {
+   "q": "Define obesity and mention its causes.",
+   "a": [
+    "Definition: an abnormal accumulation of body fat over the ideal body weight: > 25% in males, > 30% in females",
+    "Fat cells: store the excess energy → enlarge (hypertrophy) or multiply (hyperplasia)",
+    "Lifestyle and diet: energy imbalance, too many calories with too little physical activity (main cause)",
+    "Environmental factors: e.g. restaurants and food advertisements",
+    "Genetic factors: 77% of childhood obesity is inherited from obese parents; Prader-Willi and Bardet-Biedl syndromes",
+    "Hormonal diseases: hypothyroidism, Cushing’s syndrome, recent smoking cessation",
+    "Medications: anticonvulsants, some antidiabetics, certain antidepressants, oral contraceptives, corticosteroids, antihistamines",
+    "⁧ملحوظة: الدكتور ركّز عليه: لازم كلمة fat⁩"
+   ]
+  },
+  {
+   "q": "How do you determine the percentage of body fat?",
+   "a": [
+    "Bioelectrical impedance (in-body devices): measures body fat directly",
+    "Deurenberg equation: body fat % = 1.2 (BMI) + 0.23 (age) − 10.8 (sex) − 5.4; sex = 1 for males, 0 for females",
+    "Skin-fold thickness: triceps, biceps, subscapular, supra-iliac; obesity if male > 40 mm, female > 50 mm",
+    "Imaging: DXA, abdominal CT at L4–L5, MRI",
+    "⁧ملحوظة: اتسأل أورال⁩"
+   ]
+  },
+  {
+   "q": "When is pharmacotherapy indicated in obesity? Name the drugs, their action and side effects.",
+   "a": [
+    "Indication: BMI ≥ 30 and the non-pharmacological approach failed to achieve the goal within 6 months (e.g. 10% weight reduction)",
+    "Amphetamine: Action: inhibits the feeding center  |  Side effects: nervousness, raised blood pressure",
+    "Sibutramine: Action: decreases eating desire, increases energy expenditure  |  Side effects: nervousness, raised blood pressure",
+    "Orlistat: Action: lipase inhibitor  |  Side effects: flatulence with discharge, fecal urgency, fecal incontinence, steatorrhea (oily spotting, frequent defecation), decreased absorption of vitamins A, D, E, K"
+   ]
+  },
+  {
+   "q": "Mention the indications and types of surgery for obesity.",
+   "a": [
+    "Indications",
+    "BMI ≥ 40",
+    "BMI ≥ 35 plus an additional risk factor",
+    "no response to lifestyle and drug treatment",
+    "Types",
+    "Banded gastroplasty (VBG): restricts gastric volume",
+    "Roux-en-Y gastric bypass (RYGB): limits food intake and alters digestion"
+   ]
+  },
+  {
+   "q": "Mention the five steps in evaluating obesity.",
+   "a": [
+    "a focused obesity-related history",
+    "physical examination: degree and type of obesity",
+    "assessment of comorbid conditions",
+    "determination of fitness level",
+    "readiness to adopt lifestyle changes"
+   ]
+  },
+  {
+   "q": "How do you measure waist circumference? Mention the cut-off points for males and females.",
+   "a": [
+    "Procedure: a tape measure around the abdomen, midway between the umbilicus and the anterior superior iliac spine; it detects central (visceral) obesity",
+    "High risk: men > 102 cm (40 in), women > 88 cm (35 in)",
+    "Above the limit: check fasting triglycerides: > 177 mg/dL = visceral fat (risk of cardiovascular disease and type 2 diabetes); < 177 mg/dL = subcutaneous fat, not at this risk"
+   ]
+  },
+  {
+   "q": "How is hypertension diagnosed? How do you measure blood pressure correctly?",
+   "a": [
+    "Diagnosis: several elevated readings over several weeks (unless > 180/110)",
+    "Position: seated quietly for at least 5 minutes in a chair, feet on the floor, arm supported at heart level",
+    "Cuff: appropriately sized; the bladder encircles at least 80% of the arm",
+    "Repeat: at least 2 measurements",
+    "Both arms: use the arm with the higher reading for later measurements",
+    "⁧ملحوظة: الدكتور ركّز عليه⁩"
+   ]
+  },
+  {
+   "q": "Write a short note on the complications of hypertension.",
+   "a": [
+    "Main mechanism: atherosclerosis (hardening of arteries): fatty deposits that harden with age → plaque → narrowed artery",
+    "Target organs: heart, brain, kidney and eyes",
+    "Cardiovascular: left ventricular hypertrophy, angina, myocardial infarction, ischemic heart disease, atherosclerosis and peripheral vascular disease",
+    "Neurological: cerebrovascular hemorrhage or thrombosis (stroke)",
+    "Retinal: hemorrhage or vessel occlusion",
+    "Renal: nephrosclerosis and renal failure",
+    "⁧ملحوظة: الدكتور قال ممكن ييجي: Short note بـ ‎5‎ أو ‎10‎ درجات⁩"
+   ]
+  },
+  {
+   "q": "Define hypertension and mention its grades.",
+   "a": [
+    "Definition: a sustained elevation of systemic arterial pressure: systolic ≥ 140 and/or diastolic ≥ 90 mmHg",
+    "Prehypertension (high normal): Systolic (mmHg): 130–139  |  Diastolic (mmHg): 85–89",
+    "Grade I (mild): Systolic (mmHg): 140–159  |  Diastolic (mmHg): 90–99",
+    "Grade II (moderate): Systolic (mmHg): 160–179  |  Diastolic (mmHg): 100–109",
+    "Grade III (severe): Systolic (mmHg): ≥ 180  |  Diastolic (mmHg): ≥ 110",
+    "⁧ملحوظة: الدكتور قال ممكن ييجي: MCQ، احفظ الأرقام⁩"
+   ]
+  },
+  {
+   "q": "Mention the lifestyle modifications (non-pharmacological management) of hypertension.",
+   "a": [
+    "Weight loss: reduces blood pressure by 5–20 mmHg per 10 kg",
+    "Diet modification: more fruits, vegetables, fat-free milk and milk products",
+    "limit alcohol",
+    "stop smoking",
+    "Reduce sodium: no more than 2.4 g/day",
+    "Reduce fats: less saturated fat and cholesterol",
+    "Adequate minerals: potassium, calcium and magnesium",
+    "⁧ملحوظة: الدكتور ركّز عليه⁩"
+   ]
+  },
+  {
+   "q": "Mention the causes of secondary hypertension.",
+   "a": [
+    "Renal: renal artery stenosis, diabetic nephropathy, polycystic kidney disease",
+    "Drugs: sympathomimetics, oral contraceptives, NSAIDs, glucocorticoids",
+    "Endocrine: hyperaldosteronism, Cushing syndrome, hyperthyroidism, hyperparathyroidism",
+    "Cardiac: coarctation of the aorta",
+    "Pulmonary: obstructive sleep apnea",
+    "Pregnancy: pre-eclampsia and eclampsia"
+   ]
+  },
+  {
+   "q": "Compare between the effect of aerobic and resistance exercise on blood pressure.",
+   "a": [
+    "Acute effect: Aerobic exercise: post-exercise hypotension of 5–15 mmHg, mainly systolic, up to 22 h regardless of intensity; greater in hypertensives  |  Resistance exercise: –",
+    "Chronic effect: Aerobic exercise: larger fall: about 7/5 mmHg without drugs, 3/2 mmHg on drug therapy  |  Resistance exercise: smaller fall: 3–5 mmHg in both systolic and diastolic",
+    "Role: Aerobic exercise: primary exercise program  |  Resistance exercise: not the primary program; its main role is to restore muscle mass"
+   ]
+  },
+  {
+   "q": "Explain the effect of the renin–angiotensin–aldosterone system (RAAS) on blood pressure.",
+   "a": [
+    "glomerular under-perfusion or sympathetic stimulation (also in diabetes and obesity)",
+    "the kidney (juxtaglomerular apparatus) secretes renin",
+    "renin converts angiotensinogen to angiotensin I",
+    "ACE converts angiotensin I to angiotensin II, a potent vasoconstrictor",
+    "Angiotensin II raises blood pressure in two ways",
+    "Vasoconstriction → increased peripheral resistance → hypertension",
+    "Aldosterone release from the adrenal gland → sodium and water retention → further rise in blood pressure"
+   ]
+  },
+  {
+   "q": "Mention the laboratory tests for a hypertensive patient.",
+   "a": [
+    "Essential (all patients)",
+    "Urine dipstick: protein, blood, sugar",
+    "Blood tests: sugar, creatinine",
+    "Recommended (if available)",
+    "lipid profile (total cholesterol, LDL, HDL, triglycerides)",
+    "uric acid",
+    "serum potassium",
+    "hemoglobin",
+    "ECG",
+    "special investigations in resistant or suspected secondary hypertension",
+    "optic fundus in severe hypertension"
+   ]
+  },
+  {
+   "q": "Define balance and mention its types.",
+   "a": [
+    "Definition: the ability to maintain the line of gravity within the base of support",
+    "Steady state (static): maintain a stable position in standing or sitting",
+    "Reactive: recovering from an unexpected perturbation",
+    "Proactive (anticipatory): activating balance in advance, to counteract a predicted postural disturbance",
+    "⁧ملحوظة: الدكتور قال ممكن ييجي: MCQ، reactive و proactive⁩"
+   ]
+  },
+  {
+   "q": "Mention the risk factors of falling in elderly.",
+   "a": [
+    "Intrinsic factors",
+    "Physiological: vision (dark adaptation, cataracts), hearing problems, postural reflexes",
+    "Pathological: neurological (parkinsonism, seizures, stroke, dementia), cardiovascular (MI, hypotension), metabolic (hypoglycemia, anaemia, hypokalemia), GIT (acute bleeding), musculoskeletal (muscle weakness, OA, lower limb pain)",
+    "Psychological: depression and falling phobia",
+    "Extrinsic factors",
+    "Environmental: uneven or slippery surfaces, obstacles, stairs, poor lighting, poor footwear, poorly fitted clothes and assistive devices",
+    "Behavioral: inactivity, alcohol intake, risky behaviors",
+    "Medications: diuretics, antihypertensives, sedatives/hypnotics, antipsychotics, tricyclic antidepressants",
+    "⁧ملحوظة: الدكتور قال ممكن ييجي: الـ extrinsic⁩"
+   ]
+  },
+  {
+   "q": "Mention the systems that maintain balance and the role of each.",
+   "a": [
+    "Visual system: creates the spatial map of the environment (location, speed and direction of movement)",
+    "Vestibular system: position and movements of the head; semicircular canals for angular acceleration, utriculo-saccular system for linear acceleration and tilt",
+    "Proprioception: muscle spindles, Golgi tendon organs and joint capsule mechanoreceptors collect information about joint position and movement",
+    "CNS control: posterior column of the spinal cord, sensory area in the brain and cerebellum; integrates the sensory input",
+    "Motor system: muscle strength, endurance and flexibility",
+    "⁧ملحوظة: الدكتور ركّز عليه⁩"
+   ]
+  },
+  {
+   "q": "Describe Romberg’s test: idea, procedure and when it is positive.",
+   "a": [
+    "Idea: standing balance needs at least 2 of 3 senses: proprioception, vestibular function and vision; the test examines proprioception (dorsal columns of the spinal cord)",
+    "Procedure",
+    "stand erect, feet together, eyes open, hands by the sides",
+    "close the eyes while the examiner observes for a full minute",
+    "Positive if the patient",
+    "sways forward or backward",
+    "falls while the eyes are closed",
+    "opens the eyes",
+    "steps forward or backward"
+   ]
+  },
+  {
+   "q": "Describe the functional reach test: purpose, procedure and results.",
+   "a": [
+    "Purpose: to assess balance and mobility of the old subject, and measure progress of balance exercises",
+    "stand with the side of the body facing the wall, shoulder about 6 inches from it",
+    "raise the arm to 90°, make a fist, trunk upright; mark the start on the wall",
+    "reach forward as far as possible without losing balance or moving either foot; mark the end",
+    "the score is the distance between the two marks",
+    "Results: < 6 inches = high risk of falls, > 10 inches = minimal risk"
+   ]
+  },
+  {
+   "q": "Describe the timed up and go test and its interpretation.",
+   "a": [
+    "Technique",
+    "rise from sitting position",
+    "walk 10 feet",
+    "turn around",
+    "return to the chair and sit down",
+    "Time: within 10 seconds  |  Interpretation: normal",
+    "Time: < 20 seconds  |  Interpretation: mildly dependent transfers and mobility",
+    "Time: > 30 seconds  |  Interpretation: higher dependence and risk of falls"
+   ]
+  },
+  {
+   "q": "Describe the Berg balance scale: scoring and interpretation.",
+   "a": [
+    "Scale: 14 tasks; the therapist scores each task from 0 to 4",
+    "Score of each task: 4 = best performance (independent), 3 = mild dependent, 2 = moderate dependent, 1 = severe dependent, 0 = no activity",
+    "Total score: 0–20  |  Interpretation: wheelchair bound",
+    "Total score: 21–40  |  Interpretation: walking with assistance",
+    "Total score: 41–56  |  Interpretation: independent"
+   ]
+  }
+ ]
+}

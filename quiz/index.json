@@ -169,21 +169,6 @@
   "mcq": 0,
   "written": 21
  },
- "/files/Doctor_Exam_Hints_Internal_oyka.pdf": {
-  "q": "/quiz/Doctor_Exam_Hints_Internal_oyka.json",
-  "mcq": 0,
-  "written": 14
- },
- "/files/PT_Internal_and_Geriatric_Written_Exam_oyka.pdf": {
-  "q": "/quiz/PT_Internal_and_Geriatric_Written_Exam_oyka.json",
-  "mcq": 0,
-  "written": 102
- },
- "/files/Internal_Written_Questions_oyka.pdf": {
-  "q": "/quiz/Internal_Written_Questions_oyka.json",
-  "mcq": 0,
-  "written": 37
- },
  "/files/PT_Cardio_Zatona_oyka.pdf": {
   "q": "/quiz/PT_Cardio_Zatona_oyka.json",
   "mcq": 0,
@@ -216,7 +201,12 @@
  },
  "/files/Doctor_Focus_Questions_PT_Internal_oyka.pdf": {
   "q": "/quiz/Doctor_Focus_Questions_PT_Internal_oyka.json",
-  "mcq": 91,
-  "written": 35
+  "mcq": 105,
+  "written": 41
+ },
+ "/files/PT_Internal_Expected_Written_Questions_oyka.pdf": {
+  "q": "/quiz/PT_Internal_Expected_Written_Questions_oyka.json",
+  "mcq": 0,
+  "written": 37
  }
 }

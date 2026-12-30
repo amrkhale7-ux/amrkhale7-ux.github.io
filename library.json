@@ -277,8 +277,8 @@
           "title_en": "Balance and Falling in Elderly",
           "title_ar": "",
           "file": "/files/Balance_and_Falling_in_Elderly_oyka.pdf",
-          "pages": 57,
-          "added": "2026-12-22"
+          "pages": 63,
+          "added": "2026-12-30"
         },
         {
           "part": "lectures",
@@ -286,8 +286,8 @@
           "title_en": "Balance and Falling in Elderly",
           "title_ar": "",
           "file": "/files/Balance_and_Falling_in_Elderly_Outline_oyka.pdf",
-          "pages": 10,
-          "added": "2026-12-22"
+          "pages": 7,
+          "added": "2026-12-30"
         },
         {
           "part": "lectures",
@@ -295,8 +295,8 @@
           "title_en": "Physiotherapy Management of Balance Disorder in Old Age",
           "title_ar": "",
           "file": "/files/Physiotherapy_Management_of_Balance_Disorder_in_Old_Age_oyka.pdf",
-          "pages": 45,
-          "added": "2026-12-22"
+          "pages": 50,
+          "added": "2026-12-30"
         },
         {
           "part": "lectures",
@@ -304,8 +304,8 @@
           "title_en": "Physiotherapy Management of Balance Disorder in Old Age",
           "title_ar": "",
           "file": "/files/Physiotherapy_Management_of_Balance_Disorder_in_Old_Age_Outline_oyka.pdf",
-          "pages": 6,
-          "added": "2026-12-22"
+          "pages": 5,
+          "added": "2026-12-30"
         },
         {
           "part": "lectures",
@@ -313,8 +313,8 @@
           "title_en": "Obesity",
           "title_ar": "",
           "file": "/files/Obesity_oyka.pdf",
-          "pages": 36,
-          "added": "2026-12-22"
+          "pages": 66,
+          "added": "2026-12-30"
         },
         {
           "part": "lectures",
@@ -322,8 +322,8 @@
           "title_en": "Obesity",
           "title_ar": "",
           "file": "/files/Obesity_Outline_oyka.pdf",
-          "pages": 5,
-          "added": "2026-12-22"
+          "pages": 6,
+          "added": "2026-12-30"
         },
         {
           "part": "lectures",
@@ -331,8 +331,8 @@
           "title_en": "Hypertension",
           "title_ar": "",
           "file": "/files/Hypertension_oyka.pdf",
-          "pages": 38,
-          "added": "2026-12-22"
+          "pages": 54,
+          "added": "2026-12-30"
         },
         {
           "part": "lectures",
@@ -340,8 +340,8 @@
           "title_en": "Hypertension",
           "title_ar": "",
           "file": "/files/Hypertension_Outline_oyka.pdf",
-          "pages": 6,
-          "added": "2026-12-22"
+          "pages": 7,
+          "added": "2026-12-30"
         },
         {
           "part": "lectures",
@@ -349,8 +349,8 @@
           "title_en": "Peripheral Vascular Examination",
           "title_ar": "",
           "file": "/files/Peripheral_Vascular_Examination_oyka.pdf",
-          "pages": 61,
-          "added": "2026-12-22"
+          "pages": 57,
+          "added": "2026-12-30"
         },
         {
           "part": "lectures",
@@ -358,8 +358,8 @@
           "title_en": "Peripheral Vascular Examination",
           "title_ar": "",
           "file": "/files/Peripheral_Vascular_Examination_Outline_oyka.pdf",
-          "pages": 9,
-          "added": "2026-12-22"
+          "pages": 7,
+          "added": "2026-12-30"
         },
         {
           "part": "lectures",
@@ -367,8 +367,8 @@
           "title_en": "Diabetes Mellitus Part 1",
           "title_ar": "",
           "file": "/files/Diabetes_Mellitus_Part_1_oyka.pdf",
-          "pages": 33,
-          "added": "2026-12-22"
+          "pages": 47,
+          "added": "2026-12-30"
         },
         {
           "part": "lectures",
@@ -376,8 +376,8 @@
           "title_en": "Diabetes Mellitus Part 1",
           "title_ar": "",
           "file": "/files/Diabetes_Mellitus_Part_1_Outline_oyka.pdf",
-          "pages": 5,
-          "added": "2026-12-22"
+          "pages": 6,
+          "added": "2026-12-30"
         },
         {
           "part": "lectures",
@@ -385,8 +385,8 @@
           "title_en": "Diabetes Mellitus Part 2",
           "title_ar": "",
           "file": "/files/Diabetes_Mellitus_Part_2_oyka.pdf",
-          "pages": 29,
-          "added": "2026-12-22"
+          "pages": 45,
+          "added": "2026-12-30"
         },
         {
           "part": "lectures",
@@ -394,8 +394,8 @@
           "title_en": "Diabetes Mellitus Part 2",
           "title_ar": "",
           "file": "/files/Diabetes_Mellitus_Part_2_Outline_oyka.pdf",
-          "pages": 5,
-          "added": "2026-12-22"
+          "pages": 6,
+          "added": "2026-12-30"
         },
         {
           "part": "lectures",
@@ -403,8 +403,8 @@
           "title_en": "Constipation",
           "title_ar": "",
           "file": "/files/Constipation_oyka.pdf",
-          "pages": 43,
-          "added": "2026-12-22"
+          "pages": 51,
+          "added": "2026-12-30"
         },
         {
           "part": "lectures",
@@ -413,7 +413,16 @@
           "title_ar": "",
           "file": "/files/Constipation_Outline_oyka.pdf",
           "pages": 6,
-          "added": "2026-12-22"
+          "added": "2026-12-30"
+        },
+        {
+          "part": "important",
+          "kind": "summary",
+          "title_en": "Expected Written Questions",
+          "title_ar": "",
+          "file": "/files/PT_Internal_Expected_Written_Questions_oyka.pdf",
+          "pages": 18,
+          "added": "2026-12-30"
         },
         {
           "part": "important",
@@ -421,35 +430,8 @@
           "title_en": "أسئلة ركز عليها الدكتور",
           "title_ar": "",
           "file": "/files/Doctor_Focus_Questions_PT_Internal_oyka.pdf",
-          "pages": 32,
-          "added": "2026-12-27"
-        },
-        {
-          "part": "important",
-          "kind": "summary",
-          "title_en": "Doctor Exam Hints",
-          "title_ar": "",
-          "file": "/files/Doctor_Exam_Hints_Internal_oyka.pdf",
-          "pages": 10,
-          "added": "2026-12-22"
-        },
-        {
-          "part": "important",
-          "kind": "summary",
-          "title_en": "All Expected Written Questions",
-          "title_ar": "",
-          "file": "/files/PT_Internal_and_Geriatric_Written_Exam_oyka.pdf",
-          "pages": 33,
-          "added": "2026-12-22"
-        },
-        {
-          "part": "important",
-          "kind": "summary",
-          "title_en": "Written Exam Questions",
-          "title_ar": "",
-          "file": "/files/Internal_Written_Questions_oyka.pdf",
-          "pages": 16,
-          "added": "2026-12-22"
+          "pages": 48,
+          "added": "2026-12-30"
         }
       ]
     },
