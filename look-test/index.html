@@ -3594,11 +3594,13 @@ html:not(.stg) .se-snd{display:none}
 </style>
 <style id="ghost">
 /* the faint eagle of the lecture covers behind every page, and its light: ready-made pictures, so a phone only fades one of them in and out. gold along its edges and eye, and a faint halo behind it */
-:root{--gw:min(112vw,92vh)}
+:root{--gw:min(112vw,92vh);--gt:17vh}
+/* tablet and laptop: the whole eagle between the header and the bottom edge */
+@media (min-width:600px){:root{--gw:min(92vw,80vh);--gt:12vh}}
 body::before,body::after{content:"";position:fixed;top:0;left:0;right:0;height:100vh;height:100lvh;pointer-events:none;background-repeat:no-repeat;transform:translateZ(0)}
-body::before{z-index:-1;background-image:url(fx/ghost-light.svg?v=202612282300);background-size:var(--gw) auto;background-position:50% 17vh;opacity:.09}
+body::before{z-index:-1;background-image:url(fx/ghost-light.svg?v=202612282300);background-size:var(--gw) auto;background-position:50% var(--gt);opacity:.09}
 html.dark body::before{background-image:url(fx/ghost-dark.svg?v=202612282300);opacity:.13}
-body::after{z-index:-1;--g:.42;background-image:url(fx/glow-light.webp?v=202612282300);background-size:calc(var(--gw)*1.7006) auto;background-position:50% calc(17vh - var(--gw)*.3503);opacity:var(--g)}
+body::after{z-index:-1;--g:.42;background-image:url(fx/glow-light.webp?v=202612282300);background-size:calc(var(--gw)*1.7006) auto;background-position:50% calc(var(--gt) - var(--gw)*.3503);opacity:var(--g)}
 html.dark body::after{--g:.46;background-image:url(fx/glow-dark.webp?v=202612282300)}
 @media (prefers-reduced-motion:no-preference){body::after{animation:ghost-light 4.5s cubic-bezier(.45,0,.55,1) infinite alternate;will-change:opacity}
 /* it rests under a file, a test or any window, and while the site is in the background */
