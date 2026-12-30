@@ -91,7 +91,7 @@ function fly(x,s,q){const E=window.oykaEagle;if(!E)return;const P=E.P2,{W,H,to,q
 /* ---------- its call ---------- */
 const snd={ac:null,buf:null,raw:null,ok:false,
   on(){try{return localStorage.getItem('oyka_snd')!=='0'}catch(e){return true}},
-  get(){if(!this.raw&&this.on())this.raw=fetch('/fx/eagle.mp3?v=202612282300').then(r=>r.ok?r.arrayBuffer():null).catch(()=>null);return this.raw},
+  get(){if(!this.raw&&this.on())this.raw=fetch('/fx/eagle.mp3?v=202612300830').then(r=>r.ok?r.arrayBuffer():null).catch(()=>null);return this.raw},
   /* called from inside a touch, a click or a key: the only moment a browser lets sound start */
   wake(){if(!this.on())return;try{this.ac=this.ac||new(window.AudioContext||window.webkitAudioContext)();if(this.ac.state!=='running')this.ac.resume();this.ok=true;if(!this.buf&&this.get())this.get().then(b=>b&&!this.buf?new Promise((y,n)=>{const p=this.ac.decodeAudioData(b.slice(0),y,n);if(p&&p.catch)p.catch(()=>{})}):this.buf).then(b=>{this.buf=b;if(this.next){const f=this.next;this.next=null;f()}}).catch(()=>{})}catch(e){}},
   play(at,len,vol){if(!this.ok||!this.on())return;if(!this.buf){if(at===0)this.next=()=>{if(root.classList.contains('opn'))this.play(at,len,vol)};return}try{const n=this.ac.createBufferSource(),g=this.ac.createGain();n.buffer=this.buf;g.gain.value=vol;n.connect(g);g.connect(this.ac.destination);n.start(0,at,len)}catch(e){}},
