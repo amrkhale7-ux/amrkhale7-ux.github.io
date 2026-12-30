@@ -3597,6 +3597,14 @@ html:not(.dark) :is(.intro,main){--hm-gold-ink:#694a0a}
 @media (prefers-contrast:more){body::before,body::after{display:none!important}}
 @media print{body::before,body::after{display:none!important}}
 </style>
+<style id="prs">
+/* the gold gleam under a finger (fx/press.js) */
+.prs{position:fixed;inset:0;z-index:2147483000;pointer-events:none;contain:strict}
+.prs i{position:absolute;overflow:hidden;font-style:normal}
+.prs b{position:absolute;border-radius:50%;opacity:0;background:radial-gradient(circle,rgba(201,140,20,.42),rgba(201,140,20,.22) 45%,rgba(201,140,20,0) 70%)}
+html.dark .prs b{background:radial-gradient(circle,rgba(255,214,110,.55),rgba(232,178,62,.26) 45%,rgba(232,178,62,0) 70%)}
+@media print{.prs{display:none}}
+</style>
 <style id="art">
 /* the drawings: size, how many times each plays (--an), and nothing shown while empty */
 .art{display:block;flex:none;width:64px;aspect-ratio:1;margin:0 auto;pointer-events:none;font-style:normal}
@@ -3623,6 +3631,7 @@ html:not(.dark) :is(.intro,main){--hm-gold-ink:#694a0a}
 <script defer src="fx/study.js?v=202612282300"></script>
 <script defer src="fx/art-set.js?v=202612282300"></script>
 <script defer src="fx/art.js?v=202612282300"></script>
+<script defer src="fx/press.js?v=202612282300"></script>
 <script defer src="fx/keep-subject.js?v=202612282300"></script>
 <script defer src="fx/app-ui.js?v=202612282300"></script>
 <script defer src="vendor/gsap.min.js?v=3.15.1"></script>
