@@ -29,4 +29,9 @@ new MutationObserver(ms=>{for(const m of ms){if(m.type==='attributes'){if(m.targ
   m.addedNodes.forEach(n=>{if(n.nodeType===1){if(n.matches('.dn'))lotus(n);else n.querySelectorAll('.dn').forEach(lotus)}});if(m.target===document.body)soon()}
  }).observe(document.body,{childList:true,subtree:true,attributes:true,attributeFilter:['aria-pressed']});
 document.addEventListener('visibilitychange',soon);
+/* the search strip stands in its place as long as what is above it still shows under the header */
+const above=document.querySelector('.intro'),strip=document.getElementById('strip');
+if(eye&&above&&strip){let io=null;const watch=()=>{if(io)io.disconnect();const bar=Math.round((window.oykaStage&&window.oykaStage.bar)||parseFloat(getComputedStyle(strip).top)||0);
+  io=new IntersectionObserver(es=>{const e=es[es.length-1];document.documentElement.classList.toggle('str',e.isIntersecting)},{rootMargin:`-${bar+2}px 0px 0px 0px`});io.observe(above)};
+ watch();let t=0;addEventListener('resize',()=>{clearTimeout(t);t=setTimeout(watch,200)})}
 })();
