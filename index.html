@@ -564,7 +564,7 @@ var o=null;try{o=sessionStorage.getItem('oyka_opn')}catch(e){}d.classList.add('p
 html.prep{background:#0b0a0c}html.prep.opn{background:#0b0a0c}html.prep body{visibility:hidden!important}</style>
 <script>
 /* if this copy of the page is older than the published one, fetch the new one once */
-(function(V){try{fetch('/version.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{if(!j||!j.v||j.v===V)return;const k='oyka_rl_'+j.v;if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1');fetch(location.pathname,{cache:'reload'}).then(()=>location.reload(),()=>{})}).catch(()=>{})}catch(e){}})('202612300830');
+(function(V){try{fetch('/version.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{if(!j||!j.v||j.v===V)return;const k='oyka_rl_'+j.v;if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1');fetch(location.pathname,{cache:'reload'}).then(()=>location.reload(),()=>{})}).catch(()=>{})}catch(e){}})('202612301710');
 </script>
 <style>
 /* بنك الغلطات وامتحان شامل: كروت زي الخمسة اللي فوق، وزرار ابدأ ظاهر على الكارت دايماً */
@@ -913,7 +913,7 @@ function build(){
    PARTS.map(([p])=>{const pf=fl.filter(f=>f._p===p);
    if(p==='important')return `<div class="pv" data-part="${p}" hidden><div class="kb" data-kind="imp">${pf.length?`<div class="grid">${pf.map(card).join('')}</div>`:`<div class="es">${sico('sands-of-time')}<h3>لسه مفيش ملفات هنا</h3><p>الـ Important points بتاعة المادة دي هتنزل هنا قريب.</p></div>`}</div></div>`;
    return `<div class="pv" data-part="${p}" hidden><div class="parts kcs">${FIVE.map(k=>{const c=pf.filter(f=>f._k===k).length;return `<button type="button" class="pt kc" data-kind="${k}" data-part="${p}" data-si="${si}">${kic(k)}<b>${esc(KL[k])}</b><small data-n="${c}">${c?c+' '+fw:`<em>${soon}</em>`}</small></button>`}).join('')+
-   `<button type="button" class="pt kc xc" data-x="mistakes" data-n="${si}" data-si="${si}">${kic('mistakes')}<b>${esc(KL.mistakes)}</b><small>لسه مفيش غلطات</small><span class="go">ابدأ</span></button><button type="button" class="pt kc xc" data-x="mixed" data-n="${si}" data-si="${si}">${kic('mixed')}<b>${esc(KL.mixed)}</b><small>…</small><span class="go">ابدأ</span></button>`}</div>`+
+   `<button type="button" class="pt kc xc" data-x="mistakes" data-n="-1" data-si="${si}">${kic('mistakes')}<b>${esc(KL.mistakes)}</b><small>لسه مفيش غلطات</small><span class="go">ابدأ</span></button><button type="button" class="pt kc xc" data-x="mixed" data-n="-1" data-si="${si}">${kic('mixed')}<b>${esc(KL.mixed)}</b><small>…</small><span class="go">ابدأ</span></button>`}</div>`+
    KINDS.map(([k,label])=>{const kf=pf.filter(f=>f._k===k);
     return `<div class="kb" data-kind="${k}"><h3 class="kh"><i></i>${esc(label)}<small>${kf.length||''}</small></h3>${kf.length?`<div class="grid">${kf.map(card).join('')}</div>`:`<p class="kz">${soon}</p>`}</div>`}).join('')+`</div>`}).join('')+`</section>`});
  if(!secs.length)html=`<div class="none"><div class="em">${EMB}</div><h2>${esc(T.no_files_title||'قريب جداً')}</h2><p>${esc(T.no_files||'')}</p></div>`;
@@ -1150,7 +1150,7 @@ function sheet(html){const d=document.createElement('div');d.className='nm-back'
  const close=()=>{d.remove();if(!document.querySelector('.nm-back'))document.body.style.overflow=''};
  d.addEventListener('click',e=>{if(e.target===d||e.target.closest('.x'))close()});return [d,close]}
 const QI={},QC={};
-function load(f){return QC[f]||(QC[f]=fetch(QI[f].q).then(r=>{if(!r.ok)throw 0;return r.json()}))}
+function load(f){return QC[f]||(QC[f]=fetch(QI[f].q).then(r=>{if(!r.ok)throw 0;return r.json()}).catch(e=>{delete QC[f];throw e}))}
 const L4='ABCD';
 const GRD='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.5"/></svg>',FLG='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 21V4"/><path d="M5 4h11l-2 4 2 4H5" fill="currentColor" fill-opacity=".25"/></svg>';
 const bestKey=f=>'oyka_mcq_'+f;
@@ -1353,7 +1353,12 @@ function resume(rk,t){if(rk.indexOf('mix|')){if(!QI[rk])return false;openMcq(rk,
 function paintX(){document.querySelectorAll('.qrow.x[data-x="mistakes"]').forEach(r=>{const fs=PV[+r.dataset.n]||[],n=fs.reduce((s,[f])=>s+(bank[f]||[]).length,0),files=fs.filter(([f])=>(bank[f]||[]).length).length;
   r.querySelector('small').textContent=n?(n===1?'سؤال واحد غلطت فيه':n===2?'سؤالين غلطت فيهم':n+' سؤال غلطت فيهم')+(files===1?' من ملف واحد':' من '+files+' ملفات'):'لسه مفيش غلطات. أي سؤال تغلط فيه في MCQ هيتجمع هنا';
   r.classList.toggle('off',!n);r.querySelector('.go').textContent=n?'حلهم':'فاضي';const sm=r.closest('.kb').querySelector('.kh small');sm.textContent=n||''})}
-document.addEventListener('click',e=>{const r=e.target.closest('.qrow.x,.kc.xc');if(!r)return;e.preventDefault();r.dataset.x==='mixed'?openMixed(+r.dataset.n):openBank(+r.dataset.n)});
+/* a tap before the question list has arrived opens as soon as it does */
+let qReady=false,qWait=null;document.addEventListener('oyka:quiz',()=>{qReady=true;const r=qWait;qWait=null;if(r)r.click()});
+document.addEventListener('click',e=>{const r=e.target.closest('.qrow.x,.kc.xc');if(!r)return;e.preventDefault();
+ if(!PV[+r.dataset.n]){if(!qReady){qWait=r;return}
+  const t=r.dataset.x==='mixed'?'امتحان شامل':'بنك الغلطات';runMcq(t,t,()=>PV.length?Promise.resolve([]):Promise.reject(),{empty:'لسه مفيش أسئلة هنا.'});return}
+ r.dataset.x==='mixed'?openMixed(+r.dataset.n):openBank(+r.dataset.n)});
 function openCards(f,title){
  const [d]=sheet(`<div class="nm qs" role="dialog" aria-modal="true" aria-label="أسئلة Written"><button class="x" type="button" aria-label="قفل">×</button><h2>${esc(title)}</h2><p class="sub">أسئلة Written</p><div class="body"><i class="art a-ld" data-art="36" aria-hidden="true"></i><p class="sub ldt"><span class="mo-fl"><span class="w">بيحمّل</span><i aria-hidden="true">.</i><i aria-hidden="true">.</i><i aria-hidden="true">.</i></span></p></div></div>`);
  const body=d.querySelector('.body');
@@ -1392,6 +1397,8 @@ document.addEventListener('oyka:built',ev=>{const S=ev.detail.S;
     const kz=kb.querySelector('.kz');if(kz)kz.remove();kb.querySelector('.kh').insertAdjacentHTML('afterend',`<div class="qlist">${rows}</div>`);
     const sm=kb.querySelector('.kh small');sm.textContent=kb.querySelectorAll('.card,.qrow').length}
    const n=PV.push(cs.map(c=>{const f=c.querySelector('.qz').dataset.f;return [f,c.querySelector('h3').textContent]}))-1,tot=PV[n].reduce((s,[f])=>s+(QI[f].mcq||0),0);
+   /* the two cards open the list of their own subject and part, not the subject's number: a subject with no questions has no list */
+   pv.querySelectorAll('.kc.xc').forEach(x=>x.dataset.n=n);
    const put=(m,html)=>{const kb=pv.querySelector(`.kb[data-kind="${m}"]`);if(!kb)return;const kz=kb.querySelector('.kz');if(kz)kz.remove();kb.querySelector('.kh').insertAdjacentHTML('afterend',`<div class="qlist">${html}</div>`)};
    put('mistakes',`<button type="button" class="qrow x" data-x="mistakes" data-n="${n}" data-k="بنك الغلطات mistakes"><span class="t"><b>حل الأسئلة اللي غلطت فيها</b><small></small></span><span class="go">حلهم</span></button>`);
    put('mixed',`<button type="button" class="qrow x" data-x="mixed" data-n="${n}" data-k="امتحان شامل mixed exam"><span class="t"><b>امتحان من كل الملفات</b><small>${tot} سؤال من ${cs.filter(c=>QI[c.querySelector('.qz').dataset.f].mcq).length} ملفات، بترتيب عشوائي</small></span><span class="go">ابدأ</span></button>`);
@@ -1580,7 +1587,7 @@ paint();
 const lsg=k=>{try{return localStorage.getItem(k)}catch(e){return null}},lss=(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}};
 if('serviceWorker' in navigator){navigator.serviceWorker.register('/sw.js',{updateViaCache:'none'}).catch(()=>{});addEventListener('load',()=>{
  /* offline: hand the worker what this visit already loaded, so the site opens next time with no internet */
- navigator.serviceWorker.ready.then(reg=>{const w=reg.active;if(!w)return;const o=location.origin,list=['/','/pdfjs/legacy/pdf.min.mjs','/pdfjs/legacy/pdf.worker.min.mjs','/fx/eagle.mp3?v=202612300830'];
+ navigator.serviceWorker.ready.then(reg=>{const w=reg.active;if(!w)return;const o=location.origin,list=['/','/pdfjs/legacy/pdf.min.mjs','/pdfjs/legacy/pdf.worker.min.mjs','/fx/eagle.mp3?v=202612301710'];
   for(const x of performance.getEntriesByType('resource'))if(x.name.startsWith(o+'/'))list.push(x.name.slice(o.length));w.postMessage({oykaWarm:list})}).catch(()=>{})});}
 if(matchMedia('(display-mode: standalone)').matches||navigator.standalone)return;
 const ua=navigator.userAgent,ios=/iphone|ipad|ipod/i.test(ua)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
@@ -3581,10 +3588,10 @@ html:not(.stg) .se-snd{display:none}
 /* tablet and laptop: the whole eagle between the header and the bottom edge */
 @media (min-width:600px){:root{--gw:min(92vw,80vh);--gt:12vh}}
 body::before,body::after{content:"";position:fixed;top:0;left:0;right:0;height:100vh;height:100lvh;pointer-events:none;background-repeat:no-repeat;transform:translateZ(0)}
-body::before{z-index:-1;background-image:url(fx/ghost-light.svg?v=202612300830);background-size:var(--gw) auto;background-position:50% var(--gt);opacity:.09}
-html.dark body::before{background-image:url(fx/ghost-dark.svg?v=202612300830);opacity:.13}
-body::after{z-index:-1;--g:.42;background-image:url(fx/glow-light.webp?v=202612300830);background-size:calc(var(--gw)*1.7006) auto;background-position:50% calc(var(--gt) - var(--gw)*.3503);opacity:var(--g)}
-html.dark body::after{--g:.46;background-image:url(fx/glow-dark.webp?v=202612300830)}
+body::before{z-index:-1;background-image:url(fx/ghost-light.svg?v=202612301710);background-size:var(--gw) auto;background-position:50% var(--gt);opacity:.09}
+html.dark body::before{background-image:url(fx/ghost-dark.svg?v=202612301710);opacity:.13}
+body::after{z-index:-1;--g:.42;background-image:url(fx/glow-light.webp?v=202612301710);background-size:calc(var(--gw)*1.7006) auto;background-position:50% calc(var(--gt) - var(--gw)*.3503);opacity:var(--g)}
+html.dark body::after{--g:.46;background-image:url(fx/glow-dark.webp?v=202612301710)}
 @media (prefers-reduced-motion:no-preference){body::after{animation:ghost-light 4.5s cubic-bezier(.45,0,.55,1) infinite alternate;will-change:opacity}
 /* it rests under a file, a test or any window, and while the site is in the background */
 html.rest body::after{animation-play-state:paused}}
@@ -3635,24 +3642,24 @@ html.dark .prs b{background:radial-gradient(circle,rgba(255,214,110,.55),rgba(23
 .dn .a-dn{width:32px;margin:-5px 0;--an:infinite}.a-dn svg [class]{animation-duration:6s!important}.dn:has(>.a-dn)>.bl{display:none}
 @media (max-height:560px){.a-big{width:80px}}
 </style>
-<script defer src="fx/account-core.js?v=202612300830"></script>
-<script defer src="fx/spark.js?v=202612300830"></script>
-<script defer src="fx/account.js?v=202612300830"></script>
-<script defer src="fx/flip.js?v=202612300830"></script>
-<script defer src="fx/refine.js?v=202612300830"></script>
-<script defer src="fx/study.js?v=202612300830"></script>
-<script defer src="fx/art-set.js?v=202612300830"></script>
-<script defer src="fx/art.js?v=202612300830"></script>
-<script defer src="fx/press.js?v=202612300830"></script>
-<script defer src="fx/keep-subject.js?v=202612300830"></script>
-<script defer src="fx/app-ui.js?v=202612300830"></script>
+<script defer src="fx/account-core.js?v=202612301710"></script>
+<script defer src="fx/spark.js?v=202612301710"></script>
+<script defer src="fx/account.js?v=202612301710"></script>
+<script defer src="fx/flip.js?v=202612301710"></script>
+<script defer src="fx/refine.js?v=202612301710"></script>
+<script defer src="fx/study.js?v=202612301710"></script>
+<script defer src="fx/art-set.js?v=202612301710"></script>
+<script defer src="fx/art.js?v=202612301710"></script>
+<script defer src="fx/press.js?v=202612301710"></script>
+<script defer src="fx/keep-subject.js?v=202612301710"></script>
+<script defer src="fx/app-ui.js?v=202612301710"></script>
 <script defer src="vendor/gsap.min.js?v=3.15.1"></script>
 <script defer src="vendor/lenis.min.js?v=1.3.32"></script>
-<script defer src="fx/glass.js?v=202612300830"></script>
-<script defer src="fx/liquid-nav.js?v=202612300830"></script>
-<script defer src="fx/flow.js?v=202612300830"></script>
-<script defer src="fx/eagle.js?v=202612300830"></script>
-<script defer src="fx/wave.js?v=202612300830"></script>
+<script defer src="fx/glass.js?v=202612301710"></script>
+<script defer src="fx/liquid-nav.js?v=202612301710"></script>
+<script defer src="fx/flow.js?v=202612301710"></script>
+<script defer src="fx/eagle.js?v=202612301710"></script>
+<script defer src="fx/wave.js?v=202612301710"></script>
 <script defer src="fx/micro.js?v=202612210425"></script>
 <script defer src="fx/pull.js?v=202612210425"></script>
 </body>
