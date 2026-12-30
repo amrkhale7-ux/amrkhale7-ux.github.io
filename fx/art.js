@@ -3,18 +3,30 @@
    Styles: <style id="art"> in index.html. With no script or no set the holder stays empty and takes no room. */
 (function(){'use strict';
 const S=window.oykaArtSet;if(!S||!window.MutationObserver)return;
-const live=()=>document.querySelectorAll('.art[data-on]');
+const live=()=>document.querySelectorAll('.art[data-on]:not(.a-dn)');
 function fill(el){const n=el.dataset.art;if(el.firstChild||!S[n])return;
  /* a new drawing takes the stage: the ones before it stay as still pictures (the two in «ملفي» take turns by themselves) */
- if(!el.closest('.pf'))live().forEach(o=>{if(o.getClientRects().length)o.classList.add('still')});
+ if(!el.closest('.pf')&&!el.closest('.dn'))live().forEach(o=>{if(o.getClientRects().length)o.classList.add('still')});
  el.innerHTML=S[n];el.dataset.on='1'}
 function scan(r){if(r.nodeType!==1)return;if(r.matches('.art'))fill(r);r.querySelectorAll('.art').forEach(fill)}
 scan(document.body);
 new MutationObserver(ms=>{for(const m of ms)m.addedNodes.forEach(scan)}).observe(document.body,{childList:true,subtree:true});
-/* a finished lecture: the lotus opens inside its own button in place of the small flower, then the flower is back */
-document.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest('.dn');if(!b)return;
- setTimeout(()=>{const old=b.querySelector('.art');if(old)old.remove();clearTimeout(b._art);
-  if(b.getAttribute('aria-pressed')!=='true')return;
-  b.insertAdjacentHTML('afterbegin','<i class="art a-dn" data-art="2" aria-hidden="true"></i>');
-  b._art=setTimeout(()=>{const a=b.querySelector('.art');if(a)a.remove()},5000)})});
+/* a finished file keeps its lotus, also after a reload; taking the mark back takes it away.
+   It opens and closes slowly while it is on the screen: at most four move, they take turns, and all rest while a window is open over the page */
+const TURN=6000,MOST=4,seen=new Set();let from=0,wait=0;
+const over=()=>document.hidden||!!document.querySelector('.nm-back,.vw');
+function turn(){const a=[...seen].filter(x=>x.isConnected),stop=over();document.documentElement.classList.toggle('rest',stop);seen.forEach(x=>{if(!x.isConnected)seen.delete(x)});
+ if(a.length<=MOST)from=0;else from%=a.length;
+ a.forEach((x,i)=>x.classList.toggle('still',stop||(a.length>MOST&&(i-from+a.length)%a.length>=MOST)))}
+const soon=()=>{if(!wait)wait=setTimeout(()=>{wait=0;turn()},60)};
+const eye=window.IntersectionObserver?new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting)seen.add(e.target);else{seen.delete(e.target);e.target.classList.add('still')}});soon()}):null;
+setInterval(()=>{if(seen.size>MOST){from+=MOST;turn()}},TURN);
+function lotus(b){const on=b.getAttribute('aria-pressed')==='true',old=b.querySelector('.a-dn');if(on===!!old)return;
+ if(old){if(eye)eye.unobserve(old);seen.delete(old);old.remove();return}
+ b.insertAdjacentHTML('afterbegin','<i class="art a-dn still" data-art="2" aria-hidden="true"></i>');const n=b.firstChild;fill(n);if(eye)eye.observe(n)}
+document.querySelectorAll('.dn').forEach(lotus);
+new MutationObserver(ms=>{for(const m of ms){if(m.type==='attributes'){if(m.target.matches('.dn'))lotus(m.target);continue}
+  m.addedNodes.forEach(n=>{if(n.nodeType===1){if(n.matches('.dn'))lotus(n);else n.querySelectorAll('.dn').forEach(lotus)}});if(m.target===document.body)soon()}
+ }).observe(document.body,{childList:true,subtree:true,attributes:true,attributeFilter:['aria-pressed']});
+document.addEventListener('visibilitychange',soon);
 })();

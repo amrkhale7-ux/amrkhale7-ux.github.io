@@ -3575,6 +3575,28 @@ html:not(.stg) .se-snd{display:none}
 @media(max-height:620px){.ask-l .sl{width:72px;height:72px;margin-bottom:8px}.ask-l{width:104px!important;margin-bottom:12px!important}}
 .fseal{display:block;width:64px;height:64px;margin:0 auto 10px}
 </style>
+<style id="ghost">
+/* the faint eagle of the lecture covers behind every page, and its light: ready-made pictures, so a phone only fades one of them in and out. gold along its edges and eye, and a faint halo behind it */
+:root{--gw:min(112vw,92vh);--gt:17vh}
+/* tablet and laptop: the whole eagle between the header and the bottom edge */
+@media (min-width:600px){:root{--gw:min(92vw,80vh);--gt:12vh}}
+body::before,body::after{content:"";position:fixed;top:0;left:0;right:0;height:100vh;height:100lvh;pointer-events:none;background-repeat:no-repeat;transform:translateZ(0)}
+body::before{z-index:-1;background-image:url(fx/ghost-light.svg?v=202612282300);background-size:var(--gw) auto;background-position:50% var(--gt);opacity:.09}
+html.dark body::before{background-image:url(fx/ghost-dark.svg?v=202612282300);opacity:.13}
+body::after{z-index:-1;--g:.42;background-image:url(fx/glow-light.webp?v=202612282300);background-size:calc(var(--gw)*1.7006) auto;background-position:50% calc(var(--gt) - var(--gw)*.3503);opacity:var(--g)}
+html.dark body::after{--g:.46;background-image:url(fx/glow-dark.webp?v=202612282300)}
+@media (prefers-reduced-motion:no-preference){body::after{animation:ghost-light 4.5s cubic-bezier(.45,0,.55,1) infinite alternate;will-change:opacity}
+/* it rests under a file, a test or any window, and while the site is in the background */
+html.rest body::after{animation-play-state:paused}}
+@keyframes ghost-light{0%,8%{opacity:calc(var(--g)*.22)}92%,100%{opacity:var(--g)}}
+/* the dim words that stand straight on the page, a little brighter so the light never washes them out */
+html.dark :is(.intro .hi .du,.intro .hi .hn a:not(.pfb),.lead,.none p,.empty,#list .sh small,.ofs small){color:#c6c6cc}
+html.dark .intro .hi .tm{color:#c9dc90}
+/* small gold words in the light mode, a shade deeper for the same reason */
+html:not(.dark) :is(.intro,main){--hm-gold-ink:#694a0a}
+@media (prefers-contrast:more){body::before,body::after{display:none!important}}
+@media print{body::before,body::after{display:none!important}}
+</style>
 <style id="art">
 /* the drawings: size, how many times each plays (--an), and nothing shown while empty */
 .art{display:block;flex:none;width:64px;aspect-ratio:1;margin:0 auto;pointer-events:none;font-style:normal}
@@ -3590,7 +3612,7 @@ html:not(.stg) .se-snd{display:none}
 .pf .g .a-pf{width:44px;margin:0 auto 4px}.a-pf.p1{--an:1}.a-pf.p2{--an:2;--ad:5.8s}
 .ofl:has(>.art){display:flex;align-items:center;gap:10px;text-align:start}
 .a-of{width:44px;margin:0;--an:1}
-.dn .a-dn{width:30px;margin:-4px 0;--an:1}.dn:has(>.a-dn)>.bl{display:none}
+.dn .a-dn{width:32px;margin:-5px 0;--an:infinite}.a-dn svg [class]{animation-duration:6s!important}.dn:has(>.a-dn)>.bl{display:none}
 @media (max-height:560px){.a-big{width:80px}}
 </style>
 <script defer src="fx/account-core.js?v=202612282300"></script>
