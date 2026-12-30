@@ -117,13 +117,33 @@ if(!READY||LOGIN)return;
 /* ---------- on the site ---------- */
 const G='<svg class="gi" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 4h3a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2h-3M10 8l4 4-4 4M14 12H4"/></svg>',BTN=G+'<span>ادخل بحساب جوجل</span>';
 const wait='<span class="mo-fl"><span class="w">ثانية</span><span class="w">واحدة</span></span>';
-async function go(b,msg){b.disabled=true;b.innerHTML=wait;msg.textContent='';try{await signIn()}catch(e){b.disabled=false;b.innerHTML=BTN;msg.textContent=why(e);if(e.code==='app'){const c=document.createElement('button');c.type='button';c.className='gcp';c.textContent='انسخ لينك الموقع';c.onclick=()=>navigator.clipboard&&navigator.clipboard.writeText(location.origin+'/').then(()=>{c.textContent='اتنسخ'},()=>{});msg.append(' ',c)}}}
+async function go(b,msg){b.disabled=true;b.innerHTML=wait;msg.textContent='';try{await signIn()}catch(e){b.disabled=false;b.innerHTML=BTN;msg.textContent=why(e);if(e.code==='app'){const c=document.createElement('button');c.type='button';c.className='gcp';c.textContent='انسخ لينك الموقع';c.onclick=()=>copy(c);msg.append(' ',c)}}}
 /* coming back with the phone's own back gesture shows the page as it was left */
 addEventListener('pageshow',e=>{if(e.persisted)document.querySelectorAll('.gbt[disabled]').forEach(b=>{b.disabled=false;b.innerHTML=BTN})});
 function onAsk(d){const f=d.querySelector('form');if(!f||f.querySelector('.gbt'))return;const a=acc(),ok=f.querySelector('.ok');
   if(a){if(a.n&&!f.elements.n.value)f.elements.n.value=a.n;const p=f.querySelector('h2+p');if(p)p.textContent='دخلت بحساب جوجل. تحب نناديك بإيه؟';return}
-  ok.insertAdjacentHTML('afterend',`<div class="gor"><span>أو</span></div><button type="button" class="gbt">${BTN}</button><p class="gms" role="alert"></p><p class="gnt">تقدمك بيرجعلك على أي جهاز تدخل منه. بنحفظ اسمك وإيميلك وصورة حسابك وتقدمك.</p>`);
+  /* inside WhatsApp, Telegram and the like Google refuses to sign anyone in, and that browser forgets sooner: the name stays first, with a way out */
+  if(inApp()){ok.insertAdjacentHTML('afterend',`<p class="gin">انت فاتح oyka من جوه تطبيق تاني، والمتصفح ده ممكن ينساك. افتحه من ${/iPhone|iPad/.test(navigator.userAgent)?'Safari':'Chrome'} وادخل بجوجل عشان تتسجل مرة واحدة.<button type="button" class="gcp">انسخ لينك الموقع</button></p>`);
+    const c=f.querySelector('.gin .gcp');c.onclick=()=>copy(c);return}
+  const BIT='تقدمك بيرجعلك على أي جهاز تدخل منه. بنحفظ اسمك وإيميلك وصورة حسابك وتقدمك.',inp=f.elements.n;
+  /* Google first, the typed name second. Someone who started typing before this file arrived keeps the page as it was */
+  if(inp.value){ok.insertAdjacentHTML('afterend',`<div class="gor"><span>أو</span></div><button type="button" class="gbt">${BTN}</button><p class="gms" role="alert"></p><p class="gnt">${BIT}</p>`)}
+  else{f.classList.add('g1st');const p=f.querySelector('h2+p');if(p)p.textContent='ادخل بجوجل مرة واحدة، ولو الموقع نسيك هترجع بنفس حسابك.';
+    inp.insertAdjacentHTML('beforebegin',`<button type="button" class="gbt">${BTN}</button><p class="gms" role="alert"></p><p class="gnt">${BIT}</p><div class="gor"><span>أو اكتب اسمك بس</span></div>`)}
   const b=f.querySelector('.gbt');b.onclick=()=>go(b,f.querySelector('.gms'))}
+const copy=c=>navigator.clipboard&&navigator.clipboard.writeText(location.origin+'/').then(()=>{c.textContent='اتنسخ'},()=>{});
+
+/* the home page, for a student with only a name: one card that can be taken away. It comes back once after two weeks, then never */
+const OFF='oyka_nolink';
+function nudge(){const h=document.getElementById('home');let x=document.getElementById('acn');const o=jg(OFF)||{};
+  if(!h||acc()||inApp()||!ls.get('oyka_name')||!C.has(read())||+o.n>1||Date.now()-(+o.d||0)<14*864e5){if(x)x.remove();return}
+  if(x&&x.parentNode===h)return;if(x)x.remove();x=document.createElement('div');x.id='acn';
+  x.innerHTML=`<div class="acx"><b>خلّي oyka يفتكرك</b><p>اسمك ودرجاتك محفوظين على المتصفح ده بس، ولو بياناته اتمسحت هتبدأ من الأول. ادخل بجوجل مرة واحدة وهيرجعولك.</p><button type="button" class="gbt">${BTN}</button><p class="gms" role="alert"></p><button type="button" class="acq" title="شيل الكارت" aria-label="شيل كارت الدخول بجوجل"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>`;
+  const c=document.getElementById('cont');if(c&&c.parentNode===h)c.after(x);else h.insertBefore(x,h.firstChild);
+  const b=x.querySelector('.gbt');b.onclick=()=>go(b,x.querySelector('.gms'));
+  x.querySelector('.acq').onclick=()=>{js(OFF,{n:(+(jg(OFF)||{}).n||0)+1,d:Date.now()});x.remove();const n=document.querySelector('#home .tile');if(n)n.focus({preventScroll:true})}}
+let nT=0;const nsoon=()=>{clearTimeout(nT);nT=setTimeout(nudge,120)};
+['oyka:built','oyka:account','oyka:synced','oyka:quiz'].forEach(n=>document.addEventListener(n,nsoon));
 const ago=t=>{const m=Math.round((Date.now()-t)/MIN);return m<1?'دلوقتي':m<60?`من ${m===1?'دقيقة':m===2?'دقيقتين':m<=10?m+' دقايق':m+' دقيقة'}`:m<1440?`من ${(h=>h===1?'ساعة':h===2?'ساعتين':h<=10?h+' ساعات':h+' ساعة')(Math.round(m/60))}`:'من '+(d=>d===1?'يوم':d===2?'يومين':d<=10?d+' أيام':d+' يوم')(Math.round(m/1440))};
 function line(){const at=syn().at;return st==='busy'?'بيتحفظ…':st==='again'?'محتاج تدخل تاني عشان تقدمك يفضل يتحفظ.':st==='big'?'تقدمك أكبر من المساحة المتاحة. شيل شوية أسئلة محفوظة وهيتحفظ.':st==='off'||navigator.onLine===false?'مفيش نت. تقدمك على الجهاز، وهيتحفظ في حسابك أول ما النت يرجع.':st==='late'?'لسه ما اتحفظش في حسابك. هنجرّب تاني لوحدنا.':at?(dirty()?'فيه جديد هيتحفظ كمان شوية. آخر حفظ ':'محفوظ في حسابك. آخر حفظ ')+ago(at)+'.':'لسه ما اتحفظش.'}
 let out=false;
@@ -152,5 +172,5 @@ let sT=0;addEventListener('storage',e=>{if(e.key===null||C.KEY.test(e.key)||e.ke
 /* «ملفي» is open while news comes in: draw it again in place, so its numbers are not the old ones */
 let redo=false;document.addEventListener('oyka:synced',()=>{const o=document.querySelector('.nm.pf'),M=window.oykaMcqApi;if(!o||out||!M||o.querySelector('.mvb .mv'))return;
   const old=o.closest('.nm-back'),y=[old.scrollTop,o.scrollTop];redo=true;M.openProfile();const n=[...document.querySelectorAll('.nm.pf')].pop(),nb=n.closest('.nm-back');nb.style.animation=n.style.animation='none';old.remove();document.body.style.overflow='hidden';nb.scrollTop=y[0];n.scrollTop=y[1];setTimeout(()=>{redo=false})});
-tick('open');
+nsoon();tick('open');
 })();

@@ -646,6 +646,16 @@ body{background:var(--bg)}
 /* Dec 19 · activity: live feed, one visitor's timeline */
 .row.tap{cursor:pointer;border-radius:8px}
 .row.tap:hover{background:color-mix(in srgb,var(--bur) 5%,transparent)}
+/* one person, several devices */
+.gh .tt b,.g1 .tt b{white-space:normal;direction:rtl}.gh .tt em{display:inline-block;margin-inline-start:4px;padding:1px 8px;border-radius:999px;background:color-mix(in srgb,var(--gold) 24%,transparent);font:700 11.5px/1.6 var(--bf);unicode-bidi:isolate}
+.gh .tt small{white-space:normal}
+.row.gh .num:after{display:inline-block;transition:transform .18s}.row.gh[aria-expanded=true] .num:after{transform:rotate(-90deg)}
+.grp{border-bottom:1px solid var(--cline)}.grp:last-child{border-bottom:0}.grp>.row{border-bottom:0}
+.gd{margin:0 0 10px;padding:2px 12px;border-radius:12px;background:color-mix(in srgb,currentColor 6%,transparent)}.gd[hidden]{display:none}
+.g1+.g1{border-top:1px solid var(--cline)}.g1 .row{border-bottom:0}.g1 .tt small{white-space:normal}
+.gb{min-height:44px;padding:0 2px;border:0;background:none;color:inherit;opacity:.85;font:700 12.5px var(--bf);text-decoration:underline;text-underline-offset:4px;cursor:pointer}
+.gb:focus-visible,.row.tap:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+@media(prefers-reduced-motion:reduce){.row.gh .num:after{transition:none}}
 .row.tap .num:after{content:"‹";margin-inline-start:6px;color:var(--mute);font-weight:700}
 .feed{list-style:none;margin:0;padding:0}
 .feed li{display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid var(--cline);font:600 13px/1.55 var(--bf);color:var(--ink)}
@@ -847,7 +857,17 @@ const SAMPLE={ok:true,generated:"2026-12-17T13:20:00Z",likes:{available:true},
 SAMPLE.visitsTotal={sec:412800,visits:1630,avg:253};
 SAMPLE.reading=[{file:'/files/Obesity_oyka.pdf',sec:96500,people:58,avg:1664},{file:'/files/Hypertension_oyka.pdf',sec:71200,people:44,avg:1618},{file:'/files/Physiology_of_Respiration_oyka.pdf',sec:52900,people:39,avg:1356},{file:'/files/Heart_Failure_oyka.pdf',sec:31800,people:27,avg:1178}];
 SAMPLE.downloads={total:214,list:[{file:'/files/Obesity_oyka.pdf',section:'Pt internal',n:41},{file:'/files/Hypertension_oyka.pdf',section:'Pt internal',n:33},{file:'/files/Heart_Failure_oyka.pdf',section:'Pt cardio',n:21}]};
-SAMPLE.students.forEach((x,i)=>{x.id='demo'+i;x.secs=[5400,4100,2600,1900,1200,800,500,300,140,60][i]||0;x.read=Math.round(x.secs*.6);x.dls=[9,6,3,4,1,2,0,1,0,0][i]||0});
+/* the same invented student from several devices, and two with one first name */
+SAMPLE.students.push(
+ {name:'Abdo',dev4:'a1f0',opens:22,first:'2026-12-14T10:00:00Z',last:'2026-12-17T12:10:00Z',likes:0},
+ {name:'abdo ',dev4:'7c2e',opens:13,first:'2026-12-04T10:00:00Z',last:'2026-12-12T18:00:00Z',likes:1},
+ {name:'د. Abdo',dev4:'19bd',opens:8,first:'2026-11-20T10:00:00Z',last:'2026-12-01T18:00:00Z',likes:0},
+ {name:'أية محمد',dev4:'4d11',opens:12,first:'2026-12-02T10:00:00Z',last:'2026-12-16T09:00:00Z',likes:0},
+ {name:'ايه محمد',dev4:'90ce',opens:5,first:'2026-11-12T10:00:00Z',last:'2026-11-30T09:00:00Z',likes:0},
+ {name:'مريم',dev4:'33aa',opens:7,first:'2026-12-01T10:00:00Z',last:'2026-12-15T09:00:00Z',likes:0},
+ {name:'مريم',dev4:'f07b',opens:6,first:'2026-12-03T10:00:00Z',last:'2026-12-14T09:00:00Z',likes:0});
+SAMPLE.students.forEach((x,i)=>{x.id='demo'+i;x.secs=x.opens*110;x.read=Math.round(x.secs*.6);x.dls=Math.floor(x.opens/6)});
+SAMPLE.students.sort((a,b)=>b.last.localeCompare(a.last));
 SAMPLE.recent=[
  {at:'2026-12-17T13:19:20Z',k:'view',id:'demo0',dev4:'9c31',name:'منة أحمد',screen:'Pt internal › Lectures › Mcq'},
  {at:'2026-12-17T13:18:02Z',k:'stay',id:'demo1',dev4:'77aa',name:'محمود سيد',file:'/files/Hypertension_oyka.pdf',sec:1140},
@@ -918,6 +938,34 @@ function openPerson(id,nm,row){
 function name(f){const s=String(f||'').split('/').pop().replace(/_oyka\.pdf$/,'').replace(/_/g,' ');return s||'ملف'}
 function bar(p,cls){return '<span class="sbar'+(cls||'')+'"><i style="width:'+Math.max(0,Math.min(100,Math.round(p)))+'%"></i></span>'}
 
+/*people:start*/
+/* one line per person. The script sends one line per device, so the same student shows again after clearing the browser or
+   opening from another one. Nothing in the sheet changes: this only groups what is shown, so old rows are covered too.
+   A device id that starts with g_ is a Google account: two of those with one name are two people for sure. */
+const SPLIT='oyka_split';
+const same=n=>{let s=String(n||'').normalize('NFKC').toLowerCase().replace(/[\u0610-\u061a\u064b-\u065f\u0670\u0640\u200b-\u200f\u202a-\u202e\u2066-\u2069]/g,'')
+  .replace(/[أإآٱ]/g,'ا').replace(/ة/g,'ه').replace(/ى/g,'ي').replace(/ؤ/g,'و').replace(/ئ/g,'ي')
+  .replace(/^\s*(?:(?:دكتوره|دكتور|dr)(?=[\s.\/]|$)|د(?=\s*[.\/]|\s))[\s.\/]*/,'')
+  .replace(/[^\p{L}\p{N}]+/gu,' ').replace(/(.)\1{2,}/gu,'$1').trim().replace(/(^| )عبد (?=ال)/g,'$1عبد');return s};
+const isAcc=x=>/^g_/.test(String(x.id||''));
+function people(rows,apart){apart=new Set(apart||[]);const by=new Map(),out=[];
+ rows.forEach((x,i)=>{const k=same(x.name);if(!k||x.id&&apart.has(x.id)){out.push([x]);return}
+  if(!by.has(k)){by.set(k,[]);out.push(by.get(k))}by.get(k).push(x)});
+ const lines=[];out.forEach(g=>{const a=g.filter(isAcc);
+  if(a.length<2)return lines.push(g);
+  a.forEach(x=>lines.push([x]));const d=g.filter(x=>!isAcc(x));if(d.length)lines.push(d)});
+ const t=v=>new Date(v).getTime()||0,add=(g,k)=>g.reduce((s,x)=>s+(+x[k]||0),0);
+ return lines.map(g=>{g=g.slice().sort((a,b)=>t(b.last)-t(a.last));const f=g.map(x=>t(x.first)).filter(Boolean),one={...g[0]};
+  if(g.length>1){['opens','secs','read','dls','views','tests'].forEach(k=>{one[k]=add(g,k)});one.first=f.length?new Date(Math.min(...f)).toISOString():''}
+  /* used side by side, not one after the other: with a first name only it could be two students */
+  const u=g.slice().sort((a,b)=>t(a.first)-t(b.first)),side=u.some((x,i)=>i&&t(x.first)<Math.max(...u.slice(0,i).map(y=>t(y.last))));
+  one.of=g;one.sure=g.length<2;one.maybe=g.length>1&&side&&!same(one.name).includes(' ');return one}).sort((a,b)=>t(b.last)-t(a.last)||(+b.opens||0)-(+a.opens||0))}
+/*people:end*/
+const cntA=(n,a)=>n===1?a[0]:n===2?a[1]:n<=10?num(n)+' '+a[2]:num(n)+' '+a[3],nDev=n=>cntA(n,['جهاز واحد','جهازين','أجهزة','جهاز']),nTimes=n=>cntA(n,['مرة','مرتين','مرات','مرة']),nPpl=n=>cntA(n,['شخص واحد','شخصين','أشخاص','شخص']);
+const apart=()=>{try{const a=JSON.parse(localStorage.getItem(SPLIT)||'[]');return Array.isArray(a)?a:[]}catch(e){return []}};
+const setApart=a=>{try{localStorage.setItem(SPLIT,JSON.stringify([...new Set(a)]))}catch(e){}};
+let LAST=null,UNF=new Set();
+
 /* the sections: which one is open stays the same when the period changes */
 let OPEN='';
 const SHOW=12;
@@ -938,6 +986,9 @@ function cutLists(){document.querySelectorAll('.sx-p .lst,.sx-p ul.feed').forEac
  rest.forEach(x=>x.hidden=true);const b=document.createElement('button');b.type='button';b.className='more';b.textContent='اعرض الباقي ('+num(rest.length)+')';
  b.onclick=()=>{rest.forEach(x=>x.hidden=false);b.remove()};l.after(b)})}
 
+/* after separating or joining: draw again, same place on the screen, the long list stays open */
+function again(id){const y=scrollY,more=!document.querySelector('#p-students .more');render(LAST);addRange();if(more){const m=document.querySelector('#p-students .more');if(m)m.click()}scrollTo(0,y);
+ const f=[...document.querySelectorAll('#p-students [data-cut],#p-students [data-join]')].find(b=>(b.dataset.cut||b.dataset.join)===id);if(f)f.focus({preventScroll:true})}
 function render(d){
  const t=d.totals||{};
  if(!t.opens){
@@ -952,30 +1003,38 @@ function render(d){
 
  /* 1 · every student who registered, with when and how many times they came in */
  const st=Array.isArray(d.students)?d.students:[];
- const stmx=Math.max(1,...st.map(x=>+x.opens||0));
+ LAST=d;
+ const cut=apart(),pp=people(st,cut),stmx=Math.max(1,...pp.map(x=>+x.opens||0));
  const times=n=>n===1?'دخل مرة واحدة':(n===2?'دخل مرتين':(n>=3&&n<=10?'دخل '+num(n)+' مرات':'دخل '+num(n)+' مرة'));
- const strows=st.map(x=>{
-  const nm=x.name?esc(x.name):'بدون اسم <small style="opacity:.7">(جهاز '+esc(x.dev4||'')+')</small>';
-  const reg=x.first?('اتسجل: '+shortTime(x.first)):'';
-  const more=x.id!==undefined?[x.last?'آخر مرة '+ago(x.last):'',x.secs?'قعد '+dur(x.secs):'',x.dls?'نزّل '+num(x.dls):''].filter(Boolean).join(' · '):'';
-  return '<div class="row'+(x.id?' tap" role="button" tabindex="0" data-id="'+esc(x.id)+'" data-i="'+st.indexOf(x):'')+'"><span class="tt"><b>'+nm+'</b><small>'+esc(more||(reg+' · '+times(+x.opens||0)))+'</small></span>'+bar((+x.opens||0)/stmx*100)+'<b class="num">'+num(x.opens)+'</b></div>';
+ const nmOf=x=>x.name?esc(x.name):'بدون اسم <small style="opacity:.7">(جهاز '+esc(x.dev4||'')+')</small>';
+ const facts=x=>x.id!==undefined?[x.last?'آخر مرة '+ago(x.last):'',x.secs?'قعد '+dur(x.secs):'',x.dls?'نزّل '+num(x.dls):''].filter(Boolean).join(' · '):(x.first?'اتسجل: '+shortTime(x.first):'')+' · '+times(+x.opens||0);
+ const strow=(x,cls)=>'<div class="row'+(x.id?' tap'+(cls||'')+'" role="button" tabindex="0" data-id="'+esc(x.id)+'" data-i="'+st.indexOf(x):cls||'')+'"><span class="tt"><b>'+(cls?(isAcc(x)?'حساب جوجل':'جهاز <bdi>'+esc(x.dev4||'')+'</bdi>'):nmOf(x))+'</b><small>'+esc(facts(x))+'</small></span>'+bar((+x.opens||0)/stmx*100)+'<b class="num">'+num(x.opens)+'</b></div>';
+ const strows=pp.map(x=>{const k=same(x.name),n=x.of.length;
+  if(n<2){const o=x.of[0],back=o.id&&cut.includes(o.id)&&st.some(y=>y!==o&&same(y.name)===k);
+   return back?'<div class="grp solo">'+strow(o)+'<button type="button" class="gb" data-join="'+esc(o.id)+'">رجّعه مع نفس الاسم</button></div>':strow(o)}
+  const on=UNF.has(k);
+  return '<div class="grp"><div class="row tap gh" role="button" tabindex="0" aria-expanded="'+on+'" data-g="'+esc(k)+'"><span class="tt"><b>'+nmOf(x)+' <em>'+nDev(n)+'</em></b><small>'+(x.maybe?'نفس الاسم، وممكن يكونوا أكتر من شخص':'غالبًا نفس الشخص')+' · '+esc(facts(x))+'</small></span>'+bar((+x.opens||0)/stmx*100)+'<b class="num">'+num(x.opens)+'</b></div>'+
+   '<div class="gd"'+(on?'':' hidden')+'>'+x.of.map(o=>'<div class="g1">'+strow(o,' sub1')+(o.id?'<button type="button" class="gb" data-cut="'+esc(o.id)+'" aria-label="افصل جهاز '+esc(o.dev4||'')+'">مش هو، افصله</button>':'')+'</div>').join('')+'</div></div>';
  }).join('');
  /* 1b · the visits from the Google Form, before the new script started: name + time only, no opens */
  const ov=d.oldVisits||{};
  const ovList=Array.isArray(ov.list)?ov.list:[];
- const ovrows=ovList.map(x=>'<div class="row old"><span class="tt"><b>'+(x.name?esc(x.name):'بدون اسم')+'</b><small>'+(x.time?('اتسجل: '+shortTime(x.time)):'')+'</small></span><b class="num">—</b></div>').join('');
+ const ovBy=new Map();ovList.forEach((x,i)=>{const k=same(x.name)||' '+i;if(ovBy.has(k))ovBy.get(k).n++;else ovBy.set(k,{name:x.name,time:x.time,n:1})});
+ const ovrows=[...ovBy.values()].map(x=>'<div class="row old"><span class="tt"><b>'+(x.name?esc(x.name):'بدون اسم')+'</b><small>'+(x.n>1?'كتب اسمه '+nTimes(x.n)+(x.time?' · آخرهم '+shortTime(x.time):''):(x.time?('اتسجل: '+shortTime(x.time)):''))+'</small></span><b class="num">'+(x.n>1?'×'+num(x.n):'—')+'</b></div>').join('');
  const oldBlock=(ov.available===true)
-  ? (ovList.length?'<div class="sub"><b>قبل النظام</b><small>'+num(ov.total||ovList.length)+' زيارة من فورم التسجيل</small></div>'+lst(ovrows):'')
+  ? (ovList.length?'<div class="sub"><b>قبل النظام</b><small>'+num(ov.total||ovList.length)+' تسجيلة من الفورم'+(ov.total>ovList.length?'، آخر '+num(ovList.length)+' منهم':'')+(ovBy.size<ovList.length?' فيهم '+num(ovBy.size)+' اسم مختلف':'')+'</small></div>'+lst(ovrows):'')
   : '<div class="sub"><b>قبل النظام</b></div><p class="note" style="margin:0">مش قادر أقرا شيت الفورم: '+esc(ov.reason||'مفيش شيت متسجل')+'</p>';
- const studentsPanel='<section class="pnl"><h2>الطلبة اللي سجلو<small>'+num(st.length)+' طالب</small></h2>'+
+ const head=pp.length<st.length?nPpl(pp.length)+' تقريبًا، من '+nDev(st.length):num(st.length)+' طالب';
+ const studentsPanel='<section class="pnl"><h2>الطلبة اللي سجلو<small>'+head+'</small></h2>'+
   (st.length?lst(strows):'<p class="note" style="margin:0">مفيش طلبة متسجلين لسه.</p>')+
   oldBlock+
-  (st.some(x=>x.id)?'<p class="note" style="margin:12px 0 0">دوس على أي اسم تشوف كل اللي عمله: الشاشات اللي دخلها، الملفات وقعد فيها قد إيه، والتحميل.</p>':'')+'<p class="note" style="margin:12px 0 0">اتسجل = أول مرة اتفتح فيها ملف من الجهاز ده. الاسم هو اللي الطالب كتبه بنفسه، واللي مكتبش اسم بيظهر "بدون اسم" مع آخر ٤ حروف من الجهاز.</p></section>';
+  (st.some(x=>x.id)?'<p class="note" style="margin:12px 0 0">دوس على أي اسم تشوف كل اللي عمله: الشاشات اللي دخلها، الملفات وقعد فيها قد إيه، والتحميل.</p>':'')+'<p class="note" style="margin:12px 0 0">اتسجل = أول مرة اتفتح فيها ملف من الجهاز ده. الاسم هو اللي الطالب كتبه بنفسه، واللي مكتبش اسم بيظهر "بدون اسم" مع آخر ٤ حروف من الجهاز.'+(pp.some(x=>x.of.length>1)?' اللي اسمهم واحد متجمعين في سطر، دوس عليه تشوف أجهزته وتفصل اللي مش هو. الفصل بيتحفظ على جهازك ده بس، والشيت زي ما هو.':'')+'</p></section>';
 
  /* 2 · two plain numbers */
+ const openDev=st.length?st.filter(x=>+x.opens>0).length:+t.students||0,ppl=st.length&&openDev===(+t.students||0)?pp.filter(x=>+x.opens>0).length:+t.students||0;
  const numbersPanel='<div class="two">'+
   '<section class="pnl"><h2>عدد الملفات اللي اتفتحت</h2><div class="done" style="grid-template-columns:1fr"><div><b>'+num(t.files)+'</b><small>ملف مختلف اتفتح</small></div></div></section>'+
-  '<section class="pnl"><h2>عدد الطلبة المختلفين</h2><div class="done" style="grid-template-columns:1fr"><div><b>'+num(t.students)+'</b><small>طالب بجهاز مختلف</small></div></div></section>'+
+  '<section class="pnl"><h2>عدد الطلبة المختلفين</h2><div class="done" style="grid-template-columns:1fr"><div><b>'+num(ppl)+'</b><small>'+(ppl<openDev?'شخص تقريبًا، من '+nDev(openDev):'طالب بجهاز مختلف')+'</small></div></div></section>'+
   '</div>';
 
  /* 0 · the latest activity from everyone */
@@ -1000,17 +1059,18 @@ function render(d){
 
  /* 5 · who gave the most likes */
  const lkr=d.likers||{};
- const lkList=Array.isArray(lkr.list)?lkr.list:[];
+ const lkBy=new Map();(Array.isArray(lkr.list)?lkr.list:[]).forEach((x,i)=>{const k=same(x.name)||' '+i,o=lkBy.get(k);if(!o){lkBy.set(k,{...x,n:1});return}o.likes=(+o.likes||0)+(+x.likes||0);o.n++;if(String(x.last||'')>String(o.last||''))o.last=x.last});
+ const lkList=[...lkBy.values()].sort((a,b)=>b.likes-a.likes);
  const lkmx=Math.max(1,...lkList.map(x=>+x.likes||0));
  const lkrows=lkList.map(x=>{
   const nm=x.name?esc(x.name):'بدون اسم <small style="opacity:.7">(جهاز '+esc(x.dev4||'')+')</small>';
-  const when=x.last?('آخر لايك: '+shortTime(x.last)):'';
+  const when=[x.n>1?'نفس الاسم من '+nDev(x.n):'',x.last?'آخر لايك: '+shortTime(x.last):''].filter(Boolean).join(' · ');
   const n=+x.likes||0;
   return '<div class="row"><span class="tt"><b>'+nm+'</b><small>'+esc(when)+'</small></span>'+bar(n/lkmx*100,' ol')+'<b class="num">'+num(n)+'</b></div>';
  }).join('');
  const lkOk=lkr.available===true;
  const likersPanel='<section class="pnl"><h2>أكتر اللي عملوا لايكات<small>'+
-  (lkOk?(num(lkr.total||0)+' لايك · '+num(lkr.people||0)+' طالب'):'')+'</small></h2>'+
+  (lkOk?(num(lkr.total||0)+' لايك · '+nDev(+lkr.people||0)):'')+'</small></h2>'+
   (lkOk
     ? (lkList.length?lkrows:'<p class="note" style="margin:0">مفيش لايكات متسجلة لسه.</p>')
     : '<p class="note" style="margin:0">اللايكات مش متاحة دلوقتي: '+esc(lkr.reason||'السكريبت الحالي مش بيرسل بيانات اللايكات، محتاج تحديث Code.gs')+'</p>')+
@@ -1020,18 +1080,20 @@ function render(d){
  $('view').innerHTML=
   '<div class="sxs">'+
   sect('feed','آخر نشاط',rc?'دوس على الاسم تشوف كل اللي عمله':'',feedPanel,1)+
-  sect('students','الطلبة اللي سجلو',num(st.length)+' طالب',studentsPanel,1)+
-  sect('visits','الأعداد والزيارات',num(t.files)+' ملف · '+num(t.students)+' طالب'+(vt?' · '+num(vt.visits)+' زيارة':''),numbersPanel+visitPanel)+
+  sect('students','الطلبة اللي سجلو',head,studentsPanel,1)+
+  sect('visits','الأعداد والزيارات',num(t.files)+' ملف · '+num(ppl)+(ppl<openDev?' شخص':' طالب')+(vt?' · '+num(vt.visits)+' زيارة':''),numbersPanel+visitPanel)+
   sect('top','أكتر الملفات اللي بتتفتح','عدد الفتحات',topPanel,1)+
   sect('reading','الملفات اللي بيقعدوا فيها أكتر','الوقت كله · متوسط الطالب',readPanel,1)+
   sect('downloads','أكتر الملفات اللي اتحملت',dw?num(dw.total)+' تحميل':'',dlPanel,1)+
   sect('exams','الامتحانات',num(q.attempts)+' محاولة MCQ · '+num(w.attempts)+' جلسة Written',examPanel,1)+
-  sect('likes','أكتر اللي عملوا لايكات',lkOk?num(lkr.total||0)+' لايك · '+num(lkr.people||0)+' طالب':'',likersPanel,1)+'</div>'+
+  sect('likes','أكتر اللي عملوا لايكات',lkOk?num(lkr.total||0)+' لايك · '+nDev(+lkr.people||0):'',likersPanel,1)+'</div>'+
   '<div class="foot"><span>آخر تحديث: '+esc(String(d.generated||'').replace('T',' ').slice(0,16))+'</span><button type="button" id="out">اطلع من اللوحة</button></div>';
  const box=document.querySelector('.sxs');box.style.setProperty('--n',box.children.length);box.classList.toggle('on',!!OPEN&&!!$('p-'+OPEN));cutLists();
  const stList=st;
  $('view').onclick=e=>{const s=e.target.closest('.sx-h');if(s){openSect(s.dataset.s);return}
    const w=e.target.closest('.who');if(w&&w.dataset.id){const r=stList.find(x=>x.id===w.dataset.id);openPerson(w.dataset.id,w.dataset.nm,r);return}
+   const cb=e.target.closest('[data-cut],[data-join]');if(cb){const c=cb.dataset.cut,j=cb.dataset.join,n=stList.find(x=>x.id===(c||j));if(c)setApart([...apart(),c]);else setApart(apart().filter(x=>x!==j));if(n)UNF.add(same(n.name));again(c||j);return}
+   const gh=e.target.closest('.gh');if(gh){const on=gh.getAttribute('aria-expanded')!=='true';gh.setAttribute('aria-expanded',on);gh.nextElementSibling.hidden=!on;UNF[on?'add':'delete'](gh.dataset.g);return}
    const r=e.target.closest('.row.tap');if(r){const x=stList[+r.dataset.i];openPerson(r.dataset.id,x&&x.name,x)}};
   $('view').onkeydown=e=>{if((e.key==='Enter'||e.key===' ')&&e.target.closest('.row.tap')){e.preventDefault();e.target.click()}};
  const out=$('out');if(out)out.onclick=()=>{try{localStorage.removeItem(LS)}catch(e){}location.search='';location.reload()};

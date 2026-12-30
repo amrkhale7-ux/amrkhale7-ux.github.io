@@ -940,7 +940,9 @@ const DTH={};
 window.oykaTrack=function(t,d){
  try{
   const u=String(((S||{}).site||{}).stats_url||'').trim();if(!u)return;
-  let dev='',nm='';try{dev=localStorage.getItem('oyka_dev')||'';nm=localStorage.getItem('oyka_name')||''}catch(e){}
+  let dev='',nm='';try{dev=localStorage.getItem('oyka_dev')||'';nm=localStorage.getItem('oyka_name')||'';
+   /* signed in: every device of the student counts as one person. The account's own number, never the email */
+   const ac=JSON.parse(localStorage.getItem('oyka_acc')||'null');if(ac&&ac.u)dev='g_'+String(ac.u).slice(0,38)}catch(e){}
   if(!dev)return;
   const body=JSON.stringify(Object.assign({t:t,device:dev,name:nm},d||{}));
   fetch(u,{method:'POST',mode:'no-cors',body:body,keepalive:true}).catch(()=>{});
@@ -983,7 +985,7 @@ function ask(){const d=document.createElement('div');d.className='nm-back ask';d
  const lock=()=>[...document.body.children].forEach(x=>{if(x!==d&&!x.inert&&!/^(SCRIPT|STYLE)$/.test(x.tagName)){x.inert=true;held.push(x)}}),held=[];lock();
  const mo=new MutationObserver(lock);mo.observe(document.body,{childList:true});
  const free=()=>{window.oykaAsk=null;mo.disconnect();held.forEach(x=>x.inert=false);d.remove();document.body.style.overflow=''};
- const nudge=()=>{f.querySelector('.nmw').textContent='اكتب اسمك الأول عشان تدخل.';f.classList.remove('no');void f.offsetWidth;f.classList.add('no');f.elements.n.focus()};
+ const nudge=()=>{f.querySelector('.nmw').textContent=f.classList.contains('g1st')?'ادخل بجوجل أو اكتب اسمك الأول.':'اكتب اسمك الأول عشان تدخل.';f.classList.remove('no');void f.offsetWidth;f.classList.add('no');f.elements.n.focus()};
  d.addEventListener('click',e=>{if(e.target===d)nudge()});window.oykaAsk=()=>{nudge();return true};
  f.elements.n.oninput=()=>{f.querySelector('.nmw').textContent=''};
  f.noValidate=true;f.onsubmit=e=>{e.preventDefault();const n=f.elements.n.value.trim().replace(/\s+/g,' ');if(n.length<2)return nudge();
@@ -3539,6 +3541,14 @@ html.opn:not(.op2) :is(.se-logo,.se-title,.se-hint,.se-c,.bnav){visibility:hidde
 .gcp{border:0;background:none;padding:6px 2px;color:inherit;font:700 1em var(--hm-body);text-decoration:underline;text-underline-offset:4px;cursor:pointer}
 .ask .gor{display:flex;align-items:center;gap:12px;margin:16px 0;color:#b9a7a3;font:400 .9375rem var(--hm-body)}.ask .gor:before,.ask .gor:after{content:"";flex:1;height:1px;background:rgba(253,246,236,.18)}
 .ask .gbt{min-height:58px;border-radius:18px;border-color:rgba(253,246,236,.34);color:#fdf6ec}.ask .gbt:hover{background:rgba(253,246,236,.08)}
+.ask .g1st .gbt{border-color:transparent;background:#7a1f35;box-shadow:inset 0 1px 0 rgba(255,255,255,.16);font-size:1.125rem}.ask .g1st .gbt:hover{background:#8d2741}
+.ask .g1st .ok{background:transparent;box-shadow:none;border:1.5px solid rgba(253,246,236,.34)}.ask .g1st .ok:hover{background:rgba(253,246,236,.08)}
+.ask .nm .gin{margin:16px 0 0;padding:12px 14px;border-radius:14px;border:1px solid rgba(243,213,138,.4);font-size:.9375rem;color:#fdf6ec}.ask .gin .gcp{display:block;margin:4px auto 0;min-height:44px;color:#f3d58a}
+#acn{grid-column:1/-1}#acn[hidden]{display:none}
+#acn .acx{position:relative;margin:0;padding:16px;border-radius:16px;background:var(--w);border:1px solid var(--cline);text-align:start}
+#acn b{display:block;padding-inline-end:40px;font:700 1.0625rem/1.5 var(--hm-body);color:var(--ink)}#acn p{margin:4px 0 12px;font:400 .9375rem/1.7 var(--hm-body);color:var(--ink)}
+#acn .gms{margin:10px 0 0;color:var(--burt)}#acn .gms:empty{display:none}html.dark #acn .gbt{border-color:rgba(253,246,236,.34);color:#fdf6ec}
+#acn .acq{position:absolute;top:6px;inset-inline-end:6px;display:grid;place-items:center;width:44px;height:44px;border:0;background:none;color:var(--mute);cursor:pointer}#acn .acq svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round}
 .ask .nm .gms{margin:10px 0 0;color:#f3d58a}.ask .nm .gms:empty{display:none}
 .ask .nm .gnt{margin:12px 0 0;font-size:.875rem;color:#b9a7a3}
 .pf .acx{margin:14px 0 18px;padding:16px;border-radius:16px;background:var(--w);border:1px solid var(--cline);text-align:start}
