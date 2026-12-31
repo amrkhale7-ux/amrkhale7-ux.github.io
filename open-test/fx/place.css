@@ -2,17 +2,17 @@
    Positions are for a scale of 1; --s sizes the whole place, --x and --y put the moon where the seal is (fx/place.js) */
 .plc{position:absolute;left:0;top:0;width:0;height:0;transform:translate(var(--x,0),var(--y,0)) scale(var(--s,1));transform-origin:0 0;pointer-events:none;z-index:0;direction:ltr}
 .plc>*{position:absolute;display:block}
-.plc .bg{left:-234px;top:-184.6px;width:468px;height:570px;background:url(place-phone-dark.webp?v=2026123122455408) 0 0/100% 100% no-repeat}
-html:not(.dark) .plc .bg{background-image:url(place-phone-light.webp?v=2026123122455408)}
-@media(min-width:600px){.plc .bg{left:-840px;width:1680px;background-image:url(place-wide-dark.webp?v=2026123122455408);-webkit-mask:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);mask:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent)}
-html:not(.dark) .plc .bg{background-image:url(place-wide-light.webp?v=2026123122455408)}}
-.plc .eg{left:calc(var(--ex,150px) - 62px);top:-3px;width:125px;height:130px;background:url(eagle-dark.webp?v=2026123122455408) 0 0/600% 100% no-repeat;transform:scale(var(--es,1));transform-origin:50% 100%}
-html:not(.dark) .plc .eg{background-image:url(eagle-light.webp?v=2026123122455408)}
+.plc .bg{left:-234px;top:-184.6px;width:468px;height:570px;background:url(place-phone-dark.webp?v=2026123122455603) 0 0/100% 100% no-repeat}
+html:not(.dark) .plc .bg{background-image:url(place-phone-light.webp?v=2026123122455603)}
+@media(min-width:600px){.plc .bg{left:-840px;width:1680px;background-image:url(place-wide-dark.webp?v=2026123122455603);-webkit-mask:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);mask:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent)}
+html:not(.dark) .plc .bg{background-image:url(place-wide-light.webp?v=2026123122455603)}}
+.plc .eg{left:calc(var(--ex,150px) - 62px);top:-3px;width:125px;height:130px;background:url(eagle-dark.webp?v=2026123122455603) 0 0/600% 100% no-repeat;transform:scale(var(--es,1));transform-origin:50% 100%}
+html:not(.dark) .plc .eg{background-image:url(eagle-light.webp?v=2026123122455603)}
 .plc .gl{top:48px;width:90px;height:72px;margin-left:-45px;border-radius:50%;background:radial-gradient(closest-side,rgba(255,176,72,.55),rgba(255,140,50,.16) 55%,transparent);opacity:.7}
 .plc .gl.a{left:-112.4px}.plc .gl.b{left:112.4px}
 html:not(.dark) .plc .gl{opacity:.35}
-.lts{position:absolute;pointer-events:none;z-index:0;width:222px;height:63px;background:url(lotus-dark.webp?v=2026123122455408) 0 0/100% 100% no-repeat}
-html:not(.dark) .lts{background-image:url(lotus-light.webp?v=2026123122455408)}
+.lts{position:absolute;pointer-events:none;z-index:0;width:222px;height:63px;background:url(lotus-dark.webp?v=2026123122455603) 0 0/100% 100% no-repeat}
+html:not(.dark) .lts{background-image:url(lotus-light.webp?v=2026123122455603)}
 @media(prefers-reduced-motion:no-preference){
 .plc .gl{animation:plc-f 2.7s linear infinite}.plc .gl.b{animation-duration:3.3s;animation-delay:-1.2s}
 .plc .eg{animation:plc-e 9s infinite}
