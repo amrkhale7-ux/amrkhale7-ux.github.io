@@ -557,14 +557,14 @@ html.dark .tw .tg.t{background:#3a1513;color:#ff6961}
 (function(d){var t=null;try{t=localStorage.getItem('oyka_theme')}catch(e){}if(t!=='light')d.classList.add('dark');
 /* the big logo screen shows on the home screen only, not on a link straight to a subject */
 if(!/^#s\d/.test(location.hash)&&!matchMedia('(prefers-reduced-motion: reduce)').matches){d.classList.add('stg');
-/* the whole opening once per visit; a refresh gets only its waves. If its script never comes, the logo screen shows anyway */
-var o=null;try{o=sessionStorage.getItem('oyka_opn')}catch(e){}d.classList.add('prep');setTimeout(function(){d.classList.remove('prep')},6000);if(!o){d.classList.add('opn');setTimeout(function(){if(!window.oykaWave)d.classList.remove('opn')},6000)}}d.classList.add('se-b')})(document.documentElement);
+/* the opening (fx/opening.js) plays once per visit, not on a refresh. The clip that fits the screen starts loading here, ahead of the page. If its script never comes, the page shows anyway */
+var o=null;try{o=sessionStorage.getItem('oyka_gate')}catch(e){}d.classList.add('prep');setTimeout(function(){d.classList.remove('prep')},6000);if(!o&&window.fetch){d.classList.add('opn');var k=innerWidth/innerHeight>=.85?'wide':'tall';window.oykaClip={k:k,p:fetch('fx/opening'+(k==='wide'?'-wide':'')+'.mp4?v=202612311905').then(function(r){if(!r.ok)throw 0;return r.blob()})};window.oykaClip.p.catch(function(){});setTimeout(function(){if(!window.oykaGate)d.classList.remove('opn')},6000)}}d.classList.add('se-b')})(document.documentElement);
 </script>
 <style>/* the logo screen waits as one flat colour until all the styles further down have arrived, instead of showing half-dressed */
-html.prep{background:#0b0a0c}html.prep.opn{background:#0b0a0c}html.prep body{visibility:hidden!important}</style>
+html.prep{background:#0b0a0c}html.prep.opn{background:#0b0a0c}html.prep body,html.opn:not(.gat) body{visibility:hidden!important}</style>
 <script>
 /* if this copy of the page is older than the published one, fetch the new one once */
-(function(V){try{fetch('/version.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{if(!j||!j.v||j.v===V)return;const k='oyka_rl_'+j.v;if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1');fetch(location.pathname,{cache:'reload'}).then(()=>location.reload(),()=>{})}).catch(()=>{})}catch(e){}})('202612301755');
+(function(V){try{fetch('/version.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{if(!j||!j.v||j.v===V)return;const k='oyka_rl_'+j.v;if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1');fetch(location.pathname,{cache:'reload'}).then(()=>{/* never in the middle of the opening: the new copy is saved for the next visit */if(!window.oykaOpening)location.reload()},()=>{})}).catch(()=>{})}catch(e){}})('202612311905');
 </script>
 <style>
 /* بنك الغلطات وامتحان شامل: كروت زي الخمسة اللي فوق، وزرار ابدأ ظاهر على الكارت دايماً */
@@ -1587,7 +1587,8 @@ paint();
 const lsg=k=>{try{return localStorage.getItem(k)}catch(e){return null}},lss=(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}};
 if('serviceWorker' in navigator){navigator.serviceWorker.register('/sw.js',{updateViaCache:'none'}).catch(()=>{});addEventListener('load',()=>{
  /* offline: hand the worker what this visit already loaded, so the site opens next time with no internet */
- navigator.serviceWorker.ready.then(reg=>{const w=reg.active;if(!w)return;const o=location.origin,list=['/','/pdfjs/legacy/pdf.min.mjs','/pdfjs/legacy/pdf.worker.min.mjs','/fx/eagle.mp3?v=202612301755'];
+ navigator.serviceWorker.ready.then(reg=>{const w=reg.active;if(!w)return;const o=location.origin,list=['/','/pdfjs/legacy/pdf.min.mjs','/pdfjs/legacy/pdf.worker.min.mjs'];
+  /* the place behind the name page and the logo screen, dark and light */for(const t of['dark','light'])for(const p of['place-'+(innerWidth<600?'phone':'wide'),'eagle','lotus'])list.push('/fx/'+p+'-'+t+'.webp?v=202612311905');
   for(const x of performance.getEntriesByType('resource'))if(x.name.startsWith(o+'/'))list.push(x.name.slice(o.length));w.postMessage({oykaWarm:list})}).catch(()=>{})});}
 if(matchMedia('(display-mode: standalone)').matches||navigator.standalone)return;
 const ua=navigator.userAgent,ios=/iphone|ipad|ipod/i.test(ua)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
@@ -1605,7 +1606,7 @@ function show(){close();const d=document.createElement('div');d.className='inst'
  document.body.appendChild(d)}
 function link(){const b=document.getElementById('instl');if(!b)return;b.textContent='ثبّت oyka على '+(evt?where:'الآيفون');b.hidden=!(evt||iosSafari);b.onclick=show}
 function maybe(){if(shown||!touch||snoozed()||!lsg('oyka_name'))return;shown=true;
- setTimeout(()=>{if(document.querySelector('.nm-back,.vw,.inst')||!(evt||iosSafari)){shown=false;return}show()},4000)}
+ setTimeout(()=>{if(document.querySelector('.nm-back,.vw,.inst')||!(evt||iosSafari)){shown=false;return}show()},document.documentElement.classList.contains('opn')?11000:4000)}
 addEventListener('beforeinstallprompt',e=>{e.preventDefault();evt=e;link();maybe()});
 addEventListener('appinstalled',()=>{evt=null;close();link()});
 document.addEventListener('click',e=>{if(e.target.closest('a[data-view],[data-m][data-f],.qrow'))close()},true);
@@ -2370,6 +2371,8 @@ function exit(el){
   var fin=function(){nativeRemove.call(el)};
   if(instant()){fin();return}
   if(calm()){var a0=anim(el,[{opacity:1},{opacity:0}],150,'ease-out');a0?a0.onfinish=fin:fin();return}
+  /* the name page stands in the same place as the logo screen: one melts into the other */
+  if(el.classList.contains('ask')){var a4=anim(el,[{opacity:1},{opacity:0}],420,'ease-in-out');if(a4){a4.onfinish=fin;el.style.opacity=0}else fin();return}
   if(isVw){
     var y=el.__amY!=null?el.__amY:liveY(el);if(el.__amA)el.__amA.cancel();
     if(y>=el.getBoundingClientRect().height-1){fin();return}
@@ -3530,16 +3533,7 @@ html.dark .icr .ti{background:#2c2c30;box-shadow:inset 0 0 0 1px rgba(255,255,25
 /* Dec 23 · the home heading is the word oyka only */
 .intro h1 svg{display:block;width:132px;height:auto;margin:0 auto}
 </style>
-<style id="wave">
-/* Dec 23 · the opening (fx/wave.js) */
-.wv{position:absolute;left:0;top:0;width:100%;height:100%;pointer-events:none}
-html:not(.stg) .wv{display:none}
-.wvo{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
-html.opn .se-frame{background:#0b0a0c}
-html.opn .se-over{visibility:hidden!important}
-html.opn .se-mark .bz{animation:none!important}
-html.opn:not(.op2) :is(.se-logo,.se-title,.se-hint,.se-c,.bnav){visibility:hidden!important}
-</style>
+<link rel="stylesheet" href="fx/place.css?v=202612311905">
 <script>document.documentElement.classList.remove('prep');/* the name box could not take the cursor while the page was waiting */(function(){var i=document.querySelector('.ask input');if(i)setTimeout(function(){if(i.isConnected&&document.activeElement!==i)i.focus()},60)})()</script>
 <style id="account">
 /* Dec 23 · Google sign-in: on the name page, and the account card in «ملفي» */
@@ -3588,10 +3582,10 @@ html:not(.stg) .se-snd{display:none}
 /* tablet and laptop: the whole eagle between the header and the bottom edge */
 @media (min-width:600px){:root{--gw:min(92vw,80vh);--gt:12vh}}
 body::before,body::after{content:"";position:fixed;top:0;left:0;right:0;height:100vh;height:100lvh;pointer-events:none;background-repeat:no-repeat;transform:translateZ(0)}
-body::before{z-index:-1;background-image:url(fx/ghost-light.svg?v=202612301755);background-size:var(--gw) auto;background-position:50% var(--gt);opacity:.09}
-html.dark body::before{background-image:url(fx/ghost-dark.svg?v=202612301755);opacity:.13}
-body::after{z-index:-1;--g:.42;background-image:url(fx/glow-light.webp?v=202612301755);background-size:calc(var(--gw)*1.7006) auto;background-position:50% calc(var(--gt) - var(--gw)*.3503);opacity:var(--g)}
-html.dark body::after{--g:.46;background-image:url(fx/glow-dark.webp?v=202612301755)}
+body::before{z-index:-1;background-image:url(fx/ghost-light.svg?v=202612311905);background-size:var(--gw) auto;background-position:50% var(--gt);opacity:.09}
+html.dark body::before{background-image:url(fx/ghost-dark.svg?v=202612311905);opacity:.13}
+body::after{z-index:-1;--g:.42;background-image:url(fx/glow-light.webp?v=202612311905);background-size:calc(var(--gw)*1.7006) auto;background-position:50% calc(var(--gt) - var(--gw)*.3503);opacity:var(--g)}
+html.dark body::after{--g:.46;background-image:url(fx/glow-dark.webp?v=202612311905)}
 @media (prefers-reduced-motion:no-preference){body::after{animation:ghost-light 4.5s cubic-bezier(.45,0,.55,1) infinite alternate;will-change:opacity}
 /* it rests under a file, a test or any window, and while the site is in the background */
 html.rest body::after{animation-play-state:paused}}
@@ -3642,24 +3636,24 @@ html.dark .prs b{background:radial-gradient(circle,rgba(255,214,110,.55),rgba(23
 .dn .a-dn{width:32px;margin:-5px 0;--an:infinite}.a-dn svg [class]{animation-duration:6s!important}.dn:has(>.a-dn)>.bl{display:none}
 @media (max-height:560px){.a-big{width:80px}}
 </style>
-<script defer src="fx/account-core.js?v=202612301755"></script>
-<script defer src="fx/spark.js?v=202612301755"></script>
-<script defer src="fx/account.js?v=202612301755"></script>
-<script defer src="fx/flip.js?v=202612301755"></script>
-<script defer src="fx/refine.js?v=202612301755"></script>
-<script defer src="fx/study.js?v=202612301755"></script>
-<script defer src="fx/art-set.js?v=202612301755"></script>
-<script defer src="fx/art.js?v=202612301755"></script>
-<script defer src="fx/press.js?v=202612301755"></script>
-<script defer src="fx/keep-subject.js?v=202612301755"></script>
-<script defer src="fx/app-ui.js?v=202612301755"></script>
+<script defer src="fx/account-core.js?v=202612311905"></script>
+<script defer src="fx/spark.js?v=202612311905"></script>
+<script defer src="fx/account.js?v=202612311905"></script>
+<script defer src="fx/flip.js?v=202612311905"></script>
+<script defer src="fx/refine.js?v=202612311905"></script>
+<script defer src="fx/study.js?v=202612311905"></script>
+<script defer src="fx/art-set.js?v=202612311905"></script>
+<script defer src="fx/art.js?v=202612311905"></script>
+<script defer src="fx/press.js?v=202612311905"></script>
+<script defer src="fx/keep-subject.js?v=202612311905"></script>
+<script defer src="fx/app-ui.js?v=202612311905"></script>
 <script defer src="vendor/gsap.min.js?v=3.15.1"></script>
 <script defer src="vendor/lenis.min.js?v=1.3.32"></script>
-<script defer src="fx/glass.js?v=202612301755"></script>
-<script defer src="fx/liquid-nav.js?v=202612301755"></script>
-<script defer src="fx/flow.js?v=202612301755"></script>
-<script defer src="fx/eagle.js?v=202612301755"></script>
-<script defer src="fx/wave.js?v=202612301755"></script>
+<script defer src="fx/glass.js?v=202612311905"></script>
+<script defer src="fx/liquid-nav.js?v=202612311905"></script>
+<script defer src="fx/flow.js?v=202612311905"></script>
+<script defer src="fx/place.js?v=202612311905"></script>
+<script defer src="fx/opening.js?v=202612311905"></script>
 <script defer src="fx/micro.js?v=202612210425"></script>
 <script defer src="fx/pull.js?v=202612210425"></script>
 </body>

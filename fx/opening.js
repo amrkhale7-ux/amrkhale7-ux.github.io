@@ -24,7 +24,7 @@ hit.className='oph'+(ask?'':' h');hit.innerHTML='<button type="button" aria-labe
 const mute=hit.firstChild;root.append(lay,hit);page.classList.add('opp');page.inert=true;cs.add('gat');window.oykaOpening=true;
 let over=false,raf=0,url='',seen=-1,still=0,ran=false;const P=['transform','clip-path','opacity','visibility'];
 const drop=()=>{lay.remove();if(url){video.removeAttribute('src');try{video.load()}catch(e){}URL.revokeObjectURL(url);url=''}};
-function finish(){if(over)return;(function(){var g=window.__g||[],d=g.slice(1).map(function(v,i){return v-g[i]}).sort(function(a,b){return a-b});window.__fps=' opening '+kind+' ran='+ran+' muted='+window.__m+' began '+Math.round(window.__s||0)+' ended '+Math.round(performance.now())+' frames '+g.length+' median '+(d[d.length>>1]||0).toFixed(1)+' p95 '+(d[Math.floor(d.length*.95)]||0).toFixed(1)+' max '+(d[d.length-1]||0).toFixed(1);setTimeout(function(){window.dispatchEvent(new Event('load2'))},50)})();over=true;cancelAnimationFrame(raf);clearInterval(dog);mark();
+function finish(){if(over)return;over=true;cancelAnimationFrame(raf);clearInterval(dog);mark();
   P.forEach(p=>page.style.removeProperty(p));page.classList.remove('opp','front');page.inert=false;cs.remove('opn','gat','gating');['--go','--gs','--ge'].forEach(p=>root.style.removeProperty(p));
   hit.remove();removeEventListener('keydown',keys,true);document.removeEventListener('visibilitychange',back);window.oykaOpening=false;
   if(window.oykaStage)window.oykaStage.redo();
@@ -44,9 +44,9 @@ function draw(t){
   S.clipPath=`inset(${q(oy+T*vh)} ${q(W-ox-R*vw)} ${q(H-oy-B*vh)} ${q(ox+L*vw)})`;
   /* the words and boxes stand a little nearer than the moon behind them, and arrive after it */
   cs.add('gating');const z=ss(t,OUT-1,OUT-.12),Y=root.style;Y.setProperty('--go',ss(t,OUT-1.05,OUT-.35).toFixed(3));Y.setProperty('--ge',(1-ss(t,OUT-.55,OUT-.05)).toFixed(3));Y.setProperty('--gs',(.88+.12*z).toFixed(4))}
-const tick=()=>{if(over)return;const t=window.__at||video.currentTime;(window.__g=window.__g||[]).push(performance.now());if(video.ended||t>=OUT)return finish();try{draw(t)}catch(e){return finish()}raf=requestAnimationFrame(tick)};
+const tick=()=>{if(over)return;const t=video.currentTime;if(video.ended||t>=OUT)return finish();try{draw(t)}catch(e){return finish()}raf=requestAnimationFrame(tick)};
 /* never stuck: slow to start, or a clip that stops moving while the page is in view, and the site opens. A tab left behind goes on where it stopped */
-const t0=Date.now(),dog=setInterval(()=>{if(over)return;if(document.hidden){still=0;return}const t=video.currentTime;if(!ran){if(Date.now()-t0>WAIT)finish();return}if(t!==seen){seen=t;still=0}else if(!window.__at&&++still>4)finish()},500);
+const t0=Date.now(),dog=setInterval(()=>{if(over)return;if(document.hidden){still=0;return}const t=video.currentTime;if(!ran){if(Date.now()-t0>WAIT)finish();return}if(t!==seen){seen=t;still=0}else if(++still>4)finish()},500);
 const back=()=>{if(!document.hidden&&ran&&!over&&video.paused){const p=video.play();if(p&&p.catch)p.catch(()=>{video.muted=true;show();video.play().catch(finish)})}};document.addEventListener('visibilitychange',back);
 /* ---- sound ---- */
 function show(){mute.hidden=!ran;mute.setAttribute('aria-pressed',!video.muted);mute.classList.toggle('off',video.muted)}
@@ -59,5 +59,5 @@ addEventListener('keydown',keys,true);
 draw(0);
 clip.p.then(async b=>{if(over)return;url=URL.createObjectURL(b);video.src=url;
   try{video.muted=!snd();await video.play()}catch(e){if(over)return;video.muted=true;await video.play()}
-  if(over)return drop();ran=true;mark();window.__m=video.muted;window.__s=performance.now();if(window.__at){video.currentTime=window.__at;video.pause()}lay.classList.add('on');show();raf=requestAnimationFrame(tick)}).catch(finish);
+  if(over)return drop();ran=true;mark();lay.classList.add('on');show();raf=requestAnimationFrame(tick)}).catch(finish);
 })();
