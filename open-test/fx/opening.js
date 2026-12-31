@@ -20,7 +20,7 @@ const kind=clip.k,C=CLIP[kind],snd=()=>{try{return localStorage.getItem('oyka_sn
 /* both layers hang on <html>: the name box makes everything else in the body unreachable while it is open */
 const lay=document.createElement('div'),hit=document.createElement('div'),video=document.createElement('video');
 lay.className='opv';lay.setAttribute('aria-hidden','true');video.playsInline=true;video.setAttribute('playsinline','');video.setAttribute('disableremoteplayback','');video.preload='auto';video.muted=true;lay.append(video);
-hit.className='oph';hit.innerHTML='<button type="button" aria-label="الصوت" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z"/><path class="on" d="M15.5 9a4.2 4.2 0 0 1 0 6M18 6.5a8 8 0 0 1 0 11"/><path class="no" d="m16 9.5 5 5m0-5-5 5"/></svg></button>';
+hit.className='oph'+(ask?'':' h');hit.innerHTML='<button type="button" aria-label="الصوت" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z"/><path class="on" d="M15.5 9a4.2 4.2 0 0 1 0 6M18 6.5a8 8 0 0 1 0 11"/><path class="no" d="m16 9.5 5 5m0-5-5 5"/></svg></button>';
 const mute=hit.firstChild;root.append(lay,hit);page.classList.add('opp');page.inert=true;cs.add('gat');window.oykaOpening=true;
 let over=false,raf=0,url='',seen=-1,still=0,ran=false;const P=['transform','clip-path','opacity','visibility'];
 const drop=()=>{lay.remove();if(url){video.removeAttribute('src');try{video.load()}catch(e){}URL.revokeObjectURL(url);url=''}};

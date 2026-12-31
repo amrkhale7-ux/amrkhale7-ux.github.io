@@ -93,3 +93,6 @@ html.gating:not(.dark) :is(.nm-back.ask,.se-frame)::after{background:linear-grad
 .opp.front{z-index:1000!important;box-shadow:0 0 0 120vmax var(--sky);will-change:transform}
 html.opn :is(main,.intro,.strip,.cover){visibility:hidden}
 html.opn .bnav{opacity:var(--go,0)!important}html.opn.gating .bnav{z-index:1001}html.opn:has(.nm-back.ask) .bnav{visibility:hidden}
+/* over the logo screen the opening's sound button stands exactly where that screen keeps its own */
+.oph.h button{bottom:calc(120px + env(safe-area-inset-bottom))}@media(min-width:1024px){.oph.h button{bottom:36px;inset-inline-start:28px}}
+html.opn .se-snd{visibility:hidden}
