@@ -427,6 +427,15 @@
         {
           "part": "important",
           "kind": "summary",
+          "title_en": "Expected Written Questions: Diabetes Part 2",
+          "title_ar": "",
+          "file": "/files/PT_Internal_Diabetes_Part_2_Written_oyka.pdf",
+          "pages": 5,
+          "added": "2027-01-01"
+        },
+        {
+          "part": "important",
+          "kind": "summary",
           "title_en": "أسئلة ركز عليها الدكتور",
           "title_ar": "",
           "file": "/files/Doctor_Focus_Questions_PT_Internal_oyka.pdf",
